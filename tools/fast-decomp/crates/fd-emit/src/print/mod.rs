@@ -618,8 +618,19 @@ impl Printer<'_> {
             self.out.push_str(INDENT);
             self.var_type(&data);
             self.var_name(var);
+            let reg_name = isa.reg_name(reg);
+            if matches!(reg_name, "gs_base" | "fs_base") {
+                // The thread block's own address: what the segment base is.
+                self.out.push_str(" = (__typeof__(");
+                self.var_name(var);
+                self.out.push_str("))fd_");
+                self.out.push_str(reg_name);
+                self.out.push_str("();\n");
+                declared = true;
+                continue;
+            }
             self.out.push_str("; // = ");
-            self.out.push_str(isa.reg_name(reg));
+            self.out.push_str(reg_name);
             self.out.push_str(" at entry\n");
             declared = true;
         }

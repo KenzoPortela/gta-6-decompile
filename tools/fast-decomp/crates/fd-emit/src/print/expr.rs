@@ -1675,6 +1675,23 @@ impl Printer<'_> {
         if plain && bits == 64 && self.vtable_read(addr, ctx) {
             return;
         }
+        if let Some((segment, offset)) = self.segment_address(addr)
+            && matches!(bits, 8 | 16 | 32 | 64)
+        {
+            let parens = ctx.prec > P_UNARY;
+            self.open(parens);
+            self.out.push_str("*(");
+            self.out.push_str(match want {
+                Want::F if bits == 32 => "float",
+                Want::F if bits == 64 => "double",
+                Want::S => signed_type(bits),
+                _ => unsigned_type(bits),
+            });
+            self.out.push_str(if segment == "fs_base" { " __seg_fs *)" } else { " __seg_gs *)" });
+            text::hex(self.out, offset);
+            self.close(parens);
+            return;
+        }
         if plain && self.place(addr, bits, true) {
             return;
         }
@@ -1693,6 +1710,29 @@ impl Printer<'_> {
         self.out.push_str(" *)");
         self.pointer(addr);
         self.close(parens);
+    }
+
+    /// `addr` as a segment base register at entry plus a constant: (the register's name, the
+    /// constant).
+    fn segment_address(&self, addr: ExprId) -> Option<(&'static str, u64)> {
+        let ast = self.ast;
+        let base = |id: ExprId| -> Option<&'static str> {
+            let Expr::Var(var) = ast.expr(id) else { return None };
+            let crate::ast::VarKind::Input(reg) = ast.vars[var].kind else { return None };
+            let name = self.input.func.isa().reg_name(reg);
+            matches!(name, "gs_base" | "fs_base").then_some(name)
+        };
+        match ast.expr(addr) {
+            Expr::Var(_) => Some((base(addr)?, 0)),
+            Expr::Op { op: Op::Add, sub, args, .. } if sub.lane().is_scalar() => {
+                match (ast.expr(args[0]), ast.expr(args[1])) {
+                    (_, Expr::Const(offset)) => Some((base(args[0])?, offset)),
+                    (Expr::Const(offset), _) => Some((base(args[1])?, offset)),
+                    _ => None,
+                }
+            }
+            _ => None,
+        }
     }
 
     /// Prints the location at `addr` by name when it has one for an access of `bits` bits: a

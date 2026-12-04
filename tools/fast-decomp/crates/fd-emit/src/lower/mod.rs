@@ -541,6 +541,32 @@ impl Lower<'_, '_> {
     pub(crate) fn frame_offset(&self, value: Inst) -> Option<i64> {
         frame_offset(self.func, self.abi, value, 3)
     }
+
+    /// `value` as `gs_base + c` or `fs_base + c` (a thread's own block: the TEB on Windows).
+    pub(crate) fn segment_offset(&self, value: Inst) -> Option<u64> {
+        segment_offset(self.func, value)
+    }
+}
+
+/// Whether `reg` is a segment base register (`fs_base`, `gs_base`).
+pub(crate) fn is_segment_base(func: &Function, reg: fd_ir::RegId) -> bool {
+    matches!(func.isa().reg_name(reg), "gs_base" | "fs_base")
+}
+
+/// `value` as a segment base plus a constant.
+pub(crate) fn segment_offset(func: &Function, value: Inst) -> Option<u64> {
+    let data = func.inst(value);
+    if data.op != Op::Add || !data.lane().is_scalar() {
+        return None;
+    }
+    let args = func.args(value);
+    let (base, k) = match (func.const_u64(args[0]), func.const_u64(args[1])) {
+        (None, Some(k)) => (args[0], k),
+        (Some(k), None) => (args[1], k),
+        _ => return None,
+    };
+    let b = func.inst(base);
+    (b.op == Op::EntryReg && is_segment_base(func, b.reg())).then_some(k)
 }
 
 /// `value` as an offset from the stack pointer at entry ([`Lower::frame_offset`]).

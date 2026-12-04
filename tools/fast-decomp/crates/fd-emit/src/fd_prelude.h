@@ -30,6 +30,11 @@ typedef uint128_t v128_t;
    the v256(..)/v512(..) constants name the limbs most significant first, like a number. */
 typedef uint64_t v256_t __attribute__((vector_size(32)));
 typedef uint64_t v512_t __attribute__((vector_size(64)));
+/* The address of the thread's own block, which the segment base points to: the TEB's self
+   pointer at gs:0x30 on Windows x64, the TCB's at fs:0 on Linux. Loads through a segment base
+   plus a constant are segment loads, `*(uint64_t __seg_gs *)0x58`. */
+#define fd_gs_base() (*(uint64_t __seg_gs *)0x30)
+#define fd_fs_base() (*(uint64_t __seg_fs *)0x0)
 #define v256(l3, l2, l1, l0) ((v256_t){ (l0), (l1), (l2), (l3) })
 #define v512(l7, l6, l5, l4, l3, l2, l1, l0) ((v512_t){ (l0), (l1), (l2), (l3), (l4), (l5), (l6), (l7) })
 typedef uint64_t (*fn_t)();
