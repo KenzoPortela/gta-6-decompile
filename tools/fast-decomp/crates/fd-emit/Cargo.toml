@@ -1,0 +1,21 @@
+[package]
+name = "fd-emit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+fd-core.workspace = true
+fd-ir.workspace = true
+fd-structure.workspace = true
+
+[dev-dependencies]
+fd-opt.workspace = true
+fd-x86.workspace = true
+fd-image.workspace = true
+fd-discover.workspace = true
+fd-libdata.workspace = true

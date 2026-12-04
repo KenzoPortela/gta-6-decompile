@@ -1,0 +1,24 @@
+[package]
+name = "fd-names"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+fd-core.workspace = true
+fd-image.workspace = true
+fd-data.workspace = true
+fd-discover.workspace = true
+iced-x86 = { workspace = true, features = ["decoder", "instr_info"] }
+rayon.workspace = true
+rustc-hash.workspace = true
+gimli.workspace = true
+msvc-demangler.workspace = true
+rustc-demangle.workspace = true
+
+[dev-dependencies]
+fd-testkit.workspace = true
