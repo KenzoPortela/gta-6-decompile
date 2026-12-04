@@ -1,0 +1,7 @@
+executable/
+*.exe
+.DS_Store
+.venv/
+build/
+toolchain/
+*.pdb
