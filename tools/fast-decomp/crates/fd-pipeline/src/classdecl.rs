@@ -95,7 +95,7 @@ impl Layouts {
     }
 
     /// `ends` for every class, bases first (`order`).
-    fn measure(&mut self, types: &ClassTypes, order: &[ClassId]) {
+    fn measure(&mut self, types: &impl Chain, order: &[ClassId]) {
         for &c in order {
             let start = self.region_start(types, c);
             let (_, end) = self.split(c, start);
@@ -104,9 +104,9 @@ impl Layouts {
     }
 
     /// Where class `c`'s own members start: after its primary base's macro.
-    fn region_start(&self, types: &ClassTypes, c: ClassId) -> u32 {
-        let vptr = if types.is_polymorphic(c) { 8 } else { 0 };
-        types.primary_base(c).map_or(vptr, |b| self.ends[b.index()].max(vptr))
+    fn region_start(&self, types: &impl Chain, c: ClassId) -> u32 {
+        let vptr = if types.has_vptr(c) { 8 } else { 0 };
+        types.base(c).map_or(vptr, |b| self.ends[b.index()].max(vptr))
     }
 
     /// The size of class `c`'s structure: its macro, its fields beyond its size, its base
@@ -116,7 +116,10 @@ impl Layouts {
         size = size.max(self.own[c.index()].iter().map(ClassField::end).max().unwrap_or(0));
         if depth < 8 {
             for o in types.overlays(c) {
-                size = size.max(o.offset.saturating_add(self.struct_size(types, o.class, depth + 1)));
+                let sub = self.struct_size(types, o.class, depth + 1);
+                if sub > 0 {
+                    size = size.max(o.offset.saturating_add(sub));
+                }
             }
         }
         size
@@ -321,7 +324,58 @@ fn attribute(layouts: &mut Layouts, types: &ClassTypes, order: &[ClassId], stats
             break;
         }
     }
-    layouts.measure(types, order);
+    settle(layouts, types, order, stats);
+}
+
+/// Moves every field that starts before its class's own members (inside the primary base's
+/// macro, which a straddling field of the base may have extended past the ownership limit) up
+/// to the base, until none is left: a macro writes its fields in order from its start, so a
+/// field before the start would be declared at the wrong offset, and under the same name as
+/// the base's.
+fn settle(layouts: &mut Layouts, types: &impl Chain, order: &[ClassId], stats: &mut ClassLayoutStats) {
+    loop {
+        layouts.measure(types, order);
+        let mut changed = false;
+        for &c in order {
+            let Some(b) = types.base(c) else { continue };
+            let start = layouts.region_start(types, c);
+            if layouts.own[c.index()].first().is_some_and(|f| f.offset < start) {
+                let fields = std::mem::take(&mut layouts.own[c.index()]);
+                let (up, keep): (Vec<_>, Vec<_>) = fields.into_iter().partition(|f| f.offset < start);
+                layouts.own[c.index()] = keep;
+                for f in up {
+                    if !types.covers_vptr(b, f.offset, f.bits) {
+                        stats.moved += 1;
+                        Layouts::add(&mut layouts.own[b.index()], f);
+                    }
+                }
+                changed = true;
+            }
+        }
+        if !changed {
+            break;
+        }
+    }
+}
+
+/// What the layout passes need of the class model: the primary base chain and where the
+/// vtable pointers are.
+trait Chain {
+    fn base(&self, c: ClassId) -> Option<ClassId>;
+    fn has_vptr(&self, c: ClassId) -> bool;
+    fn covers_vptr(&self, c: ClassId, offset: u32, bits: u16) -> bool;
+}
+
+impl Chain for ClassTypes {
+    fn base(&self, c: ClassId) -> Option<ClassId> {
+        self.primary_base(c)
+    }
+    fn has_vptr(&self, c: ClassId) -> bool {
+        vptr_owner(self, c).is_some()
+    }
+    fn covers_vptr(&self, c: ClassId, offset: u32, bits: u16) -> bool {
+        self.overlaps_vptr(c, offset, bits)
+    }
 }
 
 /// The fields of `c` and of its primary chain.
@@ -422,9 +476,13 @@ fn write_layout(
     }
     write_region(out, table, types, records, lanes, c, inside, start, end, "_pad", " \\\n", 1);
     out.push('\n');
-    let overlays = types.overlays(c);
+    let overlays: Vec<_> =
+        types.overlays(c).iter().filter(|o| layouts.struct_size(types, o.class, 1) > 0).collect();
     let size = layouts.struct_size(types, c, 0);
-    let vt = if types.is_polymorphic(c) { format!("struct {tag}_vtbl *vt; ") } else { String::new() };
+    let vt = match vptr_owner(types, c) {
+        Some(p) => format!("struct {}_vtbl *vt; ", types.tag(p)),
+        None => String::new(),
+    };
     if overlays.is_empty() && beyond.is_empty() {
         let _ = writeln!(out, "struct {tag} {{ {vt}FD_FIELDS_{tag} }} __attribute__((packed));");
     } else {
@@ -440,7 +498,7 @@ fn write_layout(
             write_region(out, table, types, records, lanes, c, beyond, at, last, "_xpad", "\n", 3);
             out.push_str("\n        };\n");
         }
-        for o in overlays {
+        for o in overlays.iter().copied() {
             let _ = writeln!(
                 out,
                 "        struct __attribute__((packed)) {{ uint8_t _at_{name}[{}]; struct {} {name}; }};",
@@ -451,7 +509,26 @@ fn write_layout(
         }
         out.push_str("    };\n} __attribute__((packed));\n");
     }
-    let _ = writeln!(out, "_Static_assert(sizeof(struct {tag}) == {size}, \"\");\n");
+    if size > 0 {
+        let _ = writeln!(out, "_Static_assert(sizeof(struct {tag}) == {size}, \"\");\n");
+    } else {
+        out.push('\n');
+    }
+}
+
+/// The class whose vtable type the vtable pointer at offset 0 of `c` has: `c` when it is
+/// polymorphic, else its nearest polymorphic primary base (a class without virtual methods of
+/// its own still starts with its base's vtable pointer).
+fn vptr_owner(types: &ClassTypes, c: ClassId) -> Option<ClassId> {
+    let mut at = Some(c);
+    for _ in 0..MAX_ROUNDS {
+        let x = at?;
+        if types.is_polymorphic(x) {
+            return Some(x);
+        }
+        at = types.primary_base(x);
+    }
+    None
 }
 
 /// The own members of a class from `start` to `end`: one sequence, or a union of sequences when
@@ -621,4 +698,52 @@ fn write_lane(
         at = at.max(f.end());
     }
     pad(out, at, end.saturating_sub(at));
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    struct TwoLevels;
+
+    impl Chain for TwoLevels {
+        fn base(&self, c: ClassId) -> Option<ClassId> {
+            (c.index() > 0).then(|| ClassId(c.0 - 1))
+        }
+        fn has_vptr(&self, _: ClassId) -> bool {
+            true
+        }
+        fn covers_vptr(&self, _: ClassId, offset: u32, _: u16) -> bool {
+            offset < 8
+        }
+    }
+
+    fn field(offset: u32, bits: u16) -> ClassField {
+        ClassField { offset, bits, kind: Kind::Unknown, float: false, pointee: None }
+    }
+
+    #[test]
+    fn a_field_inside_the_base_macro_moves_up_the_chain() {
+        let mut layouts = Layouts {
+            own: vec![
+                vec![field(8, 64), field(0x14, 64)],
+                vec![field(0x10, 32), field(0x40, 32)],
+                vec![field(0x12, 16), field(0x18, 8), field(0x60, 64)],
+            ],
+            size: vec![None, None, None],
+            ends: vec![8, 8, 8],
+        };
+        let order = [ClassId(0), ClassId(1), ClassId(2)];
+        let mut stats = ClassLayoutStats::default();
+        settle(&mut layouts, &TwoLevels, &order, &mut stats);
+        for &c in &order {
+            let start = layouts.region_start(&TwoLevels, c);
+            assert!(layouts.own[c.index()].iter().all(|f| f.offset >= start), "class {c:?}: {:?}", layouts.own);
+        }
+        let root: Vec<u32> = layouts.own[0].iter().map(|f| f.offset).collect();
+        assert_eq!(root, vec![8, 0x10, 0x12, 0x14, 0x18]);
+        assert_eq!(layouts.own[1].iter().map(|f| f.offset).collect::<Vec<_>>(), vec![0x40]);
+        assert_eq!(layouts.own[2].iter().map(|f| f.offset).collect::<Vec<_>>(), vec![0x60]);
+        assert_eq!(stats.moved, 5);
+    }
 }
