@@ -2144,3 +2144,25 @@ b3(v8:64):
     let text = support::emit_with(ir, &plain, &fd_emit::NoNames, EmitOptions::default());
     assert!(text.contains("struct Circle *v1;") || text.contains("struct Rect *v1;"), "{text}");
 }
+
+/// A 256-bit constant is a vector of limbs: `v256(..)`, which the prelude defines, not a bare integer.
+#[test]
+fn wide_vector_constant_stores_print_as_v256() {
+    check(
+        r#"func @0x1650 isa=test form=ssa {
+b0:
+  v0:64 = entryreg r1
+  v1:256 = const 0
+  store v0, v1
+  v2:64 = const 0
+  return [r0=v2]
+}"#,
+        r#"// 0x1650 sub_1650
+uint64_t sub_1650(uint64_t r1)
+{
+    *(v256_t *)r1 = v256(0, 0, 0, 0);
+    return /*r0*/ 0;
+}
+"#,
+    );
+}

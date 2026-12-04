@@ -955,3 +955,25 @@ fn run_memory(name: &str, funcs: &[Function]) {
 fn memory_programs_compute_what_the_ir_computes() {
     run_memory("memory_programs", &random_functions(150, &GenOptions::MEMORY, 97_000));
 }
+
+/// The prelude's 256- and 512-bit values are vectors of limbs: constants built with `v256`/`v512`
+/// can be stored, loaded and combined bitwise.
+#[test]
+fn wide_vector_values_compile() {
+    if !gcc_available() {
+        println!("gcc not found: skipping the C syntax check");
+        return;
+    }
+    let dir = scratch_dir("wide_vectors");
+    let source = "#include \"fd_prelude.h\"\n\
+        void f(void *p, void *q) {\n\
+            *(v256_t *)p = v256(0, 0, 0, 0);\n\
+            *(v256_t *)q = *(v256_t *)p ^ v256(1, 2, 3, 4);\n\
+            *(v512_t *)q = v512(0, 0, 0, 0, 0, 0, 0, 7);\n\
+        }\n\
+        _Static_assert(sizeof(v256_t) == 32 && sizeof(v512_t) == 64, \"\");\n";
+    std::fs::write(dir.join("wide.c"), source).unwrap();
+    if let Err(error) = gcc(&dir, &[GCC_FLAGS, &["-fsyntax-only", "wide.c"]].concat()) {
+        panic!("gcc rejected {}:\n{error}", dir.join("wide.c").display());
+    }
+}

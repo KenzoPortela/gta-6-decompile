@@ -611,6 +611,13 @@ impl Printer<'_> {
     /// literal in the wanted representation.
     fn constant(&mut self, imm: u64, ty: Ty, want: Want, ctx: Ctx) {
         let bits = ty.bits();
+        if bits > 128 {
+            // A vector of 64-bit limbs: the constant is the low limb.
+            self.out.push_str(if bits <= 256 { "v256(0, 0, 0, " } else { "v512(0, 0, 0, 0, 0, 0, 0, " });
+            text::unsigned(self.out, imm, true);
+            self.out.push(')');
+            return;
+        }
         match want {
             Want::F => self.float_literal(imm, bits),
             // Above 64 bits the immediate is the low limb of a non-negative value.

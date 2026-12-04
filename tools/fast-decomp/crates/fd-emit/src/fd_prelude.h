@@ -26,8 +26,12 @@
 typedef unsigned __int128 uint128_t;
 typedef __int128 int128_t;
 typedef uint128_t v128_t;
-typedef struct { uint64_t limb[4]; } v256_t;
-typedef struct { uint64_t limb[8]; } v512_t;
+/* 256- and 512-bit values (AVX registers): vectors of 64-bit limbs, least significant first;
+   the v256(..)/v512(..) constants name the limbs most significant first, like a number. */
+typedef uint64_t v256_t __attribute__((vector_size(32)));
+typedef uint64_t v512_t __attribute__((vector_size(64)));
+#define v256(l3, l2, l1, l0) ((v256_t){ (l0), (l1), (l2), (l3) })
+#define v512(l7, l6, l5, l4, l3, l2, l1, l0) ((v512_t){ (l0), (l1), (l2), (l3), (l4), (l5), (l6), (l7) })
 typedef uint64_t (*fn_t)();
 /* A virtual call through slot k of the vtable of the object at p (its vtable pointer is the
    8 bytes at p), when the object's class is not known; VTCALL takes the vtable pointer itself.
