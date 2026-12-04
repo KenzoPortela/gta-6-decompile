@@ -1672,6 +1672,9 @@ impl Printer<'_> {
     /// picks the pointee type among unsigned, signed and float.
     pub(crate) fn load(&mut self, addr: ExprId, bits: u32, want: Want, ctx: Ctx) {
         let plain = !matches!(want, Want::F | Want::S);
+        if plain && bits == 64 && self.vtable_read(addr, ctx) {
+            return;
+        }
         if plain && self.place(addr, bits, true) {
             return;
         }
@@ -1765,6 +1768,11 @@ impl Printer<'_> {
         let Some(record) = self.input.facts.structs.get(index as usize) else { return false };
         let found = record.fields.iter().find(|f| u64::from(f.offset) == offset && u32::from(f.bits) == bits);
         let Some(field) = found else { return false };
+        // The class layout has its vtable pointers there, not a field.
+        let end = offset + u64::from(bits / 8);
+        if record.vptrs.iter().any(|p| u64::from(p.offset) < end && offset < u64::from(p.offset) + 8) {
+            return false;
+        }
         if !emit {
             return true;
         }

@@ -2166,3 +2166,42 @@ uint64_t sub_1650(uint64_t r1)
 "#,
     );
 }
+
+/// A 64-bit load at a class's vtable pointer reads `vt` even when the function's own view of
+/// the class has a field there: the class layout declares no such field.
+#[test]
+fn a_load_of_the_vtable_pointer_reads_vt_not_a_field() {
+    let ir = r#"func @0x1900 isa=test form=ssa {
+b0:
+  v0:64 = entryreg r1
+  v1:64 = load v0
+  v2:64 = const 8
+  v3:64 = add v0, v2
+  v4:32 = load v3
+  v5:64 = zext v4
+  v6:64 = add v1, v5
+  return [r0=v6]
+}"#;
+    let fields = [
+        FieldFact { offset: 0, bits: 64, name: None, float_name: None, float: false },
+        FieldFact { offset: 8, bits: 32, name: None, float_name: None, float: false },
+    ];
+    let vptrs = [fd_emit::VptrFact { offset: 0, member: "vt", table: 7, slots: 4 }];
+    let structs = [StructFact { name: "Shape", pointer: None, fields: &fields, vptrs: &vptrs }];
+    let params = [ParamFact {
+        loc: ParamLoc::Reg(R1),
+        ty: Some(TypeHint::Ptr { pointee: Some(0) }),
+        name: Some("this"),
+        likely: false,
+    }];
+    let facts = Facts {
+        params: Some(&params),
+        result: Some(ResultFact { regs: &[R0], ty: None, bits: 0, likely: false }),
+        structs: &structs,
+        ..Facts::default()
+    };
+    let text = support::emit_with(ir, &facts, &VtableNames, EmitOptions::default());
+    assert!(!text.contains("f0x0_64"), "{text}");
+    assert!(text.contains("(uint64_t)this->vt"), "{text}");
+    assert!(text.contains("this->f0x8_32"), "{text}");
+}
