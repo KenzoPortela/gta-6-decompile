@@ -5,3 +5,4 @@ executable/
 build/
 toolchain/
 *.pdb
+__pycache__/

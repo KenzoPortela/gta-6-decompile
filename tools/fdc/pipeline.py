@@ -73,6 +73,10 @@ class Ctx:
                 self.globals = pickle.load(f)
             with open(os.path.join(DBDIR, "types.pkl"), "rb") as f:
                 self.types = pickle.load(f)
+            self.alias = {}
+            for k, d in self.types.items():
+                if k.startswith("m:") and not k.startswith("m:FD_") and len(d["struct_deps"]) == 1:
+                    self.alias[k[2:]] = d["struct_deps"][0]
             self.protos = {}
             for a, fn in self.funcs.items():
                 self.protos[fn["c_name"]] = fn["proto"]
@@ -165,9 +169,9 @@ def _vtbl_names(names):
 
 def build_unit(ctx, fn, state=None):
     state = state or UnitState()
-    text = fn["structs"] + "\n" + fn["body"]
+    text = fn["body"]
     idents = set(IDENT_RE.findall(text))
-    own = set(DEF_STRUCT_RE.findall(fn["structs"]))
+    own = set()
     decls = []
     me = fn["c_name"]
     for name in sorted(idents):
@@ -183,7 +187,8 @@ def build_unit(ctx, fn, state=None):
         g = ctx.globals.get(name)
         if g is not None:
             decls.append(g)
-    tnames = {n for n in idents if ("s:" + n) in ctx.types and n not in own}
+    tnames = {n for n in idents if (("s:" + n) in ctx.types or ("m:" + n) in ctx.types) and n not in own}
+    tnames |= {ctx.alias.get(n, n) for n in tnames}
     tnames |= {n for n in _vtbl_names(tnames | own) if ("s:" + n) in ctx.types}
     tnames |= {n for n in idents if n.startswith("FD_")}
     tnames |= state.structs

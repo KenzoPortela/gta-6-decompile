@@ -59,9 +59,12 @@ def main():
         byval.discard(name)
         defs[key] = {"order": order, "text": code.strip(), "refs": refs, "byval": byval}
         order += 1
-    for d in defs.values():
+    for k, d in defs.items():
         d["macro_deps"] = sorted(r for r in d["refs"] if "m:" + r in defs)
-        d["struct_deps"] = sorted(r for r in d["byval"] if "s:" + r in defs)
+        if k.startswith("m:") and not k.startswith("m:FD_"):
+            d["struct_deps"] = sorted(r for r in d["refs"] if "s:" + r in defs)
+        else:
+            d["struct_deps"] = sorted(r for r in d["byval"] if "s:" + r in defs)
         del d["refs"]
         del d["byval"]
     with open(os.path.join(DBDIR, "types.pkl"), "wb") as f:
