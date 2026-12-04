@@ -1,0 +1,21 @@
+[package]
+name = "fd-analysis"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+fd-core.workspace = true
+fd-ir.workspace = true
+fd-opt.workspace = true
+rayon.workspace = true
+
+[dev-dependencies]
+fd-discover.workspace = true
+fd-image.workspace = true
+fd-libdata.workspace = true
+fd-x86.workspace = true

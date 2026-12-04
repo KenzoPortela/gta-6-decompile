@@ -1,0 +1,19 @@
+[package]
+name = "fd-x86"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+fd-core.workspace = true
+fd-ir.workspace = true
+iced-x86 = { workspace = true, features = ["decoder", "instr_info"] }
+
+[dev-dependencies]
+fd-discover.workspace = true
+fd-image.workspace = true
+fd-testkit.workspace = true

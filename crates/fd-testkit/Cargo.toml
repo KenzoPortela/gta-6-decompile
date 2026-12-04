@@ -1,0 +1,18 @@
+[package]
+name = "fd-testkit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+iced-x86 = { workspace = true, features = ["decoder", "encoder", "instr_info", "op_code_info", "intel"] }
+libc.workspace = true
+
+[features]
+# Build as on a host that cannot execute x86-64 code natively: NativeRunner reports
+# `Unsupported` and the tests that need it skip. Only for testing that path.
+no-native = []

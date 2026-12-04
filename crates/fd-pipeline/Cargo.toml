@@ -1,0 +1,41 @@
+[package]
+name = "fd-pipeline"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[features]
+default = ["msvc-signatures"]
+# The shipped signature files derived from Microsoft's runtime code (crates/fd-libid).
+msvc-signatures = ["fd-libid/msvc-signatures"]
+
+[dependencies]
+fd-core.workspace = true
+fd-ir.workspace = true
+fd-image.workspace = true
+fd-libdata.workspace = true
+fd-libid.workspace = true
+fd-discover.workspace = true
+fd-x86.workspace = true
+fd-opt.workspace = true
+fd-structure.workspace = true
+fd-analysis.workspace = true
+fd-emit.workspace = true
+fd-data.workspace = true
+fd-classes.workspace = true
+fd-names.workspace = true
+fd-project.workspace = true
+# The decoder and the Intel-syntax formatter, for `Session::disassemble`.
+iced-x86 = { workspace = true, features = ["decoder", "intel"] }
+rayon.workspace = true
+libc.workspace = true
+rustc-hash.workspace = true
+
+[dev-dependencies]
+fd-testkit.workspace = true
+# The class-flow test reads the fixture's DWARF (member and parameter types).
+gimli.workspace = true
