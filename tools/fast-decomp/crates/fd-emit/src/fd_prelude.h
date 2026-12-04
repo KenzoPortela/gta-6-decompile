@@ -668,4 +668,73 @@ FD_INLINE uint64_t v_fconvert64to32x2(uint128_t a_) {
     return (uint64_t)as_u32((float)as_f64((uint64_t)a_)) | (uint64_t)as_u32((float)as_f64((uint64_t)(a_ >> 64))) << 32;
 }
 
+/* ---- x86 intrinsics: the machine instructions the text names (fd-x86 intrinsics.rs) ---- */
+
+#if defined(__x86_64__)
+typedef float fdp_v4sf __attribute__((vector_size(16)));
+typedef char fdp_v16qi __attribute__((vector_size(16)));
+typedef long long fdp_v2di __attribute__((vector_size(16)));
+FD_INLINE fdp_v4sf fdp_ps(uint128_t x) { fdp_v4sf v; __builtin_memcpy(&v, &x, 16); return v; }
+FD_INLINE fdp_v16qi fdp_qi(uint128_t x) { fdp_v16qi v; __builtin_memcpy(&v, &x, 16); return v; }
+FD_INLINE fdp_v2di fdp_di(uint128_t x) { fdp_v2di v; __builtin_memcpy(&v, &x, 16); return v; }
+#define fdp_bits128(v) __extension__({ __typeof__(v) v_ = (v); uint128_t x_; __builtin_memcpy(&x_, &v_, 16); x_; })
+FD_INLINE void pause(void) { __builtin_ia32_pause(); }
+FD_INLINE void lfence(void) { __builtin_ia32_lfence(); }
+FD_INLINE void mfence(void) { __builtin_ia32_mfence(); }
+FD_INLINE void sfence(void) { __builtin_ia32_sfence(); }
+#define prefetch_nta(p) __builtin_prefetch((const void *)(uintptr_t)(p), 0, 0)
+#define prefetch_t0(p) __builtin_prefetch((const void *)(uintptr_t)(p), 0, 3)
+#define prefetch_t1(p) __builtin_prefetch((const void *)(uintptr_t)(p), 0, 2)
+#define prefetch_t2(p) __builtin_prefetch((const void *)(uintptr_t)(p), 0, 1)
+#define prefetch_w(p) __builtin_prefetch((const void *)(uintptr_t)(p), 1, 3)
+FD_INLINE uint128_t rsqrtps(uint128_t x) { return fdp_bits128(__builtin_ia32_rsqrtps(fdp_ps(x))); }
+FD_INLINE uint128_t rcpps(uint128_t x) { return fdp_bits128(__builtin_ia32_rcpps(fdp_ps(x))); }
+FD_INLINE uint32_t rsqrtss(uint32_t x) { return as_u32(__builtin_ia32_rsqrtss((fdp_v4sf){ as_f32(x), 0, 0, 0 })[0]); }
+FD_INLINE uint32_t rcpss(uint32_t x) { return as_u32(__builtin_ia32_rcpss((fdp_v4sf){ as_f32(x), 0, 0, 0 })[0]); }
+#if defined(__SSSE3__)
+FD_INLINE uint128_t pshufb(uint128_t a, uint128_t b) { return fdp_bits128(__builtin_ia32_pshufb128(fdp_qi(a), fdp_qi(b))); }
+#endif
+#if defined(__AES__)
+FD_INLINE uint128_t aesenc(uint128_t a, uint128_t k) { return fdp_bits128(__builtin_ia32_aesenc128(fdp_di(a), fdp_di(k))); }
+FD_INLINE uint128_t aesenclast(uint128_t a, uint128_t k) { return fdp_bits128(__builtin_ia32_aesenclast128(fdp_di(a), fdp_di(k))); }
+FD_INLINE uint128_t aesdec(uint128_t a, uint128_t k) { return fdp_bits128(__builtin_ia32_aesdec128(fdp_di(a), fdp_di(k))); }
+FD_INLINE uint128_t aesdeclast(uint128_t a, uint128_t k) { return fdp_bits128(__builtin_ia32_aesdeclast128(fdp_di(a), fdp_di(k))); }
+FD_INLINE uint128_t aesimc(uint128_t a) { return fdp_bits128(__builtin_ia32_aesimc128(fdp_di(a))); }
+#define aeskeygenassist(a, i) fdp_bits128(__builtin_ia32_aeskeygenassist128(fdp_di(a), (i)))
+#endif
+#if defined(__PCLMUL__)
+#define pclmulqdq(a, b, i) fdp_bits128(__builtin_ia32_pclmulqdq128(fdp_di(a), fdp_di(b), (i)))
+#endif
+#if defined(__BMI2__)
+FD_INLINE uint64_t pdep(uint64_t a, uint64_t m) { return __builtin_ia32_pdep_di(a, m); }
+FD_INLINE uint64_t pext(uint64_t a, uint64_t m) { return __builtin_ia32_pext_di(a, m); }
+#endif
+#if defined(__SSE4_2__)
+FD_INLINE uint32_t crc32_8(uint32_t c, uint8_t d) { return __builtin_ia32_crc32qi(c, d); }
+FD_INLINE uint32_t crc32_16(uint32_t c, uint16_t d) { return __builtin_ia32_crc32hi(c, d); }
+FD_INLINE uint32_t crc32_32(uint32_t c, uint32_t d) { return __builtin_ia32_crc32si(c, d); }
+FD_INLINE uint32_t crc32_64(uint32_t c, uint64_t d) { return (uint32_t)__builtin_ia32_crc32di(c, d); }
+#endif
+FD_INLINE void cpuid(uint32_t a, uint32_t c, void *oa, void *ob, void *oc, void *od) {
+    uint32_t ra, rb, rc, rd;
+    __asm__ volatile("cpuid" : "=a"(ra), "=b"(rb), "=c"(rc), "=d"(rd) : "a"(a), "c"(c));
+    if (oa) *(uint32_t *)oa = ra;
+    if (ob) *(uint32_t *)ob = rb;
+    if (oc) *(uint32_t *)oc = rc;
+    if (od) *(uint32_t *)od = rd;
+}
+FD_INLINE void xgetbv(uint32_t c, void *olo, void *ohi) {
+    uint32_t lo, hi;
+    __asm__ volatile("xgetbv" : "=a"(lo), "=d"(hi) : "c"(c));
+    if (olo) *(uint32_t *)olo = lo;
+    if (ohi) *(uint32_t *)ohi = hi;
+}
+FD_INLINE void rdtsc(void *olo, void *ohi) {
+    uint32_t lo, hi;
+    __asm__ volatile("rdtsc" : "=a"(lo), "=d"(hi));
+    if (olo) *(uint32_t *)olo = lo;
+    if (ohi) *(uint32_t *)ohi = hi;
+}
+#endif
+
 #endif

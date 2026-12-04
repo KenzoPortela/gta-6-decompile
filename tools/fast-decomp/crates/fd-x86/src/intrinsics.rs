@@ -55,6 +55,12 @@ intrinsics! {
     25 RSQRTSS "rsqrtss" (I32) -> (I32) true;
     26 RCPPS "rcpps" (I128) -> (I128) true;
     27 RSQRTPS "rsqrtps" (I128) -> (I128) true;
+    // (address): cache hints; the address is not accessed and cannot fault.
+    28 PREFETCH_NTA "prefetch_nta" (I64) -> () false;
+    29 PREFETCH_T0 "prefetch_t0" (I64) -> () false;
+    30 PREFETCH_T1 "prefetch_t1" (I64) -> () false;
+    31 PREFETCH_T2 "prefetch_t2" (I64) -> () false;
+    32 PREFETCH_W "prefetch_w" (I64) -> () false;
 }
 
 #[cfg(test)]
@@ -68,7 +74,8 @@ mod tests {
         assert_eq!(isa.intrinsic_by_name("pshufb"), Some(PSHUFB));
         assert_eq!(isa.intrinsic_by_name("crc32_64"), Some(CRC32_64));
         assert_eq!(isa.intrinsic_by_name("rsqrtps"), Some(RSQRTPS));
-        assert_eq!(INTRINSICS.len(), RSQRTPS as usize + 1);
+        assert_eq!(isa.intrinsic_by_name("prefetch_nta"), Some(PREFETCH_NTA));
+        assert_eq!(INTRINSICS.len(), PREFETCH_W as usize + 1);
         assert!(INTRINSICS[PDEP as usize].pure && !INTRINSICS[RDTSC as usize].pure);
     }
 }

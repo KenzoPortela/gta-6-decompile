@@ -193,14 +193,26 @@ impl Lifter<'_, '_> {
                 Ok(())
             }
             M::Nop | M::Endbr64 | M::Endbr32 => Ok(()),
-            // Hints: the address is not accessed and cannot fault.
+            // Hints: the address is not accessed and cannot fault; kept as intrinsics so the
+            // text says them (`__builtin_prefetch`).
             M::Prefetch
             | M::Prefetchw
             | M::Prefetchwt1
             | M::Prefetchnta
             | M::Prefetcht0
             | M::Prefetcht1
-            | M::Prefetcht2 => Ok(()),
+            | M::Prefetcht2 => {
+                let id = match ins.mnemonic() {
+                    M::Prefetchnta => intrinsics::PREFETCH_NTA,
+                    M::Prefetcht0 | M::Prefetch => intrinsics::PREFETCH_T0,
+                    M::Prefetcht1 => intrinsics::PREFETCH_T1,
+                    M::Prefetcht2 => intrinsics::PREFETCH_T2,
+                    _ => intrinsics::PREFETCH_W,
+                };
+                let addr = self.ea_without_segment()?;
+                self.intrinsic(id, &[addr]);
+                Ok(())
+            }
             // Cache-line flushes change no modelled state (the fault of a bad address is not
             // modelled, like that of any unused read).
             M::Clflush | M::Clflushopt => Ok(()),

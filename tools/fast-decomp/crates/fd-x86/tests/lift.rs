@@ -942,3 +942,28 @@ fn calls_of_a_jmp_rax_stub_are_calls_through_rax() {
     assert!(text.contains("getreg rax\n  tailcall v"), "{text}");
     assert!(!text.contains("direct=0x402000"), "{text}");
 }
+
+/// Cache hints are kept as intrinsics on their address (the text prints `__builtin_prefetch`),
+/// one per locality and the write hint.
+#[test]
+fn prefetches_are_intrinsics_on_their_address() {
+    let bytes = asm(&[
+        (&[0x0F, 0x18, 0x01], "prefetchnta [rcx]"),
+        (&[0x0F, 0x18, 0x49, 0x40], "prefetcht0 [rcx+0x40]"),
+        (&[0x0F, 0x18, 0x52, 0x08], "prefetcht1 [rdx+8]"),
+        (&[0x0F, 0x18, 0x18], "prefetcht2 [rax]"),
+        (&[0x0F, 0x0D, 0x0E], "prefetchw [rsi]"),
+        (&[0xC3], "ret"),
+    ]);
+    let mut b = FuncGraphBuilder::new();
+    let mut graph = FuncGraph::new();
+    b.begin(Va(BASE));
+    b.block(Va(BASE), Va(BASE + bytes.len() as u64), BlockEnd::Return);
+    b.finish(&mut graph).unwrap();
+    let lifted = lift_graph_with(&graph, &bytes, &SYSV, &LiftOptions::default());
+    let text = body(&lifted.func);
+    for name in ["prefetch_nta", "prefetch_t0", "prefetch_t1", "prefetch_t2", "prefetch_w"] {
+        assert_eq!(text.matches(&format!("intrinsic {name}(")).count(), 1, "{name}\n{text}");
+    }
+    assert!(text.contains("= const 0x40"), "{text}");
+}

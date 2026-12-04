@@ -977,3 +977,37 @@ fn wide_vector_values_compile() {
         panic!("gcc rejected {}:\n{error}", dir.join("wide.c").display());
     }
 }
+
+/// The x86 intrinsics the text names are defined by the prelude for an x86-64 target: each
+/// compiles to its instruction. Needs a clang that targets x86-64 (`FD_CLANG`, else `clang`).
+#[test]
+fn x86_intrinsics_compile_to_their_instructions() {
+    let clang = std::env::var("FD_CLANG").unwrap_or_else(|_| "clang".to_string());
+    let probe = Command::new(&clang).args(["--target=x86_64-pc-windows-msvc", "--version"]).output();
+    if !probe.is_ok_and(|o| o.status.success()) {
+        println!("no clang for x86-64: skipping");
+        return;
+    }
+    let dir = scratch_dir("x86_intrinsics");
+    let source = "#include \"fd_prelude.h\"\n\
+        uint128_t f(uint128_t a, uint128_t b, uint64_t p) {\n\
+            uint32_t x, y;\n\
+            prefetch_nta(p); prefetch_t0(p + 64); prefetch_w(p); pause(); mfence();\n\
+            cpuid(0, 0, &x, (void *)0, &y, (void *)0);\n\
+            return aesenc(pshufb(a, b), rsqrtps(a)) ^ pclmulqdq(a, b, 17) ^ rcpps(b) ^ pext(x, y)\n\
+                ^ crc32_64(y, p) ^ rsqrtss(x) ^ rcpss(y);\n\
+        }\n";
+    std::fs::write(dir.join("intr.c"), source).unwrap();
+    let out = Command::new(&clang)
+        .current_dir(&dir)
+        .args(["--target=x86_64-pc-windows-msvc", "-march=znver2", "-O2", "-std=gnu17", "-S", "-o", "-", "intr.c"])
+        .output()
+        .unwrap();
+    assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
+    let asm = String::from_utf8_lossy(&out.stdout);
+    for insn in ["prefetchnta", "prefetcht0", "prefetchw", "pause", "mfence", "cpuid", "vaesenc", "vpshufb",
+        "vrsqrtps", "vpclmulqdq", "vrcpps", "pext", "crc32q", "vrsqrtss", "vrcpss"]
+    {
+        assert!(asm.contains(insn), "{insn} missing:\n{asm}");
+    }
+}
