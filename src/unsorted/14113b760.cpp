@@ -31,7 +31,7 @@ void class_14663e700::vf0(uint64_t a2, uint64_t a3)
             if (v3 != 0) break;
         }
     }
-    if (v5 < v4) {
+    if (__builtin_expect(!!(v5 < v4), 0)) {
         v6 = -v3 & v3;
         v7 = ((uint32_t)((v6 & 0xcccccccccccccccc) != 0) << 1) + ((uint64_t)(((v6 & 0xf0f0f0f0f0f0f0f0) != 0) | (uint32_t)(((uint32_t)((v6 & 0xffff0000ffff0000) != 0) << 2) + ((uint64_t)(v6 >> 32 != 0) << 3) + ((uint64_t)((v6 & 0xff00ff00ff00ff00) != 0) << 1))) << 2);
         local_50 = v4 - 1;
@@ -39,7 +39,7 @@ void class_14663e700::vf0(uint64_t a2, uint64_t a3)
         for (;;) {
             v9 = (v5 << 11) + *(uint64_u *)(((char *)(v1)) + 40) + (v8 << 5);
             v10 = *(uint32_u *)v9 & 0x1f;
-            if (v10 - 11 > 1) {
+            if (__builtin_expect(!!(v10 - 11 > 1), 0)) {
                 if (v10 - 13 <= 1) {
                     v11 = (void *)(v9 + 24);
                     if (*(uint64_u *)v11 != 0) {
@@ -56,7 +56,7 @@ void class_14663e700::vf0(uint64_t a2, uint64_t a3)
                     v8 = local_58;
                 }
             }
-            if (v8 > 62) {
+            if (__builtin_expect(!!(v8 > 62), 0)) {
                 v13 = v5 + 1;
                 if (v13 >= v4) {
                     v5 = v13;
@@ -70,7 +70,7 @@ void class_14663e700::vf0(uint64_t a2, uint64_t a3)
             }
             if (v3 == 0) {
                 v14 = v5 + 1;
-                if (v14 >= v4) {
+                if (__builtin_expect(!!(v14 >= v4), 1)) {
                     v5 = v14;
                     v3 = 0;
                     goto L_b38;
@@ -104,7 +104,7 @@ L_b3:
         v21 = v20 >> 3;
         v22 = v20 & 7;
         if (v22 != 3) {
-            if (v22 != 1) {
+            if (__builtin_expect(!!(v22 != 1), 0)) {
                 if (v22 == 4) {
                     v23 = ((char *)((void *)this)) + v21;
                     if (*(uint64_u *)v23 == 0) goto L_b9;
@@ -119,7 +119,7 @@ L_b3:
             } else {
                 v24 = (struct s_14113b760_33 *)(this->f0xb0_64 + (v21 << 5));
                 v26 = *(uint32_u *)v24 & 0x1f;
-                if (v26 - 11 > 1) {
+                if (__builtin_expect(!!(v26 - 11 > 1), 1)) {
                     if (v26 - 13 > 1) goto L_b9;
                     goto L_b48;
                 }

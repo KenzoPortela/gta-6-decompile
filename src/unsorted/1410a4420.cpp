@@ -105,7 +105,7 @@ void sub_1410a45a0(struct s_1410a45a0_0 *a1, uint64_t a2, uint8_t a3)
         v2 = 0;
     } else {
         v3 = ((uint8_t)a2 ^ 1) | (v1 == NULL);
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
         } else {
             sub_1400735c0(((struct s_1400716e0_0 *)(&g_14ab43058)));
             v4 = v1->f0x24_32;

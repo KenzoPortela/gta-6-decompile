@@ -139,7 +139,7 @@ float sub_1410fae40(struct class_1463e25d0 *a1)
             v42 = 255;
         }
         v43 = f32_to_i32_trunc(f32_fma(255.0f, v36, 0.5f));
-        if (v43 < 255) {
+        if (__builtin_expect(!!(v43 < 255), 1)) {
             v44 = v43;
         } else {
             v44 = 255;
@@ -203,7 +203,7 @@ float sub_1410fae40(struct class_1463e25d0 *a1)
         }
         v64 = f32_fma(255.0f, as_f32((uint32_t)v57), 0.5f);
         v65 = f32_to_i32_trunc(v64);
-        if (v65 < 255) {
+        if (__builtin_expect(!!(v65 < 255), 1)) {
             v66 = v65;
         } else {
             v66 = 255;
@@ -225,7 +225,7 @@ int32_t sub_1410fb530(struct s_1410fb530_0 *a1, uint8_t a2, uint8_t a3)
     void *v1;
 
     if (a2 != 0) {
-        if (a3 == 1) {
+        if (__builtin_expect(!!(a3 == 1), 1)) {
             if (a1->f0x34_32 != -1) {
                 return a1->f0x34_32;
             }
@@ -236,7 +236,7 @@ int32_t sub_1410fb530(struct s_1410fb530_0 *a1, uint8_t a2, uint8_t a3)
         }
         v1 = ((char *)((void *)a1)) + 48;
     } else {
-        if (a3 == 1) {
+        if (__builtin_expect(!!(a3 == 1), 1)) {
             if (a1->f0x24_32 != -1) {
                 return a1->f0x24_32;
             }
@@ -283,7 +283,7 @@ void sub_1410fb600(struct s_1410fb600_0 *a1, void *a2, uint8_t a3, uint8_t a4)
     uint64_t v1;
 
     if (a3 != 0) {
-        if (a4 == 1) {
+        if (__builtin_expect(!!(a4 == 1), 1)) {
             if (a1->f0x34_32 != -1) {
                 v1 = 80;
                 *(uint32_u *)a2 = *(uint32_u *)(((char *)((void *)a1)) + v1);

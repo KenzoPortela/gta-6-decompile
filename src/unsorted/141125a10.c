@@ -28,7 +28,7 @@ int32_t sub_141125a10(struct s_141125a10_0 *a1, void *a2, uint32_t a3)
         return 0xffffffff;
     }
     v3 = a1->f0x10_32;
-    if (v3 == 10) {
+    if (__builtin_expect(!!(v3 == 10), 0)) {
         v4 = a1->f0x1c0_32;
         if (v4 != 0) {
             return sub_141125b40(v4);
@@ -44,7 +44,7 @@ int32_t sub_141125a10(struct s_141125a10_0 *a1, void *a2, uint32_t a3)
     local_38 = v1;
     sub_144dc3790(&local_38, &local_68);
     local_78 = 0;
-    if (v3 - 259 < 2) {
+    if (__builtin_expect(!!(v3 - 259 < 2), 0)) {
         v9 = local_68;
         local_58 = 0;
         local_48 = v9;
@@ -69,12 +69,12 @@ int32_t sub_141125b50(struct s_141125b50_0 *a1, float a2)
 {
     float v1, v2, v3, v4;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return 0xffffffff;
     }
     v1 = a1->f0x4_f32;
     if (v1 > 0.0f) {
-        if (v1 * v1 > a2) {
+        if (__builtin_expect(!!(v1 * v1 > a2), 0)) {
             return 3;
         }
     }
@@ -91,7 +91,7 @@ int32_t sub_141125b50(struct s_141125b50_0 *a1, float a2)
         }
     }
     v4 = a1->f0x40_f32;
-    if (v4 > 0.0f) {
+    if (__builtin_expect(!!(v4 > 0.0f), 0)) {
         if (v4 * v4 > a2) {
             return 0;
         }

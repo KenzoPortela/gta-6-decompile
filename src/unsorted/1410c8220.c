@@ -28,22 +28,22 @@ void sub_1410c8260(struct s_1410c8260_0 *a1, uint32_t a2)
 
 uint64_t sub_1410c8280(int32_t a1)
 {
-    if (a1 > 986176423) {
+    if (!(a1 > 986176423)) {
+        if (__builtin_expect(!!(a1 == 986176424), 0)) {
+            return 3;
+        }
+        if (a1 == -735493456) {
+            return 4;
+        }
+    } else {
         if (a1 == 986176424) {
             return 0;
         }
         if (a1 == 1180928228) {
             return 1;
         }
-        if (a1 == 2062155004) {
+        if (__builtin_expect(!!(a1 == -735493456), 0)) {
             return 2;
-        }
-    } else {
-        if (a1 == 529344692) {
-            return 3;
-        }
-        if (a1 == -735493456) {
-            return 4;
         }
     }
     return (uint64_t)(a1 == 1661332151) * 5;

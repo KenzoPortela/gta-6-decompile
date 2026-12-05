@@ -39,10 +39,10 @@ void sub_14109a270(struct s_14109a270_0 *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
     local_10 = v3;
-    if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1), 1)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_10 - v4;
-        if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {
+        if (__builtin_expect(!!(((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0), 0)) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
             v1 = (struct s_14109a270_32 *)a1->f0x0_64;
             v3 = local_10;
@@ -137,7 +137,7 @@ void *sub_14109a480(void *a1)
 
     sub_1402a5ca0(&local_20, ((struct s_1400bd5f0_0 *)(&g_149fed358)));
     v1 = (void *)local_20;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_1466987d0 *)((struct class_1466987d0 *)8))->ctor(((struct class_146696f80 *)(*(uint64_u *)a1)));
     } else {
         v2 = sub_145171ec0(((uint64_t)(v1)));
@@ -232,7 +232,7 @@ uint64_t sub_14109a6e0(struct s_14109a6e0_0 *a1, struct s_14109a6e0_1 *a2)
     struct class_146696f80 *v5;
     uint64_t local_20;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_144f62a80_2 *)a2->f0x10_64;
@@ -262,7 +262,7 @@ uint64_t sub_14109a7b0(struct s_14109a7b0_0 *a1, struct s_14109a7b0_1 *a2)
     struct class_146699e40 *v5;
     uint64_t local_20;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_144f62a80_2 *)a2->f0x10_64;

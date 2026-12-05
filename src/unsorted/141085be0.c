@@ -11,14 +11,14 @@ int32_t sub_141085be0(struct s_141085be0_0 *a1)
     uint64_t v4, v6;
 
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)a1->f0x8_64;
         v3 = a1->f0xc0_32;
         v4 = 0;
         for (;;) {
             v5 = v2 + v4;
             v6 = sub_141085c40(v3, *(uint32_u *)(v5 + 52), *(uint32_u *)(v5 + 60));
-            if ((uint8_t)v6 != 0) {
+            if (__builtin_expect(!!((uint8_t)v6 != 0), 0)) {
                 return v6;
             }
             if ((uint64_t)v1 * 72 - 72 == v4) {

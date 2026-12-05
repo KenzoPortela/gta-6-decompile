@@ -19,7 +19,7 @@ int32_t class_1463b7110::vf1()
     do {
         v4 = *(ptr_u *)(((char *)(v2)) + v3);
         rdi = (rdi & 0xffffffffffffff00) | 1;
-        if (v4 == NULL) {
+        if (__builtin_expect(!!(v4 == NULL), 1)) {
             return rdi;
         }
         if ((uint8_t)VCALL(v4, 1)(v4)   != 0) {

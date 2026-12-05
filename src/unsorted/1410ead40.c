@@ -77,7 +77,7 @@ void sub_1410eae90(struct s_1410eae90_0 *a1)
     a1->f0x0_32 = 0;
     a1->f0x4_16 = 0;
     *(uint128_u *)((void *)a1 + 16) = 0;
-    if (a1->f0x8_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x8_64 != 0), 0)) {
         sub_140004b40(&g_14abbf350);
         v1 = (struct s_1452dfd90_0 *)a1->f0x8_64;
         if (v1 != NULL) {
@@ -86,7 +86,7 @@ void sub_1410eae90(struct s_1410eae90_0 *a1)
         a1->f0x8_64 = 0;
         sub_144d9dab0(&g_14abbf350);
     }
-    if (a1->f0x20_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x20_64 != 0), 0)) {
         sub_140004b40(&g_14abbf350);
         v2 = (struct s_1452dfd90_0 *)a1->f0x20_64;
         if (v2 != NULL) {

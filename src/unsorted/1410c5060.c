@@ -14,7 +14,7 @@ uint64_t sub_1410c5070(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_146b65080;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return sub_140c884b0(&g_146b65080, sub_1408cefd0);
     }
     return v1;

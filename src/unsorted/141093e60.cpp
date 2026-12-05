@@ -9,7 +9,7 @@ uint64_t class_14639b670::vf49(uint64_t a2)
     void *v1;
 
     v1 = (void *)this->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         this->vt->vf14__purecall(this, a2);
     } else {
         VCALL(v1, 49)(v1, a2, r8);

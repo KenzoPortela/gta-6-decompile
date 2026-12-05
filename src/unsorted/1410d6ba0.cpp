@@ -136,7 +136,7 @@ void class_1463efe40::sub_1410d6f50(void *a2)
     void *v2, *v4, *v7, *v9;
     uint64_t v3, v5, v8, v10;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return;
     }
     v1 = this->f0x18_16;
@@ -162,10 +162,10 @@ void class_1463efe40::sub_1410d6f50(void *a2)
     if (v6 == this->f0x2a_16) {
         v8 = (uint64_t)v6 + 16;
         v9 = (void *)sub_144d9c140(1, v8);
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             memcpy(v9, v7, v6);
         }
-        if (v7 != NULL) {
+        if (__builtin_expect(!!(v7 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v7)));
         }
         this->f0x2a_16 = v8;
@@ -404,7 +404,7 @@ struct s_1410d75f0_0 *sub_1410d75f0(struct s_1410d75f0_0 *a1, uint32_t a2, uint3
 
 void sub_1410d7610(struct s_1410d7610_0 *a1, uint64_t a2)
 {
-    if (a1 != NULL && a2 != 0) {
+    if (__builtin_expect(!!(a1 != NULL && a2 != 0), 0)) {
         a1->f0x4_32 = a1->f0x4_32 - 1;
     }
     return;
@@ -419,7 +419,7 @@ struct s_1410d7620_0 *sub_1410d7620(struct s_1410d7620_0 *a1, void *a2, struct s
     a1->f0x0_64 = (uint64_t)a3;
     a1->f0x8_64 = (uint64_t)a2;
     a1->f0x10_8 = a4;
-    if (a2 != NULL && a3 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL && a3 != NULL), 0)) {
         v1 = a3->f0x4_32;
         if (v1 == a3->f0x0_32) {
             v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
@@ -442,7 +442,7 @@ void class_1463efe40::sub_1410d76a0(void *a2)
     void *v3, *v6;
 
     v1 = this->f0x18_16;
-    if (v1 == this->f0x1a_16) {
+    if (__builtin_expect(!!(v1 == this->f0x1a_16), 0)) {
         sub_14582c260(((struct s_14056f380_0 *)(((char *)((void *)this)) + 16)), (uint64_t)v1 + 16, v1);
         v2 = this->f0x18_16;
     } else {
@@ -452,7 +452,7 @@ void class_1463efe40::sub_1410d76a0(void *a2)
     this->f0x18_16 = v2 + 1;
     *(ptr_u *)(((char *)(v3)) + ((uint64_t)(uint16_t)v2 << 3)) = a2;
     v4 = this->f0x28_16;
-    if (v4 == this->f0x2a_16) {
+    if (__builtin_expect(!!(v4 == this->f0x2a_16), 0)) {
         sub_14042a0a0(((struct s_140145b90_0 *)(((char *)((void *)this)) + 32)), (uint64_t)v4 + 16, v4);
         v5 = this->f0x28_16;
     } else {

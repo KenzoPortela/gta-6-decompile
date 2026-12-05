@@ -10,7 +10,7 @@ uint64_t sub_14109cc20(struct s_14109cc20_0 *a1, void *a2)
 
     v1 = (struct s_14109cc20_32 *)a1->f0x80_64;
     *(ptr_u *)a2 = v1;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
     v1->f0x10_32 = v1->f0x10_32 + 1;
@@ -18,7 +18,7 @@ uint64_t sub_14109cc20(struct s_14109cc20_0 *a1, void *a2)
     if (v1 != NULL) {
         v2 = v1->f0x10_32;
         v1->f0x10_32 = v2 - 1;
-        if (v2 == 1) {
+        if (__builtin_expect(!!(v2 == 1), 0)) {
             v1 = (struct s_14109cc20_32 *)VCALL(v1, 0)(v1, 1);
         }
         a1->f0x80_64 = 0;

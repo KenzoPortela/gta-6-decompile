@@ -23,15 +23,15 @@ void *sub_14111b630(struct s_140069300_0 *a1, uint64_t a2, struct s_140069300_1 
     struct s_14111b700_1 *v3;
 
     v1 = a5;
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         return sub_1433e4250(a1, a2, a4, v1);
     }
     v2 = (struct s_14111b630_32 *)sub_14111b720(a3);
-    if (v2 == NULL || v2->f0x58_64 != 0) {
+    if (__builtin_expect(!!(v2 == NULL || v2->f0x58_64 != 0), 0)) {
         return NULL;
     }
     v3 = (struct s_14111b700_1 *)sub_14111ba00(a1, a2, a3, 1, a4, v1);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 1)) {
         sub_14111b700(v2, v3);
         if (v2->f0x18_64 != 0) {
             sub_140069300(a1, a3, v2);
@@ -45,7 +45,7 @@ void *sub_14111b630(struct s_140069300_0 *a1, uint64_t a2, struct s_140069300_1 
 
 void sub_14111b700(struct s_14111b700_0 *a1, struct s_14111b700_1 *a2)
 {
-    if (a1->f0x58_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x58_64 == 0), 1)) {
         a1->f0x50_32 = a2->f0x8_32;
         a1->f0x58_64 = (uint64_t)a2;
         a1->f0x62_8 = 1;
@@ -55,10 +55,10 @@ void sub_14111b700(struct s_14111b700_0 *a1, struct s_14111b700_1 *a2)
 
 void *sub_14111b720(struct s_14111b720_0 *a1)
 {
-    uint32_t v1, v3;
+    int32_t v1, v3;
     uint64_t v2, v6, v7;
     uint8_t v4;
-    uint16_t v5;
+    int16_t v5;
     void *v8;
 
     v1 = a1->f0x9c_32;
@@ -111,7 +111,7 @@ struct s_14111b870_16 *sub_14111b870(struct s_14111b870_0 *a1, void *a2, void *a
     struct s_14111b870_16 *v1;
 
     v1 = (struct s_14111b870_16 *)a1->f0x8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         a1->f0x8_64 = 0;
     } else {
         v1 = (struct s_14111b870_16 *)sub_1401377e0(a1->f0x20_64, 64);
@@ -148,7 +148,7 @@ void sub_14111b8f0(struct s_14111b8f0_0 *a1, void *a2, void *a3)
         } while ((uint64_t)v1 << 3 != v3);
     }
     v5 = (struct s_14111b8f0_32 *)a1->f0x58_64;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         sub_14111b990(v5->f0x14_32, v5->f0x18_64, a2, a3); return;
     }
     return;

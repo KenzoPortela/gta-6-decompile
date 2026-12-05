@@ -5,7 +5,7 @@
 
 int32_t sub_1410a9ae0(struct s_1410a9ae0_0 *a1)
 {
-    if (a1->f0x240_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x240_8 == 1), 0)) {
         while (a1->f0x234_32 != 0) {
             a1 = (struct s_1410a9ae0_0 *)a1->f0x238_64;
             if (a1->f0x240_8 == 0) break;

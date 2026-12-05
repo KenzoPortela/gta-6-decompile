@@ -39,7 +39,7 @@ struct class_1465d15b0 *class_1465d15b0::vf0(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -51,7 +51,7 @@ void class_1465d15b0::sub_1410a2b00()
     uint32_t v2, v3;
 
     v1 = (struct s_1410a2b00_32 *)this->f0x250_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x8_32;
         v1->f0x8_32 = v2 - 1;
         if (v2 == 1) {

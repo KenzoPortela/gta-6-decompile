@@ -9,7 +9,7 @@ void sub_1410e65c0(struct s_1410e65c0_0 *a1, struct s_1410e65c0_1 *a2, struct s_
     uint64_t v3;
     uint8_t local_24[4];
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         a2->f0x0_32 = 0xffff;
         a2->f0x4_16 = 0;
         a2->f0x8_64 = 0;
@@ -27,8 +27,8 @@ void sub_1410e65c0(struct s_1410e65c0_0 *a1, struct s_1410e65c0_1 *a2, struct s_
 
 int32_t sub_1410e6640(uint32_t a1, uint32_t a2, uint64_t a3)
 {
-    if ((uint32_t)a3 == 0) {
-        if (a2 == 0) {
+    if (__builtin_expect(!!((uint32_t)a3 == 0), 1)) {
+        if (__builtin_expect(!!(a2 == 0), 1)) {
             return a1 + (a1 == 0);
         }
         a3 = a2;

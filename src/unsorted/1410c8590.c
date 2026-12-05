@@ -16,7 +16,7 @@ void sub_1410c8590(struct s_1410c8590_0 *a1, struct s_1410c8590_1 *a2)
         local_28 = *(uint128_t *)((void *)a2 + 112);
         sub_144dc3790(&local_28, local_38);
         *(uint128_t *)((void *)a1 + 64) = *(uint128_t *)local_38;
-        if (a2->f0x30_8 == 3) {
+        if (__builtin_expect(!!(a2->f0x30_8 == 3), 0)) {
             sub_141328020(local_38, a2->f0x9c_32);
             a1->f0x60_64 = *(uint64_u *)local_38;
         }
@@ -30,7 +30,7 @@ uint64_t sub_1410c8610(struct s_1410c8610_0 *a1)
     uint8_t v1;
     uint64_t v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return 0;
     }
     v1 = a1->f0x30_8;

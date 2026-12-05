@@ -24,7 +24,7 @@ void sub_1410ef3c0(void *a1, uint32_t a2)
     v1 = a2 << 15;
     v2 = v1 + 0x7fff;
     *(uint16_u *)a1 = v2;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v3 = *(uint32_u *)&g_1499ac2d0;
         v4 = *(uint32_u *)&g_1499ac2d4;
         for (;;) {

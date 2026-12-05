@@ -39,22 +39,22 @@ void sub_1410c9e70(struct s_1410c9e70_0 *a1)
     uint64_t v8;
     uint32_t local_1c;
 
-    if ((int32_t)a1->f0xa4_32 <= -1) {
+    if (__builtin_expect(!!((int32_t)a1->f0xa4_32 <= -1), 1)) {
         return;
     }
     local_1c = 0;
     v1 = (uint32_t)sub_1410c9f90(a1->f0x0_32, a1->f0x80_64, &local_1c);
-    if (v1 < 2) {
+    if (__builtin_expect(!!(v1 < 2), 0)) {
         v2 = (void *)(a1->f0x70_64 + (int64_t)(int32_t)a1->f0xa4_32 * 720);
         v3 = v2 + 8;
-        if (*(int32_u *)v3 > 0) {
+        if (__builtin_expect(!!(*(int32_u *)v3 > 0), 0)) {
             sub_1410ca610(a1, v2);
         }
         *(uint32_u *)(v2 + 536) = *(uint32_u *)&g_14abce284;
         v4 = local_1c;
         v5 = *(ptr_u *)(v2 + 544);
-        if (v4 != 0) {
-            if (v5 == NULL) {
+        if (__builtin_expect(!!(v4 != 0), 1)) {
+            if (__builtin_expect(!!(v5 == NULL), 1)) {
                 v6 = (void *)sub_1410ca5d0(a1, (uint32_t)v4);
                 if (v6 == NULL) {
                     a1->f0xa4_32 = 0xffffffff;
@@ -109,7 +109,7 @@ void sub_1410c9fd0(struct s_1410c9fd0_0 *a1)
 {
     float v1, v2, v21, v28, v31;
     struct s_1410c9fd0_32 *v3;
-    int32_t v4, v5, v6, v15, v16;
+    uint32_t v4, v5, v6, v15, v16;
     struct s_1410c9fd0_33 *v7;
     uint64_t v8, v10, v14, v19, v26;
     void *v9, *v12, *v18, *v22, *v23, *v25, *v29, *v30;
@@ -277,11 +277,11 @@ int32_t sub_1410ca2c0(uint32_t a1, void *a2, void *a3)
     v3 = v2->f0xcd_8;
     v4 = v3 == 5;
     v2->f0xcd_8 = v4 ? 6 : v3;
-    if ((uint8_t)((uint8_t)(v4 ? 5 : (uint64_t)v3) - 5) > 1) {
+    if (__builtin_expect(!!((uint8_t)((uint8_t)(v4 ? 5 : (uint64_t)v3) - 5) > 1), 0)) {
         v5 = 21;
     } else {
         v6 = v2->f0x18_32;
-        if (((v2->f0xfc_32 ^ 9) | v6) == 0) {
+        if (__builtin_expect(!!(((v2->f0xfc_32 ^ 9) | v6) == 0), 0)) {
             v7 = v2->f0x3160_32;
             if (v7 < 1) {
                 v8 = (uint32_t)v7;
@@ -336,7 +336,7 @@ void sub_1410ca660(struct s_1410ca660_0 *a1)
     struct s_1410ca660_32 *v4;
 
     v1 = a1->f0x200_32;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         a1->f0x200_32 = 0;
         return;
     }
@@ -387,7 +387,7 @@ int32_t sub_1410ca6d0(struct s_1410ca6d0_0 *a1, uint64_t a2, uint64_t a3)
     v7 = -v1;
     v8 = (v1 + a2 - 1) & v7;
     if (v2 == 0) {
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 1)) {
             return 0xffffffff;
         }
         v9 = v5;
