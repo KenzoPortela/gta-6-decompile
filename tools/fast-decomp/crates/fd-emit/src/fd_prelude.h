@@ -86,7 +86,7 @@ struct fd_any { void *p; template <class T> operator T *() const { return (T *)p
 #endif
 #define __fd_value(call) __builtin_choose_expr(__fd_is_void(call), 0, (call))
 #define __tailcall(call) \
-    __builtin_choose_expr(__fd_is_void(call), ((call), (__regs_t){ { 0 } }), ((__regs_t){ { __fd_value(call) } }))
+    __builtin_choose_expr(__fd_is_void(call), ((call), (__regs_t){ { 0 } }), ((__regs_t){ { (uint128_t)__fd_value(call) } }))
 #define __tailcall_value(T, call) ((T)__builtin_choose_expr(__fd_is_void(call), ((call), 0), (call)))
 
 /* What a call or unknown effect left in a register it clobbers (premise P1): a value nothing
