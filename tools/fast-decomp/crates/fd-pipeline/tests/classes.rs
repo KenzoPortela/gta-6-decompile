@@ -79,7 +79,10 @@ fn class_texts_have_classes_and_virtual_calls() {
         let types = sink.declarations();
         // A derived class contains its base's members; the secondary base is a member.
         assert!(types.contains("#define FD_FIELDS_Derived FD_FIELDS_Base"), "{types}");
-        assert!(types.contains("struct Derived { struct Derived_vtbl *vt; FD_FIELDS_Derived }"), "{types}");
+        assert!(
+            types.contains("struct Derived { union { struct Derived_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_Derived }"),
+            "{types}"
+        );
         // (Without RTTI the class model infers `Derived : Base` from the constructors, not
         // Multi's second base: CLASSES.md section 5.)
         assert!(!rtti || types.contains("struct Other Other_base;"), "{types}");

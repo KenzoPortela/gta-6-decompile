@@ -473,7 +473,7 @@ fn write_layout(
         types.overlays(c).iter().filter(|o| layouts.struct_size(types, o.class, 1) > 0).collect();
     let size = layouts.struct_size(types, c, 0);
     let vt = match vptr_owner(types, c) {
-        Some(p) => format!("struct {}_vtbl *vt; ", types.tag(p)),
+        Some(p) => format!("union {{ struct {}_vtbl *vt; uint64_t f0x0_64; }}; ", types.tag(p)),
         None => String::new(),
     };
     if overlays.is_empty() && beyond.is_empty() {
