@@ -56,6 +56,9 @@ def wrap(text, a, b, to):
     return (a, b, f"(({to})(", "))")
 
 
+CAST_TAIL_RE = re.compile(r"\((?:const )?(?:struct |unsigned )?\w+(?: \w+)? ?\**\) ?$")
+
+
 def left_operand(text, at):
     if at >= len(text) or text[at] not in "+-[":
         return None
@@ -64,23 +67,34 @@ def left_operand(text, at):
         e -= 1
     if e < 0:
         return None
+    b = e + 1
     if text[e].isalnum() or text[e] == "_":
-        b = e + 1
         while e >= 0 and (text[e].isalnum() or text[e] == "_"):
             e -= 1
-        return e + 1, b
-    if text[e] == ")":
+        a = e + 1
+    elif text[e] == ")":
         depth = 0
-        b = e + 1
+        a = None
         while e >= 0:
             if text[e] == ")":
                 depth += 1
             elif text[e] == "(":
                 depth -= 1
                 if depth == 0:
-                    return e, b
+                    a = e
+                    break
             e -= 1
-    return None
+        if a is None:
+            return None
+        while a > 0 and (text[a - 1].isalnum() or text[a - 1] == "_"):
+            a -= 1
+    else:
+        return None
+    while True:
+        m = CAST_TAIL_RE.search(text, max(0, a - 120), a)
+        if not m:
+            return a, b
+        a = m.start()
 
 
 def callee_in(text, a, b):
@@ -146,11 +160,12 @@ def repair(path, src_root, rounds=12):
                     edits.append(wrap(text, a, b, tm[0]))
                 continue
             if msg.startswith("arithmetic on a pointer to void"):
-                at = offs[int(d.group("line")) - 1] + int(d.group("col")) - 1
-                span = left_operand(text, at)
-                if span is None and ranges:
+                span = None
+                if ranges:
                     l1, c1, l2, c2 = ranges[0]
                     span = (offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1)
+                if span is None or text.startswith("((char *)(", span[0]):
+                    span = left_operand(text, offs[int(d.group("line")) - 1] + int(d.group("col")) - 1)
                 if span and not text.startswith("((char *)(", span[0]):
                     edits.append((span[0], span[1], "((char *)(", "))"))
                 continue
