@@ -1,7 +1,7 @@
 //! What every instruction becomes: use counts, classes, and the statement an inlined value is
 //! evaluated in.
 
-use fd_ir::{Block, Inst, Op};
+use fd_ir::{Block, Inst, IntCC, Op, Sub};
 
 use super::{CALL, Class, FORCE_VAR, Lower, MAX_EXPR_DEPTH, NEEDED, NO_CAND, NO_SENS, ONCE, PART};
 
@@ -11,6 +11,7 @@ fn is_barrier(lower: &Lower<'_, '_>, inst: Inst) -> bool {
     let data = lower.func.inst(inst);
     match data.op {
         Op::Store | Op::Call | Op::Unknown | Op::TrapIf => true,
+        Op::Load => lower.atomic_rmw(inst).is_some(),
         Op::Intrinsic => !lower.func.isa().intrinsics.get(data.aux() as usize).is_some_and(|d| d.pure),
         _ => false,
     }
@@ -245,7 +246,8 @@ impl Lower<'_, '_> {
         let func = self.func;
         let data = func.inst(inst);
         match data.op {
-            Op::Param | Op::Load | Op::CallDef | Op::EffectDef | Op::Result => false,
+            Op::Load => self.atomic_rmw(inst).is_some(),
+            Op::Param | Op::CallDef | Op::EffectDef | Op::Result => false,
             // A prepared stack-argument store the call's argument list states.
             Op::Store => !self.t.removable.contains(inst),
             Op::Intrinsic => !func.isa().intrinsics.get(data.aux() as usize).is_some_and(|desc| desc.pure),
@@ -419,6 +421,53 @@ impl Lower<'_, '_> {
                 }
             }
         }
+    }
+
+    pub(crate) fn atomic_rmw(&self, load: Inst) -> Option<(Inst, u32, [Inst; 3], usize)> {
+        let func = self.func;
+        if func.inst(load).sub != Sub::ATOMIC || func.op(load) != Op::Load {
+            return None;
+        }
+        let mut cursor = func.next_inst(load);
+        let store = loop {
+            let inst = cursor?;
+            match func.op(inst) {
+                Op::Store if func.inst(inst).sub == Sub::ATOMIC => break inst,
+                Op::Store | Op::Load | Op::Call | Op::Unknown | Op::Intrinsic => return None,
+                _ => cursor = func.next_inst(inst),
+            }
+        };
+        let addr = func.args(load)[0];
+        if func.args(store)[0] != addr {
+            return None;
+        }
+        let value = func.args(store)[1];
+        let bits = func.ty(load).bits();
+        let args = func.args(value);
+        let (name, list, len) = match func.op(value) {
+            op @ (Op::Add | Op::And | Op::Or | Op::Xor) if args.contains(&load) => {
+                let other = if args[0] == load { args[1] } else { args[0] };
+                let name = match op {
+                    Op::Add => "add",
+                    Op::And => "and",
+                    Op::Or => "or",
+                    _ => "xor",
+                };
+                (name, [addr, other, Inst::NONE], 2)
+            }
+            Op::Sub if args[0] == load => ("sub", [addr, args[1], Inst::NONE], 2),
+            Op::Select if args[2] == load && func.op(args[0]) == Op::ICmp && func.inst(args[0]).int_cc() == IntCC::Eq => {
+                let cmp = func.args(args[0]);
+                let expected = if cmp[1] == load { cmp[0] } else if cmp[0] == load { cmp[1] } else { return None };
+                ("cas", [addr, expected, args[1]], 3)
+            }
+            _ if value != load && !args.contains(&load) && func.ty(value).bits() == bits => {
+                ("xchg", [addr, value, Inst::NONE], 2)
+            }
+            _ => return None,
+        };
+        let id = func.isa().intrinsic_by_name(&format!("atomic_{name}{bits}"))?;
+        Some((store, id, list, len))
     }
 
     fn call_sens(&self, inst: Inst) -> u32 {
@@ -679,6 +728,9 @@ impl Lower<'_, '_> {
                 sens = self.t.sens[parent];
                 flags = self.t.flags[parent] & (ONCE | CALL);
                 self.value_class(inst, block, reachable, depth, sens, flags)
+            }
+            Op::Load if self.atomic_rmw(inst).is_some() => {
+                if self.t.uses[inst] == 0 { Class::Stmt } else { Class::Var }
             }
             Op::Load => {
                 depth = depth.saturating_add(1);

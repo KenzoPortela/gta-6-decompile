@@ -66,6 +66,34 @@ intrinsics! {
     36 MOVEMASK32X8 "movemask32x8" (I256) -> (I32) true;
     37 MOVEMASK64X2 "movemask64x2" (I128) -> (I32) true;
     38 MOVEMASK64X4 "movemask64x4" (I256) -> (I32) true;
+    39 ATOMIC_ADD8 "atomic_add8" (I64, I8) -> (I8) false;
+    40 ATOMIC_ADD16 "atomic_add16" (I64, I16) -> (I16) false;
+    41 ATOMIC_ADD32 "atomic_add32" (I64, I32) -> (I32) false;
+    42 ATOMIC_ADD64 "atomic_add64" (I64, I64) -> (I64) false;
+    43 ATOMIC_SUB8 "atomic_sub8" (I64, I8) -> (I8) false;
+    44 ATOMIC_SUB16 "atomic_sub16" (I64, I16) -> (I16) false;
+    45 ATOMIC_SUB32 "atomic_sub32" (I64, I32) -> (I32) false;
+    46 ATOMIC_SUB64 "atomic_sub64" (I64, I64) -> (I64) false;
+    47 ATOMIC_AND8 "atomic_and8" (I64, I8) -> (I8) false;
+    48 ATOMIC_AND16 "atomic_and16" (I64, I16) -> (I16) false;
+    49 ATOMIC_AND32 "atomic_and32" (I64, I32) -> (I32) false;
+    50 ATOMIC_AND64 "atomic_and64" (I64, I64) -> (I64) false;
+    51 ATOMIC_OR8 "atomic_or8" (I64, I8) -> (I8) false;
+    52 ATOMIC_OR16 "atomic_or16" (I64, I16) -> (I16) false;
+    53 ATOMIC_OR32 "atomic_or32" (I64, I32) -> (I32) false;
+    54 ATOMIC_OR64 "atomic_or64" (I64, I64) -> (I64) false;
+    55 ATOMIC_XOR8 "atomic_xor8" (I64, I8) -> (I8) false;
+    56 ATOMIC_XOR16 "atomic_xor16" (I64, I16) -> (I16) false;
+    57 ATOMIC_XOR32 "atomic_xor32" (I64, I32) -> (I32) false;
+    58 ATOMIC_XOR64 "atomic_xor64" (I64, I64) -> (I64) false;
+    59 ATOMIC_XCHG8 "atomic_xchg8" (I64, I8) -> (I8) false;
+    60 ATOMIC_XCHG16 "atomic_xchg16" (I64, I16) -> (I16) false;
+    61 ATOMIC_XCHG32 "atomic_xchg32" (I64, I32) -> (I32) false;
+    62 ATOMIC_XCHG64 "atomic_xchg64" (I64, I64) -> (I64) false;
+    63 ATOMIC_CAS8 "atomic_cas8" (I64, I8, I8) -> (I8) false;
+    64 ATOMIC_CAS16 "atomic_cas16" (I64, I16, I16) -> (I16) false;
+    65 ATOMIC_CAS32 "atomic_cas32" (I64, I32, I32) -> (I32) false;
+    66 ATOMIC_CAS64 "atomic_cas64" (I64, I64, I64) -> (I64) false;
 }
 
 #[cfg(test)]
@@ -80,7 +108,7 @@ mod tests {
         assert_eq!(isa.intrinsic_by_name("crc32_64"), Some(CRC32_64));
         assert_eq!(isa.intrinsic_by_name("rsqrtps"), Some(RSQRTPS));
         assert_eq!(isa.intrinsic_by_name("prefetch_nta"), Some(PREFETCH_NTA));
-        assert_eq!(INTRINSICS.len(), MOVEMASK64X4 as usize + 1);
+        assert_eq!(INTRINSICS.len(), ATOMIC_CAS64 as usize + 1);
         assert!(INTRINSICS[PDEP as usize].pure && !INTRINSICS[RDTSC as usize].pure);
     }
 }

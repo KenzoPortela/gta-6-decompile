@@ -407,6 +407,9 @@ impl<'a, 'f> Lifter<'a, 'f> {
 
     fn mem_alignment(&self, ty: Ty) -> Sub {
         use Mnemonic as M;
+        if ty.bits() <= 64 && (self.ins.has_lock_prefix() || self.ins.mnemonic() == M::Xchg) {
+            return Sub::ATOMIC;
+        }
         let aligned = match self.ins.mnemonic() {
             M::Movaps
             | M::Movapd

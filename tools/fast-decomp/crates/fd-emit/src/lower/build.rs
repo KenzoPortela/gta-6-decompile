@@ -211,6 +211,17 @@ impl Lower<'_, '_> {
                 self.ast.push_expr(ty, Expr::Intrinsic { id: func.inst(parent).aux(), args })
             }
             Op::Param | Op::CallDef | Op::EffectDef | Op::Result => self.var_expr(value),
+            Op::Load if let Some((_, id, list, len)) = self.atomic_rmw(value) => {
+                let base = self.t.expr_stack.len();
+                for &arg in &list[..len] {
+                    let expr = self.use_expr(arg);
+                    self.t.expr_stack.push(expr);
+                }
+                let start = self.ast.expr_lists.len() as u32;
+                self.ast.expr_lists.extend_from_slice(&self.t.expr_stack[base..]);
+                self.t.expr_stack.truncate(base);
+                self.ast.push_expr(ty, Expr::Intrinsic { id, args: ListRef { start, len: len as u32 } })
+            }
             Op::Load => {
                 if let Some(offset) = self.frame_offset(func.args(value)[0])
                     && let Some(expr) = self.param_load(offset, ty)
@@ -234,6 +245,18 @@ impl Lower<'_, '_> {
             }
             _ => self.undef_expr(ty, UndefReason::Other, func.inst_va(value)),
         }
+    }
+
+    fn atomic_store(&self, store: Inst) -> bool {
+        let func = self.func;
+        let mut cursor = func.prev_inst(store);
+        while let Some(inst) = cursor {
+            if func.op(inst) == Op::Load && func.inst(inst).sub == Sub::ATOMIC {
+                return self.atomic_rmw(inst).is_some_and(|(paired, ..)| paired == store);
+            }
+            cursor = func.prev_inst(inst);
+        }
+        false
     }
 
     /// The operands of the variadic instruction `inst` as an expression list.
@@ -610,6 +633,8 @@ impl Lower<'_, '_> {
         let data = *func.inst(inst);
         let va = func.inst_va(inst);
         let stmt = match data.op {
+            Op::Store if data.sub == Sub::ATOMIC && self.atomic_store(inst) => return,
+            Op::Load if self.atomic_rmw(inst).is_some() => Stmt::Eval(self.def_expr(inst)),
             Op::Store => {
                 let addr = self.use_expr(func.args(inst)[0]);
                 self.note_frame_access(addr, func.ty(func.args(inst)[1]));
