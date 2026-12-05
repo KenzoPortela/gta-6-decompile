@@ -20,7 +20,7 @@ fn thunk_import(func: &Func) -> u32 {
     match func.data.blocks.as_slice() {
         [block] if block.kind() == Kind::TailCall && block.start == func.entry => match block.payload {
             NONE => NONE,
-            tagged if tagged & IMPORT_TAG != 0 && func.data.calls.is_empty() => tagged & !IMPORT_TAG,
+            tagged if tagged & IMPORT_TAG != 0 && func.data.calls.is_empty() && func.data.insns == 1 => tagged & !IMPORT_TAG,
             _ => NONE,
         },
         _ => NONE,
