@@ -77,7 +77,13 @@ _Noreturn void __fdp_trap(const char *kind);
  * `void` (a library function), the value is unknown; these forms compile either way and
  * evaluate the call once: `__tailcall` in a function returning several registers,
  * `__tailcall_value(T, ..)` in one returning an integer of type `T`. */
+#ifdef __cplusplus
+#define __fd_is_void(call) __is_same(__typeof__(call), void)
+struct fd_any { void *p; template <class T> operator T *() const { return (T *)p; } };
+#define FD_ANY(x) (fd_any{ (void *)(x) })
+#else
 #define __fd_is_void(call) __builtin_types_compatible_p(__typeof__(call), void)
+#endif
 #define __fd_value(call) __builtin_choose_expr(__fd_is_void(call), 0, (call))
 #define __tailcall(call) \
     __builtin_choose_expr(__fd_is_void(call), ((call), (__regs_t){ { 0 } }), ((__regs_t){ { __fd_value(call) } }))

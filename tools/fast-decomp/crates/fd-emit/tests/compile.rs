@@ -1143,6 +1143,11 @@ fn the_prelude_compiles_as_cpp_with_unprototyped_calls() {
     let dir = scratch_dir("prelude_cpp");
     let source = "#include \"fd_prelude.h\"\n\
         uint64_t later(FD_ANYARGS);\n\
+        struct A; struct B;\n\
+        void sink(struct A *a);\n\
+        void quiet(uint64_t a);\n\
+        __regs_t g(uint64_t a) {\n    return __tailcall(quiet(a));\n}\n\
+        void h(struct B *b) {\n    sink(FD_ANY(b));\n}\n\
         uint64_t f(void *p, uint64_t a) {\n    return VCALL(p, 3)(p, a) + ((uint64_t (*)(FD_ANYARGS))later)(a, 2) + later(p);\n}\n";
     std::fs::write(dir.join("p.cpp"), source).unwrap();
     let out = Command::new(&clang)
