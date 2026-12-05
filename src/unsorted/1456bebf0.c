@@ -1,0 +1,56 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1456bebf0.h"
+#include "unsorted/140151c40.h"
+#include "unsorted/140180f00.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/14041fc20.h"
+#include "unsorted/14503d800.h"
+#include "unsorted/145159970.h"
+#include "unsorted/1456bed30.h"
+#include "unsorted/1456bed80.h"
+#include "unsorted/1456bef90.h"
+
+void sub_1456bebf0(struct s_1456bebf0_0 *a1)
+{
+    uint64_t v1;
+    void *v2, *v3, *v4, *v5, *v6, *v7, *v10;
+    struct s_14503e5c0_0 *v8;
+    struct s_1456bebf0_32 *v9, *v11;
+
+    sub_1456bed80(a1, 1);
+    sub_14041fc20(a1, (void *)a1 + 288);
+    sub_14041fc20(a1, (void *)a1 + 264);
+    sub_14041fc20(a1, (void *)a1 + 240);
+    v1 = a1->f0xe0_64;
+    if (v1 != 0) {
+        sub_145159ea0((void *)a1 + 64, *(uint64_u *)(a1->f0xd8_64 + (v1 << 3) - 8) + 8);
+    }
+    sub_14041fc20(a1, (void *)a1 + 216);
+    v2 = (void *)(a1->f0x78_64 + 16);
+    sub_14515adb0(v2);
+    v3 = (void *)a1 + 128;
+    sub_1456bef90(v3, v3, 0);
+    sub_14515ada0(v2);
+    v4 = *(ptr_u *)&g_14abcc310;
+    VCALL(v4, 12)(v4, a1->f0x120_64);
+    v5 = *(ptr_u *)&g_14abcc310;
+    VCALL(v5, 12)(v5, a1->f0x108_64);
+    v6 = *(ptr_u *)&g_14abcc310;
+    VCALL(v6, 12)(v6, a1->f0xf0_64);
+    v7 = *(ptr_u *)&g_14abcc310;
+    VCALL(v7, 12)(v7, a1->f0xd8_64);
+    sub_1456bed30(v3);
+    v8 = (struct s_14503e5c0_0 *)a1->f0x78_64;
+    if (v8 != NULL) {
+        sub_14503e5c0(v8);
+    }
+    v9 = (struct s_1456bebf0_32 *)a1->f0x0_64;
+    while (v9 != NULL) {
+        v10 = *(ptr_u *)&g_14abcc310;
+        v11 = (struct s_1456bebf0_32 *)v9->f0x6f20_64;
+        VCALL(v10, 12)(v10, v9);
+        v9 = v11;
+    }
+    return;
+}

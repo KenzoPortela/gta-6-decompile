@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1451e7160.h"
+#include "unsorted/140074070.h"
+#include "unsorted/1450e1520.h"
+
+uint64_t sub_1451e7160(uint32_t a1, uint32_t a2)
+{
+    return sub_1451e7180(sub_1450e1520(a1), a2);
+}
+
+uint64_t sub_1451e7180(uint64_t a1, int32_t a2)
+{
+    uint64_t v1;
+
+    if (a1 == 0) {
+        v1 = (uint64_t)&g_14ab6c948;
+    } else if (a2 < 0 || ((uint32_t)((uint64_t)1551 >> ((uint8_t)a2 & 0x3f)) & 1) == 0) {
+        v1 = (uint64_t)&g_14ab6c948;
+    } else {
+        v1 = a1 + (int64_t)*(int32_u *)(g_14670ec90 + ((uint64_t)(uint32_t)a2 << 2)) * 40 + 136;
+    }
+    return v1;
+}

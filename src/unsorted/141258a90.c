@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141258a90.h"
+#include "unsorted/140006410.h"
+#include "unsorted/140014c20.h"
+#include "unsorted/1451d2260.h"
+
+void sub_141258a90(struct s_141258aa0_0 *a1, struct s_1451d2260_0 *a2)
+{
+    sub_141258aa0(a1, a2); return;
+}
+
+void sub_141258aa0(struct s_141258aa0_0 *a1, struct s_1451d2260_0 *a2)
+{
+    uint32_t local_14;
+
+    sub_1451d2260(a2, &local_14, 4);
+    a1->f0x8_32 = local_14;
+    return;
+}

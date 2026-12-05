@@ -1,0 +1,44 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1453b60f0.h"
+#include "unsorted/140004430.h"
+#include "unsorted/140032520.h"
+#include "unsorted/144fc69b0.h"
+#include "unsorted/144fc6a50.h"
+#include "unsorted/1450a5e80.h"
+
+void sub_1453b60f0(struct s_1453b60f0_0 *a1, uint32_t a2, void *a3, struct s_1453b60f0_3 *a4, uint8_t a5, uint8_t a6, uint8_t a7)
+{
+    uint64_t rbx;
+    uint8_t v1, v2, v5;
+    uint32_t v3;
+    uint64_t v4, v6;
+
+    v1 = a5;
+    v2 = a7;
+    v3 = (rbx & 0xffffffffffffff00) | a6;
+    v4 = (uint64_t)a2 + 1;
+    for (;;) {
+        if (v4 != 1) goto continue_1453b6124;
+        sub_144fc6a50(a1, 0, a3, 1);
+        if (a4 == NULL) break;
+        v5 = *(uint8_t *)(a4->f0x8_64 + 65);
+        if (a1->f0x1237a_8 == v5) break;
+        a1->f0x1237a_8 = v5;
+        a1->f0x12523_8 = a1->f0x12523_8 | 0x80;
+        break;
+    continue_1453b6124:
+        v6 = v4 - 1;
+        if (*(uint64_u *)(a3 + (v4 << 3) - 16) != 0) {
+            sub_144fc6a50(a1, v6, a3, 1);
+            break;
+        }
+        v4 = v6;
+    }
+    sub_144fc69b0(a1, a4, 1, v2);
+    a1->f0x1237c_8 = 1;
+    a1->f0x12522_8 = a1->f0x12522_8 | 0x40;
+    a1->f0x121a4_8 = 1;
+    sub_1450a5e80(a1, v1, v3, 0, 255);
+    return;
+}

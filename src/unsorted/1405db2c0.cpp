@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1405db2c0.h"
+#include "unsorted/140317110.h"
+#include "unsorted/140810f10.h"
+#include "unsorted/145213d30.h"
+
+void class_1461dcdf0::vf4(int32_t a2)
+{
+    int16_t v1;
+
+    v1 = this->f0x10_16;
+    if (v1 == a2) {
+        return;
+    }
+    sub_145213d30(*(uint32_u *)(g_1475962b0 + ((int64_t)v1 << 2)), 0.0, 0);
+    sub_140813660(((struct class_1463da560 *)(this)), (uint16_t)a2);
+    sub_145213d30(*(uint32_u *)(g_1475962b0 + ((int64_t)a2 << 2)), 1.0f, 0); return;
+}

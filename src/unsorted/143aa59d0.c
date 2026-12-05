@@ -1,0 +1,63 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143aa59d0.h"
+#include "unsorted/140095710.h"
+#include "unsorted/1400c8190.h"
+#include "unsorted/144e71130.h"
+#include "unsorted/144ec6510.h"
+#include "unsorted/144f65500.h"
+#include "unsorted/144f97130.h"
+
+void sub_143aa59d0(struct s_143aa59d0_0 *a1, struct s_143aa59d0_1 *a2)
+{
+    struct s_143aa59d0_33 *v1, *v8, *v9;
+    uint64_t v2, v3, v4, v5, v7;
+    uint16_t v6;
+
+    a2->f0x618_64 = (uint64_t)a1;
+    if (a1->f0x20_32 == 3) {
+        sub_144e71130(a1->f0x18_32);
+        a1->f0x1e_16 = 0;
+        a1->f0x20_32 = 0;
+        v1 = (struct s_143aa59d0_33 *)a1->f0x0_64;
+        if (v1 == NULL) goto L_b8;
+        memset(v1, 0, (uint32_t)a1->f0x1c_16 << 6);
+        if (a1->f0x1c_16 != 0) {
+            v2 = 0;
+            v3 = 42;
+            do {
+                v2 = v2 + 1;
+                v4 = a1->f0x0_64 + v3;
+                *(uint64_u *)(v4 - 10) = 0xffffffff00000000;
+                *(uint8_t *)v4 = 0;
+                *(uint16_u *)(v4 - 2) = 0xffff;
+                v3 = v3 + 64;
+            } while (v2 < a1->f0x1c_16);
+        }
+    }
+    v5 = a1->f0x0_64;
+    if (v5 == 0) {
+    L_b8:
+        sub_144ec6720();
+        v6 = a1->f0x1c_16;
+        v7 = (uint32_t)v6 << 6;
+        v8 = (struct s_143aa59d0_33 *)sub_144f97130(v7);
+        if (v6 != 0 && v8 != NULL) {
+            v9 = v8;
+            do {
+                *(v256_u *)((void *)v9 + 16) = v256(0, 0, 0, 0);
+                *(v256_u *)v9 = v256(0, 0, 0, 0);
+                v9->f0x20_64 = 0xffffffff00000000;
+                v9->f0x28_16 = 0xffff;
+                v9 = (void *)v9 + 64;
+            } while ((uint64_t)v9 != (uint64_t)v8 + v7);
+        }
+        a1->f0x0_64 = (uint64_t)v8;
+        sub_144ec6670();
+        a1->f0x24_8 = 1;
+        v5 = a1->f0x0_64;
+    }
+    sub_144f65500(a2->f0x0_64, v5, a1->f0x1c_16, 0);
+    *(ptr_u *)(a2->f0x0_64 + 16) = a1;
+    sub_1400d0610(a2, 1); return;
+}

@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1437e13a0.h"
+
+int8_t sub_1437e13a0(uint32_t a1, void *a2, uint32_t a3)
+{
+    uint64_t v1;
+
+    if (a3 == 0) {
+        return 0;
+    }
+    v1 = (uint64_t)a1 - 1;
+    for (;;) {
+        if ((int32_t)v1 < 0) break;
+        if (*(uint32_u *)(a2 + (uint64_t)((uint32_t)v1 & 0x7fffffff) * 44) != a3) {
+            v1 = v1 - 1;
+        } else {
+            break;
+        }
+    }
+    return (int32_t)v1 > -1;
+}

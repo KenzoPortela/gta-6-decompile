@@ -1,0 +1,23 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1422afdb0.h"
+#include "unsorted/14000cce0.h"
+#include "unsorted/144d9a260.h"
+
+struct s_1422afdb0_0 *sub_1422afdb0(struct s_1422afdb0_0 *a1, uint64_t a2)
+{
+    void *v1;
+
+    a1->f0xc_32 = 0;
+    v1 = (void *)a1->f0x10_64;
+    if ((uint64_t)a1 + 24 != (uint64_t)v1 && v1 != NULL) {
+        sub_144d9c130(v1);
+        a2 = (uint32_t)a2;
+    }
+    a1->f0x8_32 = 12;
+    a1->f0x10_64 = 0;
+    if ((uint32_t)a2 != 0) {
+        sub_144d9c130(a1);
+    }
+    return a1;
+}

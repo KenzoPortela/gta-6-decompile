@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14049be40.h"
+#include "unsorted/1403b4de0.h"
+
+void sub_14049be40(struct s_14049be40_0 *a1)
+{
+    void *v1;
+
+    v1 = (void *)a1->f0x8_64;
+    VCALL(v1, 14)(v1, a1->f0x18_32); return;
+}

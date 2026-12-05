@@ -1,0 +1,75 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14556f430.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140003ab0.h"
+#include "unsorted/1400065c0.h"
+#include "unsorted/14002e380.h"
+#include "unsorted/14003ee70.h"
+#include "unsorted/141fcc550.h"
+#include "unsorted/142bdc110.h"
+#include "unsorted/144e24ee0.h"
+#include "unsorted/144e52580.h"
+#include "unsorted/1452a2420.h"
+
+int8_t sub_14556f430(struct s_14556f430_0 *a1, uint64_t a2, uint64_t a3, uint32_t a4, uint64_t a5)
+{
+    void *v1;
+    struct s_14556f430_32 *v2;
+    uint64_t v3, v7;
+    struct s_14556f430_33 *v4;
+    uint32_t v5;
+    uint8_t v6;
+    struct s_14556f430_34 *v8;
+    int16_t v9;
+    struct s_14003ee70_0 *v10;
+    struct s_14556f430_35 *v11;
+
+    v1 = (void *)a5;
+    v2 = *(ptr_u *)a1->f0x8_64;
+    v3 = *(uint64_u *)(v2->f0x0_64 + 256);
+    if (v3 != (uint64_t)class_1462e68f0__vf32) {
+        v4 = (struct s_14556f430_33 *)((fn_t)v3)(v2, class_1462e68f0__vf32);
+    } else {
+        v4 = (struct s_14556f430_33 *)sub_144e258f0(v2);
+    }
+    if (v4 == NULL) {
+        v5 = 0;
+        v6 = 0;
+        *(uint32_u *)v1 = v5;
+        return v6;
+    }
+    v7 = *(uint64_u *)(v4->f0x0_64 + 1376);
+    if (v7 != (uint64_t)class_146535930__vf172) {
+        v8 = (struct s_14556f430_34 *)((fn_t)v7)(v4);
+    } else {
+        v8 = (struct s_14556f430_34 *)class_146535930__vf172((struct class_146535930 *)v4);
+    }
+    if (v8 == NULL) {
+        v5 = 0;
+        v6 = 0;
+        *(uint32_u *)v1 = v5;
+        return v6;
+    }
+    v9 = *(uint16_u *)((void *)v8 + ((uint64_t)*(uint8_t *)&g_148007900 << 2) + 122);
+    if (v9 == -1) {
+        v5 = 0;
+        v6 = 0;
+        *(uint32_u *)v1 = v5;
+        return v6;
+    }
+    v10 = *(ptr_u *)(v8->f0x10_64 + ((uint64_t)(uint32_t)v9 << 3));
+    if (v10 != NULL) {
+        v11 = (struct s_14556f430_35 *)sub_14003ee70(v10, a4);
+        if (v11 != NULL && v11->f0x10_8 == 2) {
+            v5 = v11->f0x74_32;
+            v6 = 1;
+            *(uint32_u *)v1 = v5;
+            return v6;
+        }
+    }
+    v5 = 0;
+    v6 = 0;
+    *(uint32_u *)v1 = v5;
+    return v6;
+}

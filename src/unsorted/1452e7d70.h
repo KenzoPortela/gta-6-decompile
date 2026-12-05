@@ -1,0 +1,52 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_1452e7d70_0 s_14002cd70_0
+#define s_1452e7d70_34 s_14002cd70_0
+#define s_1452e7d70_36 s_14002eb40_35
+#define s_1452e7d70_33 s_14002eb40_47
+#define s_1452e7d70_35 s_140038650_32
+#define s_1452e7d70_1 s_140003a10_33
+#define s_1452e7d70_32 s_140001550_32
+#define s_1452e7d70_37 s_140003a10_33
+#define s_1452e7d70_38 s_140064630_40
+#define s_1452e7d70_39 s_140104090_38
+#define s_1452e7d70_40 s_140003a10_33
+#define s_1452e7d70_41 s_140003a10_33
+#define s_1452e7d70_42 s_140003a10_33
+#define s_1452e7d70_43 s_140003a10_33
+#define s_1452e7d70_44 s_140003a10_33
+#define s_1452e7d70_45 s_140003a10_33
+#define s_1452e7d70_46 s_140003a10_33
+#define s_1452e7d70_47 s_140003a10_33
+#define s_1452e7d70_48 s_140003a10_33
+#define s_1452e7d70_49 s_140003a10_33
+#define s_1452e7d70_50 s_140003a10_33
+#define s_1452e7d70_51 s_140038110_0
+#define s_1452e7d70_52 s_140003a10_33
+#define s_1452e7d70_53 s_140003a10_33
+#define s_1452e7d70_54 s_140003a10_33
+#define s_1452e7d70_55 s_140003a10_33
+#define s_1452e7d70_56 s_140003a10_33
+#define s_1452e7d70_57 s_140003a10_33
+#define s_1452e7d70_58 s_140038110_0
+#define s_1452e7d70_59 s_140003a10_33
+#define s_1452e7d70_60 s_140003a10_33
+#define s_1452e7d70_61 s_140003a10_33
+#define s_1452e7d70_62 s_1400095e0_35
+#define s_1452e7d70_63 s_140003a10_33
+#define s_1452e7d70_64 s_1400095e0_35
+#define s_1452e7d70_65 s_140003a10_33
+#define s_1452e7d70_66 s_140003a10_33
+#define s_1452e7d70_67 s_140003a10_33
+
+
+struct s_14002cd70_0;
+
+int8_t sub_1452e7d70(struct s_1452e7d70_0 *a1, uint8_t a2);
+
+#ifdef __cplusplus
+}
+#endif

@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14080ea30.h"
+#include "unsorted/144d9a260.h"
+
+void sub_14080ea30(struct s_14080ea30_0 *a1, uint64_t a2)
+{
+    uint64_t v1;
+
+    if (a1->f0x10_8 == 0 && (a1->f0x11_8 & 2) != 0) {
+        v1 = a1->f0x8_64;
+        if (v1 != 0) {
+            sub_144d9c130(v1);
+        }
+        a1->f0x8_64 = 0;
+        a2 = (uint32_t)a2;
+    }
+    a1->f0x8_8 = a2;
+    a1->f0x10_8 = 3;
+    return;
+}

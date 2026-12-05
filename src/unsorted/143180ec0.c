@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143180ec0.h"
+#include "unsorted/141191ba0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_143180ec0(struct s_143180ec0_0 *a1)
+{
+    void *v1;
+    uint64_t v2;
+
+    v1 = (void *)a1->f0x0_64;
+    if (v1 != NULL) {
+        VCALL(v1, 0)(v1, 1);
+    }
+    a1->f0xc_32 = 0;
+    v2 = a1->f0x10_64;
+    if (v2 != 0) {
+        sub_144d9c130(v2);
+    }
+    a1->f0x8_32 = 0;
+    a1->f0x10_64 = 0;
+    return;
+}

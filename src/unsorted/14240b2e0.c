@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14240b2e0.h"
+#include "unsorted/140ca69e0.h"
+
+void *sub_14240b2e0(void *a1, int32_t a2, void *a3)
+{
+    if (a2 != 1204175240) {
+        return sub_140ca69e0(a1, (uint32_t)a2, a3);
+    }
+    *(uint32_u *)a3 = 12;
+    return a1 + 84;
+}

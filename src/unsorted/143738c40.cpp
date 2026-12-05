@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143738c40.h"
+#include "unsorted/140003340.h"
+#include "unsorted/143738b70.h"
+
+void class_1464ed4b0::vf1(void *a2)
+{
+    struct s_143738c40_32 *v1;
+
+    v1 = (struct s_143738c40_32 *)VCALL(a2, 6)(a2);
+    if (v1 != NULL) {
+        v1->f0x10_32 = v1->f0x10_32 | this->f0x8_32;
+    }
+    return;
+}

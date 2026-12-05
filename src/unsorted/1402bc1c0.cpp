@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1402bc1c0.h"
+
+int32_t class_1461dda40::vf4()
+{
+    uint32_t v1;
+
+    v1 = (uint32_t)this->vt->vf2__purecall(this)   << 1;
+    return v1;
+}

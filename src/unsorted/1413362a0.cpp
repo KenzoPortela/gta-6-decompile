@@ -1,0 +1,29 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1413362a0.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/1408b2780.h"
+#include "unsorted/141336700.h"
+#include "unsorted/144036e60.h"
+
+void class_14658da80::vf21(uint8_t a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7)
+{
+    void *v1, *v2, *v3;
+    struct s_1413362a0_32 *v4;
+
+    v1 = (void *)a5;
+    v2 = (void *)a6;
+    v3 = (void *)a7;
+    if (a2 != 0) {
+        if ((uint8_t)sub_144037540(*(uint8_t *)(this->f0x58_64 + 12), v2, v1) == 0) {
+            *(uint8_t *)v3 = 1;
+        }
+    }
+    v4 = (struct s_1413362a0_32 *)this->f0x58_64;
+    if (VCALL(v4, 2)(v4)   != (uint64_t)sub_141336700) {
+        if ((uint8_t)sub_144037540(*(uint8_t *)(this->f0x58_64 + 12), v2, v1) != 0) {
+            *(uint8_t *)v3 = 1;
+        }
+    }
+    return;
+}

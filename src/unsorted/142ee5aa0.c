@@ -1,0 +1,43 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142ee5aa0.h"
+#include "unsorted/1401035c0.h"
+#include "unsorted/140531240.h"
+#include "unsorted/140604ec0.h"
+#include "unsorted/142ebd1a0.h"
+
+int8_t sub_142ee5aa0(uint8_t a1, void *a2, uint32_t a3, uint8_t a4, uint8_t a5, uint8_t a6)
+{
+    bool v1;
+    struct s_142ee5aa0_32 *v2;
+    uint8_t v3, v4;
+    uint8_t local_34[12];
+
+    v1 = a1 == 0;
+    if (!v1) {
+        if ((uint8_t)sub_142edc960() == 0) {
+            return 0;
+        }
+    }
+    v2 = *(ptr_u *)&g_14a922bd8;
+    if (((sub_140604ec0(v2) == 0) & a1) != 0) {
+        return 0;
+    }
+    if (v1) {
+        sub_142edca30(v2, 0);
+    } else {
+        if (v2->f0x7794_8 != 0) {
+            return 0;
+        }
+        v3 = a5;
+        v4 = a6;
+        *(uint8_t *)local_34 = *(uint8_t *)a2;
+        *(uint32_u *)&local_34[4] = a3;
+        *(uint8_t *)&local_34[8] = a4;
+        *(uint8_t *)&local_34[9] = v3;
+        *(uint8_t *)&local_34[10] = v4;
+        *(uint8_t *)&local_34[11] = 1;
+        sub_142edd3c0(v2, local_34);
+    }
+    return 1;
+}

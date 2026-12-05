@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14302c930.h"
+#include "unsorted/140a0a0c0.h"
+
+void sub_14302c930(struct s_14302c930_0 *a1)
+{
+    uint64_t v1, v3;
+    uint32_t v2;
+
+    v1 = sub_140a0aa60(*(uint32_u *)(a1->f0x8_64 + 156));
+    if (v1 != 0) {
+        v2 = a1->f0x0_32;
+        v3 = v1 + ((uint64_t)(v2 >> 5) << 2) + 352;
+        *(uint32_u *)v3 = (*(uint32_u *)v3 & ~((uint32_t)1 << (v2 & 0x1f))) | (((uint32_t)1 << ((uint8_t)v2 & 0x1f)) & -(uint32_t)a1->f0x4_8);
+    }
+    return;
+}

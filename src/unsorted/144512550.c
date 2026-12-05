@@ -1,0 +1,42 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144512550.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140007b80.h"
+#include "unsorted/140350170.h"
+#include "unsorted/140b385b0.h"
+#include "unsorted/1420738a0.h"
+#include "unsorted/14450d410.h"
+#include "unsorted/14450d440.h"
+#include "unsorted/144e24ee0.h"
+#include "unsorted/1455c43f0.h"
+
+void sub_144512550(struct s_144512550_0 *a1, uint32_t a2, uint128_t a3)
+{
+    uint64_t v1, v2;
+    struct s_144512550_32 *v3;
+    uint8_t local_38[16];
+
+    v1 = a1->f0x0_64;
+    v2 = a1->f0x8_64;
+    *(uint64_u *)local_38 = v1;
+    *(uint64_u *)&local_38[8] = v2;
+    if (v1 == 0) {
+        v3 = NULL;
+    } else {
+        v3 = (struct s_144512550_32 *)sub_140350170(local_38);
+    }
+    if ((uint8_t)sub_14450d410(v3, a2) == 0) {
+        return;
+    }
+    if ((uint8_t)sub_144e25430(v3, a2) == 0) {
+        sub_14450d440(v3, a2);
+        sub_140b38ae0(v3, a2, a3, 1);
+        if (v3->f0x30_8 == 4) {
+            if (sub_1455c43f0(v3->f0x20_64) != 0) {
+                sub_1420738a0(v3); return;
+            }
+        }
+    }
+    return;
+}

@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14379ffb0.h"
+#include "unsorted/140003ab0.h"
+
+void class_1465062c0__vf7_off1(struct s_14379ffb0_0 *a1)
+{
+    void *v1;
+
+    v1 = (void *)a1->f0x8_64;
+    if (v1 == NULL) {
+        return;
+    }
+    VCALL(v1, 7)(v1); return;
+}

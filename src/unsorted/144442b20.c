@@ -1,0 +1,32 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144442b20.h"
+#include "unsorted/14002eb40.h"
+
+int8_t sub_144442b20(struct s_144442b20_0 *a1)
+{
+    struct s_144442b20_0 *v1, *v3;
+    float v2;
+
+    if (a1 == NULL) {
+        return 0;
+    }
+    v1 = (struct s_144442b20_0 *)a1->f0x88_64;
+    if (v1 == NULL) {
+        return 0;
+    }
+    do {
+        if ((a1->f0xce_8 & 0x40) == 0) {
+            v2 = a1->f0xc8_f32;
+            if (v2 != 0.0f) goto continue_144442b5a;
+        }
+        if ((a1->f0xcf_8 & 0x20) != 0) {
+            return 1;
+        }
+    continue_144442b5a:
+        v3 = (struct s_144442b20_0 *)v1->f0x88_64;
+        a1 = v1;
+        v1 = v3;
+    } while (v1 != NULL);
+    return 0;
+}

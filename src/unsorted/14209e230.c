@@ -1,0 +1,88 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14209e230.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/1401175d0.h"
+#include "unsorted/1401c2850.h"
+#include "unsorted/14127e140.h"
+#include "unsorted/14133bda0.h"
+#include "unsorted/1418bf7d0.h"
+#include "unsorted/144d9dab0.h"
+
+void *sub_14209e230(uint64_t a1)
+{
+    uint64_t v1, v2, v3, v4, v7, v8, v9, v10, v11, v12, v13, v15;
+    void *v5, *v6;
+    bool v14;
+
+    sub_140004b40(&g_14abce1c8);
+    v1 = *(uint64_u *)&g_14abce180;
+    v2 = a1 >> 16;
+    v3 = v1 - *(uint64_u *)&g_14abce1a8;
+    v4 = v3 - v2;
+    if (v3 < v2) {
+        v5 = NULL;
+        sub_144d9dab0(&g_14abce1c8);
+        return v5;
+    }
+    if (v4 == -1) {
+        v5 = NULL;
+        sub_144d9dab0(&g_14abce1c8);
+        return v5;
+    }
+    v6 = *(ptr_u *)&g_14abce1b8;
+    v7 = 0;
+    v8 = 0xffffffffffffffff;
+    v9 = v1;
+    for (;;) {
+        if (*(uint8_t *)(v6 + v7) != 0) goto continue_b4;
+        v10 = v7 + v2;
+        v11 = v7 + 1;
+        for (;;) {
+            if (v11 >= v10) {
+                if (*(uint8_t *)(v6 + v10) != 0) {
+                    v9 = v7;
+                    break;
+                }
+                v12 = v2;
+                for (;;) {
+                    v13 = v12 + 1;
+                    if (*(uint8_t *)(v6 + 1 + v7 + v12) == 0) {
+                        v12 = v13;
+                    } else {
+                        break;
+                    }
+                }
+                v14 = v13 < v8;
+                v8 = v14 ? v13 : v8;
+                v9 = v14 ? v7 : v9;
+                v7 = v7 + v12;
+                goto continue_b4;
+            }
+            if (v11 >= v3) goto continue_b4;
+            if (*(uint8_t *)(v6 + v11) != 0) goto continue_b4;
+            v11 = v11 + 1;
+        }
+    L_b13:
+        if (v9 == v1) {
+            v5 = NULL;
+            sub_144d9dab0(&g_14abce1c8);
+            return v5;
+        }
+        if (a1 >= 0x10000) {
+            v15 = v9;
+            do {
+                *(uint8_t *)(*(uint64_u *)&g_14abce1b8 + v15) = 255;
+                v15 = v15 + 1;
+                v2 = v2 - 1;
+            } while (v2 != 0);
+        }
+        *(uint64_u *)&g_14abce188 = *(uint64_u *)&g_14abce188 + (a1 & 0xffffffffffff0000);
+        v5 = (void *)((v9 << 16) + (*(uint64_u *)&g_14abce178 + *(uint64_u *)&g_14abce198));
+        sub_144d9dab0(&g_14abce1c8);
+        return v5;
+    continue_b4:
+        v7 = v7 + 1;
+        if (v7 >= v4 + 1) goto L_b13;
+    }
+}

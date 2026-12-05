@@ -1,0 +1,70 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143222890.h"
+#include "unsorted/140006180.h"
+#include "unsorted/140323580.h"
+#include "unsorted/143221820.h"
+#include "unsorted/145f05910.h"
+
+int32_t sub_143222890(struct s_143222890_0 *a1, uint64_t a2)
+{
+    uint32_t v1, v2, v6, v8, v10;
+    bool v3, v7, v12, v16;
+    uint64_t v4, v5;
+    int64_t v9, v11, v13, v14, v15;
+    uint64_t local_48;
+
+    v1 = a1->f0x20_32;
+    for (;;) {
+        if ((v1 & 0x1ff0000) == 0) {
+            v2 = a1->f0x20_32;
+            v3 = v1 == v2;
+            a1->f0x20_32 = v3 ? v1 + 1 : v2;
+            if (v1 == v2) {
+                v4 = sub_145f05910(a1->f0xc_32, a1->f0x10_64, a2);
+                sub_140323580((void *)a1 + 32);
+                return v4;
+            }
+            v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
+        } else {
+            v5 = v1;
+            v6 = a1->f0x20_32;
+            v7 = v1 == v6;
+            a1->f0x20_32 = v7 ? v1 + 256 : v6;
+            if (v1 != v6) {
+                v1 = v7 ? v5 : (uint64_t)v6;
+                continue;
+            }
+            v8 = ((uint32_t)a1->f0x28_64 >> 7) & 0xffffff;
+            v9 = a1->f0x28_64;
+            v10 = v8;
+            while (v10 != 0) {
+                if (v9 < 4294967296) {
+                    pause();
+                    v9 = a1->f0x28_64;
+                } else {
+                    v11 = a1->f0x28_64;
+                    v12 = v9 == v11;
+                    a1->f0x28_64 = v12 ? v9 + -4294967296 : v11;
+                    v13 = v12 ? v9 : v11;
+                    if (v9 == v13) goto L_b16;
+                    v9 = v13;
+                }
+                v10 = v10 - 1;
+            }
+            v14 = a1->f0x28_64;
+            do {
+                local_48 = v14;
+                for (; v14 <= 4294967295; v14 = local_48) {
+                    if ((uint8_t)sub_140006180((void *)a1 + 40, 1, &local_48) != 0) goto L_b16;
+                }
+                v15 = a1->f0x28_64;
+                v16 = v14 == v15;
+                a1->f0x28_64 = v16 ? v14 + -4294967296 : v15;
+                v14 = v16 ? v14 : v15;
+            } while (local_48 != (uint64_t)v14);
+        L_b16:
+            v1 = v5;
+        }
+    }
+}

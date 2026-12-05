@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141d2a050.h"
+#include "unsorted/144f68b80.h"
+
+void *sub_141d2a050(uint32_t a1, uint32_t a2)
+{
+    uint64_t v1;
+
+    v1 = sub_144f68b80(a2);
+    return (void *)(v1 != 0 ? v1 + (uint64_t)a1 * 480 + 0x5710 : v1);
+}

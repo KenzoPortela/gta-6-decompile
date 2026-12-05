@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145efeb70.h"
+
+uint64_t sub_145efeb70(uint64_t a1, uint64_t a2, uint64_t a3)
+{
+    return a3;
+}

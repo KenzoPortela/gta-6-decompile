@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1424a1810.h"
+#include "unsorted/1405270e0.h"
+
+int8_t sub_1424a1810(uint32_t a1)
+{
+    struct s_1424a1810_32 *v1;
+
+    v1 = *(ptr_u *)(g_14763a738 + ((uint64_t)a1 << 3));
+    if (v1 != NULL) {
+        if ((int32_t)v1->f0x20_32 > 0) {
+            if (v1->f0x4_32 - 1001 >= 0xfffffc18) {
+                v1->f0x4_64 = 0;
+                v1->f0xc_32 = 0;
+                *(uint8_t *)&g_14763a938 = *(uint8_t *)&g_14763a938 - 1;
+                return 1;
+            }
+        }
+    }
+    return 0;
+}

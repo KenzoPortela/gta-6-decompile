@@ -1,0 +1,46 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1414713b0.h"
+#include "unsorted/1455db8cc.h"
+#include "unsorted/14595fb70.h"
+#include "unsorted/145ea5f20.h"
+#include "unsorted/145ea5fe0.h"
+#include "unsorted/145ea6040.h"
+#include "unsorted/145ea60f0.h"
+#include "unsorted/145ea6120.h"
+#include "unsorted/145ea6180.h"
+
+void sub_1414713b0(void)
+{
+    struct s_1414713b0_33 *v1;
+
+    v1 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+    *(uint128_u *)((void *)v1 + 304) = 0;
+    sub_1455dc7f4(sub_14595fb70);
+    v1->f0x140_64 = 0;
+    v1->f0x148_32 = 0;
+    v1->f0x150_64 = 0;
+    v1->f0x158_32 = 0;
+    *(uint128_u *)((void *)v1 + 352) = 0;
+    v1->f0x170_64 = 0;
+    sub_1455dc7f4(sub_145ea5f20);
+    *(uint128_u *)((void *)v1 + 376) = 0;
+    sub_1455dc7f4(sub_145ea5fe0);
+    v1->f0x188_64 = 0;
+    v1->f0x190_32 = 0;
+    v1->f0x198_64 = 0;
+    v1->f0x1a0_32 = 0;
+    v1->f0x1a8_64 = 0;
+    v1->f0x1b0_32 = 0;
+    *(uint128_u *)((void *)v1 + 440) = 0;
+    sub_1455dc7f4(sub_145ea6040);
+    v1->f0x1c8_64 = 0;
+    v1->f0x1d0_32 = 0;
+    sub_1455dc7f4(sub_145ea60f0);
+    *(uint128_u *)((void *)v1 + 472) = 0;
+    sub_1455dc7f4(sub_145ea6120);
+    v1->f0x3f8_64 = 0;
+    v1->f0x400_32 = 0;
+    memset((void *)v1 + 488, 0, 524);
+    sub_1455dc7f4(sub_145ea6180); return;
+}

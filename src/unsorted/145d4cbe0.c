@@ -1,0 +1,40 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145d4cbe0.h"
+#include "unsorted/1400fad60.h"
+#include "unsorted/140fdaec0.h"
+#include "unsorted/142eb2170.h"
+#include "unsorted/1432c64e0.h"
+#include "unsorted/144f97130.h"
+
+void *sub_145d4cbe0(void)
+{
+    struct class_1463e9ee0 *v1;
+    uint32_t v2;
+    uint64_t v3;
+    void *v4, *v5;
+
+    v1 = (struct class_1463e9ee0 *)sub_144f97130(48);
+    if (v1 != NULL) {
+        v1->f0x8_32 = 0x253719e4;
+        *(ptr_u *)&g_148568288 = v1;
+        v1->vt = (void *)&g_1463e9ee0;
+        *(uint128_u *)((void *)v1 + 16) = 0;
+        v1->f0x28_64 = 0;
+        v1->f0x21_32 = 0x10000;
+        v1->f0x20_8 = 1;
+    }
+    v2 = *(uint32_u *)&g_14a9e892c;
+    if (v2 == *(uint32_u *)&g_14a9e8928) {
+        sub_140fdaec0(&g_14a9e8928, (v2 > 1 ? v2 >> 1 : 1) + v2);
+        v3 = *(uint32_u *)&g_14a9e892c;
+    } else {
+        v3 = v2;
+    }
+    v4 = *(ptr_u *)&g_14a9e8930;
+    *(uint32_u *)&g_14a9e892c = v3 + 1;
+    *(ptr_u *)(v4 + ((uint64_t)(uint32_t)v3 << 3)) = v1;
+    v5 = *(ptr_u *)(*(uint64_u *)&g_14a9e8930 + ((uint64_t)(*(uint32_u *)&g_14a9e892c - 1) << 3));
+    *(ptr_u *)&g_148568288 = v5;
+    return v5;
+}

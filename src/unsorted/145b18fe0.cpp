@@ -1,0 +1,43 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145b18fe0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1420df750.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/1455db8cc.h"
+
+void sub_145b18fe0(void)
+{
+    struct class_14661beb0 *v1;
+
+    v1 = (struct class_14661beb0 *)sub_144d9c160(32);
+    if (v1 != NULL) {
+        ((struct class_14661beb0 *)(v1))->ctor();
+    }
+    return;
+}
+
+struct class_14661beb0 *class_14661beb0::ctor()
+{
+    uint64_t v1, v2;
+
+    this->f0x8_32 = 0xffff0001;
+    this->f0xc_8 = 1;
+    this->vt = ((struct class_14661beb0_vtbl *)((void *)&g_14661beb0));
+    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        sub_1455db994();
+    }
+    v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
+    v2 = *(uint64_u *)v1;
+    if (v2 == 0) {
+        this->f0x14_32 = 0;
+    }
+    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        sub_1455db994();
+        v2 = *(uint64_u *)v1;
+    }
+    if (v2 == 0) {
+        this->f0x18_32 = 0;
+    }
+    return this;
+}

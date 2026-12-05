@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14471a560.h"
+#include "unsorted/14048a1e0.h"
+#include "unsorted/1453c60b0.h"
+
+void sub_14471a560(struct s_14471a560_0 *a1, float a2, struct s_14471a560_2 *a3)
+{
+    a1->f0x120_8 = 1;
+    a1->f0x124_32 = as_u32(a2);
+    a1->f0x128_32 = 1;
+    *(uint128_t *)((void *)a1 + 304) = *(uint128_t *)a3;
+    a1->f0x13d_64 = a3->f0xd_64;
+    sub_1453c60b0((void *)a1 + 328, (void *)a3 + 24);
+    a1->f0x160_64 = a3->f0x30_64;
+    return;
+}

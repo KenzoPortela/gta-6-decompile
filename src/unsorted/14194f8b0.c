@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14194f8b0.h"
+#include "unsorted/14194f8f0.h"
+
+void *sub_14194f8b0(void *a1)
+{
+    void *v1;
+    uint8_t local_14[4];
+
+    if (a1 == NULL) {
+        v1 = NULL;
+    } else {
+        sub_14194f8f0(local_14);
+        v1 = (uint8_t)VCALL(a1, 3)(a1, local_14)   != 0 ? a1 : NULL;
+    }
+    return v1;
+}

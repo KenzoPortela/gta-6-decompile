@@ -1,0 +1,53 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1439d9ae0.h"
+#include "unsorted/14000a040.h"
+#include "unsorted/140053b90.h"
+#include "unsorted/14008deb0.h"
+#include "unsorted/1402e3800.h"
+#include "unsorted/140dde1e0.h"
+#include "unsorted/140fd82c0.h"
+#include "unsorted/1439c6120.h"
+#include "unsorted/144e3bfa0.h"
+#include "unsorted/144e74ba0.h"
+#include "unsorted/144f7b6a0.h"
+
+void sub_1439d9ae0(void)
+{
+    uint64_t v1;
+    uint128_t v2;
+    uint32_t v3, v4, v5, v6, v9;
+    struct s_144e75ac0_1 *v7;
+    struct s_144e74ba0_0 *v8;
+
+    v1 = *(uint64_u *)&g_14a94d9f0;
+    if (*(uint8_t *)&g_14abbe2e0 != 0) {
+        v2 = 0;
+    } else if ((uint8_t)sub_144f7b6a0() != 0) {
+        v2 = 0;
+    } else if (*(uint8_t *)&g_14abbe2e1 != 1) {
+        v2 = *(uint32_u *)&g_14abbef4c;
+    } else {
+        v2 = 0;
+    }
+    v3 = *(uint32_u *)&g_14a226be4;
+    if (v3 == 0) {
+        return;
+    }
+    do {
+        v4 = *(uint32_u *)&g_14a49c2f8;
+        v5 = v4 + *(uint32_u *)&g_14a21b760;
+        *(uint32_u *)&g_14a49c2f8 = v5;
+        v6 = v5 >= v3 ? v3 : v5;
+        if (v6 <= v4) continue;
+        v7 = (struct s_144e75ac0_1 *)sub_144e3bfa0(v1);
+        v8 = (void *)&g_14a226bf0 + (uint64_t)v4 * 656;
+        v9 = v6 - v4;
+        do {
+            sub_144e74ba0(v8, v2, v7);
+            v8 = (void *)v8 + 656;
+            v9 = v9 - 1;
+        } while (v9 != 0);
+    } while (v4 < v3);
+    return;
+}

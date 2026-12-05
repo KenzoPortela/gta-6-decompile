@@ -1,0 +1,85 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1421562e0.h"
+#include "unsorted/140d04d10.h"
+#include "unsorted/1412aedc0.h"
+#include "unsorted/141496af0.h"
+#include "unsorted/141a1b690.h"
+#include "unsorted/144d34f80.h"
+#include "unsorted/145282af0.h"
+#include "unsorted/145490100.h"
+
+void sub_1421562e0(struct s_1421562e0_0 *a1, uint32_t a2, void *a3)
+{
+    uint64_t v1, v2, v5, v9;
+    void *v3, *v6, *v8;
+    uint32_t v4, v7;
+    uint8_t local_70[32];
+    uint8_t local_50[16];
+
+    v1 = a1->f0x0_64;
+    if (v1 != a1->f0x40_64) {
+        if (a2 == 0) {
+            return;
+        }
+        v2 = 0;
+        do {
+            a1->f0x10_64 = v1;
+            v3 = a3 + v2;
+            *(uint32_u *)local_70 = *(uint32_u *)v3;
+            *(uint64_u *)&local_70[8] = *(uint64_u *)(v3 + 8);
+            *(uint128_u *)&local_70[16] = *(uint128_u *)(v3 + 16);
+            *(uint32_u *)v3 = 0;
+            *(ptr_u *)local_50 = (void *)a1 + 16;
+            *(ptr_u *)&local_50[8] = local_70;
+            sub_144d35bd0((void *)a1 + 88, a1->f0x60_64, local_50);
+            v4 = *(uint32_u *)local_70;
+            if ((v4 & 0x1e) < 10) goto continue_b18;
+            if ((v4 >> 9) & 1) {
+                sub_141a1bbd0(local_70);
+            } else {
+                sub_145282af0(local_70);
+            }
+        continue_b18:
+            v2 = v2 + 32;
+            v1 = a1->f0x0_64 + 1;
+            a1->f0x0_64 = v1;
+        } while ((uint64_t)a2 << 5 != v2);
+    } else {
+        if (a2 == 0) {
+            a1->f0x0_64 = v1;
+            return;
+        }
+        v5 = 0;
+        do {
+            v6 = a3 + v5;
+            v7 = *(uint32_u *)v6;
+            *(uint32_u *)local_70 = v7;
+            v8 = *(ptr_u *)(v6 + 8);
+            *(ptr_u *)&local_70[8] = v8;
+            *(uint128_u *)&local_70[16] = *(uint128_u *)(v6 + 16);
+            *(uint32_u *)v6 = 0;
+            sub_141496eb0((void *)a1 + 56, a1->f0x50_64, a1->f0x40_64 + 1);
+            v9 = a1->f0x38_64 + (a1->f0x40_64 << 5);
+            *(uint32_u *)(v9 - 32) = v7;
+            *(ptr_u *)(v9 - 24) = v8;
+            *(uint128_u *)(v9 - 16) = *(uint128_u *)&local_70[16];
+            if ((v7 & 0x1e) <= 9) goto continue_b4;
+            if ((v7 >> 9) & 1) {
+                sub_140d069b0(v8);
+            } else {
+                sub_145490100(local_70);
+            }
+            if ((v7 >> 9) & 1) {
+                sub_141a1bbd0(local_70);
+            } else {
+                sub_145282af0(local_70);
+            }
+        continue_b4:
+            v5 = v5 + 32;
+        } while ((uint64_t)a2 << 5 != v5);
+        v1 = a1->f0x40_64;
+        a1->f0x0_64 = v1;
+    }
+    return;
+}

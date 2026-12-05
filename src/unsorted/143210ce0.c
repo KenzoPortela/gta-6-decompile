@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143210ce0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140a811e0.h"
+#include "unsorted/1450cb0e0.h"
+
+void sub_143210ce0(void)
+{
+    struct s_1450cb0e0_0 *v1;
+
+    v1 = *(ptr_u *)&g_1498c1580;
+    if (v1 != NULL) {
+        sub_1450cb0e0(v1, &g_1498c1580);
+    }
+    *(uint64_u *)&g_1498c1580 = 0;
+    return;
+}

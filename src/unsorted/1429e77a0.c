@@ -1,0 +1,78 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1429e77a0.h"
+#include "unsorted/1408dcb10.h"
+#include "unsorted/14119c8f0.h"
+#include "unsorted/14298b0e0.h"
+
+void sub_1429e77a0(int32_t a1)
+{
+    uint16_t v1, v11;
+    bool v2;
+    void *v3, *v4, *v9, *v12, *v13;
+    uint64_t v5, v6, v7, v8, v15, v17;
+    int32_t v10, v14;
+    struct s_1429e77a0_32 *v16;
+
+    v1 = *(uint16_u *)&g_147bc4f48;
+    v2 = *(uint8_t *)&g_147bc4f38 == 0;
+    if (v2) {
+        if (v1 == 0) {
+            return;
+        }
+        v3 = *(ptr_u *)&g_147bc4f40;
+        v4 = v3;
+        v5 = 0;
+        while (*(uint32_u *)v4 != (uint32_t)a1) {
+            v5 = v5 + 1;
+            if (v1 == v5) {
+                return;
+            }
+            v4 = v4 + 12;
+        }
+    } else {
+        if (v1 == 0) {
+            return;
+        }
+        v3 = *(ptr_u *)&g_147bc4f40;
+        v6 = v1;
+        v7 = (uint64_t)v3;
+        do {
+            v8 = v6 >> 1;
+            v9 = (void *)(v7 + ((v8 + (v6 & 0xfffffffffffffffe)) << 2));
+            v10 = *(uint32_u *)v9;
+            v6 = v10 >= a1 ? v8 : ~v8 + v6;
+            v7 = v10 < a1 ? (uint64_t)v9 + 12 : v7;
+        } while ((int64_t)v6 > 0);
+        if (v7 == (uint64_t)v3 + (uint64_t)v1 * 12 || *(uint32_u *)v7 != (uint32_t)a1) {
+            return;
+        }
+        v5 = (v7 - (uint64_t)v3) / 12;
+    }
+    if ((int32_t)v5 < 0) {
+        return;
+    }
+    if (v2) {
+        v11 = v1 - 1;
+        *(uint16_u *)&g_147bc4f48 = v11;
+        v12 = v3 + (uint64_t)v11 * 12;
+        v13 = v3 + (uint64_t)(uint16_t)v5 * 12;
+        *(uint32_u *)(v13 + 8) = *(uint32_u *)(v12 + 8);
+        *(uint64_u *)v13 = *(uint64_u *)v12;
+        return;
+    }
+    v14 = (uint32_t)v1 - 1;
+    if (v14 > (uint16_t)v5) {
+        v15 = (uint16_t)v5;
+        v16 = v3 + v15 * 12;
+        v17 = (uint32_t)v14 - v15;
+        do {
+            v16->f0x8_32 = v16->f0x14_32;
+            v16->f0x0_64 = v16->f0xc_64;
+            v16 = (void *)v16 + 12;
+            v17 = v17 - 1;
+        } while (v17 != 0);
+    }
+    *(uint16_u *)&g_147bc4f48 = v14;
+    return;
+}

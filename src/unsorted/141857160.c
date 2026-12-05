@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141857160.h"
+#include "unsorted/1412c7770.h"
+
+void sub_141857160(void *a1, void *a2)
+{
+    sub_1412c7770(a1 + 584, a2); return;
+}

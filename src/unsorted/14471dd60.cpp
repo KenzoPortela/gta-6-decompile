@@ -1,0 +1,31 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14471dd60.h"
+#include "unsorted/14050c850.h"
+#include "unsorted/140a71f30.h"
+
+uint64_t class_14666dee0::vf68(uint64_t a2, uint64_t a3)
+{
+    struct s_14471dd60_32 *v1;
+    uint8_t v2, v3;
+    uint64_t v4;
+    uint32_t v5;
+
+    v1 = (struct s_14471dd60_32 *)this->f0x20_64;
+    v2 = this->f0x68_32 == 0;
+    v3 = (v1 == NULL) | v2;
+    if (v3 != 0) {
+        v4 = (a2 & 0xffffffffffffff00) | v2;
+    } else {
+        v5 = v1->f0xd0_32 & 0x7ff;
+        if (v5 == 123) {
+            return VCALL(v1, 68)(v1, v5, v3);
+        }
+        v4 = v5;
+    }
+    v1 = (struct s_14471dd60_32 *)this->f0x108_64;
+    if (v1 == NULL) {
+        return 0;
+    }
+    return VCALL(v1, 68)(v1, v4, v3);
+}

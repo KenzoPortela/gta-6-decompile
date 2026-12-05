@@ -1,0 +1,15 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_143c18d60_0 s_1400189b0_35
+
+
+struct s_1400189b0_35;
+
+void sub_143c18d60(struct s_143c18d60_0 *a1);
+
+#ifdef __cplusplus
+}
+#endif

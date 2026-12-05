@@ -1,0 +1,37 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144963110.h"
+#include "unsorted/1400065c0.h"
+#include "unsorted/1401175d0.h"
+#include "unsorted/141af5b20.h"
+
+void sub_144963110(void *a1, void *a2)
+{
+    sub_141b003e0(a1, a2); return;
+}
+
+void sub_144963120(void *a1)
+{
+    void *v1;
+    uint64_t v2, v4, v5;
+    struct s_144963120_32 *v3;
+    uint64_t local_30;
+    uint8_t local_28[32];
+
+    v1 = *(ptr_u *)a1;
+    v2 = *(uint64_u *)&g_14abce178;
+    v3 = *(ptr_u *)v1;
+    local_30 = (uint64_t)v3;
+    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+        v4 = *(uint64_u *)&g_14abce1e8;
+        v5 = (uint64_t)&local_30 - v4;
+        if (((v5 > 0xffffff) | ((uint64_t)&local_30 < v4)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
+            v1 = *(ptr_u *)a1;
+            v3 = (struct s_144963120_32 *)local_30;
+        }
+    }
+    *(v256_u *)local_28 = *(v256_u *)(v1 + 8);
+    sub_144963110(v3->f0x10_64, local_28);
+    return;
+}

@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ed3500.h"
+#include "unsorted/14151d180.h"
+
+int8_t sub_145ed3500(struct s_145ed3500_0 *a1)
+{
+    if (a1->f0x98_32 == 2 && a1->f0x2c8_64 != 0) {
+        if ((a1->f0x91_8 & 2) != 0) {
+            return 1;
+        }
+    }
+    return 0;
+}

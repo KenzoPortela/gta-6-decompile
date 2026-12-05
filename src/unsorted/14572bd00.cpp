@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14572bd00.h"
+#include "unsorted/140032130.h"
+#include "unsorted/141052e30.h"
+#include "unsorted/1447dae30.h"
+
+struct class_14667c7d0 *class_14667c7d0::ctor(struct s_140032130_34 *a2)
+{
+    void *v1;
+    uint16_t v2;
+    uint32_t v3;
+
+    this->vt = ((struct class_14667c7d0_vtbl *)((void *)&g_14667c7d0));
+    this->f0x8_64 = (uint64_t)a2;
+    this->f0x10_64 = 0;
+    this->f0x18_32 = 0;
+    v1 = ((char *)((void *)this)) + 32;
+    *(v256_u *)v1 = v256(0, 0, 0, 0);
+    v2 = a2->f0x8_16;
+    sub_141053fa0(((struct s_141053fa0_0 *)(v1)), v2);
+    sub_141053f30(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 48)), v2);
+    v3 = this->f0x34_32;
+    if (v3 != 0) {
+        memset(((void *)(this->f0x38_64)), 0, (uint64_t)v3 << 7);
+    }
+    return this;
+}

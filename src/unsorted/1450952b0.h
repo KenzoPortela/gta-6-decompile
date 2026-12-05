@@ -1,0 +1,202 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_1450952b0_32 s_140001550_32
+#define s_1450952b0_33 s_140003a10_33
+#define s_1450952b0_35 s_140003a10_33
+#define s_1450952b0_36 s_140003a10_33
+#define s_1450952b0_37 s_140120790_35
+#define s_1450952b0_38 s_140003a10_33
+#define s_145095490_32 s_140001550_32
+#define s_145095490_33 s_140003a10_33
+#define s_145095490_36 s_140003a10_33
+#define s_145095490_37 s_140003a10_33
+#define s_145095490_38 s_1400095e0_35
+#define s_145095490_39 s_140003a10_33
+#define s_145095490_40 s_140003a10_33
+#define s_145095490_41 s_140003a10_33
+#define s_145095490_42 s_140003a10_33
+#define s_145095490_43 s_140003a10_33
+#define s_145095490_44 s_140003a10_33
+#define s_145095490_45 s_140003a10_33
+#define s_145095490_46 s_140003a10_33
+#define s_145095490_47 s_140003a10_33
+#define s_145095490_48 s_140003a10_33
+#define s_145095490_49 s_140003a10_33
+#define s_145095490_50 s_140003a10_33
+#define s_145095490_51 s_140003a10_33
+#define s_145095490_52 s_140003a10_33
+#define s_145095490_53 s_140003a10_33
+#define s_145095490_54 s_140003a10_33
+#define s_145095490_55 s_140003a10_33
+#define s_145095490_56 s_140003a10_33
+#define s_145095490_57 s_140003a10_33
+#define s_145095490_58 s_140003a10_33
+#define s_145095490_59 s_140003a10_33
+#define s_145095490_60 s_140003a10_33
+#define s_145095490_61 s_140003a10_33
+#define s_145095490_62 s_140003a10_33
+#define s_145095490_63 s_140003a10_33
+#define s_145095490_64 s_140003a10_33
+#define s_145095490_65 s_140003a10_33
+#define s_145095490_66 s_140003a10_33
+#define s_145095490_67 s_140003a10_33
+#define s_145095de0_32 s_140001550_32
+#define s_145095de0_33 s_140003a10_33
+#define s_145095de0_35 s_140003a10_33
+#define s_145095de0_36 s_140003a10_33
+#define s_145095de0_37 s_1400095e0_35
+#define s_145095de0_38 s_1400095e0_35
+#define s_145095de0_39 s_140003a10_33
+#define s_145095de0_40 s_140003a10_33
+#define s_145095de0_41 s_140003a10_33
+#define s_145095de0_42 s_140003a10_33
+#define s_145095de0_43 s_140003a10_33
+#define s_145095de0_44 s_140003a10_33
+#define s_145095de0_45 s_140003a10_33
+#define s_145095de0_46 s_140003a10_33
+#define s_145095de0_47 s_140003a10_33
+#define s_145095de0_48 s_140003a10_33
+#define s_145095de0_49 s_140003a10_33
+#define s_145095de0_50 s_140003a10_33
+#define s_145095de0_51 s_140003a10_33
+#define s_145095de0_52 s_140003a10_33
+#define s_145095de0_53 s_140003a10_33
+#define s_145095de0_54 s_140003a10_33
+#define s_145095de0_55 s_140003a10_33
+#define s_145095de0_56 s_140003a10_33
+#define s_145095de0_57 s_140003a10_33
+#define s_145095de0_58 s_140003a10_33
+#define s_145095de0_59 s_140003a10_33
+#define s_145095de0_60 s_140003a10_33
+#define s_145095de0_61 s_140003a10_33
+#define s_145095de0_62 s_140003a10_33
+#define s_145096530_32 s_140001550_32
+#define s_145096530_33 s_140003a10_33
+#define s_145096530_35 s_140003a10_33
+#define s_145096530_36 s_145095490_35
+#define s_145096530_37 s_140003a10_33
+#define s_145096530_38 s_140003a10_33
+#define s_145096530_39 s_1400095e0_35
+#define s_145096530_40 s_140003a10_33
+#define s_145096530_41 s_140003a10_33
+#define s_145096530_42 s_140003a10_33
+#define s_145096530_43 s_140003a10_33
+#define s_145096530_44 s_140003a10_33
+#define s_145096530_45 s_140003a10_33
+#define s_145096530_46 s_140003a10_33
+#define s_145096530_47 s_140003a10_33
+#define s_145096530_48 s_140003a10_33
+#define s_145096530_49 s_140003a10_33
+#define s_145096530_50 s_140003a10_33
+#define s_145096530_51 s_140003a10_33
+#define s_145096530_52 s_140003a10_33
+#define s_145096530_53 s_140003a10_33
+#define s_145096530_54 s_140003a10_33
+#define s_145096530_55 s_140003a10_33
+#define s_145096530_56 s_140003a10_33
+#define s_145096530_57 s_140003a10_33
+#define s_145096530_58 s_140003a10_33
+#define s_145096530_59 s_140003a10_33
+#define s_145096530_60 s_140003a10_33
+#define s_145096530_61 s_140003a10_33
+#define s_145096530_62 s_140003a10_33
+#define s_145096530_63 s_140003a10_33
+#define s_145096530_64 s_140003a10_33
+#define s_145096530_65 s_140003a10_33
+#define s_145096530_66 s_140003a10_33
+#define s_145096530_67 s_140003a10_33
+#define s_145096530_68 s_140003a10_33
+#define s_145096530_69 s_140003a10_33
+#define s_145096530_70 s_140003a10_33
+#define s_145096530_71 s_140003a10_33
+#define s_145096530_72 s_140003a10_33
+#define s_145096530_73 s_140003a10_33
+#define s_145096530_74 s_140003a10_33
+#define s_145096530_75 s_140003a10_33
+#define s_145096530_76 s_140003a10_33
+#define s_145096530_77 s_140003a10_33
+#define s_145096530_78 s_140003a10_33
+#define s_145096530_79 s_140003a10_33
+#define s_145096530_80 s_140003a10_33
+#define s_145096530_81 s_140003a10_33
+#define s_145096530_82 s_140003a10_33
+#define s_145096530_83 s_140003a10_33
+#define s_145096530_84 s_140003a10_33
+#define s_145096530_85 s_140003a10_33
+#define s_145096530_86 s_140003a10_33
+#define s_145096530_87 s_140003a10_33
+#define s_145096530_88 s_140003a10_33
+#define s_145096530_89 s_140003a10_33
+#define s_145096530_90 s_140003a10_33
+#define s_145096530_91 s_140003a10_33
+#define s_145096530_92 s_140003a10_33
+#define s_145096530_93 s_140003a10_33
+#define s_145096530_94 s_140003a10_33
+
+struct s_1450952b0_34 {
+    uint8_t _pad_0x0[4368];
+    uint8_t f0x1110_8;
+    uint8_t _pad_0x1111[387];
+    uint8_t f0x1294_8;
+    uint8_t _pad_0x1295[19];
+    uint64_t f0x12a8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1450952b0_34) == 4784, "");
+struct s_145095490_34 {
+    uint8_t _pad_0x0[4360];
+    uint64_t f0x1108_64;
+    uint8_t f0x1110_8;
+    uint8_t _pad_0x1111[387];
+    uint8_t f0x1294_8;
+    uint8_t _pad_0x1295[19];
+    uint64_t f0x12a8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_145095490_34) == 4784, "");
+struct s_145095490_35 {
+    uint8_t _pad_0x0[32];
+    uint64_t f0x20_64;
+    uint8_t _pad_0x28[74552];
+    uint64_t f0x12360_64;
+    uint8_t _pad_0x12368[442];
+    uint8_t f0x12522_8;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_145095490_35) == 75043, "");
+struct s_145095de0_34 {
+    uint8_t _pad_0x0[4360];
+    uint64_t f0x1108_64;
+    uint8_t f0x1110_8;
+    uint8_t _pad_0x1111[387];
+    uint8_t f0x1294_8;
+    uint8_t _pad_0x1295[19];
+    uint64_t f0x12a8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_145095de0_34) == 4784, "");
+struct s_145096530_34 {
+    uint8_t _pad_0x0[4360];
+    uint64_t f0x1108_64;
+    uint8_t f0x1110_8;
+    uint8_t _pad_0x1111[387];
+    uint8_t f0x1294_8;
+    uint8_t _pad_0x1295[19];
+    uint64_t f0x12a8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_145096530_34) == 4784, "");
+
+extern const uint8_t g_1465011c0[];
+extern uint8_t g_148fca230[];
+extern uint8_t g_148fca234[];
+extern uint8_t g_148fca238[];
+extern uint8_t g_148fca23c[];
+
+void sub_1450952b0(uint64_t a1, uint64_t a2, uint8_t a3, uint8_t a4, uint32_t a5, uint8_t a6);
+uint64_t sub_145095490(uint64_t a1, uint8_t a2);
+int16_t sub_145095dc0(uint32_t a1);
+void sub_145095de0(uint64_t a1);
+uint64_t sub_145096530(uint64_t a1, uint64_t a2);
+
+#ifdef __cplusplus
+}
+#endif

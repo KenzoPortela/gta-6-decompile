@@ -1,0 +1,42 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ee07a0.h"
+#include "unsorted/140051f40.h"
+#include "unsorted/140066af0.h"
+#include "unsorted/14006be10.h"
+#include "unsorted/1436308f0.h"
+
+void class_146481530::vf23(struct s_14006be10_32 *a2)
+{
+    struct s_145ee07a0_32 *v1;
+    uint32_t v2;
+    void *v3;
+    uint64_t v4, v5, v6;
+    uint8_t local_98[15];
+    uint8_t local_89[89];
+
+    v1 = (struct s_145ee07a0_32 *)this->f0xc8_64;
+    v2 = v1->f0x8c_32;
+    if (v2 != 0) {
+        v3 = (void *)v1->f0x90_64;
+        v4 = 0;
+        do {
+            if ((uint8_t)((fn_t)a2->f0x50_64)(((uint64_t)a2 + 15) & 0xfffffffffffffff0, *(uint64_u *)(((char *)(v3)) + v4))   != 0) goto L_b3;
+            v4 = v4 + 8;
+        } while ((uint64_t)v2 << 3 != v4);
+    }
+    v5 = a2->f0x58_64;
+    if (v5 != 0) {
+        ((fn_t)v5)((uint64_t)local_89 & 0xfffffffffffffff0, ((uint64_t)a2 + 15) & 0xfffffffffffffff0);
+    }
+    *(uint64_u *)&local_89[65] = a2->f0x50_64;
+    *(uint64_u *)&local_89[73] = v5;
+    *(uint64_u *)&local_89[81] = a2->f0x60_64;
+    ((struct class_14647c600 *)((struct class_14647c600 *)this))->vf23(((struct s_1402432d0_32 *)(local_98)));
+L_b3:
+    v6 = a2->f0x60_64;
+    if (v6 != 0) {
+        ((fn_t)v6)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
+    }
+    return;
+}

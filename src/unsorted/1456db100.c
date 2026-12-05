@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1456db100.h"
+#include "unsorted/144eed290.h"
+
+void sub_1456db100(uint32_t a1)
+{
+    uint64_t v1;
+
+    if (a1 <= 23) {
+        v1 = ((uint64_t)a1 << 2) + (uint64_t)g_14a924028;
+        if (*(uint32_u *)v1 != 0) {
+            *(uint32_u *)v1 = *(uint32_u *)v1 - 1;
+        }
+    }
+    return;
+}

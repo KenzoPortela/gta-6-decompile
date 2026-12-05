@@ -1,0 +1,57 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14206ada0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/140018d40.h"
+#include "unsorted/141143290.h"
+#include "unsorted/144d9dab0.h"
+#include "unsorted/1452dfd90.h"
+#include "unsorted/14536abf0.h"
+
+void sub_14206ada0(struct s_14206ada0_0 *a1)
+{
+    struct s_14206ada0_32 *v1, *v6;
+    bool v2;
+    float v3, v4;
+    struct s_14206ada0_33 *v5;
+
+    a1->f0x1c_32 = 0;
+    v1 = (struct s_14206ada0_32 *)a1->f0x1ca8_64;
+    v2 = v1 != NULL;
+    if (!v2) {
+        v3 = a1->f0x1cb4_f32;
+        if (v3 == 3.4028235e38f) {
+            v4 = a1->f0x1cb8_f32;
+            if (v4 == 3.4028235e38f) {
+                return;
+            }
+        }
+    }
+    if (v2) {
+        if (v1->f0x30_8 == 4) {
+            v5 = (struct s_14206ada0_33 *)sub_14536abf0(v1->f0x9c_32);
+            if (v5 != NULL) {
+                a1->f0x1cc0_32 = (uint32_t)f32_to_i64_trunc(v5->f0x2b4_f32 * 1000.0f) + *(uint32_u *)&g_14abbef40;
+            }
+        }
+        if (*(uint32_u *)&g_14abbef40 <= a1->f0x1cc0_32) {
+            return;
+        }
+        if (v1 != NULL) {
+            sub_140004b40(&g_14abbf350);
+            v6 = (struct s_14206ada0_32 *)a1->f0x1ca8_64;
+            if (v6 != NULL) {
+                sub_1452dfd90(v6, (void *)a1 + 7336);
+            }
+            a1->f0x1ca8_64 = 0;
+            sub_144d9dab0(&g_14abbf350);
+        }
+    } else if (*(uint32_u *)&g_14abbef40 <= a1->f0x1cc0_32) {
+        return;
+    }
+    a1->f0x1cb4_64 = 0x7f7fffff7f7fffff;
+    a1->f0x1cbc_64 = 0xbf800000;
+    a1->f0x1cb0_32 = 0xffffffff;
+    return;
+}

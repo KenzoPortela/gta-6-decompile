@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145efe160.h"
+#include "unsorted/141ed0060.h"
+#include "unsorted/143e4d880.h"
+
+void sub_145efe160(void)
+{
+    uint32_t v1;
+
+    v1 = *(uint32_u *)&g_14abce170 + 1;
+    *(uint32_u *)&g_14abce170 = v1;
+    *(uint32_u *)&g_1498d4b04 = v1;
+    return;
+}

@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14534e130.h"
+#include "unsorted/14036afc0.h"
+#include "unsorted/1454c57f0.h"
+
+int32_t sub_14534e130(uint32_t a1, struct s_14534e130_1 *a2, uint64_t a3)
+{
+    uint32_t v1;
+
+    v1 = (int32_t)(a1 << 7) >> 25;
+    if (v1 - 9 < 5) {
+        a3 = (a3 & 0xffffffffffffff00) | 1;
+    } else {
+        if (v1 == 15) {
+            if (a2 != NULL) {
+                return sub_1454c57f0(a2->f0x90_32, a2->f0x284_8);
+            }
+        } else if (v1 == 8) {
+            return a3;
+        }
+        a3 = 0;
+    }
+    return a3;
+}

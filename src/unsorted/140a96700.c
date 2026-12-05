@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140a96700.h"
+
+void *sub_140a96700(uint64_t a1)
+{
+    uint32_t v1;
+    struct s_140a96700_32 *v2;
+
+    v1 = *(uint32_u *)&g_1491ca0d8;
+    if (v1 == 0) {
+        return NULL;
+    }
+    v2 = *(ptr_u *)(*(uint64_u *)&g_1491ca0d0 + ((a1 % v1) << 3));
+    if (v2 == NULL) {
+        return NULL;
+    }
+    while (v2->f0x0_64 != a1) {
+        v2 = (struct s_140a96700_32 *)v2->f0x28_64;
+        if (v2 == NULL) {
+            return NULL;
+        }
+    }
+    return (void *)v2 + 8;
+}

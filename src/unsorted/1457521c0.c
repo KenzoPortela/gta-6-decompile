@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1457521c0.h"
+#include "unsorted/140007980.h"
+#include "unsorted/140049600.h"
+#include "unsorted/140188d30.h"
+#include "unsorted/140557b60.h"
+#include "unsorted/14529f910.h"
+#include "unsorted/145515410.h"
+
+struct class_146209880 *sub_1457521c0(struct class_146209880 *a1, uint32_t a2)
+{
+    struct s_1457521c0_32 *v1;
+
+    class_146209880__dtor(a1);
+    if (a2 != 0) {
+        v1 = *(ptr_u *)&g_14ab5d008;
+        sub_145515410(v1, a1);
+        if (v1->f0x18_64 != 0) {
+            sub_140189080(v1, a1);
+        }
+    }
+    return a1;
+}

@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14011f530.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14068a890.h"
+
+void sub_14011f530(struct s_14068a890_0 *a1)
+{
+    sub_14011f540(a1); return;
+}
+
+int8_t sub_14011f540(struct s_14068a890_0 *a1)
+{
+    uint8_t v1;
+
+    v1 = (uint8_t)sub_14068a890(a1) | 2;
+    return v1;
+}

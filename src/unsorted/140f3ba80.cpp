@@ -1,0 +1,27 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140f3ba80.h"
+#include "unsorted/14001ae10.h"
+#include "unsorted/1400548c0.h"
+#include "unsorted/140093420.h"
+#include "unsorted/140dac540.h"
+#include "unsorted/140eceec0.h"
+#include "unsorted/140f3baf0.h"
+#include "unsorted/144eca5f0.h"
+#include "unsorted/144fc99c0.h"
+#include "unsorted/1454d6cb0.h"
+
+struct class_14669aa70 *class_14669aa70::deleting_dtor(uint32_t a2)
+{
+    this->vt = ((struct class_14669aa70_vtbl *)((void *)&g_14669aa70));
+    ((struct class_14669ab70 *)((struct class_14669ab70 *)((uint64_t)this + 8288)))->ctor_2();
+    ((struct class_1465e5e40 *)((struct class_1465e5e40 *)this))->dtor();
+    if (a2 != 0) {
+        if ((uint8_t)sub_144eca830(((struct s_140435860_1 *)(&g_149fedf60)), ((uint64_t)(this))) == 0) {
+            sub_140093420(sub_144fc99c0(0, 0), ((uint64_t)(this)));
+        } else {
+            sub_144eca860(((struct s_14033ded0_1 *)(&g_149fedf60)), this);
+        }
+    }
+    return this;
+}

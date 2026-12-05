@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14283ebe0.h"
+
+void sub_14283ebe0(void *a1, void *a2, uint32_t a3)
+{
+    uint32_t v1;
+
+    if (a3 > 3) {
+        v1 = 0;
+    } else {
+        v1 = *(uint32_u *)(a1 + ((uint64_t)a3 << 2) + 3904);
+    }
+    *(uint32_u *)a2 = v1;
+    return;
+}

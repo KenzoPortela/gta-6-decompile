@@ -1,0 +1,44 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1456be510.h"
+#include "unsorted/140007210.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/140d078b0.h"
+
+void sub_1456be510(void *a1)
+{
+    uint64_t rdx;
+    struct s_1456be510_32 *v1;
+    uint64_t v2, v3, v4, v5;
+    struct s_1456be510_33 *v6;
+    uint32_t v7;
+    void *v8;
+
+    v1 = *(ptr_u *)a1;
+    if (v1 == NULL) {
+        return;
+    }
+    v2 = v1->f0x8_64;
+    v3 = 16;
+    v4 = 0;
+    do {
+        v5 = *(uint64_u *)a1 + v3;
+        if (*(uint64_u *)v5 == -2) goto continue_b7;
+        v6 = *(ptr_u *)(v5 + 8);
+        v7 = v6->f0x18_32;
+        v6->f0x18_32 = v7 - 1;
+        if (v7 == 1) {
+            sub_140d0a190(v6, rdx);
+            rdx = __clobbered_rdx;
+        }
+        *(uint64_u *)v5 = 0xfffffffffffffffe;
+    continue_b7:
+        v4 = v4 + 1;
+        v3 = v3 + 24;
+    } while (v4 <= v2);
+    v8 = *(ptr_u *)&g_14abcc310;
+    VCALL(v8, 12)(v8, *(uint64_u *)a1);
+    *(uint64_u *)a1 = 0;
+    return;
+}

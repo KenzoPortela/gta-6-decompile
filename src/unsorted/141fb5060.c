@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fb5060.h"
+#include "unsorted/140005030.h"
+
+void sub_141fb5060(uint64_t a1, void *a2, struct s_141fb5060_2 *a3)
+{
+    uint32_t v1;
+
+    v1 = a3->f0x0_32;
+    VCALL(a2, 44)(a2, (v1 >> 5) & 0x3fff, v1 >> 19, a3->f0x4_32); return;
+}

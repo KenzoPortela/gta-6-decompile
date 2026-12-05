@@ -1,0 +1,128 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+
+extern uint64_t g_146943115;
+extern uint64_t g_146944bef;
+extern uint64_t g_146944c4b;
+extern uint64_t g_146944ca7;
+extern uint64_t g_146944d03;
+extern uint64_t g_146944d5f;
+extern uint64_t g_146944dbb;
+extern uint64_t g_1469452aa;
+extern uint64_t g_146945306;
+extern uint64_t g_14694565d;
+extern uint64_t g_1469456b9;
+extern uint64_t g_146945715;
+extern uint64_t g_146945771;
+extern uint64_t g_1469457cd;
+extern uint64_t g_146945ba9;
+extern uint64_t g_146945c73;
+extern uint64_t g_146945d3f;
+extern uint64_t g_146945d9b;
+extern uint64_t g_146945e5a;
+extern uint64_t g_146945f0d;
+extern uint64_t g_146945fa9;
+extern uint64_t g_146946045;
+extern uint64_t g_1469460e1;
+extern uint64_t g_14694617d;
+extern uint64_t g_146946219;
+extern uint64_t g_1469462b5;
+extern uint64_t g_146946351;
+extern uint64_t g_1469463ed;
+extern uint64_t g_146946489;
+extern uint64_t g_146946525;
+extern uint64_t g_1469465c1;
+extern uint64_t g_14694665d;
+extern uint64_t g_1469466f9;
+extern uint64_t g_146946795;
+extern uint64_t g_146946831;
+extern uint64_t g_146946c3d;
+extern uint64_t g_146946c99;
+extern uint64_t g_146946cf5;
+extern uint64_t g_146946d91;
+extern uint64_t g_146946e23;
+extern uint64_t g_146946ea0;
+
+uint64_t sub_1459b2860(void);
+uint64_t sub_1459b28c0(void);
+uint64_t sub_1459b28d0(void);
+uint64_t sub_1459b2950(void);
+uint64_t sub_1459b2960(void);
+uint64_t sub_1459b2970(void);
+uint64_t sub_1459b2980(void);
+uint64_t sub_1459b2990(void);
+uint64_t sub_1459b29e0(void);
+uint64_t sub_1459b2a30(void);
+uint64_t sub_1459b2ab0(void);
+uint64_t sub_1459b2ac0(void);
+uint64_t sub_1459b2ad0(void);
+uint64_t sub_1459b2ae0(void);
+uint64_t sub_1459b2b30(void);
+uint64_t sub_1459b2b90(void);
+uint64_t sub_1459b2ba0(void);
+uint64_t sub_1459b2c00(void);
+uint64_t sub_1459b2c10(void);
+uint64_t sub_1459b2c60(void);
+void sub_1459b2cf0(void *a1);
+uint64_t sub_1459b2d00(void);
+uint64_t sub_1459b2e20(void);
+uint64_t sub_1459b2e30(void);
+uint64_t sub_1459b2e40(void);
+uint64_t sub_1459b2e50(void);
+uint64_t sub_1459b2e60(void);
+uint64_t sub_1459b2e70(void);
+uint64_t sub_1459b2e80(void);
+uint64_t sub_1459b2e90(void);
+uint64_t sub_1459b2ea0(void);
+uint64_t sub_1459b2eb0(void);
+uint64_t sub_1459b2ec0(void);
+uint64_t sub_1459b2ed0(void);
+uint64_t sub_1459b2ee0(void);
+uint64_t sub_1459b2ef0(void);
+uint64_t sub_1459b2f00(void);
+uint64_t sub_1459b2f10(void);
+uint64_t sub_1459b2f20(void);
+uint64_t sub_1459b2f70(void);
+uint64_t sub_1459b2fc0(void);
+uint64_t sub_1459b3010(void);
+uint64_t sub_1459b3060(void);
+uint64_t sub_1459b30b0(void);
+uint64_t sub_1459b3100(void);
+uint64_t sub_1459b3150(void);
+uint64_t sub_1459b31a0(void);
+uint64_t sub_1459b31f0(void);
+uint64_t sub_1459b3240(void);
+uint64_t sub_1459b3290(void);
+uint64_t sub_1459b32e0(void);
+uint64_t sub_1459b3340(void);
+uint64_t sub_1459b3350(void);
+uint64_t sub_1459b33a0(void);
+uint64_t sub_1459b3410(void);
+uint64_t sub_1459b3420(void);
+uint64_t sub_1459b3430(void);
+uint64_t sub_1459b3480(void);
+uint64_t sub_1459b34d0(void);
+uint64_t sub_1459b3560(void);
+uint64_t sub_1459b3570(void);
+uint64_t sub_1459b3580(void);
+uint64_t sub_1459b35d0(void);
+uint64_t sub_1459b3620(void);
+uint64_t sub_1459b36c0(void);
+uint64_t sub_1459b36d0(void);
+uint64_t sub_1459b36e0(void);
+uint64_t sub_1459b36f0(void);
+uint64_t sub_1459b3700(void);
+uint64_t sub_1459b3710(void);
+uint64_t sub_1459b3720(void);
+uint64_t sub_1459b3770(void);
+uint64_t sub_1459b37c0(void);
+uint64_t sub_1459b3810(void);
+uint64_t sub_1459b3860(void);
+uint64_t sub_1459b38b0(void);
+
+#ifdef __cplusplus
+}
+#endif

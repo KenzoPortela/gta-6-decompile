@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141903380.h"
+#include "unsorted/140670e00.h"
+#include "unsorted/140bd3310.h"
+
+void class_1463093a0::vf16(struct s_1406710f0_33 *a2)
+{
+    void *v1, *v2;
+    uint32_t local_1c;
+
+    v1 = (void *)a2->f0x378_64;
+    if (v1 != NULL) {
+        if ((uint8_t)VCALL(v1, 15)(v1)   != 0) {
+            v2 = (void *)VCALL(v1, 5)(v1);
+            VCALL(v2, 4)(v2, &local_1c);
+            this->vt->vf26(this, local_1c);
+        }
+    }
+    a2->f0x378_64 = 0;
+    return;
+}

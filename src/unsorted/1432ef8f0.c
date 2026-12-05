@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1432ef8f0.h"
+#include "unsorted/140006c10.h"
+
+uint64_t sub_1432ef8f0(uint32_t a1, void *a2, uint32_t a3)
+{
+    uint64_t v1;
+    struct s_1432ef8f0_33 *v2;
+
+    if (a1 != 0) {
+        v1 = 0;
+        do {
+            v2 = *(ptr_u *)(*(uint64_u *)(a2 + v1) + 16);
+            if (v2->f0xc_32 == a3) {
+                return (uint64_t)v2;
+            }
+            v1 = v1 + 8;
+        } while ((uint64_t)a1 << 3 != v1);
+    }
+    return 0;
+}

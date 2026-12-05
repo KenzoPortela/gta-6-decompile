@@ -1,0 +1,55 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141077f60.h"
+#include "unsorted/140095400.h"
+#include "unsorted/1401175d0.h"
+#include "unsorted/1406b19e0.h"
+#include "unsorted/140c6b030.h"
+#include "unsorted/1419f4000.h"
+#include "unsorted/1425a3930.h"
+#include "unsorted/144fcb2d0.h"
+
+void sub_141077f60(struct s_141077f60_0 *a1)
+{
+    uint64_t v1, v2, v3, v4, v5;
+    uint64_t local_10;
+
+    v1 = *(uint64_u *)a1->f0x0_64;
+    v2 = *(uint64_u *)&g_14abce178;
+    local_10 = v1;
+    if (((v2 + 0x1fffff >= v1) & (v2 <= v1)) == 1) {
+        v3 = *(uint64_u *)&g_14abce1e8;
+        v4 = (uint64_t)&local_10 - v3;
+        if (((v4 > 0xffffff) | ((uint64_t)&local_10 < v3)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
+            v1 = local_10;
+        }
+    }
+    v5 = sub_141077fe0(v1 + 8);
+    *(uint64_u *)a1->f0x8_64 = v5;
+    return;
+}
+
+uint64_t sub_141077fe0(struct s_141078010_0 *a1)
+{
+    uint64_t v1;
+
+    sub_141078010(a1);
+    v1 = strlen(&g_1498ca514);
+    return sub_1406b19e0(&g_1498ca514, (uint32_t)v1, 0);
+}
+
+void sub_141078010(struct s_141078010_0 *a1)
+{
+    uint64_t v1;
+
+    v1 = a1->f0x8_64;
+    sub_144fcb2d0(&g_1498ca514, 256, "0x%I64x", *(uint64_u *)((v1 & 0xfffffffffffffff8) + 16));
+    if (((uint32_t)v1 & 3) == 1) {
+        sub_1425a7300(&g_1498ca514, "[]");
+    }
+    if ((a1->f0x8_8 & 2) != 0) {
+        sub_1419f4000(&g_1498ca514, &g_146789ea7, 256); return;
+    }
+    return;
+}

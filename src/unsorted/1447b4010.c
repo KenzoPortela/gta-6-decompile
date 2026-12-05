@@ -1,0 +1,55 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1447b4010.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/140006000.h"
+#include "unsorted/14013e470.h"
+#include "unsorted/14114cf50.h"
+#include "unsorted/14153c960.h"
+#include "unsorted/144d9dab0.h"
+
+void sub_1447b4010(struct s_1447b4010_0 *a1, uint32_t a2, void *a3)
+{
+    uint128_t v1, v2, v3, v4, v5;
+    struct s_1447b4010_32 *v6;
+    void *v7, *v12;
+    uint64_t v8, v10, v11;
+    uint32_t v9;
+    uint64_t local_58;
+    uint8_t local_50[17];
+    uint128_t local_38;
+
+    if (a1->f0xe8_8 != 1) {
+        return;
+    }
+    if (a1->f0xe9_8 == 1) {
+        v1 = *(uint128_t *)a3;
+        v2 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
+        v3 = v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7));
+        v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
+        v5 = rsqrtps(v4);
+        local_38 = v_select32x4(v_fcmp_olt32x4(u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac), v4), v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v5, v5), v4), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v5, v5), v1), 0x3f800000);
+        v6 = (struct s_1447b4010_32 *)a1->f0x70_64;
+        if ((uint8_t)sub_14013e470(a1->f0x68_64, v6->f0x0_64, v6->f0x30_32, 0, a2, &local_38) != 0) {
+            return;
+        }
+    }
+    v7 = (void *)a1 + 184;
+    sub_140004b40(v7);
+    v8 = a2;
+    local_58 = v8;
+    sub_14114cf50((void *)a1 + 168, local_50, &local_58);
+    v9 = *(uint32_u *)&local_50[12];
+    if (*(uint8_t *)&local_50[16] == 0) {
+        v10 = v9 >> 4;
+        v11 = v9 & 0xf;
+        v12 = *(ptr_u *)local_50;
+    } else {
+        v12 = *(ptr_u *)local_50;
+        v11 = v9 & 0xf;
+        v10 = v9 >> 4;
+        *(uint64_u *)(v12 + v10 * 400 + v11 * 24 + 16) = v8;
+    }
+    *(uint128_u *)(v12 + v10 * 400 + v11 * 24 + 24) = *(uint128_t *)a3;
+    sub_144d9dab0(v7); return;
+}

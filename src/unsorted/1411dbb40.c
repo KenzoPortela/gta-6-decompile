@@ -1,0 +1,74 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1411dbb40.h"
+#include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/140040870.h"
+#include "unsorted/1402bc1e0.h"
+#include "unsorted/14052fa30.h"
+#include "unsorted/140a869e0.h"
+#include "unsorted/140d078b0.h"
+#include "unsorted/140ea7550.h"
+#include "unsorted/1411db8b0.h"
+#include "unsorted/1411dbcb0.h"
+
+struct s_1411dbb40_0 *sub_1411dbb40(struct s_1411dbb40_0 *a1, struct s_1411dbb40_1 *a2, struct s_1411dbb40_2 *a3)
+{
+    void *v1;
+    uint64_t v2, v5, v6, v9;
+    int64_t v3, v4;
+    struct s_1411dbb40_35 *v7;
+    struct s_1411dbb40_33 *v8;
+    uint32_t v10, v12;
+    struct s_1411dbb40_34 *v11;
+    uint64_t local_50;
+    uint64_t local_48;
+
+    a1->f0x0_32 = 0;
+    a1->f0x8_64 = 0;
+    a1->f0x10_32 = 0;
+    a1->f0x18_64 = 0;
+    v1 = (void *)a3->f0x0_64;
+    v2 = a3->f0x8_64;
+    v3 = sub_1411dbcb0(v1, v2, 58);
+    if (v3 > -1) {
+        v4 = v3;
+    } else {
+        v4 = sub_1411dbcb0(v1, v2, 46);
+    }
+    v5 = v4 + 1;
+    v6 = v2 < v5 ? v2 : v5;
+    if (v4 < 1) {
+        v7 = (struct s_1411dbb40_35 *)a2->f0x1d8_64;
+        if (v7 != NULL) {
+            v7->f0x8_32 = (v7->f0x8_32 + 1) & 0x8fffffff;
+            sub_140a86af0((void *)a1 + 8);
+            a1->f0x8_64 = (uint64_t)v7;
+        }
+    } else {
+        v8 = (struct s_1411dbb40_33 *)sub_140ea9560(*(uint64_u *)(a2->f0x10_64 + 536), v1, v4 + (~v3 >> 63));
+        local_50 = (uint64_t)v8;
+        v8->f0x18_32 = v8->f0x18_32 + 1;
+        sub_140d3d8d0(a2, &local_48, 0, &local_50);
+        v9 = local_48;
+        if (a1->f0x8_64 != v9) {
+            sub_140a86af0((void *)a1 + 8);
+            a1->f0x8_64 = v9;
+        }
+        v10 = v8->f0x18_32;
+        v8->f0x18_32 = v10 - 1;
+        if (v10 == 1) {
+            sub_140d0a190(v8, __noarg);
+        }
+    }
+    v11 = (struct s_1411dbb40_34 *)sub_140ea9560(*(uint64_u *)(a2->f0x10_64 + 536), v1 + v6, v2 - v6);
+    v11->f0x18_32 = v11->f0x18_32 + 1;
+    sub_140a86ad0((void *)a1 + 16, v11);
+    v12 = v11->f0x18_32;
+    v11->f0x18_32 = v12 - 1;
+    if (v12 == 1) {
+        sub_140d0a190(v11, v11);
+    }
+    sub_140a86bb0(a1, 0);
+    return a1;
+}

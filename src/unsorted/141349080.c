@@ -1,0 +1,90 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141349080.h"
+#include "unsorted/14000aa70.h"
+#include "unsorted/140031a00.h"
+#include "unsorted/1402ec340.h"
+#include "unsorted/1409af340.h"
+#include "unsorted/1422d3350.h"
+#include "unsorted/142391710.h"
+#include "unsorted/144ec8b40.h"
+#include "unsorted/1454387e0.h"
+#include "unsorted/14550f150.h"
+
+int32_t sub_141349080(struct s_141349080_0 *a1, void *a2, void *a3)
+{
+    uint64_t rbp;
+    uint64_t v1, v2;
+    void *v3;
+
+    if ((uint8_t)sub_141349150(sub_14550f150(a1, 0), a2) != 0) {
+        v1 = (rbp & 0xffffffffffffff00) | 1;
+        *(uint8_t *)a3 = v1;
+        return (v1 & 0xffffffffffffff00) | 1;
+    }
+    if ((uint8_t)sub_1454387e0(a1) == 0) {
+        if ((uint8_t)sub_141349120(a1->f0x5600_32, a1->f0x5608_64, 0) == 0) {
+            return 0;
+        }
+        v2 = sub_1402ec340((void *)a1 + 0x5500);
+        if ((uint8_t)v2 != 0) {
+            sub_144ec8b40();
+            v3 = (void *)sub_1422d3350();
+            sub_142391710(v3, 1);
+            *(uint8_t *)a2 = 1;
+            v1 = (uint32_t)v2;
+            *(uint8_t *)a3 = v1;
+            return (v1 & 0xffffffffffffff00) | 1;
+        }
+    }
+    return 0;
+}
+
+int8_t sub_141349120(uint32_t a1, uint64_t a2, uint32_t a3)
+{
+    struct s_141349120_32 *v1;
+    uint8_t v2;
+    uint32_t v3;
+
+    v1 = (struct s_141349120_32 *)sub_1409afd70(a1, a2);
+    if (v1 == NULL) {
+        v2 = 0;
+    } else {
+        v3 = v1->f0x1c_32;
+        v2 = (v3 >> (a3 & 0x1f)) & 1;
+    }
+    return v2;
+}
+
+int8_t sub_141349150(struct s_141349150_0 *a1, void *a2)
+{
+    uint8_t v1, v3;
+    uint64_t v2;
+    void *v4;
+    uint32_t v5;
+
+    v1 = a1->f0x1_8;
+    if (v1 != 0) {
+        v2 = 0;
+        v3 = 0;
+        for (;;) {
+            v4 = (void *)a1 + v2;
+            if ((*(uint8_t *)(v4 + 240) & 6) == 0) {
+                v5 = *(uint32_u *)(v4 + 364);
+                if ((uint8_t)v5 == 7) {
+                    if ((uint8_t)(v5 >> 8) == 5 || (uint8_t)(v5 >> 8) == 2) {
+                        v3 = 1;
+                        if ((v5 & 0xff00) == 1280) {
+                            *(uint8_t *)a2 = 1;
+                        }
+                    }
+                }
+            }
+            v2 = v2 + 384;
+            if ((uint64_t)((uint32_t)v1 << 7) * 3 == v2) {
+                return v3 & 1;
+            }
+        }
+    }
+    return 0 & 1;
+}

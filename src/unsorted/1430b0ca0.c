@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1430b0ca0.h"
+
+int8_t sub_1430b0ca0(uint32_t a1)
+{
+    return a1 == 0xfe490b92;
+}

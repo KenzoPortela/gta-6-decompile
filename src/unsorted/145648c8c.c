@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145648c8c.h"
+#include "unsorted/1456a2090.h"
+
+uint64_t eh_vector_destructor_iterator(uint64_t a1, uint64_t a2, uint64_t a3, fn_t a4)
+{
+    uint64_t v1;
+    uint8_t local_38;
+
+    local_38 = 0;
+    v1 = a2 * a3 + a1;
+    for (;;) {
+        if (a3 == 0) break;
+        v1 = v1 - a2;
+        a4(v1, sub_1456a2090);
+        a3 = a3 - 1;
+    }
+    return a3;
+}

@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14409b8e0.h"
+#include "unsorted/140005030.h"
+#include "unsorted/14114d220.h"
+#include "unsorted/14114d230.h"
+#include "unsorted/14409b610.h"
+
+void sub_14409b8e0(struct s_14114d230_0 *a1, struct s_14409b8e0_1 *a2)
+{
+    uint32_t v1;
+
+    v1 = a2->f0x4_32;
+    sub_14114d220(a1, (v1 >> 11) & 1 ? (uint64_t)a2 + ((uint64_t)(v1 & 0x1f) << 2) + ((uint64_t)((v1 >> 5) & 0x3f) << 2) + 12 : 0); return;
+}

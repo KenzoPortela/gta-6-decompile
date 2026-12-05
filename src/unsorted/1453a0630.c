@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1453a0630.h"
+
+void sub_1453a0630(uint64_t a1, uint64_t a2, void *a3, uint32_t a4, uint32_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint32_t a9)
+{
+    uint32_t v1, v2, v4, v5;
+    void *v3, *v6, *v7, *v8;
+
+    v1 = a7;
+    v2 = a5;
+    v3 = (void *)a6;
+    v4 = a8;
+    v5 = a9 * a4;
+    if (v5 != 0) {
+        v6 = a3;
+        v7 = v3 + v4;
+        do {
+            v8 = v6 + a4;
+            *(uint64_u *)v7 = v_sitof32x4(v_sext16to32x4((uint64_t)*(uint32_u *)(v6 + v2)));
+            v6 = v8;
+            v7 = v7 + v1;
+        } while ((uint64_t)v6 < v5 + (uint64_t)a3);
+    }
+    return;
+}

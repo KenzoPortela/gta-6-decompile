@@ -1,0 +1,53 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143c24c30.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140006c10.h"
+#include "unsorted/140007b80.h"
+#include "unsorted/14061bec0.h"
+#include "unsorted/1407c0ca0.h"
+#include "unsorted/140c51680.h"
+#include "unsorted/145162130.h"
+
+void sub_143c24c30(struct s_143c24c30_0 *a1, uint128_t a2)
+{
+    uint64_t v1, v2;
+    struct s_143c24c30_32 *v3;
+    uint8_t local_28[16];
+
+    v1 = a1->f0x0_64;
+    v2 = a1->f0x8_64;
+    *(uint64_u *)local_28 = v1;
+    *(uint64_u *)&local_28[8] = v2;
+    if (v1 != 0) {
+        v3 = (struct s_143c24c30_32 *)sub_140c51680(local_28);
+        if (v3 != NULL) {
+            sub_143c24c90(v3->f0x9c_32, a2); return;
+        }
+    }
+    return;
+}
+
+void sub_143c24c90(uint32_t a1, float a2)
+{
+    struct s_143c24c90_32 *v1;
+    uint32_t v2;
+    void *v3;
+    uint64_t v4;
+    struct s_143c24c90_33 *v5;
+
+    v1 = (struct s_143c24c90_32 *)sub_145162130(a1);
+    if (v1 != NULL) {
+        v2 = v1->f0x2c_32;
+        if (v2 != 0) {
+            v3 = (void *)v1->f0x30_64;
+            v4 = 0;
+            do {
+                v5 = (struct s_143c24c90_33 *)sub_1407c11b0(v1, *(uint64_u *)(v3 + v4), 0);
+                v4 = v4 + 8;
+                v5->f0xc_32 = as_u32(a2);
+            } while ((uint64_t)v2 << 3 != v4);
+        }
+    }
+    return;
+}

@@ -1,0 +1,38 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145a90d40.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14000a5e0.h"
+#include "unsorted/14044cb70.h"
+#include "unsorted/144dd7160.h"
+#include "unsorted/144edb0d0.h"
+#include "unsorted/144f9fd70.h"
+#include "unsorted/14525ef70.h"
+#include "unsorted/14546c910.h"
+
+void sub_145a90d40(struct class_1466712d0 *a1)
+{
+    struct s_145a90d40_32 *v1;
+    uint32_t v2;
+    struct s_145a90d40_33 *v3;
+    struct s_145a90d40_34 *v4;
+
+    v1 = (struct s_145a90d40_32 *)a1->f0x10_64;
+    a1->f0x110_32 = 0;
+    v2 = v1->f0x9c_32;
+    v3 = (struct s_145a90d40_33 *)sub_144dd7540(v2);
+    if (v3 == NULL) {
+        sub_144edb730(sub_144fa1860(v2), 115);
+    } else {
+        v4 = (struct s_145a90d40_34 *)v3->f0x898_64;
+        if (((v3->f0x10_8 >> 5) & (v4 != NULL)) != 0) {
+            sub_14546c910(a1, 4); return;
+        }
+        if ((((uint8_t)sub_144edb730(sub_144fa1860(v2), 115) ^ 1) | (v4 == NULL)) == 0 && (uint8_t)(v4->f0xfa_8 - 5) > 1) {
+            if ((uint8_t)sub_14525ef70(v4->f0x9c_32) != 0) {
+                sub_14546c910(a1, 1); return;
+            }
+        }
+    }
+    sub_14546c910(a1, 3); return;
+}

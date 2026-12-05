@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144381a60.h"
+#include "unsorted/1420cba90.h"
+#include "unsorted/14434b400.h"
+#include "unsorted/144f97130.h"
+
+void *sub_144381a60(void *a1, uint32_t a2, void *a3)
+{
+    struct class_1465e80d0 *v1;
+    uint128_t local_28;
+
+    local_28 = *(uint128_t *)a3;
+    v1 = (struct class_1465e80d0 *)sub_144f97130(64);
+    if (v1 != NULL) {
+        ((struct class_1465e80d0 *)(v1))->ctor();
+    }
+    sub_1420cba90(a1, ((struct class_1465e8070 *)(v1)), 2, &local_28);
+    *(uint32_u *)(*(uint64_u *)a1 + 48) = a2;
+    return a1;
+}

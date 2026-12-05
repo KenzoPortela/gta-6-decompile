@@ -1,0 +1,52 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14225ecb0.h"
+#include "unsorted/14005b720.h"
+#include "unsorted/14225e270.h"
+#include "unsorted/144f97130.h"
+
+void sub_14225ecb0(struct s_14225ecb0_0 *a1)
+{
+    struct class_146197f70 *v1;
+    uint32_t v2, v3, v4, v6, v7, v8, v9, v13;
+    uint64_t v5, v11, v12;
+    bool v10;
+
+    v1 = (struct class_146197f70 *)sub_144f97130(8);
+    if (v1 != NULL) {
+        v1->vt = (void *)&g_146197f70;
+    }
+    v2 = a1->f0x0_32;
+    if (a1->f0x8_32 - a1->f0x4_32 >= v2) {
+        return;
+    }
+    v3 = v2;
+    do {
+        v4 = v3 - 1;
+        v5 = a1->f0x8_32;
+        for (;;) {
+            v6 = *(uint32_u *)(a1->f0x10_64 + ((uint64_t)((uint32_t)v5 & v4) << 2));
+            if (v6 != (uint32_t)v5) {
+                v7 = a1->f0x8_32;
+                if (v6 < (uint32_t)v5) break;
+                v5 = v7;
+            } else {
+                v8 = v5 + 1;
+                v9 = a1->f0x8_32;
+                v10 = (uint32_t)v5 == v9;
+                a1->f0x8_32 = v10 ? v8 : v9;
+                v11 = v10 ? v5 : (uint64_t)v9;
+                if ((uint32_t)v5 == v9) {
+                    v12 = (uint32_t)v11 & v4;
+                    *(ptr_u *)(a1->f0x18_64 + (v12 << 3)) = v1;
+                    *(uint32_u *)(a1->f0x10_64 + (v12 << 2)) = v8;
+                    return;
+                }
+                v5 = v11;
+            }
+        }
+        v13 = a1->f0x0_32;
+        v3 = v13;
+    } while (v7 - a1->f0x4_32 < v3);
+    return;
+}

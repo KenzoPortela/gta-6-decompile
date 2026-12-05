@@ -1,0 +1,38 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145e495a0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/144e6d7e0.h"
+#include "unsorted/144f3e760.h"
+#include "unsorted/145e49560.h"
+
+int32_t class_146619c90::vf4(struct s_14004dc20_0 *a2)
+{
+    struct s_145e495a0_32 *v1;
+    uint64_t v2;
+    struct s_145e495a0_33 *v3;
+    float v4;
+    uint128_t v5, v6, v7;
+
+    v1 = (struct s_145e495a0_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    if (v1 == NULL) {
+        v2 = 0;
+    } else {
+        v3 = (struct s_145e495a0_33 *)sub_144f3e9a0(v1->f0x9c_32, 0, 0xffffffff);
+        if (v3 == NULL) {
+            v2 = 0;
+        } else {
+            v4 = f32_fma((float)(int64_t)(uint64_t)v3->f0x2e8_32, 0.001f, v3->f0x354_f32);
+            v5 = insert128(0x3a83126f, as_u32(v4), 0, 32);
+            if (!(0.0f >= v4)) {
+                v6 = this->f0x14_32;
+                v7 = this->f0x18_32;
+                v2 = (uint32_t)(v_fcmp_uge32x4(0, v7) | v_fcmp_ole32x4(v5, v7)) & ((uint32_t)v_fcmp_uge32x4(0, v6) | (uint32_t)v_fcmp_ole32x4(v6, v5));
+            } else {
+                v2 = (0.0f > v4) & this->f0x1c_8;
+            }
+        }
+    }
+    return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
+}

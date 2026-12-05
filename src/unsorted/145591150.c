@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145591150.h"
+#include "unsorted/140204a00.h"
+#include "unsorted/144da7570.h"
+
+void sub_145591150(void *a1, void *a2, struct s_144da75c0_2 *a3)
+{
+    uint64_t v1;
+
+    v1 = *(uint64_u *)(*(uint64_u *)a1 + 24);
+    if (v1 != (uint64_t)sub_144da75c0) {
+        ((fn_t)v1)(a1, a2, a3, sub_144da75c0); return;
+    }
+    sub_144da75c0(a1, a2, a3); return;
+}

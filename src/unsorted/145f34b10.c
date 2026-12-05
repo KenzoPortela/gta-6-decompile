@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145f34b10.h"
+
+uint64_t sub_145f34b10(int32_t a1)
+{
+    if (a1 == -1398899147) {
+        return (uint64_t)&g_1466d0a90;
+    }
+    if (a1 > 1530873225) {
+        if (a1 == 1530873226) {
+            return (uint64_t)&g_1466d0a70;
+        }
+        if (a1 == 1654511086) {
+            return (uint64_t)&g_1466d0a80;
+        }
+    } else {
+        if (a1 == 627603640) {
+            return (uint64_t)&g_1466d0a60;
+        }
+        if (a1 == 1182075558) {
+            return (uint64_t)&g_1466d0a50;
+        }
+    }
+    return 0;
+}

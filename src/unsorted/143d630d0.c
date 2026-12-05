@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143d630d0.h"
+#include "unsorted/140007210.h"
+#include "unsorted/143831f60.h"
+
+void sub_143d630d0(struct s_143d630d0_0 *a1)
+{
+    void *v1;
+
+    v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
+    if (*(uint8_t *)(v1 + 250) > 6) {
+        return;
+    }
+    sub_143831f60((void *)a1 + 16, v1); return;
+}

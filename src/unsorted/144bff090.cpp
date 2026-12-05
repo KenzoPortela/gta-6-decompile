@@ -1,0 +1,44 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144bff090.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140095400.h"
+#include "unsorted/1401175d0.h"
+#include "unsorted/14023cba0.h"
+#include "unsorted/1411e2ba0.h"
+#include "unsorted/144da3550.h"
+
+void sub_144bff090(uint64_t a1)
+{
+    uint8_t local_20[16];
+
+    ((struct class_1463cdd30 *)((struct class_1463cdd30 *)local_20))->ctor(a1);
+    if ((uint8_t)sub_144da3550(*(uint64_u *)&local_20[8]) != 0) {
+        sub_140242ab0(((struct s_140014c20_0 *)(local_20)));
+    }
+    return;
+}
+
+void sub_144bff0d0(struct s_144bff0d0_0 *a1)
+{
+    uint64_t v1, v3, v4;
+    struct s_144bff0d0_32 *v2;
+    uint128_t v5;
+    uint64_t local_10;
+
+    v1 = *(uint64_u *)&g_14abce178;
+    v2 = ((struct s_140001830_35 *)(*(ptr_u *)a1->f0x0_64));
+    local_10 = (uint64_t)v2;
+    if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
+        v3 = *(uint64_u *)&g_14abce1e8;
+        v4 = (uint64_t)&local_10 - v3;
+        if (((v4 > 0xffffff) | ((uint64_t)&local_10 < v3)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
+            v2 = (struct s_144bff0d0_32 *)local_10;
+        }
+    }
+    ((void (*)(FD_ANYARGS))sub_144bff090)(v2->f0x10_64,   &v5);
+    *(uint64_u *)a1->f0x8_64 = 0;
+    *(uint32_u *)a1->f0x8_64 = v5;
+    return;
+}

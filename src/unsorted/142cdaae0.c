@@ -1,0 +1,31 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142cdaae0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140004ce0.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/140066af0.h"
+#include "unsorted/140f36b30.h"
+#include "unsorted/142f4e0f0.h"
+#include "unsorted/144ef6310.h"
+#include "unsorted/144fce000.h"
+
+uint64_t class_14635dc10__vf19(uint64_t a1, struct s_142cdaae0_1 *a2)
+{
+    struct s_142cdaae0_32 *v1;
+    struct s_142cdaae0_33 *v2;
+
+    v1 = *(ptr_u *)&g_14abb6918;
+    v2 = (struct s_142cdaae0_33 *)sub_144ef6310(*(uint32_u *)(v1->f0x0_64 + (*(uint32_u *)a2->f0x108_64 & 0x1ffff) * v1->f0x8_32 + 156));
+    if (v2 == NULL) {
+        return   (uint64_t)v2;
+    }
+    v2 = (struct s_142cdaae0_33 *)sub_144fce000(v2->f0x14_32);
+    if (v2 != NULL) {
+        v2 = (struct s_142cdaae0_33 *)sub_140f371e0(*(uint32_u *)((void *)v2 + 136));
+        if (v2 != NULL && *(uint32_u *)((void *)v2 + 0x2b58) == 1) {
+            return ((uint64_t (*)(FD_ANYARGS))sub_142f51ba0)(v2);
+        }
+    }
+    return   (uint64_t)v2;
+}

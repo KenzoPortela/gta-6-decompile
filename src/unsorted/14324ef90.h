@@ -1,0 +1,38 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_14324ef90_32 s_140001550_33
+#define s_14324ef90_33 s_140001550_33
+#define s_14324ef90_34 s_140001550_33
+#define s_14324ef90_35 s_140001550_33
+#define s_14324ef90_36 s_140001550_33
+#define s_14324ef90_37 s_140001550_33
+#define s_14324ef90_38 s_140001550_33
+#define s_14324ef90_39 s_140001550_33
+#define s_14324ef90_40 s_140001550_33
+#define s_14324ef90_41 s_140001550_33
+#define s_14324ef90_42 s_140001550_33
+#define s_14324ef90_43 s_140001550_33
+#define s_14324ef90_44 s_140001550_33
+#define s_14324ef90_45 s_140001550_33
+#define s_14324ef90_46 s_140001550_33
+#define s_14324ef90_47 s_140001550_33
+#define s_14324ef90_48 s_140001550_33
+#define s_14324ef90_49 s_140001550_33
+#define s_14324ef90_50 s_140001550_33
+#define s_14324ef90_51 s_140001550_33
+#define s_14324ef90_52 s_140001550_33
+#define s_14324ef90_53 s_140001550_33
+#define s_14324ef90_54 s_140001550_33
+#define s_14324ef90_55 s_140001550_33
+#define s_14324ef90_56 s_140001550_33
+#define s_14324ef90_57 s_140001550_33
+
+
+int32_t sub_14324ef90(uint64_t a1, uint64_t a2, void *a3);
+
+#ifdef __cplusplus
+}
+#endif

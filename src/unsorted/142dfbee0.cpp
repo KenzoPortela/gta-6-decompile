@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142dfbee0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14000aa70.h"
+#include "unsorted/1412482b0.h"
+#include "unsorted/141248390.h"
+#include "unsorted/141857a20.h"
+#include "unsorted/1419ceba0.h"
+#include "unsorted/1419cec70.h"
+#include "unsorted/141a90df0.h"
+#include "unsorted/142dda950.h"
+#include "unsorted/142dfbdc0.h"
+
+void class_14637d9c0::vf33(struct s_1400016d0_33 *a2, uint32_t a3)
+{
+    struct s_1419cec70_0 *v1;
+    struct s_141248390_1 *v2;
+
+    if (a3 == 0xa679d7d1) {
+        v1 = (struct s_1419cec70_0 *)this->f0x10_64;
+        if (v1 != NULL) {
+            if (a2 == NULL) {
+                v2 = NULL;
+            } else {
+                sub_1419ceba0(v1, a2, 28, 0);
+                v1 = (struct s_1419cec70_0 *)this->f0x10_64;
+                v2 = a2;
+            }
+            sub_142dda950(v1, v2, 0);
+        }
+    }
+    if (a3 != 0x33202f8f && this->f0x68_32 != 0) {
+        sub_1412482b0(((struct class_14637e0e0 *)(this)), 0);
+    }
+    sub_141a90f20(((struct class_14637e0e0 *)(this)), 1, 0);
+    sub_141857b00(((struct class_14637e0e0 *)(this)));
+    sub_141248390(((struct class_14637e0e0 *)(this)), a2, a3); return;
+}

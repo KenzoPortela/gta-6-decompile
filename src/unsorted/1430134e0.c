@@ -1,0 +1,89 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1430134e0.h"
+#include "unsorted/140004380.h"
+#include "unsorted/1401268b0.h"
+#include "unsorted/1402e5390.h"
+#include "unsorted/14059e840.h"
+#include "unsorted/1413b3f10.h"
+#include "unsorted/142880cb0.h"
+#include "unsorted/144ec8b40.h"
+#include "unsorted/144fc2180.h"
+#include "unsorted/145a79f60.h"
+
+uint128_t sub_1430134e0(void)
+{
+    *(uint32_u *)&g_147f028d0 = 0;
+    *(uint128_t *)&g_147f028c0 = 0;
+    return 0;
+}
+
+void sub_143013500(uint8_t a1)
+{
+    int32_t v1;
+    void *v2, *v4;
+    uint64_t v3;
+    uint32_t local_34;
+    uint8_t local_30[32];
+
+    *(uint128_t *)&g_147f028c0 = *(uint128_u *)&g_147f028c1;
+    *(uint16_u *)&g_147f028d0 = *(uint16_u *)&g_147f028d1;
+    *(uint8_t *)&g_147f028d2 = a1;
+    *(uint8_t *)&g_147f028d3 = 0;
+    v1 = (uint32_t)strlen(&g_147f028c0);
+    if (v1 < 6) {
+        return;
+    }
+    v2 = (void *)&g_147f028c0;
+    v3 = (uint64_t)(uint32_t)(v1 - 6) + 1;
+    for (;;) {
+        if ((uint32_t)sub_144fc21d0(v2, 0) == 0) break;
+        if (v3 == 1) {
+            return;
+        }
+        v2 = v2 + 1;
+        v3 = v3 - 1;
+    }
+    v4 = (void *)sub_14059ee90(*(uint8_t *)&g_147f028a0 != 0 ? (uint32_t)0x5a28af8 : 0x90dc0eca, 0);
+    sub_144ec8b40();
+    sub_145a79f60(sub_1401268f0(), v4);
+    *(uint8_t *)&g_147f028b3 = 1;
+    *(ptr_u *)local_30 = &local_34;
+    *(ptr_u *)&local_30[8] = (void *)sub_1430135f0;
+    *(ptr_u *)&local_30[16] = (void *)sub_1413b41f0;
+    local_34 = 0;
+    *(ptr_u *)&local_30[24] = (void *)sub_140004380;
+    sub_1402e5b80(4, local_30);
+    *(uint8_t *)&g_147f028c0 = 0;
+    return;
+}
+
+__regs_t sub_1430135f0(void *a1)
+{
+    uint128_t xmm0;
+    uint64_t rdx;
+    uint64_t r8;
+    uint64_t r9;
+    uint64_t r10;
+    uint64_t r11;
+    uint64_t v1, v2;
+
+    v1 = *(uint32_u *)a1;
+    if (v1 - 16 > 2) {
+        __indirect_jump(*(uint64_u *)(g_1463b6d10 + (v1 << 3)),   v1,   g_1463b6d10,   rdx,   r8,   r9,   r10,   r11);
+    }
+    v2 = v1 + (uint64_t)g_147f028a0;
+    *(uint8_t *)v2 = *(uint8_t *)v2 ^ 1;
+    return __regs(  v1,   xmm0);
+}
+
+uint128_t sub_143013620(void)
+{
+    uint128_t v1;
+
+    *(uint128_t *)&g_147f028a0 = 0;
+    *(uint32_u *)&g_147f028af = 0;
+    v1 = sub_1430134e0();
+    *(uint8_t *)&g_147f028b3 = 0;
+    return v1;
+}

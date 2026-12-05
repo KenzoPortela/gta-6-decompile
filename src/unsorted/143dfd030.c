@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143dfd030.h"
+#include "unsorted/1419a4e50.h"
+#include "unsorted/1419a4e80.h"
+#include "unsorted/143ccd720.h"
+
+void sub_143dfd030(void *a1)
+{
+    struct s_143dfd030_32 *v1;
+    void *v2;
+    uint32_t v3, v4, v5;
+    uint64_t v6;
+
+    v1 = *(ptr_u *)a1;
+    v2 = (void *)v1->f0x0_64;
+    if (v2 != NULL) {
+        v3 = v1->f0x20_32;
+        v4 = v1->f0x28_32;
+        v5 = v1->f0x30_32;
+        v6 = sub_1419a4e80(v1->f0x8_32, v1->f0x10_32, v1->f0x18_32);
+        *(uint64_u *)v2 = sub_1419a4e50(v3, v4, v5) + v6;
+    }
+    return;
+}

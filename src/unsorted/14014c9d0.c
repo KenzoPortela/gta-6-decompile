@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14014c9d0.h"
+#include "unsorted/14014ca00.h"
+
+int32_t sub_14014c9d0(void *a1)
+{
+    struct s_14014ca00_0 *v1;
+
+    if (a1 != NULL) {
+        v1 = (struct s_14014ca00_0 *)VCALL(a1, 15)(a1);
+        if (v1 != NULL) {
+            return sub_14014ca00(v1);
+        }
+    }
+    return 0;
+}

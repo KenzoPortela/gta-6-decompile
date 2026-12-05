@@ -1,0 +1,84 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14110e520.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/140018d40.h"
+#include "unsorted/14002fb50.h"
+#include "unsorted/1401774e0.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/144d9dab0.h"
+#include "unsorted/1452dfc40.h"
+#include "unsorted/1452dfd90.h"
+
+void sub_14110e520(struct class_1463c1d50 *a1)
+{
+    int32_t v1, v3, v6;
+    uint32_t v2;
+    void *v4;
+    struct s_1452dfd90_0 *v5;
+    struct s_1452dfc40_1 *v7;
+
+    v1 = a1->f0x68_32;
+    if (v1 < 2) {
+        a1->f0x68_32 = 2;
+        v2 = v1;
+        v3 = 2;
+        for (;;) {
+            v4 = (void *)a1 + 32 + ((uint64_t)v2 << 3);
+            if (*(uint64_u *)v4 != 0) {
+                sub_140004b40(&g_14abbf350);
+                v5 = *(ptr_u *)v4;
+                if (v5 != NULL) {
+                    sub_1452dfd90(v5, v4);
+                }
+                *(uint64_u *)v4 = 0;
+                sub_144d9dab0(&g_14abbf350);
+                v3 = a1->f0x68_32;
+            }
+            v6 = v2 + 1;
+            if (v6 >= v3) break;
+            v2 = v6;
+        }
+    }
+    v7 = (struct s_1452dfc40_1 *)a1->f0x20_64;
+    sub_1452dfc40((void *)a1 + 32, a1->f0x28_64);
+    sub_1452dfc40((void *)a1 + 40, v7);
+    sub_14110e5e0((void *)a1 + 192); return;
+}
+
+void sub_14110e5e0(struct s_14110e5e0_0 *a1)
+{
+    uint16_t v1;
+    uint8_t v2, v5, v6, v7, v8, v9, v10;
+    uint32_t v3, v4;
+
+    v1 = a1->f0xa_16;
+    v2 = (uint8_t)v1 & 1;
+    if ((uint8_t)(((uint32_t)v1 & 8) >> 3) != v2) {
+        v3 = ((v2 == 0) | ((uint32_t)v1 & 0xfffffffe)) ^ 8;
+        a1->f0xa_16 = v3;
+        v4 = v3;
+    } else {
+        v4 = v1;
+    }
+    v5 = (uint8_t)((v4 & 0x10) >> 4);
+    v6 = (uint8_t)((v4 & 2) >> 1);
+    if (v5 != v6) {
+        v4 = v4 ^ 0x12;
+    }
+    v7 = (uint8_t)((v4 & 0x20) >> 5);
+    v8 = (uint8_t)((v4 & 4) >> 2);
+    if (v7 != v8) {
+        v4 = v4 ^ 0x24;
+    }
+    v9 = (uint8_t)((v4 & 0x40) >> 6);
+    v10 = (uint8_t)((v4 & 8) >> 3);
+    if (v9 != v10) {
+        v4 = v4 ^ 0x48;
+    }
+    if (((v5 ^ v6) | (v7 ^ v8)) != 0 || (v9 ^ v10) == 1) {
+        a1->f0xa_16 = v4;
+    }
+    return;
+}

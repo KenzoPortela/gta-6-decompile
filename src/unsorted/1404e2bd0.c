@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1404e2bd0.h"
+#include "unsorted/14003c8e0.h"
+#include "unsorted/1404be590.h"
+#include "unsorted/1404e2c40.h"
+#include "unsorted/144ecf830.h"
+
+void *sub_1404e2bd0(void *a1, struct s_1404e2c30_0 *a2, void *a3)
+{
+    *(ptr_u *)a1 = a3;
+    sub_1404e2c30(a2, a1);
+    sub_144ed0120(a2, 0, *(uint64_u *)&g_14ab56e38);
+    sub_144ed0120(a2, 1, sub_1404e2c40(*(uint32_u *)a3));
+    return a1;
+}
+
+void sub_1404e2c30(struct s_1404e2c30_0 *a1, void *a2)
+{
+    a1->f0xc8_64 = (uint64_t)a2;
+    return;
+}

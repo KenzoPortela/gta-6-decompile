@@ -1,0 +1,33 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1438bdf00.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140003340.h"
+#include "unsorted/1403f7e30.h"
+#include "unsorted/143bb5b00.h"
+#include "unsorted/144e72170.h"
+
+int32_t class_1465304f0::class_146516590__vf1_off256(struct s_140003340_34 *a2)
+{
+    int32_t v1, v3, v5;
+    struct s_1438bdf00_32 *v2;
+    void *v4;
+
+    if (a2->f0x10_32 != 176) {
+        return 7;
+    }
+    v1 = this->f0x254_32;
+    v2 = ((struct s_140001440_32 *)(*(ptr_u *)(((char *)((void *)this)) - 240)));
+    v3 = (v1 > 1000 ? v1 : 1000) - 1000;
+    if (v2 == NULL) {
+        v4 = (void *)&g_149e3f610;
+    } else if ((uint8_t)sub_144e72530(v2->f0x9c_32) == 0) {
+        v4 = (void *)&g_149e3f610;
+    } else {
+        v4 = (void *)&g_149e3f614;
+    }
+    v5 = f32_to_i32_trunc(*(float_u *)v4 * 1000.0f);
+    sub_143bb5b00(((struct s_140003340_34 *)(((char *)((void *)this)) + 576)), (uint32_t)(v3 < v5 ? v3 : v5));
+    this->f0x240_8 = this->f0x240_8 | 2;
+    return 7;
+}

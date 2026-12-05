@@ -1,0 +1,66 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ecb6f0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/145bf7100.h"
+
+int8_t sub_145ecb6f0(struct s_145ecb6f0_0 *a1)
+{
+    uint64_t rax;
+    struct s_145ecb6f0_32 *v1;
+    uint32_t v2, v4, v5, v6, v11;
+    void *v3;
+    uint64_t v7, v8, v9, v10;
+
+    v1 = (struct s_145ecb6f0_32 *)a1->f0x18_64;
+    if (v1 != NULL) {
+        if (v1->f0x4_32 != 0) {
+            return (rax & 0xffffffffffffff00) | 1;
+        }
+    }
+    v2 = a1->f0x70_32;
+    v3 = (void *)a1->f0x78_64;
+    v4 = v2 << 4;
+    if (v4 == 0) {
+        v5 = 0;
+    } else {
+        v5 = 0;
+        for (;;) {
+            if (!sub_overflow_s8(0, *(uint8_t *)(v3 + (uint64_t)(v5 >> 4) * 1808 + (v5 & 0xf)))) break;
+            v6 = v5 + 1;
+            if (v4 == v6) {
+                v5 = v4;
+                break;
+            }
+            v5 = v6;
+        }
+    }
+    v7 = (uint64_t)(v2 & 0xfffffff) * 1808;
+    v8 = (uint64_t)(v5 >> 4) * 1808 + (v5 & 0xf) * 112;
+    if (v8 == v7) {
+        return 0;
+    }
+    v9 = v8 + 16;
+    do {
+        v10 = sub_145bf7100(v3 + 8 + v9);
+        if ((uint8_t)v10 != 0) {
+            return v10;
+        }
+        if (v5 == v4) {
+            v11 = v4;
+            goto continue_b14;
+        }
+        v11 = v5 + 1;
+        for (;;) {
+            if (v11 >= v4) {
+                if (v11 == v4) break;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(v3 + (uint64_t)(v11 >> 4) * 1808 + (v11 & 0xf)))) goto continue_b14;
+            v11 = v11 + 1;
+        }
+        v11 = v4;
+    continue_b14:
+        v9 = (uint64_t)(v11 >> 4) * 1808 + (v11 & 0xf) * 112 + 16;
+        v5 = v11;
+    } while (v9 != v7 + 16);
+    return v10;
+}

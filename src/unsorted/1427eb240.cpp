@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1427eb240.h"
+#include "unsorted/14006b940.h"
+#include "unsorted/1414f55e0.h"
+#include "unsorted/1427eafd0.h"
+
+uint64_t class_1462f3f80::vf6()
+{
+    struct s_1427eb240_32 *v1;
+    uint64_t v2;
+    uint8_t local_1c[4];
+
+    v1 = (struct s_1427eb240_32 *)this->f0x138_64;
+    sub_1414f55e0(local_1c);
+    if ((uint8_t)VCALL(&v1->f0x18_64, 2)(((char *)((void *)v1)) + 24, local_1c)   == 0) {
+        v2 = 0xffffffffffffffff;
+    } else {
+        v2 = v1->f0x8_64;
+    }
+    return v2;
+}

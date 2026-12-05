@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ed3c60.h"
+#include "unsorted/1403303f0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_145ed3c60(struct s_145ed3c60_0 *a1)
+{
+    uint64_t v1;
+
+    a1->f0x108_64 = 0xffffffffffffffff;
+    a1->f0x190_32 = a1->f0x190_32 - a1->f0x184_32;
+    a1->f0x184_32 = 0;
+    v1 = a1->f0x188_64;
+    if (v1 != 0) {
+        sub_144d9c130(v1);
+    }
+    a1->f0x188_64 = 0;
+    a1->f0x180_32 = 0;
+    if ((~a1->f0x16c_32 & 0x3fffff) != 0) {
+        a1->f0x190_32 = a1->f0x190_32 - 1;
+    }
+    a1->f0x16c_32 = 0x3fffff;
+    return;
+}

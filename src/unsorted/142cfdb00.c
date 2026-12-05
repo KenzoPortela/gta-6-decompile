@@ -1,0 +1,33 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142cfdb00.h"
+#include "unsorted/140049600.h"
+
+int32_t sub_142cfdb00(struct s_142cfdb00_0 *a1)
+{
+    uint64_t rdi;
+    int32_t v1;
+    uint64_t v2, v3;
+    void *v4;
+
+    v1 = a1->f0x68_32;
+    if (v1 < 1) {
+        v2 = 0;
+    } else {
+        v3 = 0;
+        v2 = (rdi & 0xffffffffffffff00) | 1;
+        do {
+            if (v3 >= a1->f0x68_32) goto continue_b5;
+            v4 = *(ptr_u *)((void *)a1 + (v3 << 3) + 32);
+            if (v4 != NULL) {
+                if ((uint8_t)VCALL(v4, 50)(v4)   != 0) {
+                    return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
+                }
+            }
+        continue_b5:
+            v3 = v3 + 1;
+            v2 = (v2 & 0xffffffffffffff00) | (uint8_t)(v3 < (uint64_t)v1);
+        } while (v3 != (uint64_t)v1);
+    }
+    return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
+}

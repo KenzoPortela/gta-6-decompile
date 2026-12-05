@@ -1,0 +1,72 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143dadc30.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/140006c10.h"
+#include "unsorted/140100720.h"
+#include "unsorted/140176190.h"
+#include "unsorted/1418e7220.h"
+#include "unsorted/141d4a290.h"
+#include "unsorted/143d9ad70.h"
+#include "unsorted/1441e5710.h"
+#include "unsorted/144d9dab0.h"
+#include "unsorted/1457d1ec0.h"
+
+void sub_143dadc30(struct s_143dadc30_0 *a1, struct s_143dadc30_1 *a2)
+{
+    uint32_t v1;
+    struct s_143dadc30_0 *v2;
+    struct s_143dadca0_0 *v3;
+
+    if (a2->f0xc_32 != 37) {
+        return;
+    }
+    v1 = *(uint32_u *)&g_1498c1038;
+    if (v1 == 2) {
+        v2 = a1;
+    } else {
+        if (v1 != 1) {
+            v3 = (struct s_143dadca0_0 *)a1->f0x78_64;
+            if (v3 == NULL) {
+                sub_1457d1ec0(&g_146c31f78, 1, 371, 0x8861ca22); return;
+            }
+            sub_143dadca0(v3); return;
+        }
+        if ((uint8_t)sub_1418e7250() != 0) {
+            v3 = (struct s_143dadca0_0 *)a1->f0x78_64;
+            if (v3 == NULL) {
+                sub_1457d1ec0(&g_146c31f78, 1, 371, 0x8861ca22); return;
+            }
+            sub_143dadca0(v3); return;
+        }
+        v2 = (struct s_143dadc30_0 *)__clobbered_rcx;
+    }
+    sub_1441f02a0(((uint64_t)v2 & 0xffffffffffff0000) | 64);
+    v3 = (struct s_143dadca0_0 *)a1->f0x78_64;
+    if (v3 == NULL) {
+        sub_1457d1ec0(&g_146c31f78, 1, 371, 0x8861ca22); return;
+    }
+    sub_143dadca0(v3); return;
+}
+
+void sub_143dadca0(struct s_143dadca0_0 *a1)
+{
+    int32_t v1;
+    uint64_t v2;
+    struct s_141d4a290_0 *v3;
+
+    sub_140004b40(&g_1498c1080);
+    v1 = a1->f0x300_32;
+    if (v1 == 0) {
+        sub_144d9dab0(&g_1498c1080); return;
+    }
+    v2 = 0;
+    do {
+        v3 = *(ptr_u *)((void *)a1 + v2 + 736);
+        if (v3 != NULL) {
+            sub_141d4a290(v3);
+        }
+        v2 = v2 + 8;
+    } while ((uint64_t)((int64_t)v1 << 3) != v2);
+    sub_144d9dab0(&g_1498c1080); return;
+}

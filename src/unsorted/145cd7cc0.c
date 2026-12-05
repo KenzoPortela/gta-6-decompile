@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145cd7cc0.h"
+#include "unsorted/1422b15d0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_145cd7cc0(void)
+{
+    uint64_t v1;
+
+    if (*(uint64_u *)&g_14aae3828 == 0) {
+        v1 = sub_144d9c160(16);
+        if (v1 != 0) {
+            *(uint128_u *)v1 = 0;
+        }
+        *(uint64_u *)&g_14aae3828 = v1;
+    }
+    return;
+}

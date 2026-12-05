@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1418b0330.h"
+#include "unsorted/1403131c0.h"
+#include "unsorted/14099ada0.h"
+#include "unsorted/1413d7c10.h"
+
+uint64_t sub_1418b0330(struct s_1418b0330_0 *a1)
+{
+    uint32_t v1, v2;
+
+    if (a1 == NULL) {
+        return 0;
+    }
+    if (a1->f0x640_8 != 0) {
+        v1 = a1->f0x64c_32;
+        if (v1 != 0) {
+            return sub_1413d7dc0(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 88), v1);
+        }
+    }
+    if (a1->f0x660_8 != 0) {
+        v2 = a1->f0x66c_32;
+        if (v2 != 0) {
+            return sub_1413d7dc0(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 88), v2);
+        }
+    }
+    return 0;
+}

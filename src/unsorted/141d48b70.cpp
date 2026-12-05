@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141d48b70.h"
+#include "unsorted/1412790a0.h"
+#include "unsorted/141279100.h"
+
+struct class_146651540 *class_146651540::ctor()
+{
+    uint64_t v1, v3, v4;
+    uint8_t v2;
+    uint8_t local_48[48];
+    uint8_t local_18[16];
+
+    *(uint64_u *)&local_48[39] = 0x9c0e050cf9ebb603;
+    *(uint64_u *)&local_48[32] = 0x303fc06f4f1f4e0;
+    *(uint8_t *)&local_48[47] = 1;
+    v1 = 0xfffffffffffffff1;
+    v2 = 114;
+    do {
+        v3 = (uint64_t)local_48 + v1;
+        *(uint8_t *)(v3 + 63) = *(uint8_t *)(v3 + 47) + v2;
+        v1 = v1 + 1;
+        v2 = v2 - 1;
+    } while (v1 != 0);
+    this->vt = ((struct class_146651540_vtbl *)((void *)&g_146727710));
+    this->f0x8_32 = 0xb7562387;
+    sub_141279100(this, local_18, 1);
+    if (*(uint8_t *)&local_48[47] == 1) {
+        v4 = 0xfffffffffffffff1;
+        do {
+            *(uint8_t *)(local_48 + v4 + 63) = 0;
+            v4 = v4 + 1;
+        } while (v4 != 0);
+    }
+    this->vt = ((struct class_146651540_vtbl *)((void *)&g_146651540));
+    this->f0x10_64 = 0;
+    this->f0x18_32 = 0;
+    return this;
+}

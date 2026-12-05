@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142a22b30.h"
+#include "unsorted/142a21860.h"
+#include "unsorted/142a21960.h"
+
+void sub_142a22b30(void *a1, uint32_t a2)
+{
+    ((struct class_14631cb10 *)((struct class_14631cb10 *)((uint64_t)a1 - 32)))->deleting_dtor(a2); return;
+}

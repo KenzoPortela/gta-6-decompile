@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142a81d30.h"
+#include "unsorted/142a81870.h"
+
+int8_t sub_142a81d30(uint64_t a1, struct s_142a81d30_1 *a2)
+{
+    uint8_t v1;
+
+    v1 = a2->f0x1348_8;
+    a2->f0x1348_8 = a2->f0x1348_8 | 4;
+    return v1;
+}

@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1456f5ae0.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/1404874f0.h"
+#include "unsorted/140bd38a0.h"
+
+struct class_14663ead0 *class_14663ead0::vf2(uint32_t a2)
+{
+    void *v1;
+
+    this->ctor();
+    if (a2 != 0) {
+        v1 = *(ptr_u *)&g_14abcc310;
+        VCALL(v1, 12)(v1, this);
+    }
+    return this;
+}

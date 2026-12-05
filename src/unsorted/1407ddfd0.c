@@ -1,0 +1,31 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1407ddfd0.h"
+#include "unsorted/1407dddc0.h"
+#include "unsorted/144e53080.h"
+
+uint64_t sub_1407ddfd0(uint32_t a1)
+{
+    uint32_t local_c;
+
+    if (((uint8_t)a1 & 1) == 0) {
+        return 0;
+    }
+    sub_144e530e0(&local_c, a1);
+    return sub_1407de000(local_c);
+}
+
+uint64_t sub_1407de000(uint32_t a1)
+{
+    int16_t v1, v2;
+    uint64_t v3;
+
+    v1 = -(uint16_t)a1;
+    v2 = -(uint16_t)(a1 >> 16);
+    if ((int16_t)(v1 < 0 ? (uint16_t)a1 : (uint16_t)v1) > 10 || (int16_t)(v2 < 0 ? (uint16_t)(a1 >> 16) : (uint16_t)v2) > 10) {
+        v3 = 0;
+    } else {
+        v3 = ((int64_t)(int16_t)(uint16_t)(a1 >> 16) << 5) + ((int64_t)(int16_t)a1 * 672 + (uint64_t)g_14a04ec30) + 7040;
+    }
+    return v3;
+}

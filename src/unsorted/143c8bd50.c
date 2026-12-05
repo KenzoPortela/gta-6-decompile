@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143c8bd50.h"
+#include "unsorted/1407cae10.h"
+#include "unsorted/141884260.h"
+
+void sub_143c8bd50(struct s_141884260_0 *a1, int32_t a2)
+{
+    sub_141884260(a1, *(uint32_u *)((void *)a1 + ((int64_t)a2 << 2) + 0x10c98), (uint32_t)a2); return;
+}

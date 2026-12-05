@@ -1,0 +1,75 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145f186e0.h"
+#include "unsorted/140127220.h"
+#include "unsorted/144529550.h"
+#include "unsorted/145b4e490.h"
+
+void class_146627e80::vf5(struct s_14452a8d0_1 *a2)
+{
+    uint32_t v1, v6;
+    uint64_t v2;
+    bool v3;
+    int32_t v4;
+    double v5;
+    uint128_t v7;
+    uint8_t local_88[32];
+    uint8_t local_68[55];
+
+    if (a2 == NULL) {
+        return;
+    }
+    *(uint64_u *)&local_88[16] = a2->f0x10_64;
+    *(uint128_t *)local_88 = *(uint128_u *)a2;
+    *(uint64_u *)&local_88[24] = 2;
+    v1 = a2->f0x1c_32;
+    v2 = (uint64_t)v1 << 3;
+    v3 = v1 != 0;
+    if (v3) {
+        if (v1 >= 3) {
+            *(uint32_u *)&local_88[24] = v1;
+        }
+        memcpy(local_68, ((char *)((void *)a2)) + 32, v2);
+        *(uint32_u *)&local_88[28] = v1;
+    }
+    *(v256_u *)&local_68[16] = *(v256_u *)(((char *)((void *)a2)) + 48);
+    *(uint64_u *)&local_68[47] = a2->f0x4f_64;
+    v4 = *(uint32_u *)&local_68[40];
+    *(uint32_u *)&local_68[40] = ~(v4 >> 31) & v4;
+    if (this->f0x5c1_8 != 0) {
+        sub_145b4e680(this, ((struct s_145b4e680_1 *)(local_88)));
+        v5 = this->f0x510_f64;
+        if (v5 != 0.0 && !(f64_fma(0.001, (double)(int32_t)this->f0x520_32, v5) > f64_fma(0.001, (double)*(int32_u *)&local_68[40], *(double_u *)&local_68[24]))) {
+            return;
+        }
+        this->f0x4e8_64 = *(uint64_u *)&local_88[16];
+        *(uint128_u *)(((char *)((void *)this)) + 1240) = *(uint128_t *)local_88;
+        this->f0x4f4_32 = 0;
+        v6 = *(uint32_u *)&local_88[28];
+        if (v6 != 0) {
+            if (this->f0x4f0_32 < v6) {
+                this->f0x4f0_32 = v6;
+            }
+            memcpy(((char *)((void *)this)) + 1272, local_68, (uint64_t)v6 << 3);
+            this->f0x4f4_32 = v6;
+        }
+        this->f0x527_64 = *(uint64_u *)&local_68[47];
+        *(v256_u *)(((char *)((void *)this)) + 1288) = *(v256_u *)&local_68[16];
+        this->f0x5c1_8 = 0;
+    } else {
+        v7 = *(uint128_u *)a2;
+        this->f0x4e8_64 = a2->f0x10_64;
+        *(uint128_u *)(((char *)((void *)this)) + 1240) = v7;
+        this->f0x4f4_32 = 0;
+        if (v3) {
+            if (this->f0x4f0_32 < v1) {
+                this->f0x4f0_32 = v1;
+            }
+            memcpy(((char *)((void *)this)) + 1272, local_68, v2);
+            this->f0x4f4_32 = v1;
+        }
+        this->f0x527_64 = *(uint64_u *)&local_68[47];
+        *(v256_u *)(((char *)((void *)this)) + 1288) = *(v256_u *)&local_68[16];
+    }
+    return;
+}

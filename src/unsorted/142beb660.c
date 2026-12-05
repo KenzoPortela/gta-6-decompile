@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142beb660.h"
+
+uint64_t class_14633ecf0__vf2(void)
+{
+    return 0x62987e62;
+}

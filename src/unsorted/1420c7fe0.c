@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1420c7fe0.h"
+#include "unsorted/14034c500.h"
+#include "unsorted/14536b2e0.h"
+
+int32_t sub_1420c7fe0(struct s_1420c7fe0_0 *a1)
+{
+    if (a1 == NULL) {
+        return 0;
+    }
+    return sub_14536b2e0(a1->f0x1e0_64, a1->f0x21c_32, 0);
+}

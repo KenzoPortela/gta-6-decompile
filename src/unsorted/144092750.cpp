@@ -1,0 +1,63 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144092750.h"
+#include "unsorted/140194af0.h"
+#include "unsorted/1401bd1f0.h"
+#include "unsorted/1403c9020.h"
+#include "unsorted/144090350.h"
+#include "unsorted/144d9a260.h"
+
+void sub_144092750(void)
+{
+    struct class_1465a3a80 *v1;
+
+    v1 = (struct class_1465a3a80 *)sub_144d9c160(40);
+    if (v1 != NULL) {
+        v1->vt = ((struct class_1465a3a80_vtbl *)((void *)&g_1465a3800));
+        sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)v1)) + 8)), 0, 0);
+        v1->vt = ((struct class_1465a3a80_vtbl *)((void *)&g_1465a3a80));
+        v1->f0x20_64 = 1;
+        v1->f0x18_64 = 0;
+    }
+    return;
+}
+
+void sub_1440927b0(uint64_t a1, struct class_1465a3a80 *a2)
+{
+    if (a2 != NULL) {
+        a2->vt = ((struct class_1465a3a80_vtbl *)((void *)&g_1465a3800));
+        sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)a2)) + 8)), 0, 0);
+        a2->vt = ((struct class_1465a3a80_vtbl *)((void *)&g_1465a3a80));
+        a2->f0x20_64 = 1;
+        a2->f0x18_64 = 0;
+    }
+    return;
+}
+
+struct class_1465a3a80 *class_1465a3a80::deleting_dtor(uint32_t a2)
+{
+    uint64_t v1, v3;
+    void *v2, *v4;
+
+    this->vt = ((struct class_1465a3a80_vtbl *)((void *)&g_1465a3a80));
+    this->f0x1c_32 = 0;
+    v1 = this->f0x20_64;
+    v2 = ((char *)((void *)this)) + 32 + v1;
+    if (((v2 == NULL) | (v1 == 1)) == 0) {
+        sub_144d9c130(((uint64_t)(v2)));
+    }
+    sub_140194af0(((char *)((void *)this)) + 32);
+    this->f0x18_32 = 0;
+    v3 = this->f0x20_64;
+    v4 = ((char *)((void *)this)) + 32 + v3;
+    if (((v4 == NULL) | (v3 == 1)) == 0) {
+        sub_144d9c130(((uint64_t)(v4)));
+    }
+    sub_140194af0(((char *)((void *)this)) + 32);
+    this->vt = ((struct class_1465a3a80_vtbl *)((void *)&g_1465a3800));
+    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 8)));
+    if (a2 != 0) {
+        sub_144d9c130(((uint64_t)(this)));
+    }
+    return this;
+}

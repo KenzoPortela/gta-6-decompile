@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1413c8ee0.h"
+#include "unsorted/140835770.h"
+#include "unsorted/1413c8f30.h"
+
+int32_t class_14662ba70::vf21()
+{
+    uint64_t rbx;
+    int32_t v1;
+    uint64_t v2, v3;
+
+    v1 = this->f0x78_32;
+    if (v1 != 0) {
+        v2 = 0;
+        v3 = (rbx & 0xffffffffffffff00) | 1;
+        for (;;) {
+            v3 = (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & (uint8_t)sub_1413c8f30(((struct s_140835770_34 *)(*(uint64_u *)(((char *)((void *)this)) + v2 + 104)))));
+            v2 = v2 + 8;
+            if ((uint64_t)((int64_t)v1 << 3) == v2) {
+                return v3;
+            }
+        }
+    }
+    return (rbx & 0xffffffffffffff00) | 1;
+}

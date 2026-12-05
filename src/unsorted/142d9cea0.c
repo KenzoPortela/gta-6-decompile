@@ -1,0 +1,73 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142d9cea0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14002dec0.h"
+#include "unsorted/140103a80.h"
+#include "unsorted/140369600.h"
+#include "unsorted/1403696c0.h"
+#include "unsorted/141801c90.h"
+#include "unsorted/14201ee30.h"
+#include "unsorted/142672fb0.h"
+#include "unsorted/1433ec150.h"
+#include "unsorted/1450cb0e0.h"
+
+void sub_142d9cea0(struct s_142d9cea0_0 *a1, uint32_t a2, struct s_142d9cea0_2 *a3)
+{
+    uint32_t v1;
+    uint64_t v2, v4;
+    void *v3;
+    struct s_142d9cea0_32 *v5;
+    struct s_142d9cea0_33 *v6;
+    struct s_1450cb0e0_0 *v7;
+    struct s_1450cb0e0_0 *v8;
+    uint64_t local_e8;
+    uint64_t local_e0;
+    uint8_t local_d8[9];
+    uint8_t local_a8[40];
+    uint8_t local_80[41];
+
+    v1 = a1->f0x1c_32;
+    if (v1 == 0) {
+        return;
+    }
+    v2 = a1->f0x8_64;
+    v3 = (void *)a1->f0x20_64;
+    local_e8 = (uint64_t)a3 + 48;
+    local_e0 = v2 & 0xfffffffffffffff0;
+    v4 = 0;
+    do {
+        v5 = *(ptr_u *)(v3 + v4);
+        if ((v5->f0xfc_8 & 1) == 0) goto continue_b14;
+        if ((v5->f0x28_64 | v5->f0x20_64) != 0) goto continue_b14;
+        if (a2 != 0) {
+            sub_1403696c0(v5, local_d8);
+            if (*(uint32_u *)local_d8 != a2) goto continue_b14;
+        }
+        sub_14201ee30(local_d8, local_e0);
+        *(uint8_t *)&local_d8[8] = *(uint8_t *)&local_d8[8] | 2;
+        if (a3 != NULL) {
+            *(uint64_u *)&local_a8[32] = a3->f0x20_64;
+            *(v256_u *)local_a8 = *(v256_u *)a3;
+            if ((void *)local_a8 != a3) {
+                sub_141801c90(local_80, a3->f0x28_64);
+            }
+            v6 = (struct s_142d9cea0_33 *)local_e8;
+            *(uint8_t *)&local_80[40] = v6->f0x20_8;
+            *(v256_u *)&local_80[8] = *(v256_u *)v6;
+        }
+        sub_1433ec9e0(v5, local_d8);
+        v7 = *(ptr_u *)local_80;
+        if (v7 != NULL) {
+            sub_1450cb0e0(v7, local_80);
+        }
+        *(uint64_u *)local_80 = 0;
+        v8 = *(ptr_u *)local_d8;
+        if (v8 != NULL) {
+            sub_1450cb0e0(v8, local_d8);
+        }
+    continue_b14:
+        v4 = v4 + 8;
+    } while ((uint64_t)v1 << 3 != v4);
+    return;
+}

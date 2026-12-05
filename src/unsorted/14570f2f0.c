@@ -1,0 +1,38 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14570f2f0.h"
+#include "unsorted/140007b80.h"
+#include "unsorted/140014c50.h"
+#include "unsorted/1408fec60.h"
+#include "unsorted/1445e0dd0.h"
+
+uint64_t sub_14570f2f0(struct s_14570f2f0_0 *a1, struct s_14570f2f0_1 *a2)
+{
+    uint64_t v1, v2, v5, v6, v7;
+    void *v3;
+    struct s_14570f2f0_32 *v4;
+
+    if (a1 == NULL) {
+        return 0xffffffffffffffff;
+    }
+    v1 = a2->f0x2_8 + (a2->f0x3_8 + (a2->f0x4_8 + (a2->f0x5_8 + (a2->f0x6_8 + (uint64_t)a2->f0x7_8 * 0x1003f) * 0x1003f) * 0x1003f) * 0x1003f) * 0x1003f;
+    v2 = ((uint64_t)a2->f0x0_8 + 0xaeb265043c16cb05 + (a2->f0x1_8 + v1 * 0x1003f) * 0x1003f) & a1->f0x8_64;
+    v3 = (void *)a1 + (v2 << 5);
+    v4 = v3 + 16;
+    if (v4->f0x0_64 == -2 || *(uint64_u *)(v3 + 24) != v2) {
+        return 0xffffffffffffffff;
+    }
+    v5 = a2->f0x0_64;
+    v6 = v2;
+    v7 = v2;
+    for (;;) {
+        if (v6 == v2 && v4->f0x10_64 == v5) {
+            return v7;
+        }
+        v7 = v4->f0x0_64;
+        if (v7 == -1) break;
+        v4 = (void *)a1 + 16 + (v7 << 5);
+        v6 = *(uint64_u *)((void *)v4 + 8);
+    }
+    return 0xffffffffffffffff;
+}

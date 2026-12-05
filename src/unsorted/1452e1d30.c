@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1452e1d30.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140502de0.h"
+
+void *sub_1452e1d30(uint32_t a1, void *a2)
+{
+    struct s_1452e1d30_32 *v1;
+
+    if (a2 != NULL) {
+        return a2;
+    }
+    v1 = *(ptr_u *)&g_14a9b3e18;
+    return sub_140504440(v1->f0x7cd0_64, v1->f0x7cd8_32, a1);
+}

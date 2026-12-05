@@ -1,0 +1,53 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14571a290.h"
+#include "unsorted/140004380.h"
+#include "unsorted/140073530.h"
+#include "unsorted/1401167b0.h"
+#include "unsorted/14023cba0.h"
+#include "unsorted/14036afc0.h"
+#include "unsorted/1403a85f0.h"
+#include "unsorted/140810f10.h"
+#include "unsorted/140ca90e0.h"
+#include "unsorted/1441aa840.h"
+
+void sub_14571a290(struct s_14571a290_0 *a1, uint64_t a2, uint64_t a3)
+{
+    uint32_t v1;
+    void *v2, *v4;
+    uint64_t v3;
+    uint8_t local_a8[32];
+    uint8_t local_88[32];
+    uint64_t local_68;
+    uint8_t local_60[32];
+
+    v1 = a1->f0x2dc_32;
+    if (v1 == 0) {
+        return;
+    }
+    v2 = (void *)a1->f0x2e0_64;
+    v3 = 0;
+    do {
+        v4 = *(ptr_u *)(v2 + v3);
+        *(ptr_u *)local_88 = local_a8;
+        *(ptr_u *)&local_88[8] = (void *)sub_1441ac880;
+        *(ptr_u *)&local_88[16] = (void *)sub_1403a85f0;
+        *(ptr_u *)local_a8 = v4;
+        *(ptr_u *)&local_a8[8] = a1;
+        *(uint64_u *)&local_a8[16] = a2;
+        *(uint64_u *)&local_a8[24] = a3;
+        *(ptr_u *)&local_88[24] = (void *)sub_140004380;
+        sub_140242570(local_88);
+        if ((int32_t)a1->f0xa0_32 > 4) {
+            sub_140073530(local_a8, a1->f0x90_32, a1->f0x94_32);
+            *(ptr_u *)local_60 = &local_68;
+            *(ptr_u *)&local_60[8] = (void *)sub_140819990;
+            *(ptr_u *)&local_60[16] = (void *)sub_1401167b0;
+            local_68 = (uint64_t)v4;
+            *(ptr_u *)&local_60[24] = (void *)sub_140004380;
+            sub_140caa600(local_a8, *(uint32_u *)v4, local_60);
+        }
+        v3 = v3 + 8;
+    } while ((uint64_t)v1 << 3 != v3);
+    return;
+}

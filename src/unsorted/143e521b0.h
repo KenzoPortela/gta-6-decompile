@@ -1,0 +1,25 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#include "unsorted/140537370.h"
+
+#define FD_SLOTS_class_14655c4d0 FD_SLOTS_class_14655c360
+struct class_14655c4d0_vtbl { FD_SLOTS_class_14655c4d0 } __attribute__((packed));
+_Static_assert(sizeof(struct class_14655c4d0_vtbl) == 16, "");
+#define FD_FIELDS_class_14655c4d0 FD_FIELDS_class_14655c360 \
+    uint32_t f0x20_32; \
+    uint8_t _pad_0x24[12];
+struct class_14655c4d0 { union { struct class_14655c4d0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14655c4d0 
+#ifdef __cplusplus
+struct class_14655c4d0 * ctor();
+#endif
+} __attribute__((packed));
+_Static_assert(sizeof(struct class_14655c4d0) == 48, "");
+
+void sub_143e521b0(void);
+
+#ifdef __cplusplus
+}
+#endif

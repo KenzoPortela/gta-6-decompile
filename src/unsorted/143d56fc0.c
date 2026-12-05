@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143d56fc0.h"
+#include "unsorted/140001000.h"
+
+void sub_143d56fc0(uint32_t a1, struct s_143d56fc0_1 *a2)
+{
+    if (a1 >= 2) {
+        a2->f0x4_32 = 0;
+    }
+    return;
+}

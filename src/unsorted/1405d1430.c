@@ -1,0 +1,45 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1405d1430.h"
+#include "unsorted/140006000.h"
+#include "unsorted/1401175d0.h"
+#include "unsorted/14013e470.h"
+
+void sub_1405d1430(void *a1)
+{
+    struct s_1405d1430_32 *v1;
+    uint64_t v2, v4, v5;
+    struct s_1405d1430_33 *v3;
+    struct s_1405d1430_34 *v6;
+    struct s_1405d1430_35 *v7;
+    uint64_t local_20;
+    uint128_t local_18;
+
+    v1 = *(ptr_u *)a1;
+    v2 = *(uint64_u *)&g_14abce178;
+    v3 = (struct s_1405d1430_33 *)v1->f0x0_64;
+    local_20 = (uint64_t)v3;
+    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+        v4 = *(uint64_u *)&g_14abce1e8;
+        v5 = (uint64_t)&local_20 - v4;
+        if (((v5 > 0xffffff) | ((uint64_t)&local_20 < v4)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
+            v1 = *(ptr_u *)a1;
+            v3 = (struct s_1405d1430_33 *)local_20;
+        }
+    }
+    local_18 = *(uint128_u *)((void *)v1 + 16);
+    v6 = (struct s_1405d1430_34 *)v3->f0x10_64;
+    v7 = (struct s_1405d1430_35 *)v6->f0x8_64;
+    sub_1405d14e0(v6->f0x0_64, v7->f0x0_64, v7->f0x30_32, v1->f0x8_64, &local_18);
+    return;
+}
+
+void sub_1405d14e0(void *a1, void *a2, uint32_t a3, uint64_t a4, uint64_t a5)
+{
+    uint128_t local_18;
+
+    local_18 = *(uint128_t *)a5;
+    sub_14013e470(a1, a2, a3, (uint32_t)(a4 >> 32), (uint32_t)a4, &local_18);
+    return;
+}

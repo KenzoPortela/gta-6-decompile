@@ -1,0 +1,61 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143d4aea0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140004380.h"
+#include "unsorted/140031d50.h"
+#include "unsorted/14025f410.h"
+#include "unsorted/1402e5390.h"
+#include "unsorted/140450d10.h"
+#include "unsorted/14120ab50.h"
+#include "unsorted/1418d1100.h"
+#include "unsorted/142264170.h"
+#include "unsorted/143d4afe0.h"
+
+void sub_143d4aea0(struct s_143d4aea0_0 *a1, struct s_143d4aea0_1 *a2, uint8_t a3)
+{
+    struct s_1404532f0_0 *v1;
+    uint128_t v2, v4, v5;
+    struct s_1418d1100_0 *v3;
+    uint32_t v6;
+    uint8_t local_98[32];
+    uint8_t local_78[64];
+
+    v1 = (struct s_1404532f0_0 *)a1->f0x20_64;
+    if (v1 == NULL) {
+        v2 = a2->f0xf8_32;
+    } else {
+        v3 = (struct s_1418d1100_0 *)sub_14120ab50(a2->f0x18_32);
+        if (v3 == NULL) {
+            sub_1404532f0(v1, local_78, local_98);
+            v2 = (uint128_t)as_u32(f32_max_x86(*(float_u *)local_78, *(float_u *)local_98) + a2->f0xf8_f32);
+        } else {
+            *(v256_u *)local_78 = v256(0, 0, 0, 0);
+            *(v256_u *)&local_78[32] = v256(0, 0, 0, 0);
+            *(uint32_u *)local_78 = 0x3f800000;
+            *(uint32_u *)&local_78[20] = 0x3f800000;
+            *(uint32_u *)&local_78[40] = 0x3f800000;
+            sub_1418d1100(v3, local_78, v1);
+            v2 = *(uint32_u *)&local_78[56];
+        }
+        if (!f32_lessgreater(as_f32((uint32_t)v2), 3.4028235e38f) && !f32_unordered(as_f32((uint32_t)v2), 3.4028235e38f)) {
+            v2 = a2->f0xf8_32;
+        }
+    }
+    v4 = a2->f0xf0_64;
+    v5 = *(uint128_t *)((void *)a2 + 224);
+    if (a3 != 0) {
+        v5 = v5 ^ u128(0x8000000080000000, 0x8000000080000000);
+    }
+    v6 = a2->f0x18_32;
+    *(ptr_u *)local_78 = a1;
+    *(uint128_t *)&local_78[16] = v_shuffle32x4(v_shuffle32x4(v4, v2, 0, 1, 4, 3), v4, 0, 1, 2, 4);
+    *(uint128_t *)&local_78[32] = v5;
+    *(ptr_u *)local_98 = local_78;
+    *(ptr_u *)&local_98[8] = (void *)sub_143d4afe0;
+    *(ptr_u *)&local_98[16] = (void *)sub_14226c570;
+    *(ptr_u *)&local_98[24] = (void *)sub_140004380;
+    *(uint32_u *)&local_78[48] = v6;
+    sub_1402e5b80(4, local_98);
+    return;
+}

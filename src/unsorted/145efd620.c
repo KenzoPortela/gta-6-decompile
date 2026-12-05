@@ -1,0 +1,42 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145efd620.h"
+#include "unsorted/140040120.h"
+#include "unsorted/14011f640.h"
+#include "unsorted/144d9a260.h"
+
+void sub_145efd620(struct s_145efd620_0 *a1, struct s_145efd620_1 *a2)
+{
+    uint16_t v1, v2, v4;
+    uint64_t v3, v6;
+    void *v5;
+
+    v1 = a1->f0x8_16;
+    v2 = a2->f0x8_16;
+    if (v1 != v2) {
+        a1->f0x8_16 = v2;
+        a1->f0xa_16 = v2;
+        if (v2 == 0) {
+            a1->f0x0_64 = 0;
+            return;
+        }
+        v3 = sub_144d9c140(4, (uint32_t)v2 << 2);
+        a1->f0x0_64 = v3;
+        v4 = a1->f0x8_16;
+    } else {
+        v4 = v1;
+        v3 = a1->f0x0_64;
+    }
+    if (v4 == 0) {
+        return;
+    }
+    v5 = (void *)a2->f0x0_64;
+    v6 = 0;
+    for (;;) {
+        *(uint32_u *)(v3 + v6) = *(uint32_u *)(v5 + v6);
+        v6 = v6 + 4;
+        if ((uint32_t)v4 << 2 == v6) {
+            return;
+        }
+    }
+}

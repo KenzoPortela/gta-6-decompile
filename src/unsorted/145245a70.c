@@ -1,0 +1,27 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145245a70.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14002cd70.h"
+#include "unsorted/1450a9db0.h"
+
+void *sub_145245a70(struct s_145245a70_0 *a1)
+{
+    struct s_145245a70_32 *v1;
+    void *v2;
+    uint32_t local_14;
+
+    if (a1 != NULL) {
+        v1 = (struct s_145245a70_32 *)sub_1450ab0f0(a1->f0x9c_32);
+        if (v1 != NULL) {
+            v2 = (void *)v1->f0x40_64;
+            if (v2 != NULL) {
+                VCALL(v2, 1)(v2, &local_14);
+                if (local_14 == 0x315c384c) {
+                    return v2;
+                }
+            }
+        }
+    }
+    return NULL;
+}

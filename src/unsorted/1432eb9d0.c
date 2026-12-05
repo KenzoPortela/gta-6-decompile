@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1432eb9d0.h"
+
+void sub_1432eb9d0(void *a1)
+{
+    sub_1432eb9f0(a1);
+    return;
+}
+
+void *sub_1432eb9f0(void *a1)
+{
+    return (uint8_t)VCALL(a1, 0)(a1, 0xacdbf968)   != 0 ? a1 : NULL;
+}

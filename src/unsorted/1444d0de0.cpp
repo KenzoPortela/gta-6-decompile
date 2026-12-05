@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1444d0de0.h"
+#include "unsorted/1422fd1e0.h"
+#include "unsorted/14235a780.h"
+#include "unsorted/1444d0d80.h"
+
+void class_146687800::vf8(struct s_1444d0de0_1 *a2)
+{
+    if (a2 != NULL) {
+        a2->f0x0_64 = (uint64_t)&g_1466878a0;
+        a2->f0x8_32 = this->f0x8_32;
+        a2->f0x0_64 = (uint64_t)&g_146687850;
+        a2->f0x10_32 = this->f0x10_32;
+        a2->f0x14_8 = this->f0x14_8;
+        a2->f0x0_64 = (uint64_t)&g_146687800;
+        a2->f0x18_8 = this->f0x18_8;
+    }
+    return;
+}

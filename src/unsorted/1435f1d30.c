@@ -1,0 +1,35 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1435f1d30.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140435bf0.h"
+
+int8_t sub_1435f1d30(struct s_1435f1d30_0 *a1, uint32_t a2, uint32_t a3)
+{
+    uint32_t v1, v3;
+    struct s_1435f1d30_32 *v2;
+    void *v4;
+    uint64_t v5;
+
+    v1 = a1->f0x4_32;
+    if (v1 == 0) {
+        return 0;
+    }
+    v2 = (void *)a1 + 8;
+    do {
+        if (v2->f0x18_32 != a2) goto continue_1435f1d78;
+        v3 = v2->f0xc_32;
+        if (v3 == 0) goto continue_1435f1d78;
+        v4 = (void *)v2->f0x10_64;
+        v5 = 0;
+        do {
+            if (*(uint32_u *)(v4 + v5 + 120) == a3) {
+                return 1;
+            }
+            v5 = v5 + 176;
+        } while ((uint64_t)v3 * 176 != v5);
+    continue_1435f1d78:
+        v2 = (void *)v2 + 80;
+    } while ((uint64_t)v2 != (uint64_t)a1 + (uint64_t)v1 * 80 + 8);
+    return 0;
+}

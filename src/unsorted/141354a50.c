@@ -1,0 +1,27 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141354a50.h"
+#include "unsorted/14012d480.h"
+#include "unsorted/141354a90.h"
+#include "unsorted/141667c00.h"
+
+int8_t sub_141354a50(uint32_t a1, uint32_t a2)
+{
+    struct s_141354a50_32 *v1;
+    struct s_141354a50_33 *v2;
+    uint8_t v3;
+
+    v1 = (struct s_141354a50_32 *)sub_141668050(a1);
+    if (v1 == NULL || (v1->f0x50_8 & 0x18) == 0) {
+        v2 = (struct s_141354a50_33 *)sub_141354a90(a2);
+        if (v2 != NULL) {
+            if ((v2->f0x50_8 & 0x18) != 0) {
+                return 1;
+            }
+        }
+        v3 = 0;
+    } else {
+        v3 = 1;
+    }
+    return v3;
+}

@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14067ad10.h"
+#include "unsorted/144eed250.h"
+
+void class_146600110::vf36(void *a2, uint64_t a3, uint64_t a4, uint64_t a5)
+{
+    void *v1;
+    uint64_t v2;
+
+    v1 = (void *)a5;
+    v2 = VCALL(v1, 4)(v1);
+    this->f0x28_32 = (uint32_t)sub_144eed250(this->f0x28_32, a2, (uint32_t)v2);
+    return;
+}

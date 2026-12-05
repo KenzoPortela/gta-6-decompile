@@ -1,0 +1,56 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1450b4750.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14000aa70.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/14011c030.h"
+#include "unsorted/1401f1840.h"
+#include "unsorted/1401f1940.h"
+#include "unsorted/145140630.h"
+#include "unsorted/1451407a0.h"
+
+void sub_1450b4750(struct s_1450b4750_0 *a1, struct class_14646f650 *a2, struct s_1401f1940_2 *a3, uint32_t a4, uint8_t a5, uint8_t a6, uint64_t a7, uint32_t a8, uint32_t a9, uint8_t a10)
+{
+    uint8_t v1, v2, v4, v11, v12;
+    uint32_t v3, v5, v7;
+    struct s_1401f1840_2 *v6;
+    uint64_t v8, v10, v13;
+    struct class_146514960 *v9;
+
+    v1 = a5;
+    v2 = a6;
+    v3 = a8;
+    v4 = a10;
+    v5 = a9;
+    v6 = (struct s_1401f1840_2 *)a7;
+    v7 = a1->f0x14_32;
+    if (v7 == 0) {
+        return;
+    }
+    v8 = 0;
+    for (;;) {
+        v9 = *(ptr_u *)((void *)a1 + v8 + 24);
+        v10 = (uint64_t)v9->vt->vf26__purecall;
+        if (v10 == (uint64_t)class_146514a70__vf12 || v10 == (uint64_t)class_146514960__vf12) {
+            if (v9->f0x18_64 == 0) {
+                v11 = 0;
+            } else {
+                v11 = v9->f0x3c_8 != 2;
+            }
+            if (v11 == 0) goto L_b8;
+        } else if ((uint8_t)((fn_t)v10)(v9)   == 0) goto L_b8;
+        sub_1401f1840(v9, a2, v6, v5);
+        v12 = a1->f0x99_8;
+        v13 = (uint64_t)v9->vt->vf6__purecall;
+        if (v13 == (uint64_t)class_146514960__vf6) {
+            class_146514960__vf6(v9, a2, a3, __noarg, v1, 0, v6, __noarg, 0, v12);
+        } else {
+            ((fn_t)v13)(v9, a2, a3, a4, v1, v2, v6, v3, v4, v12);
+        }
+    L_b8:
+        v8 = v8 + 8;
+        if ((uint64_t)v7 << 3 == v8) break;
+    }
+    return;
+}

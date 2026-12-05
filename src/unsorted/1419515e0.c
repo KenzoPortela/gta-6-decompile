@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1419515e0.h"
+#include "unsorted/1407bba20.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1419515e0(struct s_1419515e0_0 *a1)
+{
+    uint64_t v1;
+
+    v1 = a1->f0x8_64;
+    a1->f0x4_32 = 0;
+    if (v1 != 0) {
+        sub_144d9c130(v1);
+    }
+    a1->f0x0_32 = 0;
+    a1->f0x8_64 = 0;
+    return;
+}

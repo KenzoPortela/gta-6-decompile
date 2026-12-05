@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1432e9ab0.h"
+#include "unsorted/1405dfdc0.h"
+
+int32_t sub_1432e9ab0(struct s_1432e9ab0_0 *a1, struct s_1432e9ab0_0 *a2)
+{
+    return *(uint32_u *)(*(uint64_u *)((a1 != NULL ? (uint64_t)a1 : (uint64_t)a2) + 16) + (a1 == NULL ? (uint64_t)24 : 164));
+}

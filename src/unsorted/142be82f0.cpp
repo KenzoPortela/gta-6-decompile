@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142be82f0.h"
+#include "unsorted/140686620.h"
+#include "unsorted/145810630.h"
+
+void sub_142be82f0(uint64_t a1, struct class_14633fb00 *a2)
+{
+    if (a2 != NULL) {
+        ((struct class_14633fb00 *)(a2))->ctor(); return;
+    }
+    return;
+}

@@ -1,0 +1,29 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145bedf10.h"
+#include "unsorted/140c42200.h"
+#include "unsorted/140c45a50.h"
+#include "unsorted/14105d9f0.h"
+#include "unsorted/14110fab0.h"
+#include "unsorted/141b55c90.h"
+#include "unsorted/1430e64f0.h"
+#include "unsorted/143102ac0.h"
+#include "unsorted/145bedf90.h"
+
+void sub_145bedf10(void)
+{
+    *(uint32_u *)&g_14a4aca90 = 0;
+    *(uint64_u *)&g_14a4aca98 = 127;
+    *(uint64_u *)&g_14a4acaa0 = 127;
+    *(v256_u *)&g_14a4acac8 = v256(0, 0, 0, 0);
+    *(v256_u *)&g_14a4acaa8 = v256(0, 0, 0, 0);
+    *(uint32_u *)&g_14a4acae0 = 75;
+    *(uint32_u *)&g_14a4b9940 = 0;
+    *(uint128_t *)&g_14a4b9930 = 0;
+    *(uint128_u *)&g_14a4b9947 = 0;
+    *(uint128_u *)&g_14a4b9950 = 0;
+    *(uint8_t *)&g_14a4b9960 = 1;
+    *(uint32_u *)&g_14a4b9964 = 0;
+    *(uint8_t *)&g_14a4b9968 = 0;
+    sub_145bedf90(); return;
+}

@@ -1,0 +1,41 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144f625f0.h"
+#include "unsorted/1400c7b40.h"
+#include "unsorted/1400c7c90.h"
+#include "unsorted/1400c7e20.h"
+#include "unsorted/145026bd0.h"
+
+int32_t sub_144f625f0(struct class_146401e50 *a1, uint32_t a2)
+{
+    uint32_t v1, v4;
+    uint64_t v2, v3, v5;
+    uint8_t local_98[36];
+    uint8_t local_74[8];
+    uint8_t local_50[8];
+
+    *(uint64_u *)local_74 = 7;
+    sub_1400c7c90(a1, local_74, a2);
+    v1 = *(uint32_u *)&local_74[4];
+    if (v1 == 0) {
+        v2 = ((uint64_t)local_74 & 0xffffffffffffff00) | 1;
+    } else {
+        v3 = 0;
+        v2 = ((uint64_t)local_74 & 0xffffffffffffff00) | 1;
+        do {
+            v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & (uint8_t)sub_145028490(*(uint64_u *)((void *)a1 + ((int64_t)*(int32_u *)(local_98 + v3 + 44) << 3) + 240)));
+            v3 = v3 + 4;
+        } while ((uint64_t)v1 << 2 != v3);
+    }
+    *(uint64_u *)local_50 = 8;
+    sub_1400c7e20(a1, local_50, a2);
+    v4 = *(uint32_u *)&local_50[4];
+    if (v4 != 0) {
+        v5 = 0;
+        do {
+            v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & (uint8_t)sub_145028490(*(uint64_u *)((void *)a1 + ((int64_t)*(int32_u *)(local_98 + v5 + 80) << 3) + 296)));
+            v5 = v5 + 4;
+        } while ((uint64_t)v4 << 2 != v5);
+    }
+    return v2;
+}

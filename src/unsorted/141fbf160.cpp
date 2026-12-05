@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fbf160.h"
+#include "unsorted/1400f6360.h"
+#include "unsorted/1409ed480.h"
+#include "unsorted/144f66800.h"
+
+void class_14631cdd0::vf87(uint32_t a2)
+{
+    void *v1;
+    uint8_t local_108[256];
+
+    this->vf89(a2, local_108, 256, 0);
+    v1 = (void *)strrchr(local_108, 46);
+    if (v1 != NULL) {
+        *(uint8_t *)v1 = 0;
+    }
+    sub_144f66800(1, local_108);
+    return;
+}

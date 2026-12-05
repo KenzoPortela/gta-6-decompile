@@ -1,0 +1,87 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141cc3490.h"
+#include "unsorted/1400552e0.h"
+#include "unsorted/140078fe0.h"
+#include "unsorted/140127220.h"
+#include "unsorted/14023cba0.h"
+#include "unsorted/1405db320.h"
+#include "unsorted/140bee0b0.h"
+#include "unsorted/1411b0b30.h"
+#include "unsorted/14451e4e0.h"
+#include "unsorted/144521530.h"
+#include "unsorted/144dda430.h"
+#include "unsorted/145b55140.h"
+#include "unsorted/145e54760.h"
+
+uint64_t sub_141cc3490(struct s_141cc3490_0 *a1, struct s_141cc3490_1 *a2)
+{
+    uint64_t v1, v9, v10, v11;
+    double v2, v3, v6;
+    struct s_1405dbe70_0 *v4;
+    struct s_14451e4e0_2 *v5;
+    struct s_1405dbe70_0 *v7;
+    uint32_t v8, v14;
+    float v12;
+    uint128_t v13;
+    uint64_t local_60;
+    uint64_t local_58;
+    uint64_t local_50;
+
+    v1 = sub_145e54760(a2->f0x8_32);
+    if (v1 == 0) {
+        return 0;
+    }
+    sub_1411b0b30(a1, 3);
+    v2 = a2->f0x38_f64;
+    a1->f0x5a8_f64 = v2;
+    if (a2->f0x1c_32 != 0) {
+        if (a2->f0x30_32 == 1) {
+            v3 = f64_max_x86(v2, (double)as_f32((uint32_t)sub_1445215c0(*(uint64_u *)&g_14ab73228, 0)));
+            v2 = f64_max_x86(v3, (double)as_f32((uint32_t)sub_1445215c0(*(uint64_u *)&g_14ab73228, 1)));
+        }
+        v4 = *(ptr_u *)&g_14ab73228;
+        local_50 = 0;
+        local_58 = 0;
+        sub_145b55140(v4, &local_50, &local_58);
+        v5 = (struct s_14451e4e0_2 *)local_50;
+        if (v5 != NULL) {
+            v6 = as_f64(local_58);
+            v7 = *(ptr_u *)&g_14ab73228;
+            local_60 = 0;
+            if ((uint8_t)sub_14451e4e0(v7, &local_60, v5, v6, v2, (void *)a2 + 24) != 0) {
+                a1->f0x5a8_f64 = as_f64(local_60) - v6;
+            }
+        }
+    }
+    v8 = a1->f0x14c_32;
+    if (v8 != 0) {
+        v9 = 0;
+        do {
+            sub_144ddb0c0(*(uint16_u *)((void *)a1 + v9 + 352));
+            v9 = v9 + 56;
+        } while ((uint64_t)v8 * 56 != v9);
+    }
+    a1->f0x148_64 = 16;
+    a1->f0x570_64 = v1;
+    a1->f0x5a4_32 = a2->f0x10_32;
+    v10 = *(uint64_u *)&g_14ab7ef38;
+    v11 = (uint64_t)(uint32_t)v10 * 0x5cdcfaa7 + (v10 >> 32);
+    *(uint64_u *)&g_14ab7ef38 = v11;
+    v12 = a2->f0x5c_f32;
+    v13 = (uint128_t)as_u32(f32_min_x86(v12, 1.0f));
+    a1->f0x5b4_32 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v12), v13, insert128(__clobbered_xmm1, as_u32((float)(int32_t)((uint32_t)v11 & 0x7fffff) * 8.940697e-8f), 0, 32));
+    a1->f0x5c0_8 = a2->f0x68_8;
+    a1->f0x5b8_32 = a2->f0x40_32;
+    a1->f0x5bc_32 = a2->f0x4c_32;
+    a1->f0x4d0_64 = a2->f0x50_64;
+    a1->f0x59c_32 = a2->f0x70_32;
+    a1->f0x5c2_32 = 0;
+    a1->f0x5c6_8 = a2->f0x74_8;
+    a1->f0x5c7_8 = a2->f0x75_8;
+    a1->f0x5c8_8 = 0;
+    v14 = *(uint32_u *)&g_149eddca0 + 1;
+    *(uint32_u *)&g_149eddca0 = v14;
+    a1->f0x598_32 = v14;
+    return VCALL(a1, 44)(a1, a2, v13, 0.0);
+}

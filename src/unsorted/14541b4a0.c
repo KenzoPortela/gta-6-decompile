@@ -1,0 +1,60 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14541b4a0.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/140901c60.h"
+
+void sub_14541b4a0(struct s_14541b4a0_0 *a1)
+{
+    uint32_t v1, v3, v4, v5, v9;
+    void *v2;
+    uint64_t v6, v7, v8;
+
+    if (a1 == NULL) {
+        return;
+    }
+    v1 = a1->f0x0_32;
+    v2 = (void *)a1->f0x8_64;
+    v3 = v1 << 4;
+    if (v3 == 0) {
+        v4 = 0;
+    } else {
+        v4 = 0;
+        for (;;) {
+            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 5136 + (v4 & 0xf)))) break;
+            v5 = v4 + 1;
+            if (v3 == v5) {
+                v4 = v3;
+                break;
+            }
+            v4 = v5;
+        }
+    }
+    v6 = (uint64_t)(v1 & 0xfffffff) * 5136;
+    v7 = (uint64_t)(v4 >> 4) * 5136 + (v4 & 0xf) * 320;
+    if (v7 == v6) {
+        return;
+    }
+    v8 = v7 + 16;
+    for (;;) {
+        sub_14090fb80(v2 + 288 + v8);
+        if (v4 == v3) {
+            v9 = v3;
+        } else {
+            v9 = v4 + 1;
+            for (;;) {
+                if (v9 >= v3) {
+                    if (v9 == v3) {
+                        v9 = v3;
+                        break;
+                    }
+                } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v9 >> 4) * 5136 + (v9 & 0xf)))) break;
+                v9 = v9 + 1;
+            }
+        }
+        v8 = (uint64_t)(v9 >> 4) * 5136 + (v9 & 0xf) * 320 + 16;
+        if (v8 == v6 + 16) break;
+        v4 = v9;
+    }
+    return;
+}

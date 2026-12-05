@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145a2a620.h"
+#include "unsorted/1401e7040.h"
+
+void sub_145a2a620(uint64_t a1, struct class_1466425a0 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_1466425a0 *)(a2))->ctor(); return;
+}
+
+struct class_1466425a0 *class_1466425a0::ctor()
+{
+    this->f0x8_32 = 0xffff0000;
+    this->f0xc_8 = 1;
+    this->vt = ((struct class_1466425a0_vtbl *)((void *)&g_1466425a0));
+    this->f0x10_32 = 0;
+    *(v256_u *)(((char *)((void *)this)) + 32) = v256(0, 0, 0, 0);
+    return this;
+}

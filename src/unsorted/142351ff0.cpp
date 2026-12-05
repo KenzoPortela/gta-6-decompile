@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142351ff0.h"
+#include "unsorted/145bac200.h"
+
+void sub_142351ff0(uint64_t a1, struct class_1461bc950 *a2)
+{
+    void *v1;
+
+    if (a2 != NULL) {
+        v1 = ((char *)((void *)a2)) + 24;
+        *(uint128_u *)(((char *)((void *)a2)) + 8) = 0;
+        a2->vt = ((struct class_1461bc950_vtbl *)((void *)&g_1461bc950));
+        memset(v1, 0, 2760);
+        ((struct class_1461bc850 *)((struct class_1461bc850 *)v1))->ctor(); return;
+    }
+    return;
+}

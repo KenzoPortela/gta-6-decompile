@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1455d7350.h"
+
+float sub_1455d7350(float a1)
+{
+    return cosf(a1 * 6.2831855f);
+}

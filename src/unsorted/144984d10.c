@@ -1,0 +1,67 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144984d10.h"
+#include "unsorted/140018d40.h"
+#include "unsorted/140066af0.h"
+#include "unsorted/14025cea0.h"
+#include "unsorted/14042eb80.h"
+#include "unsorted/1407f6940.h"
+#include "unsorted/140e614e0.h"
+#include "unsorted/142bcbe10.h"
+#include "unsorted/144817570.h"
+#include "unsorted/145403d10.h"
+
+void sub_144984d10(struct s_144984d10_0 *a1, struct s_140e614e0_0 *a2, void *a3, void *a4)
+{
+    uint128_t local_58;
+    uint128_t local_48;
+    uint128_t local_38;
+
+    local_38 = *(uint128_t *)a4;
+    sub_14042f410(a1->f0x50_64, *(uint32_u *)a3, &local_38);
+    local_48 = *(uint128_t *)a4;
+    sub_140e614e0(a2, *(uint32_u *)a3, &local_48);
+    local_58 = *(uint128_t *)a4;
+    sub_144984e60(a1->f0x50_64, *(uint32_u *)a3, &local_58);
+    return;
+}
+
+void sub_144984d80(struct s_144984d80_0 *a1, struct s_144817570_0 *a2, void *a3, void *a4)
+{
+    uint128_t local_58;
+    uint128_t local_48;
+    uint128_t local_38;
+
+    local_38 = *(uint128_t *)a4;
+    sub_142bcbe10(a1->f0x50_64, *(uint32_u *)a3, &local_38);
+    local_48 = *(uint128_t *)a4;
+    sub_144817570(a2, *(uint32_u *)a3, &local_48);
+    local_58 = *(uint128_t *)a4;
+    sub_144984e40(a1->f0x50_64, *(uint32_u *)a3, &local_58);
+    return;
+}
+
+void sub_144984df0(struct s_144984df0_0 *a1, struct s_145403d10_0 *a2, void *a3, uint8_t a4)
+{
+    sub_14025cea0(a1->f0x50_64, *(uint32_u *)a3, a4);
+    sub_145403d10(a2, *(uint32_u *)a3, (float)(int32_t)(uint32_t)a4);
+    sub_1407f8040(a1->f0x50_64, *(uint32_u *)a3, a4); return;
+}
+
+void sub_144984e40(struct s_142bcbe10_0 *a1, uint32_t a2, void *a3)
+{
+    uint128_t local_18;
+
+    local_18 = *(uint128_t *)a3;
+    sub_142bcbe10(a1, a2, &local_18);
+    return;
+}
+
+void sub_144984e60(struct s_14042f410_0 *a1, uint32_t a2, void *a3)
+{
+    uint128_t local_18;
+
+    local_18 = *(uint128_t *)a3;
+    sub_14042f410(a1, a2, &local_18);
+    return;
+}

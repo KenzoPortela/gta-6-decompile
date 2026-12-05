@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1443b9360.h"
+#include "unsorted/1401d5fa0.h"
+#include "unsorted/14020c490.h"
+#include "unsorted/140a2a6c0.h"
+#include "unsorted/140e8d1c0.h"
+#include "unsorted/1411e3e80.h"
+#include "unsorted/141263be0.h"
+#include "unsorted/144dd79f0.h"
+
+void sub_1443b9360(struct class_146412310 *a1, struct s_141263ce0_1 *a2)
+{
+    void *v1;
+    uint8_t local_380[864];
+
+    v1 = (void *)sub_144dd79f0(*(uint32_u *)(a1->f0x10_64 + 156));
+    if (v1 != NULL) {
+        ((struct class_14641c458 *)((struct class_14641c458 *)local_380))->ctor_3();
+        ((struct class_14641c458 *)(local_380))->sub_141263ce0(a2);
+        sub_14020d670(((struct s_1401774e0_36 *)(a1)), ((struct s_1401774e0_36 *)(sub_1411e4b80(v1, ((struct class_1461bf888 *)(((char *)((void *)a1)) + 312)), ((struct class_14641c458 *)(local_380)), 0))), 0);
+        class_14641c458__dtor((struct class_14641c458 *)local_380);
+    }
+    return;
+}

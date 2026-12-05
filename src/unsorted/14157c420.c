@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14157c420.h"
+#include "unsorted/14096a6c0.h"
+#include "unsorted/1417e3380.h"
+
+void sub_14157c420(struct s_14157c420_0 *a1, void *a2, void *a3)
+{
+    if ((uint8_t)sub_1417e38a0(a1) != 0) {
+        *(uint32_u *)a2 = a1->f0x10_32;
+        *(uint32_u *)a3 = a1->f0x14_32;
+    }
+    return;
+}

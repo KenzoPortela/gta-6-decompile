@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1455c06f0.h"
+#include "unsorted/1435f2310.h"
+
+void *sub_1455c06f0(uint32_t a1)
+{
+    uint64_t v1;
+
+    if (a1 > 127) {
+        return NULL;
+    }
+    v1 = (uint64_t)a1 * 3184;
+    return (void *)(*(uint16_u *)(g_14a184c20 + v1) != 0xffff ? v1 + 0x14a184040 : 0);
+}

@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145401320.h"
+
+int8_t sub_145401320(void *a1, uint16_t a2, uint32_t a3)
+{
+    uint64_t v1;
+    void *v2;
+
+    v1 = (uint64_t)a2 << 2;
+    v2 = a1 + v1;
+    if (a2 == 0) {
+        return a1 != v2;
+    }
+    do {
+        if (*(uint32_u *)a1 == a3) {
+            return a1 != v2;
+        }
+        a1 = a1 + 4;
+        v1 = v1 - 4;
+    } while (v1 != 0);
+    a1 = v2;
+    return a1 != v2;
+}

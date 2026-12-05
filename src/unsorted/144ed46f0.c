@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144ed46f0.h"
+#include "unsorted/140238170.h"
+
+void sub_144ed46f0(void *a1)
+{
+    uint64_t local_18;
+
+    QueryPerformanceCounter(&local_18);
+    sub_144ed4730(f32_to_i64_trunc((float)(int64_t)(local_18 - *(uint64_u *)a1) * *(float_u *)&g_149e4f5c4));
+    return;
+}
+
+void sub_144ed4730(uint32_t a1)
+{
+    *(uint32_u *)&g_149a9d5d0 = *(uint32_u *)&g_149a9d5d0 + a1;
+    return;
+}

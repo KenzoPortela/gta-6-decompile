@@ -1,0 +1,45 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140793d40.h"
+#include "unsorted/14073a4f0.h"
+#include "unsorted/144da6540.h"
+#include "unsorted/145073c10.h"
+#include "unsorted/14520b510.h"
+
+void class_1465b7c80::vf5()
+{
+    uint8_t v1;
+
+    sub_14073de60(this);
+    v1 = *(uint16_u *)(((char *)(sub_145073c10())) + 548);
+    if ((uint8_t)sub_140793d90(v1) != 0) {
+        this->f0x220_16 = 0;
+        this->f0x21c_32 = 0;
+        return;
+    }
+    this->sub_140793da0(); return;
+}
+
+int8_t sub_140793d90(uint8_t a1)
+{
+    return (a1 & 0xc) != 0;
+}
+
+void class_1465b7c80::sub_140793da0()
+{
+    struct s_140793da0_32 *v1;
+    uint32_t v2;
+    struct s_140793da0_35 *v3;
+
+    this->f0x220_16 = 0;
+    this->f0x21c_32 = 0;
+    v1 = (struct s_140793da0_32 *)sub_14073f270();
+    if (v1 != NULL) {
+        this->f0x220_8 = v1->f0x1344_8;
+        v2 = *(uint32_u *)(((char *)(sub_14520d610())) + 156);
+        v3 = ((struct s_140793da0_35 *)(*(ptr_u *)(((char *)(sub_144da6540(v2))) + 4272)));
+        this->f0x221_8 = v3->f0xfa4_8;
+        this->f0x21c_32 = v3->f0xfc0_32;
+    }
+    return;
+}

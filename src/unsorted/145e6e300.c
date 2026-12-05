@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145e6e300.h"
+#include "unsorted/141b5cb70.h"
+#include "unsorted/141bcf780.h"
+#include "unsorted/144795490.h"
+#include "unsorted/145104ea0.h"
+#include "unsorted/1455db8cc.h"
+
+void sub_145e6e300(void)
+{
+    uint8_t local_1c[8];
+
+    *(uint8_t *)local_1c = 0;
+    *(uint32_u *)&local_1c[4] = 1;
+    sub_145105bb0(local_1c);
+    *(ptr_u *)&g_149e49868 = (void *)&g_14667a138;
+    *(uint64_u *)&g_149e49870 = 0x8451f94f;
+    *(uint8_t *)&g_149e49878 = 0;
+    sub_145105bb0(&g_149e4987c);
+    *(uint32_u *)&g_149e49880 = (*(uint32_u *)&g_149e49880 & 0xfffffff0) | (*(uint32_u *)&local_1c[4] & 0xf);
+    sub_145105bc0(&g_149e4987c, local_1c);
+    *(uint64_u *)&g_149e49888 = 0xffffffff00000000;
+    atexit(sub_1447957a0); return;
+}

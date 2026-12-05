@@ -1,0 +1,45 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144be76a0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1400f70b0.h"
+#include "unsorted/1401a5ec0.h"
+#include "unsorted/140cad3d0.h"
+#include "unsorted/144e23700.h"
+#include "unsorted/144f8d270.h"
+#include "unsorted/145647140.h"
+
+int8_t sub_144be76a0(struct s_140cad790_1 *a1, void *a2, uint128_t a3, uint8_t a4)
+{
+    struct s_1400f70b0_0 *v1;
+    int32_t v2;
+    uint64_t v3, v5;
+    void *v4;
+    uint8_t local_4098[80];
+    uint128_t local_4048;
+    uint8_t local_4038[16384];
+
+    __chkstk();
+    if (a1 == NULL) {
+        return 0;
+    }
+    v1 = *(ptr_u *)&g_14ab72e08;
+    local_4048 = *(uint128_t *)a2;
+    v2 = (uint32_t)sub_144f8d270(v1, &local_4048, a3, local_4038, 1024, 0);
+    if (v2 < 1) {
+        return 0;
+    }
+    v3 = 0;
+    do {
+        v4 = (void *)(*(uint64_u *)(*(uint64_u *)(local_4098 + v3 + 96) - 32) & 0xfffffffffffffff0);
+        if (v4 == a1) goto continue_b6;
+        if ((uint8_t)sub_144e23920(*(uint32_u *)(v4 + 156)) != 0) goto continue_b6;
+        v5 = sub_140cad6d0(v4, a1, a4, 0, 0, 0, 1, 1, 1, 1);
+        if ((uint8_t)v5 != 0) {
+            return 1;
+        }
+    continue_b6:
+        v3 = v3 + 16;
+    } while ((uint64_t)(uint32_t)v2 << 4 != v3);
+    return 0;
+}

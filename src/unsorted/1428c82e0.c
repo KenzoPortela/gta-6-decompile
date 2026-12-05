@@ -1,0 +1,27 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1428c82e0.h"
+#include "unsorted/1411348f0.h"
+#include "unsorted/142213c90.h"
+
+uint64_t sub_1428c82e0(uint64_t a1, void *a2)
+{
+    void *v1;
+    uint8_t local_208[512];
+
+    sub_1411348f0(local_208, a2);
+    v1 = (void *)CreateFileW(local_208, 0xc0000000, 3, 0, 2, 128, 0);
+    if ((uint64_t)v1 == 0xffffffffffffffff) {
+        if ((uint8_t)sub_142214c10(0) == 0) {
+            v1 = (void *)0xffffffffffffffff;
+        } else {
+            sub_142215fd0();
+            v1 = (void *)CreateFileW(local_208, 0xc0000000, 3, 0, 2, 128, 0);
+            if ((uint64_t)v1 == 0xffffffffffffffff) {
+                sub_142214c10(1);
+                v1 = (void *)0xffffffffffffffff;
+            }
+        }
+    }
+    return (uint64_t)v1;
+}

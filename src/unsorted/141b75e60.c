@@ -1,0 +1,41 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141b75e60.h"
+#include "unsorted/140034db0.h"
+#include "unsorted/1403b4de0.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/144e3f350.h"
+
+uint64_t sub_141b75e60(struct s_141b75e60_0 *a1, float a2)
+{
+    struct s_141b75e60_32 *v1;
+    uint32_t v2, v4;
+    struct s_141b75e60_33 *v3;
+
+    a1->f0xb48_32 = 2;
+    a1->f0xb00_32 = as_u32(a2);
+    a1->f0xb04_32 = 0;
+    v1 = (struct s_141b75e60_32 *)a1->f0xb10_64;
+    if (v1 != NULL) {
+        v2 = v1->f0x30_32;
+        v1->f0x30_32 = v2 - 1;
+        if (v2 == 1) {
+            sub_144e3f350(v1);
+            sub_144d9c130(v1);
+        }
+        a1->f0xb10_64 = 0;
+    }
+    a1->f0xb20_64 = 0;
+    v3 = (struct s_141b75e60_33 *)a1->f0xb18_64;
+    if (v3 != NULL) {
+        v4 = v3->f0x228_32;
+        v3->f0x228_32 = v4 - 1;
+        if (v4 == 1) {
+            v3 = (struct s_141b75e60_33 *)VCALL(v3, 0)(v3, 1);
+        }
+        a1->f0xb18_64 = 0;
+    }
+    a1->f0xb38_64 = 0;
+    a1->f0xaa8_8 = 0;
+    return (uint64_t)v3;
+}

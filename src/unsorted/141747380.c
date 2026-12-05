@@ -1,0 +1,75 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141747380.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140007d30.h"
+#include "unsorted/14003c8e0.h"
+#include "unsorted/140090e10.h"
+#include "unsorted/14014b530.h"
+#include "unsorted/1409f0620.h"
+#include "unsorted/140fdd430.h"
+#include "unsorted/144dc06e0.h"
+#include "unsorted/144e23700.h"
+#include "unsorted/144eb14c0.h"
+#include "unsorted/144f1bb50.h"
+#include "unsorted/144f2a400.h"
+
+void sub_141747380(struct s_141747380_0 *a1)
+{
+    struct s_14014b540_0 *v1;
+    struct s_141747380_32 *v2;
+
+    v1 = (struct s_14014b540_0 *)VCALL(a1, 21)(a1);
+    if (v1 == NULL) {
+        return;
+    }
+    if ((uint8_t)sub_14014b540(v1, 0x86d36840) != 0) {
+        v2 = (struct s_141747380_32 *)sub_144f1bf10(a1->f0x9c_32);
+        if (v2 != NULL) {
+            if ((uint8_t)sub_141747400(v2->f0x8_64, v2->f0x554_8) != 0) {
+                sub_140fdd430(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 2192), v2); return;
+            }
+        }
+    }
+    return;
+}
+
+int8_t sub_141747400(void *a1, uint8_t a2)
+{
+    uint64_t v1;
+    uint32_t v2;
+    struct s_141747400_32 *v3;
+    struct s_141747400_33 *v4;
+    struct s_141747400_34 *v5;
+
+    if ((a2 & 1) != 0) {
+        return 0;
+    }
+    v1 = (uint64_t)a1 & 0xfffffffffffffff0;
+    v2 = *(uint32_u *)(v1 + 156);
+    if ((uint8_t)sub_1409f07a0(v2) != 0) {
+        return 0;
+    }
+    if ((uint8_t)sub_144f2a400(v2, *(uint32_u *)(v1 + 232)) != 0) {
+        return 0;
+    }
+    v3 = (struct s_141747400_32 *)sub_144eb3780(v2);
+    if (v3 != NULL && v3->f0x41_8 != 0) {
+        return 0;
+    }
+    v4 = *(ptr_u *)(v1 + 32);
+    if ((v4->f0x40a_8 & 0x10) != 0 || v4->f0x1dc_32 == 12) {
+        return 0;
+    }
+    if ((uint8_t)sub_144dc1de0(v2) != 0) {
+        v5 = (struct s_141747400_34 *)sub_144eb3750(v2);
+        if (v5 != NULL) {
+            v5 = (struct s_141747400_34 *)sub_144e23920(v5->f0x9c_32);
+            if ((uint8_t)(uint64_t)v5 != 0) {
+                return 0;
+            }
+        }
+        return 1;
+    }
+    return 0;
+}

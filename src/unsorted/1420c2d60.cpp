@@ -1,0 +1,31 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1420c2d60.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140066af0.h"
+#include "unsorted/14020c490.h"
+#include "unsorted/140828960.h"
+#include "unsorted/1411519c0.h"
+#include "unsorted/141ac67f0.h"
+#include "unsorted/144db7a60.h"
+#include "unsorted/145430e70.h"
+
+void class_1465c8910::vf4()
+{
+    struct s_1420c2d60_32 *v1;
+    struct s_1420c2d60_33 *v2;
+
+    v1 = (struct s_1420c2d60_32 *)this->f0x10_64;
+    v2 = (struct s_1420c2d60_33 *)sub_144db7a60(v1);
+    if (v2 != NULL) {
+        if ((uint8_t)sub_145430e70(v2->f0x9c_32, 7) != 0) {
+            sub_141151a20(((void *)(*(uint64_u *)(*(uint64_u *)&g_149feefc8 + 280))), *(uint32_u *)(v1->f0x10_64 + 156), this, *(uint32_u *)&g_149a9e9d8); return;
+        }
+    }
+    return;
+}
+
+void class_1465c8910::vf6()
+{
+    sub_140829890(((void *)(*(uint64_u *)(*(uint64_u *)&g_149feefc8 + 280))), *(uint32_u *)(*(uint64_u *)(this->f0x10_64 + 16) + 156), ((struct class_14647da00 *)(this)), *(uint32_u *)&g_149a9e9d8); return;
+}

@@ -1,0 +1,23 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fc1d90.h"
+#include "unsorted/140052c00.h"
+#include "unsorted/140acd510.h"
+#include "unsorted/144d9a260.h"
+
+void sub_141fc1d90(void)
+{
+    struct s_141fc1d90_32 *v1;
+    uint64_t v2;
+
+    v1 = (struct s_141fc1d90_32 *)sub_144d9c160(52);
+    if (v1 != NULL) {
+        v2 = 0;
+        do {
+            sub_140acd510((void *)v1 + v2);
+            v2 = v2 + 12;
+        } while (v2 != 48);
+        v1->f0x30_32 = 0;
+    }
+    return;
+}

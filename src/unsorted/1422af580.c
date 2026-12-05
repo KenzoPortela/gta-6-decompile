@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1422af580.h"
+#include "unsorted/14031a7b0.h"
+
+void sub_1422af580(uint64_t a1, void *a2, void *a3)
+{
+    *(uint32_u *)a2 = *(uint32_u *)&g_148fdc560;
+    *(uint32_u *)a3 = *(uint32_u *)&g_1491ac9fc;
+    return;
+}

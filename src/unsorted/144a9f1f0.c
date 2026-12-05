@@ -1,0 +1,53 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144a9f1f0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140007b80.h"
+#include "unsorted/14000ae60.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/140682120.h"
+#include "unsorted/140d35050.h"
+#include "unsorted/144f2aa50.h"
+#include "unsorted/14518c6d0.h"
+
+void sub_144a9f1f0(struct s_144a9f1f0_0 *a1, uint32_t a2, float a3)
+{
+    uint64_t v1, v2;
+    struct s_144a9f1f0_32 *v3;
+    struct s_144a9f1f0_33 *v4;
+    uint32_t v5;
+    struct s_144a9f1f0_34 *v6;
+    int32_t v7;
+    uint8_t local_48[16];
+
+    v1 = a1->f0x0_64;
+    v2 = a1->f0x8_64;
+    *(uint64_u *)local_48 = v1;
+    *(uint64_u *)&local_48[8] = v2;
+    if (v1 == 0) {
+        return;
+    }
+    v3 = (struct s_144a9f1f0_32 *)sub_140d35050(local_48);
+    if (((a2 > 2) | (v3 == NULL)) != 0) {
+        return;
+    }
+    v4 = (struct s_144a9f1f0_33 *)sub_14518cf60(v3->f0x9c_32);
+    if (v4 == NULL) {
+        return;
+    }
+    if ((int32_t)v4->f0x24_32 < 1) {
+        return;
+    }
+    v5 = 0;
+    do {
+        v6 = (struct s_144a9f1f0_34 *)sub_144f2e340(v4->f0x28_64, v5);
+        if (v6 == NULL) goto continue_b8;
+        if ((uint32_t)VCALL(v6, 8)(v6, v5)   == 3) {
+            *(float_u *)(sub_140682120(v6->f0x20_64, (uint16_t)a2) + 8) = a3;
+        }
+    continue_b8:
+        v7 = v5 + 1;
+        v5 = v7;
+    } while ((int32_t)v5 < (int32_t)v4->f0x24_32);
+    return;
+}

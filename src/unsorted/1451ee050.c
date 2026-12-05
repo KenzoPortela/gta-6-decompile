@@ -1,0 +1,38 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1451ee050.h"
+#include "unsorted/14002cd70.h"
+#include "unsorted/14002eb40.h"
+#include "unsorted/1451ee0e0.h"
+
+void *sub_1451ee050(uint64_t a1)
+{
+    uint64_t v1;
+    struct s_1451ee0e0_0 *v2;
+    struct s_1451ee050_33 *v3;
+    uint16_t v4, v5, v6, v7;
+
+    if ((uint16_t)(a1 >> 32) == 0xfffe) {
+        return NULL;
+    }
+    v1 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)a1 << 4);
+    if (*(uint16_u *)(v1 + 8) != (uint16_t)(a1 >> 16)) {
+        return NULL;
+    }
+    v2 = *(ptr_u *)v1;
+    if (v2 == NULL) {
+        return NULL;
+    }
+    v3 = (struct s_1451ee050_33 *)sub_1451ee0e0(v2);
+    if (v3 == NULL) {
+        return NULL;
+    }
+    v4 = v3->f0x22_16;
+    v5 = v3->f0x20_16;
+    v6 = v5 + (uint32_t)(a1 >> 32);
+    v7 = v4 - v5;
+    if ((v7 > (uint16_t)(a1 >> 32) && v6 < v4) || ((v7 > (uint16_t)(a1 >> 32)) & (v6 < v4)) == 1) {
+        return (void *)(((uint32_t)((uint64_t)v6 * 5) << 4) + *(uint64_u *)(v3->f0x10_64 + 32));
+    }
+    return NULL;
+}

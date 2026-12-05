@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14237c0b0.h"
+#include "unsorted/1422ebcc0.h"
+#include "unsorted/1422ebd00.h"
+
+void sub_14237c0b0(uint64_t a1, struct class_1461b1a00 *a2)
+{
+    ((struct class_1461b1a00 *)(a2))->dtor(); return;
+}

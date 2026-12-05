@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144e73670.h"
+#include "unsorted/1400063f0.h"
+#include "unsorted/140054df0.h"
+
+uint64_t sub_144e73670(void)
+{
+    struct s_144e73670_33 *v1;
+    uint64_t v2;
+
+    if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) != 1) {
+        v1 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+        v1->f0x1440_8 = 1;
+        v2 = sub_1400063f0();
+        v1->f0x1438_64 = v2;
+    } else {
+        v2 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5176);
+    }
+    return v2;
+}

@@ -1,0 +1,38 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1427d8cd0.h"
+#include "unsorted/140008d70.h"
+#include "unsorted/140863ea0.h"
+#include "unsorted/14402c550.h"
+
+void class_1462f62e0__vf1(uint64_t a1, void *a2)
+{
+    uint32_t v1;
+    uint32_t local_18;
+    uint32_t local_14;
+
+    sub_1427d8d40(&local_14);
+    v1 = *(uint32_u *)a2;
+    if (local_14 != v1) {
+        local_18 = v1;
+        sub_14402c660((struct class_146209118 *)__noarg, &local_18);
+    }
+    return;
+}
+
+void class_1462f62e0__vf2(uint64_t a1, void *a2)
+{
+    sub_1427d8d40(a2);
+    return;
+}
+
+void sub_1427d8d30(struct class_1462f1330 *a1)
+{
+    sub_140864100(a1, 0xff420245); return;
+}
+
+void sub_1427d8d40(void *a1)
+{
+    *(uint32_u *)a1 = *(uint32_u *)&g_146919ee8;
+    return;
+}

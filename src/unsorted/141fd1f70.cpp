@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fd1f70.h"
+#include "unsorted/1401f1590.h"
+
+void *class_1463536a0::vf16(void *a2)
+{
+    void *v1, *v2;
+
+    v1 = ((char *)((void *)this)) + 480;
+    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v1)) & 7) != 0) {
+        *(uint128_t *)a2 = *(uint128_t *)v1;
+    } else {
+        v2 = *(ptr_u *)(this->f0x68_64 + 24);
+        if (v2 == NULL) {
+            *(uint128_t *)a2 = 0;
+        } else {
+            VCALL(v2, 4)(v2);
+        }
+    }
+    return a2;
+}

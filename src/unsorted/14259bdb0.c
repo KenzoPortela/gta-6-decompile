@@ -1,0 +1,87 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14259bdb0.h"
+#include "unsorted/140007980.h"
+#include "unsorted/14004c030.h"
+#include "unsorted/140494cd0.h"
+#include "unsorted/140682040.h"
+
+int32_t sub_14259bdb0(void *a1, uint32_t a2, float a3, float a4, uint32_t a5, uint32_t a6, uint64_t a7, uint32_t a8, uint8_t a9, uint8_t a10, uint32_t a11)
+{
+    uint8_t v1, v2, v25, v26;
+    uint32_t v3, v5, v6, v7, v9;
+    void *v4, *v18, *v19, *v20, *v21, *v23, *v24;
+    uint64_t v8, v11, v13, v14, v15, v17;
+    int32_t v10;
+    struct s_14259bdb0_32 *v12;
+    bool v16;
+    v256_t v22;
+
+    v1 = a10;
+    v2 = a9;
+    v3 = a11;
+    v4 = (void *)a7;
+    v5 = a8;
+    v6 = a6;
+    v7 = a5;
+    v8 = sub_140682040(&g_14ab468c0, a2);
+    if ((int32_t)v8 < 0) {
+        return v8;
+    }
+    if (v7 == v6) {
+        v9 = v7;
+    } else {
+        v10 = v6 + 1;
+        v11 = (int64_t)v10 * 715827883;
+        v9 = v10 - ((uint32_t)(v11 >> 34) + (uint32_t)(v11 >> 63)) * 24;
+    }
+    v12 = *(ptr_u *)&g_149aae3e0;
+    v13 = v12->f0x20_64;
+    for (;;) {
+        if ((uint32_t)v13 == 0xfffffe) break;
+        v14 = (uint64_t)(uint32_t)v13 << 2;
+        v15 = v12->f0x20_64;
+        v16 = v13 == v15;
+        v12->f0x20_64 = v16 ? (*(uint32_u *)(v12->f0x28_64 + v14) & 0xffffff) | (v13 & 0xffffffff00000000) : v15;
+        if (v13 == v15) {
+            v12->f0x10_32 = v12->f0x10_32 + 1;
+            v17 = v12->f0x28_64 + v14;
+            *(uint32_u *)v17 = *(uint32_u *)v17 | v12->f0x30_32;
+            v18 = (void *)v12->f0x0_64;
+            if (v18 == NULL) break;
+            v19 = v18 + v12->f0x8_32 * (uint32_t)v13;
+            if (v12->f0x18_64 != 0) {
+                sub_14004c030(v12, v19);
+            }
+            *(ptr_u *)v19 = "pH";
+            v20 = v19 + 48;
+            *(uint64_u *)v20 = 0x7f7fffff7f7fffff;
+            *(uint64_u *)(v20 + 8) = 0x7f7fffff7f7fffff;
+            v21 = v19 + 64;
+            *(uint64_u *)v21 = 0xff7fffffff7fffff;
+            *(uint64_u *)(v21 + 8) = 0xff7fffffff7fffff;
+            *(uint128_t *)v20 = *(uint128_t *)a1;
+            *(uint128_t *)v21 = *(uint128_t *)(a1 + 16);
+            *(float_u *)(v19 + 12) = a3 * 0.01f;
+            *(float_u *)(v19 + 16) = a4;
+            *(uint32_u *)(v19 + 8) = v8;
+            *(uint32_u *)(v19 + 20) = v7;
+            *(uint32_u *)(v19 + 24) = v9;
+            v22 = *(v256_u *)v4;
+            *(v256_u *)(v19 + 112) = *(v256_u *)(v4 + 32);
+            *(v256_u *)(v19 + 80) = v22;
+            *(uint32_u *)(v19 + 28) = v5;
+            v23 = v19 + 144;
+            *(uint8_t *)v23 = (*(uint8_t *)v23 & 0xfe) + v2;
+            v24 = v19 + 36;
+            v25 = *(uint8_t *)v24;
+            *(uint32_u *)(v19 + 32) = v3;
+            v26 = (v25 & 0xfc) + v1;
+            *(uint8_t *)v24 = (((a2 == 0xde969e50) | (a2 == 0xae3ba771)) << 1) | v26;
+            *(uint8_t *)&g_14ab47f59 = 0;
+            return ((uint64_t)"pH" & 0xffffffffffffff00) | v26;
+        }
+        v13 = v16 ? v13 : v15;
+    }
+    __trap("bp");
+}

@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144c5d710.h"
+#include "unsorted/1413916d0.h"
+#include "unsorted/144f97130.h"
+
+void sub_144c5d710(uint64_t a1)
+{
+    ((struct class_146706f70 *)((struct class_146706f70 *)sub_144f97130(552)))->ctor(a1); return;
+}

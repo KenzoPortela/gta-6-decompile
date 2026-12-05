@@ -1,0 +1,65 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1453587f0.h"
+#include "unsorted/140005420.h"
+#include "unsorted/1400f0e10.h"
+#include "unsorted/1401881b0.h"
+#include "unsorted/140657760.h"
+#include "unsorted/140657880.h"
+#include "unsorted/1406578a0.h"
+
+void sub_1453587f0(struct s_1453587f0_0 *a1, uint32_t a2)
+{
+    uint32_t v1;
+    uint64_t v2;
+    uint8_t v3;
+    uint64_t local_28;
+
+    v1 = a1->f0x90_32;
+    sub_1453588a0(a1->f0x48_64, &local_28);
+    v2 = local_28;
+    if (v2 == 0) {
+        return;
+    }
+    v3 = a1->f0x88_64;
+    if ((v3 & 8) != 0) {
+        if ((v1 >> (a2 & 0x1f)) & 1) {
+            sub_140657ef0(a1, v2, a2);
+            v3 = a1->f0x88_64;
+        }
+    }
+    if ((v3 & 0x10) != 0 && ((v1 >> ((uint8_t)a2 & 0x1f)) & 0x200) != 0) {
+        sub_1453588c0(a1, v2, a2);
+        v3 = a1->f0x88_64;
+    }
+    if ((v3 & 0x20) != 0) {
+        if ((v1 >> ((uint8_t)a2 & 0x1f) >> 18) & 1) {
+            sub_140657880(a1); return;
+        }
+    }
+    return;
+}
+
+uint64_t sub_1453588a0(struct s_1453588a0_0 *a1, void *a2)
+{
+    uint64_t v1;
+
+    if (a1 == NULL) {
+        *(uint64_u *)a2 = 0;
+        return 0;
+    }
+    v1 = a1->f0x30_64;
+    *(uint64_u *)a2 = v1;
+    return v1;
+}
+
+void sub_1453588c0(struct class_146703e10 *a1, struct s_140241990_0 *a2, uint64_t a3)
+{
+    uint64_t v1;
+
+    v1 = (uint64_t)a1->vt->vf41;
+    if (v1 != (uint64_t)class_146703e10__vf41) {
+        ((fn_t)v1)(a1, a2, a3, class_146703e10__vf41); return;
+    }
+    class_146703e10__vf41(a1, a2, a3); return;
+}

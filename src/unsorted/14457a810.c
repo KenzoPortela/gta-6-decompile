@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14457a810.h"
+#include "unsorted/1445636a0.h"
+#include "unsorted/144d9a260.h"
+
+struct class_146632fc0 *sub_14457a810(struct class_146632fc0 *a1, uint32_t a2)
+{
+    void *v1;
+
+    a1->vt = (void *)&g_146632fc0;
+    v1 = (void *)a1->f0x8_64;
+    if (v1 != NULL) {
+        VCALL(v1, 2)(v1);
+    }
+    if (a2 != 0) {
+        sub_144d9c130(a1);
+    }
+    return a1;
+}

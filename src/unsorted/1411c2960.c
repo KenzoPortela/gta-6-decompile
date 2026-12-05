@@ -1,0 +1,27 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1411c2960.h"
+
+int32_t sub_1411c2960(uint64_t a1, void *a2)
+{
+    uint64_t v1, v2;
+    uint32_t v3, v5;
+    int8_t v4;
+
+    v1 = *(uint64_u *)a2 + 1;
+    v2 = 0;
+    v3 = 0;
+    for (;;) {
+        *(uint64_u *)a2 = v1;
+        v4 = *(uint8_t *)(a1 + v1 - 1);
+        v5 = v3 | (((uint32_t)(uint8_t)v4 & 0x7f) << ((uint8_t)v2 & 0x1f));
+        if ((((uint32_t)v2 > 24) | (v4 > -1)) != 1) {
+            v1 = v1 + 1;
+            v2 = (uint32_t)(v2 + 7);
+            v3 = v5;
+        } else {
+            break;
+        }
+    }
+    return v5;
+}

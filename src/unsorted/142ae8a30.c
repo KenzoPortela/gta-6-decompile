@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142ae8a30.h"
+
+int8_t sub_142ae8a30(uint64_t a1, uint32_t a2)
+{
+    return (a2 == -1) | (a2 == 12);
+}

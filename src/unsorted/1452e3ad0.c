@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1452e3ad0.h"
+#include "unsorted/1452e3b10.h"
+
+void *sub_1452e3ad0(uint32_t a1)
+{
+    uint64_t v1;
+    uint32_t v2;
+
+    v1 = sub_1452e3b10();
+    v2 = a1 - 1;
+    return (void *)(v1 + (v2 < 3 ? (uint64_t)v2 * 168 + 344 : 176));
+}

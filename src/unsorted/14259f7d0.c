@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14259f7d0.h"
+
+void sub_14259f7d0(uint64_t a1, void *a2)
+{
+    *(uint64_u *)a2 = bswap64(a1);
+    return;
+}

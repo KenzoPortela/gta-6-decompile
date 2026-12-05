@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142daffb0.h"
+
+int32_t sub_142daffb0(uint32_t a1)
+{
+    return (a1 & 8) >> 3;
+}

@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1422e9c00.h"
+#include "unsorted/140013790.h"
+#include "unsorted/1400bc0e0.h"
+#include "unsorted/14080bcf0.h"
+#include "unsorted/144faf710.h"
+
+struct s_1422e9c00_0 *sub_1422e9c00(struct s_1422e9c00_0 *a1, uint32_t a2)
+{
+    void *v1;
+
+    a1->f0x0_64 = (uint64_t)&g_1466259a0;
+    a1->f0x10_64 = (uint64_t)&g_1466259f8;
+    v1 = (void *)a1->f0x18_64;
+    if (v1 != NULL) {
+        VCALL(v1, 0)(v1, 1);
+    }
+    a1->f0x0_64 = (uint64_t)&g_146209118;
+    sub_144faf870(a1);
+    if (a2 != 0) {
+        sub_1400bc0e0(a1);
+    }
+    return a1;
+}

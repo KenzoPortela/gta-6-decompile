@@ -1,0 +1,34 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1440963e0.h"
+#include "unsorted/1401bd1f0.h"
+#include "unsorted/144090350.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1440963e0(void)
+{
+    struct class_1465a3130 *v1;
+
+    v1 = (struct class_1465a3130 *)sub_144d9c160(48);
+    if (v1 != NULL) {
+        ((struct class_1465a3130 *)(v1))->ctor();
+    }
+    return;
+}
+
+void sub_144096410(uint64_t a1, struct class_1465a3130 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_1465a3130 *)(a2))->ctor(); return;
+}
+
+struct class_1465a3130 *class_1465a3130::ctor()
+{
+    this->vt = ((struct class_1465a3130_vtbl *)((void *)&g_1465a3800));
+    sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)this)) + 8)), 0, 0);
+    this->vt = ((struct class_1465a3130_vtbl *)((void *)&g_1465a3130));
+    *(uint128_t *)(((char *)((void *)this)) + 32) = 0;
+    return this;
+}

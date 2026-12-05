@@ -1,0 +1,64 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141868520.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/1401d5fa0.h"
+#include "unsorted/140438fa0.h"
+#include "unsorted/1405b6930.h"
+#include "unsorted/1407926a0.h"
+#include "unsorted/144d9dab0.h"
+#include "unsorted/1453c5d00.h"
+#include "unsorted/145f0bfa0.h"
+
+void sub_141868520(uint32_t a1)
+{
+    uint32_t v1, v5, v6, v7;
+    uint64_t v2, v4, v9;
+    struct s_1453c5d00_1 *v3;
+    void *v8;
+
+    sub_140004b40(&g_149af5740);
+    v1 = *(uint32_u *)&g_149af5764;
+    if (v1 != 0) {
+        v2 = (uint64_t)v1 * 0x27f0;
+        v3 = (struct s_1453c5d00_1 *)&g_149af7f70;
+        v4 = v2;
+        do {
+            if (*(uint32_u *)((void *)v3 - 0x2800) != a1) goto continue_141868564;
+            if (v4 == 0x27f0) {
+                v5 = v1;
+            } else {
+                for (;;) {
+                    *(uint32_u *)((void *)v3 - 0x2800) = *(uint32_u *)((void *)v3 - 16);
+                    sub_1453c5d00((void *)v3 - 0x27f0, v3);
+                    if ((uint64_t)v3 + 0x27e0 != v2 + (uint64_t)&g_149af5770) {
+                        v3 = (void *)v3 + 0x27f0;
+                    } else {
+                        break;
+                    }
+                }
+                v5 = *(uint32_u *)&g_149af5764;
+            }
+            v6 = v5 - 1;
+            *(uint32_u *)&g_149af5764 = v6;
+            sub_1405b7c30((void *)&g_149af5780 + (uint64_t)v6 * 0x27f0);
+            break;
+        continue_141868564:
+            v3 = (void *)v3 + 0x27f0;
+            v4 = v4 - 0x27f0;
+        } while (v4 != 0);
+    }
+    v7 = *(uint32_u *)&g_149b95374;
+    if (v7 == 0) {
+        sub_144d9dab0(&g_149af5740); return;
+    }
+    v8 = (void *)&g_149b95380;
+    v9 = (uint64_t)v7 * 0x27f0;
+    for (; *(uint32_u *)v8 != a1; v8 = (uint64_t)v8 + 0x27f0, v9 = v9 - 0x27f0) {
+        if (v9 == 0x27f0) {
+            sub_144d9dab0(&g_149af5740); return;
+        }
+    }
+    sub_145f0bfa0(&g_149b95370, v8);
+    sub_144d9dab0(&g_149af5740); return;
+}

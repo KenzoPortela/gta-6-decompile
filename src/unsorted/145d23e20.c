@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145d23e20.h"
+#include "unsorted/14014ede0.h"
+#include "unsorted/145402560.h"
+#include "unsorted/1458215c0.h"
+
+void sub_145d23e20(struct s_1458215c0_0 *a1)
+{
+    sub_1458215c0(a1);
+    sub_145402560((void *)a1 + 296); return;
+}

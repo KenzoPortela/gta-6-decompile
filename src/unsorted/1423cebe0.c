@@ -1,0 +1,36 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1423cebe0.h"
+#include "unsorted/1406f8830.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1423cebe0(void)
+{
+    struct s_1423cec20_0 *v1;
+
+    v1 = (struct s_1423cec20_0 *)sub_144d9c160(256);
+    if (v1 != NULL) {
+        sub_1423cec20(v1);
+    }
+    return;
+}
+
+void sub_1423cec10(uint64_t a1, struct s_1423cec20_0 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    sub_1423cec20(a2); return;
+}
+
+struct s_1423cec20_0 *sub_1423cec20(struct s_1423cec20_0 *a1)
+{
+    *(v256_u *)((void *)a1 + 20) = v256(0, 0, 0, 0);
+    *(v256_u *)a1 = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a1 + 120) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a1 + 56) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a1 + 88) = v256(0, 0, 0, 0);
+    a1->f0x97_32 = 0;
+    sub_1406f8830((void *)a1 + 156);
+    return a1;
+}

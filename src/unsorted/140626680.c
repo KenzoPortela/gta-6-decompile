@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140626680.h"
+#include "unsorted/1400044d0.h"
+#include "unsorted/140626730.h"
+#include "unsorted/1406bd310.h"
+
+void sub_140626680(void *a1, void *a2)
+{
+    uint128_t local_18;
+
+    local_18 = *(uint128_t *)a2;
+    sub_1406266a0(a1, &local_18);
+    return;
+}
+
+void sub_1406266a0(void *a1, void *a2)
+{
+    uint128_t local_18;
+
+    local_18 = *(uint128_t *)a2;
+    sub_1406266d0(a1 + 0x1a4e0, &local_18);
+    return;
+}
+
+void sub_1406266d0(struct s_1406266d0_0 *a1, struct s_1406266d0_1 *a2)
+{
+    void *v1;
+    uint128_t local_38;
+    uint128_t local_28;
+
+    v1 = (void *)a1 + 2064;
+    local_28 = *(uint128_t *)a2;
+    sub_1406becb0(v1, &local_28);
+    a2->f0x8_f32 = a2->f0x8_f32 * *(float_u *)(a1->f0x758_64 + 0x19a80);
+    local_38 = *(uint128_t *)a2;
+    sub_140626730(v1, &local_38);
+    return;
+}

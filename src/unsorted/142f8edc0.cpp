@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142f8edc0.h"
+#include "unsorted/1403b4de0.h"
+#include "unsorted/1403c84d0.h"
+#include "unsorted/142fb0350.h"
+
+void class_1463b5c60::vf5(uint8_t a2)
+{
+    struct s_142f8edc0_32 *v1;
+
+    v1 = (struct s_142f8edc0_32 *)((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf5(a2);
+    if (v1 != NULL) {
+        if ((uint32_t)VCALL(v1, 6)(v1)   == 3) {
+            v1->f0x2940_16 = this->f0x2940_16;
+        }
+    }
+    return;
+}

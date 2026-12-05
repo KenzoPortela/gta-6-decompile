@@ -1,0 +1,59 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14235a5d0.h"
+#include "unsorted/1416f6f60.h"
+#include "unsorted/1422fd1e0.h"
+
+void class_146687850::vf0(void *a2)
+{
+    uint32_t v1;
+    uint32_t local_20;
+    uint32_t local_1c;
+
+    sub_14235a610(&local_1c);
+    v1 = *(uint32_u *)a2;
+    if (local_1c != v1) {
+        local_20 = v1;
+        class_1466878a0__vf0(((uint64_t)((struct class_1466878a0 *)__noarg)), &local_20);
+    }
+    return;
+}
+
+void sub_14235a610(void *a1)
+{
+    *(uint32_u *)a1 = 0xc87a5942;
+    return;
+}
+
+void *class_146687850__vf1(uint64_t a1, void *a2)
+{
+    sub_14235a610(a2);
+    return a2;
+}
+
+void class_146687990::vf0(void *a2)
+{
+    uint32_t v1;
+    uint32_t local_20;
+    uint32_t local_1c;
+
+    sub_1416f6f60(&local_1c);
+    v1 = *(uint32_u *)a2;
+    if (local_1c != v1) {
+        local_20 = v1;
+        ((struct class_146687850 *)((struct class_146687850 *)__noarg))->vf0(&local_20);
+    }
+    return;
+}
+
+void *class_146687990__vf1(uint64_t a1, void *a2)
+{
+    sub_1416f6f60(a2);
+    return a2;
+}
+
+void *sub_14235a6a0(uint64_t a1, void *a2)
+{
+    class_146687850__vf1(((uint64_t)((struct class_146687850 *)__noarg)), a2);
+    return a2;
+}

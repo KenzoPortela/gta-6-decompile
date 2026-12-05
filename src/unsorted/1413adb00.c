@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1413adb00.h"
+#include "unsorted/1413adb20.h"
+
+int8_t sub_1413adb00(uint64_t a1)
+{
+    uint128_t v1;
+
+    ((void (*)(FD_ANYARGS))sub_1413adb20)(a1,   &v1);
+    return as_f32((uint32_t)v1) > 0.0f;
+}

@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1430fec30.h"
+#include "unsorted/1400919e0.h"
+
+void sub_1430fec30(struct s_1430fec30_0 *a1, uint64_t a2, uint8_t a3)
+{
+    uint64_t v1;
+
+    if (a3 != 0) {
+        v1 = a2 | a1->f0x10_64;
+    } else {
+        v1 = ~a2 & a1->f0x10_64;
+    }
+    a1->f0x10_64 = v1;
+    return;
+}

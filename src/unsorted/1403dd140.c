@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1403dd140.h"
+
+void sub_1403dd140(void)
+{
+    sub_1403dd150(); return;
+}
+
+int8_t sub_1403dd150(void)
+{
+    return *(uint32_u *)&g_1476d4794 != *(uint32_u *)&g_1476d4798;
+}

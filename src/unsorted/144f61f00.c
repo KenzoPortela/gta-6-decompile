@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144f61f00.h"
+
+int32_t sub_144f61f00(void *a1)
+{
+    struct s_144f61f00_34 *v1;
+    uint32_t v2;
+
+    v1 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5240);
+    if (v1 != NULL) {
+        v2 = *(uint32_u *)(v1->f0x8_64 + 840);
+        *(uint32_u *)a1 = v2;
+        return v2;
+    }
+    *(uint32_u *)a1 = 0;
+    return 0;
+}

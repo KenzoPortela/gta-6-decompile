@@ -1,0 +1,63 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14442c400.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/14442c390.h"
+#include "unsorted/144dc06e0.h"
+#include "unsorted/144e6d7e0.h"
+#include "unsorted/144f20050.h"
+#include "unsorted/144ffa120.h"
+
+int8_t class_146600e30::vf4(struct s_14004dc20_0 *a2)
+{
+    struct s_14442c400_32 *v1;
+    void *v2;
+    struct s_144ffa120_0 *v3;
+    uint64_t v4;
+    uint128_t v5, v6, v8, v9, v10, v11, v13;
+    float v7, v12;
+    uint8_t local_48[16];
+    uint128_t local_38;
+
+    v1 = (struct s_14442c400_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    v2 = (void *)sub_144e6ea20(a2, this->f0x14_32);
+    if (((v2 == NULL) | (v1 == NULL)) != 0) {
+        return 0;
+    }
+    v3 = (struct s_144ffa120_0 *)sub_144f20050(v1->f0x9c_32);
+    if (v3 == NULL) {
+        return 0;
+    }
+    v4 = ((uint64_t)(sub_144ffa120(v3, v2)));
+    if (v4 == 0) {
+        return 0;
+    }
+    v5 = *(uint128_t *)(v4 + 400);
+    local_38 = *(uint128_t *)(((char *)(v2)) + 112);
+    sub_144dc3790(&local_38, local_48);
+    if (this->f0x20_8 == 1) {
+        *(uint128_t *)local_48 = v_shuffle32x4(0, *(uint128_u *)local_48, 0, 1, 6, 7);
+        v5 = v_shuffle32x4(v5, 0, 4, 5, 2, 3);
+    }
+    if (this->f0x21_8 == 1) {
+        *(uint32_u *)&local_48[8] = 0;
+        v5 = v_shuffle32x4(v5, 0, 0, 1, 6, 3);
+    }
+    v6 = v_fsub32x4(v5, *(uint128_u *)local_48);
+    v7 = this->f0x1c_f32;
+    v8 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
+    v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
+    v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
+    if (0.0f > v7 || (v11 = (uint128_t)as_u32(v7 * v7), (v_fcmp_uge32x4(v10, v_shuffle32x4(v11, v11, 0, 0, 0, 0)) & u128(0x8000000080000000, 0x8000000080000000)) == 0)) {
+        v12 = this->f0x18_f32;
+        if (!(0.0f > v12)) {
+            v13 = (uint128_t)as_u32(v12 * v12);
+            if ((v_fcmp_uge32x4(v_shuffle32x4(v13, v13, 0, 0, 0, 0), v10) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+                return 0;
+            }
+        }
+        return 1;
+    }
+    return 0;
+}

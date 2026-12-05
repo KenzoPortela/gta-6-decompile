@@ -1,0 +1,80 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145669a15.h"
+#include "unsorted/140989c90.h"
+#include "unsorted/14218ff2c.h"
+
+struct s_145669a15_1 *sub_145669a15(struct s_145669a15_0 *a1, struct s_145669a15_1 *a2, uint64_t a3)
+{
+    uint64_t v1, v2, v4, v6, v7, v9, v11, v12, v14, v16, v17, v19, v21, v22, v24, v26, v27, v29, v31,
+        v32, v34, v36, v37, v39, v41, v42, v44, v46, v47, v49, v51, v52, v54, v56, v57, v59, v61, v62,
+        v64, v66, v67, v69, v71, v72, v73, v75, v76;
+    bool v3, v5, v8, v10, v13, v15, v18, v20, v23, v25, v28, v30, v33, v35, v38, v40, v43, v45, v48, v50,
+        v53, v55, v58, v60, v63, v65, v68, v70, v74;
+
+    v1 = a2->f0x0_64;
+    a1->f0x0_64 = a3 * v1;
+    v2 = a2->f0x8_64;
+    __unknown("unlifted adcx",   a3 * v2,   mulhi_u64(a3, v1),   0,   &v3,   &v4);
+    __unknown("unlifted adox",   mulhi_u64(a3, v2),   0,   0,   &v5,   &v6);
+    a1->f0x8_64 = v4;
+    v7 = a2->f0x10_64;
+    __unknown("unlifted adcx",   a3 * v7,   v6,   v3,   &v8,   &v9);
+    __unknown("unlifted adox",   mulhi_u64(a3, v7),   0,   v5,   &v10,   &v11);
+    a1->f0x10_64 = v9;
+    v12 = a2->f0x18_64;
+    __unknown("unlifted adcx",   a3 * v12,   v11,   v8,   &v13,   &v14);
+    __unknown("unlifted adox",   mulhi_u64(a3, v12),   0,   v10,   &v15,   &v16);
+    a1->f0x18_64 = v14;
+    v17 = a2->f0x20_64;
+    __unknown("unlifted adcx",   a3 * v17,   v16,   v13,   &v18,   &v19);
+    __unknown("unlifted adox",   mulhi_u64(a3, v17),   0,   v15,   &v20,   &v21);
+    a1->f0x20_64 = v19;
+    v22 = a2->f0x28_64;
+    __unknown("unlifted adcx",   a3 * v22,   v21,   v18,   &v23,   &v24);
+    __unknown("unlifted adox",   mulhi_u64(a3, v22),   0,   v20,   &v25,   &v26);
+    a1->f0x28_64 = v24;
+    v27 = a2->f0x30_64;
+    __unknown("unlifted adcx",   a3 * v27,   v26,   v23,   &v28,   &v29);
+    __unknown("unlifted adox",   mulhi_u64(a3, v27),   0,   v25,   &v30,   &v31);
+    a1->f0x30_64 = v29;
+    v32 = a2->f0x38_64;
+    __unknown("unlifted adcx",   a3 * v32,   v31,   v28,   &v33,   &v34);
+    __unknown("unlifted adox",   mulhi_u64(a3, v32),   0,   v30,   &v35,   &v36);
+    a1->f0x38_64 = v34;
+    v37 = a2->f0x40_64;
+    __unknown("unlifted adcx",   a3 * v37,   v36,   v33,   &v38,   &v39);
+    __unknown("unlifted adox",   mulhi_u64(a3, v37),   0,   v35,   &v40,   &v41);
+    a1->f0x40_64 = v39;
+    v42 = a2->f0x48_64;
+    __unknown("unlifted adcx",   a3 * v42,   v41,   v38,   &v43,   &v44);
+    __unknown("unlifted adox",   mulhi_u64(a3, v42),   0,   v40,   &v45,   &v46);
+    a1->f0x48_64 = v44;
+    v47 = a2->f0x50_64;
+    __unknown("unlifted adcx",   a3 * v47,   v46,   v43,   &v48,   &v49);
+    __unknown("unlifted adox",   mulhi_u64(a3, v47),   0,   v45,   &v50,   &v51);
+    a1->f0x50_64 = v49;
+    v52 = a2->f0x58_64;
+    __unknown("unlifted adcx",   a3 * v52,   v51,   v48,   &v53,   &v54);
+    __unknown("unlifted adox",   mulhi_u64(a3, v52),   0,   v50,   &v55,   &v56);
+    a1->f0x58_64 = v54;
+    v57 = a2->f0x60_64;
+    __unknown("unlifted adcx",   a3 * v57,   v56,   v53,   &v58,   &v59);
+    __unknown("unlifted adox",   mulhi_u64(a3, v57),   0,   v55,   &v60,   &v61);
+    a1->f0x60_64 = v59;
+    v62 = a2->f0x68_64;
+    __unknown("unlifted adcx",   a3 * v62,   v61,   v58,   &v63,   &v64);
+    __unknown("unlifted adox",   mulhi_u64(a3, v62),   0,   v60,   &v65,   &v66);
+    a1->f0x68_64 = v64;
+    v67 = a2->f0x70_64;
+    __unknown("unlifted adcx",   a3 * v67,   v66,   v63,   &v68,   &v69);
+    __unknown("unlifted adox",   mulhi_u64(a3, v67),   0,   v65,   &v70,   &v71);
+    a1->f0x70_64 = v69;
+    v72 = a2->f0x78_64;
+    __unknown("unlifted adcx",   a3 * v72,   v71,   v68,   &v73,   &v74);
+    __unknown("unlifted adox",   mulhi_u64(a3, v72),   0,   v70,   &v75);
+    __unknown("unlifted adcx",   v75,   0,   v74,   &v76);
+    a1->f0x78_64 = v73;
+    a1->f0x80_64 = v76;
+    return a2;
+}

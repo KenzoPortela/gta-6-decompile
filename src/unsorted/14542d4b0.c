@@ -1,0 +1,46 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14542d4b0.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/1400b2530.h"
+#include "unsorted/1402191e0.h"
+#include "unsorted/1404339b0.h"
+#include "unsorted/140c03ec0.h"
+#include "unsorted/14399eff0.h"
+#include "unsorted/144e6d7e0.h"
+
+void sub_14542d4b0(struct s_14542d4b0_0 *a1, uint32_t a2)
+{
+    uint32_t v1, v5;
+    void *v2, *v3, *v6, *v7;
+    uint64_t v4;
+    struct s_1402191e0_0 *v8;
+    uint8_t local_19;
+
+    v1 = a1->f0x40e4_32;
+    if (v1 != 0) {
+        v2 = (void *)a1->f0x40e8_64;
+        v3 = v2;
+        v4 = 0;
+        do {
+            if (*(uint32_u *)v3 != a2) goto continue_14542d4d6;
+            v5 = v1 - 1;
+            if (v5 != (uint32_t)v4) {
+                v6 = v2 + (uint64_t)v5 * 12;
+                v7 = v2 + (uint64_t)(uint32_t)v4 * 12;
+                *(uint32_u *)(v7 + 8) = *(uint32_u *)(v6 + 8);
+                *(uint64_u *)v7 = *(uint64_u *)v6;
+                v4 = a1->f0x40e4_32 - 1;
+            }
+            a1->f0x40e4_32 = v4;
+            break;
+        continue_14542d4d6:
+            v4 = v4 + 1;
+            v3 = v3 + 12;
+        } while (v1 != v4);
+    }
+    v8 = (struct s_1402191e0_0 *)sub_144e6e9f0(a1);
+    local_19 = 255;
+    sub_1400b2530(v8, a2, sub_14399eff0, (void *)a1 + 0x40e0, &local_19);
+    sub_1402191e0(v8, a2); return;
+}

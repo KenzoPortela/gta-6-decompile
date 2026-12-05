@@ -1,0 +1,23 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144e4bbe0.h"
+#include "unsorted/14087f680.h"
+#include "unsorted/140cdde50.h"
+#include "unsorted/144e4bc20.h"
+#include "unsorted/144e4bc50.h"
+
+int8_t sub_144e4bbe0(void)
+{
+    uint64_t v1, v3;
+    uint32_t v2;
+
+    if ((int32_t)sub_144e4bc20() < 0) {
+        v1 = sub_144e4bc50();
+        v2 = (uint32_t)v1 - *(uint32_u *)&g_14a9ec594;
+        v3 = sub_140cddf10();
+        if ((int32_t)((uint32_t)v3 + v2) <= 9) {
+            return 1;
+        }
+    }
+    return 0;
+}

@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1401bd7d0.h"
+#include "unsorted/140076c60.h"
+
+void *sub_1401bd7d0(void)
+{
+    return (void *)(*(uint64_u *)&g_14a95dee0 + 368);
+}

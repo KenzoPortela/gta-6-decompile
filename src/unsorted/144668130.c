@@ -1,0 +1,70 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144668130.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140004380.h"
+#include "unsorted/140013a90.h"
+#include "unsorted/1400c8190.h"
+#include "unsorted/1402e5390.h"
+#include "unsorted/1408d04c0.h"
+#include "unsorted/140a34c60.h"
+#include "unsorted/1417ddea0.h"
+#include "unsorted/144668860.h"
+#include "unsorted/144dd7160.h"
+#include "unsorted/144ead3c0.h"
+#include "unsorted/144ef6280.h"
+#include "unsorted/1450efd40.h"
+#include "unsorted/1451ed0d0.h"
+#include "unsorted/1453e5f20.h"
+
+void sub_144668130(struct class_14665cbc0 *a1, struct s_144668130_1 *a2)
+{
+    uint64_t v1, v5;
+    uint32_t v2;
+    struct s_144668130_34 *v3;
+    struct s_144668130_32 *v4;
+    struct s_144668130_33 *v6;
+    uint8_t local_48[16];
+    uint8_t local_38[32];
+
+    v1 = sub_1453e5f20(a1, 2);
+    v2 = a2->f0x9c_32;
+    if ((uint8_t)v1 == 0) {
+        v3 = (struct s_144668130_34 *)sub_1450f21c0(v2);
+        if (v3 == NULL) {
+            return;
+        }
+        if ((uint8_t)sub_144ead4e0(v3->f0x8_64, v3->f0x28_64) == 0) {
+            return;
+        }
+    } else {
+        v4 = (struct s_144668130_32 *)sub_144dd7540(v2);
+        if (v4 != NULL) {
+            if ((v4->f0x10_8 & 0x20) == 0 || v4->f0x898_64 == 0) {
+                a1->f0x190_32 = 23;
+                sub_1451eda70((void *)a1 + 392);
+                sub_1417dedf0(a1, 1);
+                v5 = v4->f0x898_64;
+                if (v5 == 0) {
+                    return;
+                }
+                *(uint64_u *)local_48 = v5;
+                *(ptr_u *)local_38 = local_48;
+                *(ptr_u *)&local_38[8] = (void *)sub_144668860;
+                *(ptr_u *)&local_48[8] = a2;
+                *(ptr_u *)&local_38[16] = (void *)sub_1408d04c0;
+                *(ptr_u *)&local_38[24] = (void *)sub_140004380;
+                sub_1402e5b80(4, local_38);
+                return;
+            }
+            v6 = (struct s_144668130_33 *)sub_144ef6280(v2);
+            if (v6 != NULL) {
+                v6->f0x12_8 = v6->f0x12_8 & 0xdf;
+            }
+            sub_1417dedf0(a1, 3); return;
+        }
+        a1->f0x190_32 = 23;
+        sub_1451eda70((void *)a1 + 392);
+    }
+    sub_1417dedf0(a1, 1); return;
+}

@@ -1,0 +1,31 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142acfc50.h"
+#include "unsorted/1416aa870.h"
+#include "unsorted/142acfcb0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_142acfc50(uint64_t a1, struct s_142acfc50_1 *a2)
+{
+    uint16_t v1;
+    uint64_t v2, v3;
+
+    v1 = a2->f0x12_16;
+    if (v1 == 0) {
+        return;
+    }
+    v2 = a2->f0x8_64;
+    v3 = 8;
+    for (;;) {
+        sub_142acfcb0(v2 + v3);
+        if ((uint64_t)v1 * 0xffffffffffffff70 + v3 != -136) {
+            v3 = v3 + 144;
+        } else {
+            break;
+        }
+    }
+    if (v2 != 0) {
+        sub_144d9c130(v2); return;
+    }
+    return;
+}

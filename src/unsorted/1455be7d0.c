@@ -1,0 +1,45 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1455be7d0.h"
+#include "unsorted/1400c7b40.h"
+#include "unsorted/1400c8190.h"
+
+int8_t sub_1455be7d0(struct s_1455be7d0_0 *a1, struct s_1455be7d0_1 *a2, struct s_1455be7d0_2 *a3, uint64_t a4, uint8_t a5)
+{
+    uint64_t rax;
+    uint8_t v1, v2;
+    uint32_t v3;
+
+    v1 = a5;
+    if (a3 == NULL || (a2->f0xf0_8 & 1) == 0) {
+        if (a3 == NULL) {
+            return 0;
+        }
+        v2 = a3->f0x30_8;
+    } else {
+        v3 = a3->f0x30_32;
+        if (((uint32_t)28 >> (v3 & 0x1f)) & 1 && a2->f0x38_64 != (uint64_t)a3) {
+            if ((a4 >> 48) & 1) {
+                return 1;
+            }
+            v2 = v3;
+            rax = 1;
+        } else {
+            v2 = v3;
+            rax = 28;
+        }
+    }
+    if (v2 != 3) {
+        return 0;
+    }
+    if (a1->f0x300_64 == (uint64_t)a3) {
+        a1->f0x38d_8 = 1;
+    } else if (v1 == 0) {
+        if (a2->f0xe0_8 == 3) {
+            return 0;
+        }
+        a2->f0x141_8 = a2->f0x141_8 | 8;
+        return 0;
+    }
+    return 1;
+}

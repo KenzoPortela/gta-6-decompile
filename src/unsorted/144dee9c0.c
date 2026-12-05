@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144dee9c0.h"
+#include "unsorted/1451e17f0.h"
+
+void sub_144dee9c0(uint32_t a1, uint32_t a2)
+{
+    if (a1 != -1) {
+        sub_1451e17f0(a1, a2); return;
+    }
+    sub_1451e17f0(0, a2); return;
+}

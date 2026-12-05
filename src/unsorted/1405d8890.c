@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1405d8890.h"
+#include "unsorted/14008e720.h"
+
+void class_14670fb80__vf7(struct class_14670fb80 *self)
+{
+    void *v1;
+
+    v1 = (void *)self->f0x1a0_64;
+    VCALL(v1, 6)(v1, self->f0x1b0_64); return;
+}

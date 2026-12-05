@@ -1,0 +1,59 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_141258ae0_35 s_140004430_0
+#define s_141258ae0_42 s_140032520_39
+#define s_141258ae0_45 s_140032520_39
+#define s_141258ae0_57 s_140032520_39
+#define s_141258ae0_67 s_140032520_39
+#define s_141258ae0_70 s_140032520_39
+#define s_141258ae0_0 s_140369a80_0
+#define s_141258ae0_32 s_140001550_32
+#define s_141258ae0_33 s_140003a10_33
+#define s_141258ae0_34 s_1404adb70_34
+#define s_141258ae0_36 s_140003a10_33
+#define s_141258ae0_37 s_140003a10_33
+#define s_141258ae0_38 s_140003a10_33
+#define s_141258ae0_39 s_140003a10_33
+#define s_141258ae0_40 s_140003a10_33
+#define s_141258ae0_41 s_1401218b0_32
+#define s_141258ae0_43 s_140003a10_33
+#define s_141258ae0_44 s_1401218b0_32
+#define s_141258ae0_46 s_140003a10_33
+#define s_141258ae0_47 s_140003a10_33
+#define s_141258ae0_48 s_140003a10_33
+#define s_141258ae0_49 s_140003a10_33
+#define s_141258ae0_50 s_140003a10_33
+#define s_141258ae0_51 s_140003a10_33
+#define s_141258ae0_52 s_140003a10_33
+#define s_141258ae0_53 s_140003a10_33
+#define s_141258ae0_54 s_140003a10_33
+#define s_141258ae0_55 s_140003a10_33
+#define s_141258ae0_56 s_14005a470_37
+#define s_141258ae0_58 s_140003a10_33
+#define s_141258ae0_59 s_140003a10_33
+#define s_141258ae0_60 s_140003a10_33
+#define s_141258ae0_61 s_140003a10_33
+#define s_141258ae0_62 s_140003a10_33
+#define s_141258ae0_63 s_140003a10_33
+#define s_141258ae0_64 s_140003a10_33
+#define s_141258ae0_65 s_140003a10_33
+#define s_141258ae0_66 s_14005a470_37
+#define s_141258ae0_68 s_140003a10_33
+#define s_141258ae0_69 s_1401218b0_32
+#define s_141258ae0_71 s_140003a10_33
+#define s_141258ae0_72 s_140003a10_33
+#define s_141258ae0_73 s_140003a10_33
+#define s_141258ae0_74 s_140003a10_33
+
+
+struct s_140369a80_0;
+
+void sub_141258ad0(struct s_141258ae0_0 *a1);
+uint64_t sub_141258ae0(struct s_141258ae0_0 *a1);
+
+#ifdef __cplusplus
+}
+#endif

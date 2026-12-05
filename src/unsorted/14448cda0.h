@@ -1,0 +1,84 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+
+#define FD_SLOTS_class_1466231b0 \
+    fn_t vf0; \
+    fn_t vf1; \
+    fn_t vf2; \
+    fn_t vf3; \
+    fn_t vf4; \
+    fn_t vf5_deleting_dtor;
+struct class_1466231b0_vtbl { FD_SLOTS_class_1466231b0 } __attribute__((packed));
+_Static_assert(sizeof(struct class_1466231b0_vtbl) == 48, "");
+#define FD_SLOTS_class_1466231e0 \
+    fn_t vf0; \
+    fn_t vf1; \
+    fn_t vf2; \
+    fn_t vf3; \
+    fn_t vf4; \
+    fn_t vf5_deleting_dtor;
+struct class_1466231e0_vtbl { FD_SLOTS_class_1466231e0 } __attribute__((packed));
+_Static_assert(sizeof(struct class_1466231e0_vtbl) == 48, "");
+#define FD_FIELDS_class_1466231b0 \
+    uint16_t f0x8_16; \
+    uint8_t _pad_0xa[6]; \
+    uint32_t f0x10_32; \
+    uint32_t f0x14_32; \
+    uint64_t f0x18_64; \
+    uint32_t f0x20_32; \
+    uint32_t f0x24_32; \
+    uint64_t f0x28_64;  \
+    uint64_t f0x30_64;  \
+    uint64_t f0x38_64;  \
+    uint64_t f0x40_64;  \
+    uint8_t f0x48_8; \
+    uint8_t _pad_0x49[7];
+struct class_1466231b0 { union { struct class_1466231b0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466231b0 
+#ifdef __cplusplus
+struct class_1466231b0 * ctor(uint16_t a2); struct class_1466231b0 * deleting_dtor(uint32_t a2); void sub_14449e660(void *a2, uint64_t a3); void vf1(void *a2, uint16_t a3, struct s_140003fc0_0 *a4, uint64_t a5); void vf2(uint64_t a2); void vf3(uint64_t a2, uint32_t a3, void *a4);
+#endif
+} __attribute__((packed));
+_Static_assert(sizeof(struct class_1466231b0) == 80, "");
+#define FD_FIELDS_class_1466231e0 \
+    union { \
+        struct __attribute__((packed)) { \
+            uint64_t f0x8_64;  \
+            uint16_t f0x10_16; \
+            uint8_t f0x12_8; \
+            uint8_t _pad_0x13[5]; \
+            uint64_t f0x18_64;  \
+            uint16_t f0x20_16; \
+            uint8_t _pad_0x22[6]; \
+            uint16_t f0x28_16; \
+            uint8_t _pad_0x2a[6]; \
+            uint32_t f0x30_32; \
+            uint32_t f0x34_32; \
+            uint64_t f0x38_64;  \
+        }; \
+        struct __attribute__((packed)) { \
+            uint8_t _pad1_0x8[24]; \
+            uint32_t f0x20_32; \
+            uint8_t _pad1_0x24[4]; \
+            uint32_t f0x28_32; \
+            uint8_t _pad1_0x2c[19]; \
+            uint8_t f0x3f_8; \
+        }; \
+    };
+struct class_1466231e0 { union { struct class_1466231e0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466231e0 
+#ifdef __cplusplus
+int32_t dtor(); struct class_1466231e0 * ctor(uint16_t a2); struct class_1466231e0 * deleting_dtor(uint32_t a2); void sub_14449d870(); void vf1(void *a2, uint32_t a3, struct s_1400095e0_32 *a4, uint64_t a5);
+#endif
+} __attribute__((packed));
+_Static_assert(sizeof(struct class_1466231e0) == 64, "");
+
+extern const uint8_t g_1466231e0[];
+extern const uint8_t g_146623210[];
+
+uint64_t sub_14448cda0(uint16_t a1, uint32_t a2);
+
+#ifdef __cplusplus
+}
+#endif

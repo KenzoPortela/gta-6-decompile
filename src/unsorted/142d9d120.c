@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142d9d120.h"
+
+int8_t sub_142d9d120(uint32_t a1, void *a2)
+{
+    uint64_t rax;
+    uint8_t v1;
+    uint64_t v2;
+    struct s_142d9d120_32 *v3;
+
+    if (a1 == 0) {
+        v1 = 0;
+    } else {
+        v2 = 0;
+        do {
+            v3 = *(ptr_u *)(a2 + v2);
+            v1 = 1;
+            if ((int32_t)v3->f0x8_32 > 1 || (v3->f0x18_64 != 0 && (v3->f0xfd_8 & 1) == 0) || v3->f0x20_64 != 0 || v3->f0x28_64 != 0) {
+                return v1;
+            }
+            v2 = v2 + 8;
+            rax = 0;
+        } while ((uint64_t)a1 << 3 != v2);
+        v1 = 0;
+    }
+    return v1;
+}

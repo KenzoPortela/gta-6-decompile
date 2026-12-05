@@ -1,0 +1,27 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141feae30.h"
+#include "unsorted/144dd1920.h"
+
+int32_t sub_141feae30(uint32_t a1, void *a2)
+{
+    uint64_t v1, v2;
+    uint32_t v3;
+    uint32_t local_24;
+
+    if (a1 == 0) {
+        return 0;
+    }
+    v1 = 0;
+    v2 = 0;
+    do {
+        local_24 = *(uint32_u *)(a2 + v1);
+        v2 = sub_144dd1920(&local_24, 4, (uint32_t)v2);
+        v1 = v1 + 64;
+    } while ((uint64_t)a1 << 6 != v1);
+    if ((uint32_t)v2 != 0) {
+        v3 = v2 * 9;
+        return ((v3 >> 11) ^ v3) * 0x8001;
+    }
+    return 0;
+}

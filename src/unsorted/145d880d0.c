@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145d880d0.h"
+#include "unsorted/1437104c0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_145d880d0(void)
+{
+    struct class_1464fcad0 *v1;
+
+    v1 = (struct class_1464fcad0 *)sub_144d9c160(32);
+    if (v1 != NULL) {
+        v1->f0x8_32 = 0xffff0000;
+        v1->f0xc_8 = 1;
+        v1->vt = (void *)&g_1464fcad0;
+    }
+    return;
+}

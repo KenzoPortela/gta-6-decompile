@@ -1,0 +1,68 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1437a3260.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1400095e0.h"
+#include "unsorted/1406d2d80.h"
+#include "unsorted/1406d3150.h"
+#include "unsorted/140c67960.h"
+#include "unsorted/140f16640.h"
+#include "unsorted/141897770.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/144de7c70.h"
+#include "unsorted/144fdafd0.h"
+#include "unsorted/145302dc0.h"
+#include "unsorted/1454d5e50.h"
+
+void sub_1437a3260(struct s_1437a3260_0 *a1, struct s_1437a3260_1 *a2, struct s_1437a3260_2 *a3)
+{
+    struct s_1437a3260_32 *v1;
+    struct s_145302dc0_1 *v2;
+    uint32_t v3, v8;
+    void *v4, *v6;
+    uint64_t v5, v9;
+    v256_t v7;
+    uint8_t local_330[376];
+    uint8_t local_1b8[376];
+    uint8_t local_40[16];
+
+    sub_140c67960(local_330);
+    if (a2->f0xf0_64 == 0) {
+        a2->f0xf0_64 = (uint64_t)local_330;
+        v1 = (struct s_1437a3260_32 *)a2->f0x0_64;
+        v2 = (struct s_145302dc0_1 *)sub_144de7c70(v1->f0x6e0_32);
+        sub_140c67ab0(local_330, v1->f0x890_64, v2);
+    }
+    v3 = a1->f0x4_32;
+    if (v3 != 0) {
+        v4 = (void *)a1->f0x8_64;
+        v5 = 0;
+        do {
+            v6 = *(ptr_u *)(v4 + v5);
+            VCALL(v6, 13)(v6, a2);
+            v5 = v5 + 8;
+        } while ((uint64_t)v3 << 3 != v5);
+    }
+    if (a2->f0x21_8 != 0) {
+        sub_141899ff0(a2, a3);
+    }
+    if ((a2->f0x180_8 & 2) != 0) {
+        v7 = *(v256_u *)((void *)a2 + 304);
+        *(v256_u *)((void *)a3 + 32) = *(v256_u *)((void *)a2 + 320);
+        *(v256_u *)((void *)a3 + 16) = v7;
+        sub_144fdafd0((void *)a3 + 64, (void *)a2 + 352);
+        v8 = a2->f0x17b_32;
+        a3->f0x58_32 = a2->f0x178_32;
+        a3->f0x5b_32 = v8;
+    }
+    a2->f0xf0_64 = 0;
+    sub_140f16640(local_40);
+    v9 = *(uint64_u *)&local_40[8];
+    if (v9 != 0) {
+        sub_144d9c130(v9);
+    }
+    *(uint64_u *)&local_40[8] = 0;
+    sub_1454d5e50(local_1b8);
+    sub_1454d5e50(local_330);
+    return;
+}

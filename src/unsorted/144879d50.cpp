@@ -1,0 +1,40 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144879d50.h"
+#include "unsorted/14023cba0.h"
+#include "unsorted/1407558c0.h"
+#include "unsorted/144879910.h"
+
+int8_t class_146689e20::vf64(uint64_t a2, void *a3)
+{
+    struct s_144879d50_32 *v1;
+    uint32_t v2;
+    void *v3, *v5;
+    uint64_t v4, v6;
+    uint64_t local_48;
+
+    v1 = (struct s_144879d50_32 *)this->f0x8_64;
+    v2 = v1->f0x54_32;
+    if (v2 == 0) {
+        return 0;
+    }
+    v3 = (void *)v1->f0x58_64;
+    v4 = 0;
+    do {
+        sub_140240750(((struct class_1463cd830 *)(this->f0x48_64)), &local_48, *(uint32_u *)(((char *)(v3)) + v4 + 8), 1, 0);
+        v5 = (void *)local_48;
+        if (v5 == NULL) goto continue_b5;
+        if ((uint32_t)VCALL(v5, 6)(v5)   != 28) goto continue_b5;
+        local_48 = 0;
+        v6 = VCALL(v5, 64)(v5, a2, &local_48);
+        if ((uint8_t)v6 == 0) goto continue_b5;
+        if (a3 != NULL) {
+            v6 = local_48;
+            *(uint64_u *)a3 = v6;
+        }
+        return 1;
+    continue_b5:
+        v4 = v4 + 16;
+    } while ((uint64_t)v2 << 4 != v4);
+    return 0;
+}

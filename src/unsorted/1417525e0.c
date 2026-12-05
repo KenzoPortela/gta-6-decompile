@@ -1,0 +1,77 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1417525e0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140080df0.h"
+#include "unsorted/1400ff250.h"
+#include "unsorted/1404732d0.h"
+#include "unsorted/14048dba0.h"
+#include "unsorted/14079e3b0.h"
+#include "unsorted/140d660f0.h"
+#include "unsorted/140e7b640.h"
+#include "unsorted/145305070.h"
+
+void sub_1417525e0(struct s_1417525e0_0 *a1)
+{
+    struct s_1417525e0_32 *v1;
+    int32_t v2;
+    struct s_1417525e0_35 *v3;
+    uint32_t v4, v6, v11, v13, v14, v15;
+    void *v5;
+    uint8_t v7, v8, v12;
+    struct s_1417525e0_33 *v9;
+    struct s_1417525e0_34 *v10;
+
+    v1 = (struct s_1417525e0_32 *)a1->f0x30_64;
+    v2 = (uint32_t)sub_140d660f0(v1, 0);
+    if (v2 < 1) {
+        v3 = (struct s_1417525e0_35 *)sub_14079e3b0(v1->f0x9c_32);
+    } else {
+        v4 = a1->f0x6c_32;
+        v5 = (void *)a1->f0x70_64;
+        v6 = 0;
+        v7 = 1;
+        v8 = 0;
+        do {
+            v9 = (struct s_1417525e0_33 *)sub_140e7b900(v4, v5, v6);
+            if (v9 == NULL) goto continue_b8;
+            v10 = (struct s_1417525e0_34 *)sub_145305070(v1, v6);
+            if (v10 == NULL) goto continue_b8;
+            v11 = v10->f0xb8_32;
+            if (v11 != 2) {
+                v12 = 0;
+            } else {
+                v12 = v9->f0x50_32 != 0;
+            }
+            v7 = v7 & (v11 == 0);
+            v8 = v8 | v12;
+        continue_b8:
+            v13 = v6 + 1;
+            v6 = v13;
+        } while ((uint32_t)v2 != v6);
+        v3 = (struct s_1417525e0_35 *)sub_14079e3b0(v1->f0x9c_32);
+        if ((v8 & 1) != 0) {
+            v14 = v3->f0x10_32;
+            if ((int8_t)v14 < 0) {
+                return;
+            }
+            v3->f0x10_32 = v14 | 0x80;
+            if ((v3->f0x28_64 | v3->f0x18_64) == 0) {
+                return;
+            }
+            ((fn_t)v3->f0x30_64)((void *)v3 + 24, 7); return;
+        }
+        if ((v7 & 1) == 0) {
+            return;
+        }
+    }
+    v15 = v3->f0x10_32;
+    if (((uint8_t)v15 & 0x40) != 0) {
+        return;
+    }
+    v3->f0x10_32 = v15 | 0x40;
+    if ((v3->f0x28_64 | v3->f0x18_64) == 0) {
+        return;
+    }
+    ((fn_t)v3->f0x30_64)((void *)v3 + 24, 6); return;
+}

@@ -1,0 +1,43 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1403e2150.h"
+#include "unsorted/1401338a0.h"
+#include "unsorted/144fc44c0.h"
+#include "unsorted/1450517b0.h"
+
+void sub_1403e2150(int32_t a1)
+{
+    sub_1403e2160((uint32_t)a1); return;
+}
+
+void sub_1403e2160(int32_t a1)
+{
+    struct s_1403e2160_32 *v1;
+    int32_t v2, v3, v4, v5, v6, v8, v10;
+    uint32_t v7, v9;
+    uint32_t local_38;
+    uint32_t local_34;
+
+    v1 = *(ptr_u *)&g_149e575e0;
+    if (v1 != NULL) {
+        v2 = v1->f0xc_32;
+        v3 = v2 / 8;
+        v4 = v2 % 8;
+        local_34 = 0;
+        local_38 = 0;
+        sub_144fc44c0(&local_34, &local_38, (v4 > a1) + (uint32_t)v3);
+        v5 = local_34;
+        v6 = local_38;
+        if (v5 < v6) {
+            v7 = (v4 >= a1 ? a1 : v4) + v3 * a1;
+            v8 = v5 + v7;
+            do {
+                v9 = (uint32_t)v8 & 0xffffff;
+                sub_1450517b0((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v9 << 2)) & v1->f0x30_32) != 0 ? 0 : v9 * v1->f0x8_32 + v1->f0x0_64);
+                v10 = v8 + 1;
+                v8 = v10;
+            } while (v8 < (int32_t)(v6 + v7));
+        }
+    }
+    return;
+}

@@ -1,0 +1,32 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1422add90.h"
+#include "unsorted/1414f55e0.h"
+#include "unsorted/14225b870.h"
+#include "unsorted/144de8620.h"
+
+uint64_t sub_1422add90(struct s_1422add90_0 *a1)
+{
+    struct s_1422add90_32 *v1;
+    uint64_t v2, v3, v4, v5;
+    bool v6;
+    uint8_t local_1c[4];
+
+    v1 = (struct s_1422add90_32 *)a1->f0x398_64;
+    sub_1414f55e0(local_1c);
+    v2 = VCALL(&v1->f0x18_64, 2)((void *)v1 + 24, local_1c);
+    if ((uint8_t)v2 != 0) {
+        v3 = v1->f0x8_64;
+        v2 = sub_144de8620();
+        if (v2 != v3) {
+            VCALL(v1, 7)(v1);
+            v4 = sub_144de8620();
+            v5 = v1->f0x8_64;
+            v6 = v5 == -1;
+            v1->f0x8_64 = v6 ? v4 : v5;
+            v2 = v6 ? 0xffffffffffffffff : v5;
+        }
+        v1->f0x10_32 = v1->f0x10_32 + 1;
+    }
+    return v2;
+}

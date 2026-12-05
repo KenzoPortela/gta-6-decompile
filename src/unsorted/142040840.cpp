@@ -1,0 +1,40 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142040840.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14002fb50.h"
+#include "unsorted/140079270.h"
+#include "unsorted/144d9f7c0.h"
+#include "unsorted/144dc06c0.h"
+#include "unsorted/144eea5f0.h"
+
+void class_1464c1510::vf46(void *a2)
+{
+    struct s_140079270_0 *v1;
+    uint32_t v2, v3;
+    uint64_t v4;
+
+    this->f0x984_8 = 0;
+    v1 = (struct s_140079270_0 *)sub_144d9f7c0(*(uint32_u *)(*(uint64_u *)a2 + 156));
+    if (v1 == NULL) {
+        this->f0x980_32 = 0;
+        return;
+    }
+    if ((uint8_t)sub_144eea730(v1, 1, 0) == 0) {
+        this->f0x980_32 = 0;
+        return;
+    }
+    v2 = this->f0x980_32;
+    if (v2 == 0) {
+        v3 = *(uint32_u *)&g_14abbef40;
+        this->f0x980_32 = v3;
+        v4 = v3;
+    } else {
+        v4 = v2;
+    }
+    if ((uint32_t)sub_144dc06c0(v4) < 2501) {
+        return;
+    }
+    this->f0x984_8 = 1;
+    return;
+}

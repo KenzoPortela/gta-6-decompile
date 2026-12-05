@@ -1,0 +1,32 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145571a40.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/14008e740.h"
+#include "unsorted/140dc4760.h"
+#include "unsorted/144d9dab0.h"
+
+void sub_145571a40(struct s_145571a40_0 *a1, void *a2)
+{
+    uint32_t v1;
+    uint64_t v2;
+
+    sub_140004b40(&g_147f0a4a0);
+    v1 = a1->f0x5164_32;
+    if (v1 == a1->f0x5160_32) {
+        sub_144d9dab0(&g_147f0a4a0); return;
+    }
+    if (v1 != 0) {
+        v2 = 0;
+        do {
+            if (*(uint64_u *)((void *)a1 + v2 + 0x5168) == (uint64_t)a2) {
+                sub_144d9dab0(&g_147f0a4a0); return;
+            }
+            v2 = v2 + 8;
+        } while ((uint64_t)v1 << 3 != v2);
+    }
+    a1->f0x5164_32 = v1 + 1;
+    *(ptr_u *)((void *)a1 + ((uint64_t)v1 << 3) + 0x5168) = a2;
+    sub_140dc4760(1);
+    sub_144d9dab0(&g_147f0a4a0); return;
+}

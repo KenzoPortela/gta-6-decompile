@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1402a85c0.h"
+
+uint64_t class_14639b670::vf53(uint32_t a2)
+{
+    void *v1, *v2;
+
+    v1 = (void *)this->f0x8_64;
+    if (v1 != NULL) {
+        if ((uint32_t)VCALL(v1, 52)(v1)   > a2) {
+            v2 = (void *)this->f0x8_64;
+            return VCALL(v2, 53)(v2, a2);
+        }
+    }
+    return 0;
+}

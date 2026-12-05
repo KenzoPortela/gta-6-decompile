@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1417344b0.h"
+#include "unsorted/1404ddc90.h"
+#include "unsorted/1411b29b0.h"
+
+uint64_t sub_1417344b0(uint64_t a1)
+{
+    sub_1417344d0(a1);
+    return a1;
+}
+
+void sub_1417344d0(uint64_t a1)
+{
+    sub_1411b37f0(sub_1417344f0(), a1); return;
+}
+
+struct class_1465a1960 *sub_1417344f0(void)
+{
+    return *(ptr_u *)&g_146dbed50;
+}

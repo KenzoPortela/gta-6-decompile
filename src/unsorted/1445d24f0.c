@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1445d24f0.h"
+#include "unsorted/1402bc2a0.h"
+#include "unsorted/140ea7550.h"
+#include "unsorted/1445b32a0.h"
+
+void sub_1445d24f0(struct s_1445d24f0_0 *a1, uint8_t a2)
+{
+    sub_1445b32a0(a1, (uint32_t)(((uint32_t)(a2 ^ 1) << 24) + (uint64_t)(*(uint32_u *)(a1->f0xe0_64 + 320) & 0xffffff) + 0xffffffffff000000));
+    sub_140eb5080(a1); return;
+}

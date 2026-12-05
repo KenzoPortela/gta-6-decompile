@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fc5aa0.h"
+#include "unsorted/140936a60.h"
+#include "unsorted/142a777e0.h"
+#include "unsorted/145421400.h"
+
+void sub_141fc5aa0(void *a1)
+{
+    void *v1;
+    uint32_t v2, v3;
+    uint128_t v4, v5, v6;
+    uint128_t local_98;
+    uint64_t local_80;
+    uint64_t local_78;
+    uint8_t local_60[16];
+
+    sub_140936f40(&local_80);
+    sub_140936f20(*(uint64_u *)(local_80 + 48), &local_78, 0);
+    sub_145421400(local_60, local_78);
+    v1 = *(ptr_u *)&local_60[8];
+    v2 = *(uint32_u *)v1;
+    if ((int32_t)v2 <= 0) {
+        return;
+    }
+    v3 = 0;
+    for (;;) {
+        if ((v2 < 100 ? v2 : 100) == v3) break;
+        sub_142a778a0(v1, &local_98, v3);
+        v4 = v_fsub32x4(*(uint128_t *)a1, local_98);
+        v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
+        v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
+        if (!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7))) > 10000.0f)) {
+            return;
+        }
+        v3 = v3 + 1;
+    }
+    return;
+}

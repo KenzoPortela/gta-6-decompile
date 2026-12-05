@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14487ee10.h"
+#include "unsorted/141cf7840.h"
+#include "unsorted/1458c7dd0.h"
+
+struct class_146688fa0 *sub_14487ee10(uint64_t a1, void *a2)
+{
+    struct class_146688fa0 *v1;
+
+    v1 = ((struct class_146688fa0 *)(*(ptr_u *)a2));
+    ((struct class_146688fa0 *)(v1))->ctor(a1);
+    v1->f0x10_8 = v1->f0x10_8 | 2;
+    *(uint64_u *)a2 = *(uint64_u *)a2 + 352;
+    return v1;
+}

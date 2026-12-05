@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1412a8530.h"
+#include "unsorted/141bfda20.h"
+#include "unsorted/144e6d7e0.h"
+
+uint64_t sub_1412a8530(void *a1, uint32_t a2, uint32_t a3, uint32_t a4)
+{
+    uint64_t v1;
+
+    v1 = sub_144e6e9f0(a1);
+    return sub_141bfda20(a1 + 0x4120, a2, a3, a4, v1);
+}

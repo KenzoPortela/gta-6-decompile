@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142f78960.h"
+#include "unsorted/1400882c0.h"
+
+uint64_t sub_142f78960(void *a1, struct s_142f78960_1 *a2)
+{
+    if (a2 == NULL || (a2->f0x150_8 & 1) == 0) {
+        return 0;
+    }
+    return VCALL(a1, 8)(a1, a2);
+}

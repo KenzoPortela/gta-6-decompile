@@ -1,0 +1,77 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_1411b7a20_35 s_140004430_0
+#define s_1411b7f30_35 s_140004430_0
+#define s_1411b8440_35 s_140004430_0
+#define s_1411b8950_35 s_140004430_0
+#define s_1411b7a20_38 s_140006660_38
+#define s_1411b7f30_38 s_140006660_38
+#define s_1411b8440_38 s_140006660_38
+#define s_1411b8950_38 s_140006660_38
+#define s_1411b7a20_41 s_140032520_39
+#define s_1411b7f30_41 s_140032520_39
+#define s_1411b8440_41 s_140032520_39
+#define s_1411b8950_45 s_140032520_39
+#define s_1411b8950_47 s_140032520_39
+#define s_1411b8950_49 s_140032520_39
+#define s_1411b7a20_32 s_140001550_32
+#define s_1411b7a20_33 s_140003a10_33
+#define s_1411b7a20_34 s_1400313f0_36
+#define s_1411b7a20_36 s_140003a10_33
+#define s_1411b7a20_37 s_1402aa5c0_1
+#define s_1411b7a20_39 s_140003a10_33
+#define s_1411b7a20_40 s_14005a470_37
+#define s_1411b7f30_32 s_140001550_32
+#define s_1411b7f30_33 s_140003a10_33
+#define s_1411b7f30_34 s_1400313f0_36
+#define s_1411b7f30_36 s_1402aa5c0_1
+#define s_1411b7f30_37 s_140003a10_33
+#define s_1411b7f30_39 s_140003a10_33
+#define s_1411b7f30_40 s_14005a470_37
+#define s_1411b8440_32 s_140001550_32
+#define s_1411b8440_33 s_140003a10_33
+#define s_1411b8440_34 s_1400313f0_36
+#define s_1411b8440_36 s_1402aa5c0_1
+#define s_1411b8440_37 s_140003a10_33
+#define s_1411b8440_39 s_140003a10_33
+#define s_1411b8440_40 s_14005a470_37
+#define s_1411b8950_32 s_140001550_32
+#define s_1411b8950_33 s_140003a10_33
+#define s_1411b8950_34 s_1400313f0_36
+#define s_1411b8950_36 s_1402aa5c0_1
+#define s_1411b8950_37 s_140003a10_33
+#define s_1411b8950_39 s_140003a10_33
+#define s_1411b8950_40 s_140003a10_33
+#define s_1411b8950_41 s_140003a10_33
+#define s_1411b8950_42 s_140003a10_33
+#define s_1411b8950_43 s_140003a10_33
+#define s_1411b8950_44 s_14005a470_37
+#define s_1411b8950_46 s_14005a470_37
+#define s_1411b8950_48 s_14005a470_37
+
+
+extern uint64_t g_148769c00;
+extern uint64_t g_148769c10;
+extern uint64_t g_148769c20;
+extern uint64_t g_148769c30;
+extern uint64_t g_148769c40;
+extern uint64_t g_148769c50;
+extern uint8_t g_148769c70;
+extern uint8_t g_148769c71;
+extern uint8_t g_148769cae;
+extern uint8_t g_148769caf;
+extern uint8_t g_148769cb0;
+extern uint8_t g_148769cb1;
+
+void sub_1411b7a00(void);
+void sub_1411b7a20(void);
+void sub_1411b7f30(void);
+void sub_1411b8440(void);
+void sub_1411b8950(void);
+
+#ifdef __cplusplus
+}
+#endif

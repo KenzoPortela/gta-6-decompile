@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14434ee90.h"
+#include "unsorted/14434ee20.h"
+#include "unsorted/14434ee60.h"
+#include "unsorted/144f97130.h"
+
+struct class_1465e7c00 *class_1465e7c00::vf1()
+{
+    struct class_1465e7c00 *v1;
+
+    v1 = (struct class_1465e7c00 *)sub_144f97130(80);
+    ((struct class_1465e7c00 *)(v1))->ctor();
+    *(uint128_u *)(((char *)((void *)v1)) + 8) = *(uint128_u *)(((char *)((void *)this)) + 8);
+    v1->f0x18_32 = this->f0x18_32;
+    *(uint128_t *)(((char *)((void *)v1)) + 32) = *(uint128_t *)(((char *)((void *)this)) + 32);
+    v1->f0x30_8 = this->f0x30_8;
+    v1->f0x31_8 = this->f0x31_8;
+    v1->f0x40_32 = this->f0x40_32;
+    return v1;
+}

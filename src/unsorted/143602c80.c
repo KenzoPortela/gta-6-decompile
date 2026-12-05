@@ -1,0 +1,71 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143602c80.h"
+#include "unsorted/140003fc0.h"
+#include "unsorted/140004380.h"
+#include "unsorted/14002cd70.h"
+#include "unsorted/1436024f0.h"
+
+void class_14647a5a0__vf4(uint64_t a1, struct s_143602c80_1 *a2, uint64_t a3, uint64_t a4)
+{
+    void *v1, *v2, *v5, *v6;
+    struct s_143602c80_32 *v3;
+    struct s_143602c80_33 *v4;
+    uint32_t v7, v8, v9;
+    uint8_t local_41[1];
+    uint8_t local_40[32];
+
+    v1 = (void *)a2->f0x40_64;
+    if (v1 == NULL) {
+        return;
+    }
+    *(ptr_u *)local_40 = local_41;
+    *(ptr_u *)&local_40[8] = (void *)sub_1436024f0;
+    *(ptr_u *)&local_40[16] = (void *)sub_140004380;
+    *(ptr_u *)&local_40[24] = (void *)sub_140004380;
+    v2 = (void *)VCALL(v1, 22)(v1, local_40, sub_140004380, sub_140004380);
+    if (v2 == NULL) {
+        return;
+    }
+    if ((uint8_t)VCALL(v2, 1)(v2, 0xf02f1891)   == 0) {
+        return;
+    }
+    v3 = (struct s_143602c80_32 *)VCALL(v2, 10)(v2, a2);
+    if (v3 == NULL) {
+        return;
+    }
+    if ((uint8_t)VCALL(v3, 1)(v3, 0x33ed16e4)   == 0) {
+        return;
+    }
+    v4 = (struct s_143602c80_33 *)v3->f0x10_64;
+    if (v4 == NULL) {
+        return;
+    }
+    v5 = (void *)v3->f0x8_64;
+    v4->f0xc_32 = v4->f0xc_32 + 1;
+    if ((int32_t)v4->f0x8_32 >= 1) {
+        v4->f0x8_32 = v4->f0x8_32 + 1;
+        if (v5 != NULL) {
+            v6 = *(ptr_u *)v5;
+            if (v6 != NULL) {
+                VCALL(v6, 1)(v6, a4);
+            }
+        }
+        v7 = v4->f0x8_32;
+        v4->f0x8_32 = v7 - 1;
+        if (v7 == 1) {
+            VCALL(v4, 1)(v4);
+            v8 = v4->f0xc_32;
+            v4->f0xc_32 = v8 - 1;
+            if (v8 == 1) {
+                VCALL(v4, 2)(v4);
+            }
+        }
+    }
+    v9 = v4->f0xc_32;
+    v4->f0xc_32 = v9 - 1;
+    if (v9 == 1) {
+        VCALL(v4, 2)(v4);
+    }
+    return;
+}

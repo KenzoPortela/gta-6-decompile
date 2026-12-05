@@ -1,0 +1,26 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#include "unsorted/140067880.h"
+
+#define FD_SLOTS_class_1463762a0 FD_SLOTS_class_1463720d0
+struct class_1463762a0_vtbl { FD_SLOTS_class_1463762a0 } __attribute__((packed));
+_Static_assert(sizeof(struct class_1463762a0_vtbl) == 256, "");
+#define FD_FIELDS_class_1463762a0 FD_FIELDS_class_1463720d0 \
+    uint32_t f0x38_32; \
+    union { uint32_t f0x3c_32; float f0x3c_f32; };
+struct class_1463762a0 { union { struct class_1463762a0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463762a0 
+#ifdef __cplusplus
+struct class_1463762a0 * ctor(); uint64_t vf11(void *a2, uint64_t a3, struct s_140358ae0_3 *a4); uint64_t vf3(void *a2); void vf18(void *a2, struct s_142d19770_2 *a3); void vf19(void *a2, struct s_1406604a0_0 *a3);
+#endif
+} __attribute__((packed));
+_Static_assert(sizeof(struct class_1463762a0) == 64, "");
+
+struct class_1463762a0;
+
+
+#ifdef __cplusplus
+}
+#endif

@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1448fa9b0.h"
+#include "unsorted/140005970.h"
+#include "unsorted/14002d460.h"
+#include "unsorted/140219020.h"
+#include "unsorted/1451cf650.h"
+
+void sub_1448fa9b0(struct s_1448fa9b0_0 *a1, struct s_1448fa9b0_1 *a2, uint32_t a3)
+{
+    struct s_1448fa9b0_32 *v1;
+    uint64_t v2;
+
+    v1 = (struct s_1448fa9b0_32 *)a2->f0x50_64;
+    if (v1 == NULL) {
+        return;
+    }
+    v2 = sub_140005970(((uint64_t)a1 & 0xffffffffffffff00) | v1->f0x108_8);
+    sub_1451cf650(a1->f0x10_64, a3, (uint8_t)v2); return;
+}

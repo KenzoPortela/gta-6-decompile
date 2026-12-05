@@ -1,0 +1,41 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145aa5b90.h"
+#include "unsorted/140057650.h"
+#include "unsorted/1403aa8f0.h"
+#include "unsorted/140c884b0.h"
+#include "unsorted/1422a4070.h"
+#include "unsorted/142acfbc0.h"
+#include "unsorted/142acfbf0.h"
+#include "unsorted/142acfc00.h"
+#include "unsorted/145ec1300.h"
+
+uint64_t sub_145aa5b90(void)
+{
+    struct class_14659e650 *v1;
+
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_1469992f8));
+    if (v1 == NULL) {
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_1469992f8)), ((uint64_t)(sub_145ec1300)));
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_142acfbc0)), ((uint64_t)(sub_142acfbf0)), ((uint64_t)(sub_1422a4070)));
+        *(uint64_u *)&g_1469992bb = sub_145aa5bf0();
+    }
+    return (uint64_t)v1;
+}
+
+uint64_t sub_145aa5bf0(void)
+{
+    return sub_145aa5c00();
+}
+
+uint64_t sub_145aa5c00(void)
+{
+    struct class_14659e650 *v1;
+
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146999270));
+    if (v1 == NULL) {
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146999270)), ((uint64_t)(sub_142acfc00)));
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_142acfbc0)), ((uint64_t)(sub_142acfbf0)), ((uint64_t)(sub_1422a4070)));
+    }
+    return (uint64_t)v1;
+}

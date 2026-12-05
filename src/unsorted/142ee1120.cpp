@@ -1,0 +1,31 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142ee1120.h"
+#include "unsorted/142eb43d0.h"
+#include "unsorted/142eb46e0.h"
+#include "unsorted/144fcb2d0.h"
+
+void class_1463974a0::vf10(void *a2, int32_t a3, uint64_t a4, uint8_t a5)
+{
+    uint64_t v1, v2;
+    void *v3;
+    uint32_t v4;
+    uint32_t local_18;
+    uint32_t local_10;
+
+    if (a5 == 0) {
+        v1 = *(uint64_u *)(g_1463952a0 + ((int64_t)(int8_t)this->f0x10_8 << 3));
+        local_18 = this->f0x20_32;
+        v2 = a3;
+        v3 = (void *)"%s %d";
+    } else {
+        v4 = this->f0x20_32;
+        v1 = *(uint64_u *)(g_1463952a0 + ((int64_t)(int8_t)this->f0x10_8 << 3));
+        local_10 = this->f0xc_32;
+        local_18 = v4;
+        v2 = a3;
+        v3 = (void *)"%s %d (0x%08x)";
+    }
+    sub_144fcb2d0(a2, v2, v3, v1);
+    return;
+}

@@ -1,0 +1,43 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14042b6f0.h"
+#include "unsorted/1400552e0.h"
+#include "unsorted/144d9fbe0.h"
+#include "unsorted/144fd4560.h"
+
+float sub_14042b6f0(struct class_1461d96f0 *a1, void *a2, void *a3)
+{
+    struct s_14042b6f0_32 *v1;
+    float v2, v3, v4, v5, v7;
+    uint32_t v6;
+
+    a1->vt->vf23(a1);
+    v1 = (struct s_14042b6f0_32 *)sub_144fd4560(*(uint64_u *)&g_14ab5cdf8);
+    if (v1 != NULL) {
+        if ((v1->f0x38c_32 & 0xfffffffb) != 0) {
+            v2 = v1->f0x3b8_f32;
+            if (v2 == 1.0f) {
+                if ((uint8_t)a1->vt->vf4(a1)   == 0) {
+                    if ((uint8_t)a1->vt->vf34(a1)   != 0) {
+                        *(uint32_u *)a2 = 0;
+                    }
+                }
+            }
+        }
+    }
+    *(float_u *)a2 = f32_max_x86(as_f32((uint32_t)sub_144d9ff70(&g_1475a0c10, *(uint32_u *)a2)), 1e-5f);
+    *(float_u *)a3 = f32_max_x86(as_f32((uint32_t)sub_144d9ff70(&g_1475a0c10, *(uint32_u *)a3)), 1e-5f);
+    *(float_u *)a2 = *(float_u *)a2 * a1->f0x3b8_f32;
+    *(float_u *)a3 = *(float_u *)a3 * a1->f0x3b8_f32;
+    v3 = a1->f0x3a0_f32;
+    v4 = as_f32((uint32_t)((uint128_t)(uint32_t)-(int32_t)(0.0f <= v3 + 99.0f) & as_u128(exp2f(v3 * 0.1660964f))));
+    v5 = v4 * *(float_u *)a2;
+    v6 = as_u32(v5);
+    *(float_u *)a2 = v5;
+    if (a1->f0x3d9_8 == 0 && a1->f0x3da_8 == 1) {
+        v7 = f32_min_x86(a1->f0x3c8_f32, 1.0f) * v5;
+        *(float_u *)a2 = v7;
+        v6 = as_u32(v7);
+    }
+    return as_f32(v6);
+}

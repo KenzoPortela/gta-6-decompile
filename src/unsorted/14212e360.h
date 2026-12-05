@@ -1,0 +1,11 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+
+void sub_14212e360(void *a1);
+
+#ifdef __cplusplus
+}
+#endif

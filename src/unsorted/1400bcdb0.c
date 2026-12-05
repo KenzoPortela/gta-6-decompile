@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1400bcdb0.h"
+
+int8_t sub_1400bcdb0(void *a1, void *a2)
+{
+    uint64_t v1;
+    bool v2;
+
+    v1 = VCALL(a1, 6)(a1);
+    v2 = (uint32_t)v1 == (uint32_t)VCALL(a2, 6)(a2);
+    return v2;
+}

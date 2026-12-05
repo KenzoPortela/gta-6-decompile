@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14469d530.h"
+#include "unsorted/140e5b240.h"
+#include "unsorted/1418324e0.h"
+
+void class_146660a50::vf126()
+{
+    if ((this->f0xd0_32 & 0x1fc0000) != 0x80000) {
+        return;
+    }
+    sub_141832670(this, ((struct s_1400016d0_33 *)(this->f0x10_64))); return;
+}

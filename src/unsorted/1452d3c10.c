@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1452d3c10.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/1401ff310.h"
+#include "unsorted/1401ff510.h"
+
+void sub_1452d3c10(uint8_t a1, struct s_1401ff310_0 *a2)
+{
+    uint64_t v1;
+
+    v1 = sub_1401ff310(a2, 0x1175a1152);
+    if ((uint8_t)v1 != 0) {
+        sub_1401ff510(a2, 0x1175a1152); return;
+    }
+    return;
+}

@@ -1,0 +1,73 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143c30d00.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140007b80.h"
+#include "unsorted/14007a980.h"
+#include "unsorted/1400b28f0.h"
+#include "unsorted/140445690.h"
+#include "unsorted/144f3e760.h"
+#include "unsorted/14526e340.h"
+
+uint64_t sub_143c30d00(struct s_143c30d00_0 *a1, struct s_143c30d00_1 *a2)
+{
+    uint64_t v1, v2, v5, v7, v8, v11;
+    struct s_144f3ef00_1 *v3;
+    uint32_t v4, v9, v10;
+    struct s_143c30d00_33 *v6;
+    uint8_t local_88[16];
+    uint8_t local_78[16];
+    uint8_t local_48[48];
+
+    *(uint128_t *)local_88 = 0;
+    v1 = a2->f0x0_64;
+    v2 = a2->f0x8_64;
+    *(uint64_u *)local_78 = v1;
+    *(uint64_u *)&local_78[8] = v2;
+    if (v1 == 0) {
+        v3 = NULL;
+    } else {
+        v3 = (struct s_144f3ef00_1 *)sub_14526e340(local_78);
+    }
+    sub_144f3ef00(local_48, v3);
+    sub_1400b2e00(local_48, local_78, 0xe4b1cf68, 1, 1);
+    v4 = *(uint32_u *)(sub_144f3f090(local_78) + 8);
+    v5 = (uint64_t)v4 & 0x1ffff;
+    if (v5 != 0x1ffff) {
+        v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
+        if (v6 == NULL) {
+            v7 = 0;
+            v8 = 0;
+        } else {
+            v9 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));
+            if (((v9 >> 17) & 0x3ff) != v4 >> 22) {
+                v7 = 0;
+                v8 = 0;
+            } else {
+                v10 = v6->f0x30_32;
+                if ((v9 & v10) != v10) {
+                    v7 = 0;
+                    v8 = 0;
+                } else {
+                    v11 = v6->f0x0_64;
+                    if (v11 == 0) {
+                        v7 = 0;
+                        v8 = 0;
+                    } else {
+                        sub_140445690(v11 + (uint32_t)v5 * v6->f0x8_32, local_88);
+                        v7 = *(uint64_u *)local_88;
+                        v8 = *(uint64_u *)&local_88[8];
+                    }
+                }
+            }
+        }
+    } else {
+        v7 = 0;
+        v8 = 0;
+    }
+    a1->f0x0_32 = v7;
+    a1->f0x4_32 = (uint32_t)(v7 >> 32);
+    a1->f0x8_32 = v8;
+    a1->f0xc_32 = (uint32_t)(v8 >> 32);
+    return v7 >> 32;
+}

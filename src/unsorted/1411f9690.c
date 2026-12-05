@@ -1,0 +1,48 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1411f9690.h"
+#include "unsorted/1429cc1d0.h"
+#include "unsorted/144f61e80.h"
+#include "unsorted/144f61f30.h"
+
+void sub_1411f9690(uint32_t a1, uint32_t a2)
+{
+    uint32_t local_1c;
+
+    sub_144f61e80(&local_1c);
+    sub_1411f96d0(sub_144f61f30(local_1c) + 1208, a1, a2); return;
+}
+
+void sub_1411f96d0(void *a1, int32_t a2, uint32_t a3)
+{
+    uint64_t v1, v7;
+    void *v2, *v3, *v5, *v6, *v8;
+    uint32_t v4;
+
+    v1 = sub_1429ccda0((uint32_t)a2, a3);
+    if (a2 > 9) {
+        return;
+    }
+    v2 = a1 + ((int64_t)a2 << 4);
+    v3 = v2 + 4;
+    v4 = *(uint32_u *)v3;
+    if (v4 == 0) {
+        return;
+    }
+    v5 = *(ptr_u *)(v2 + 8);
+    v6 = v5;
+    while (*(uint32_u *)v6 != (uint32_t)v1) {
+        v6 = v6 + 4;
+        if ((uint64_t)v6 >= (uint64_t)v5 + ((uint64_t)v4 << 2)) {
+            return;
+        }
+    }
+    v7 = v4 - 1;
+    v8 = v5 + (v7 << 2);
+    if (v8 != v6) {
+        *(uint32_u *)v6 = *(uint32_u *)v8;
+        v7 = *(uint32_u *)v3 - 1;
+    }
+    *(uint32_u *)v3 = v7;
+    return;
+}

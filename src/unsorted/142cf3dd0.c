@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142cf3dd0.h"
+#include "unsorted/14003c8e0.h"
+
+int32_t sub_142cf3dd0(uint64_t a1, struct s_142cf3dd0_1 *a2, void *a3)
+{
+    uint32_t v1;
+
+    if (a1 == (uint64_t)a3 || a2 == NULL) {
+        v1 = 0;
+    } else {
+        v1 = a2->f0x30_8 == 3;
+    }
+    return v1;
+}

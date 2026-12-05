@@ -1,0 +1,40 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141869f60.h"
+#include "unsorted/140253860.h"
+#include "unsorted/1408dd4d0.h"
+#include "unsorted/1414c1780.h"
+#include "unsorted/144128bd0.h"
+#include "unsorted/1454d3f80.h"
+
+void class_1465ab260::vf33()
+{
+    struct s_141869f60_32 *v1;
+    struct s_141869f60_33 *v2;
+
+    sub_141869fc0(this);
+    v1 = (struct s_141869f60_32 *)this->f0x2c8_64;
+    if (v1 != NULL) {
+        v1->f0x34_32 = 0;
+        v1->f0x38_64 = 0;
+        sub_1408de030(v1);
+    }
+    v2 = (struct s_141869f60_33 *)this->f0x2d0_64;
+    if (v2 == NULL) {
+        return;
+    }
+    v2->f0x34_32 = 0;
+    v2->f0x38_64 = 0;
+    sub_1408de030(v2); return;
+}
+
+void sub_141869fc0(struct class_1465ab260 *a1)
+{
+    struct s_144128bd0_0 *v1;
+
+    v1 = (struct s_144128bd0_0 *)sub_1454d3f80(a1->f0x68_64);
+    if (v1 == NULL) {
+        return;
+    }
+    sub_144128bd0(v1, a1); return;
+}

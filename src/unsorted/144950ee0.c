@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144950ee0.h"
+#include "unsorted/14000aa70.h"
+
+void sub_144950ee0(struct s_144950ee0_0 *a1, uint8_t a2)
+{
+    a1->f0x31_8 = a2;
+    return;
+}

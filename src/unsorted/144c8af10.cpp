@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144c8af10.h"
+#include "unsorted/14005c700.h"
+#include "unsorted/1411e2ba0.h"
+#include "unsorted/14161bef0.h"
+
+void class_1466ffbe0::vf42(uint64_t a2, uint32_t a3)
+{
+    struct s_144c8af10_32 *v1;
+    uint64_t local_8;
+
+    v1 = (struct s_144c8af10_32 *)this->f0x98_64;
+    if (v1 != NULL && a3 == 3 && v1->f0x10_16 == 3) {
+        local_8 = *(uint64_u *)(this->f0x8_64 + 56);
+        sub_1411e2db0(((struct s_140740e60_36 *)(&local_8)));
+    }
+    return;
+}

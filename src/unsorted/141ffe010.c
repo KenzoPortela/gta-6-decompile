@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141ffe010.h"
+#include "unsorted/1400f0e10.h"
+#include "unsorted/14023cba0.h"
+#include "unsorted/140686150.h"
+
+void sub_141ffe010(struct s_141ffe010_0 *a1)
+{
+    a1->f0x494_8 = a1->f0x494_8 | 0x80;
+    if (a1->f0x78_32 == 1) {
+        sub_14024b020(a1, 3, 0);
+    }
+    sub_140686150(a1, 0); return;
+}

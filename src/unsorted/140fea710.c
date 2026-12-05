@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140fea710.h"
+#include "unsorted/143d9a3e0.h"
+
+void *sub_140fea710(uint32_t a1, void *a2, int32_t a3, void *a4)
+{
+    int32_t v1;
+    uint64_t v2;
+    uint8_t local_c8[32];
+    uint8_t local_a8[168];
+
+    v1 = a4 != NULL ? a3 : (a3 >> 31) & a3;
+    if (v1 >= 1) {
+        v2 = 0;
+        do {
+            *(uint128_u *)(local_c8 + (v2 << 1) + 32) = *(uint128_u *)*(uint64_u *)(a4 + v2);
+            v2 = v2 + 8;
+        } while ((uint64_t)(uint32_t)v1 << 3 != v2);
+    }
+    return (void *)sub_143d9a4e0(a1, a2, (uint32_t)v1, local_a8);
+}

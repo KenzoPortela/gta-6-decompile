@@ -1,0 +1,80 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141d723f0.h"
+#include "unsorted/1400095e0.h"
+#include "unsorted/1400607c0.h"
+#include "unsorted/1400f2190.h"
+#include "unsorted/1401bd1f0.h"
+#include "unsorted/1403c9020.h"
+#include "unsorted/14041bc50.h"
+#include "unsorted/142513000.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/144f97130.h"
+#include "unsorted/145741480.h"
+#include "unsorted/145a4d8d0.h"
+
+void sub_141d723f0(void)
+{
+    void *v1, *v6;
+    struct s_141d723f0_32 *v2;
+    uint32_t v3;
+    uint64_t v4, v7;
+    struct s_141d723f0_33 *v5;
+    struct s_142513d70_0 *v8;
+    uint8_t local_d8[32];
+    uint8_t local_b8[32];
+    uint8_t local_98[32];
+    uint8_t local_78[32];
+    uint8_t local_58[64];
+
+    if (*(uint64_u *)&g_147c332e8 != 0) {
+        return;
+    }
+    v1 = (void *)sub_144f97130(16);
+    if (v1 != NULL) {
+        sub_145741480(v1);
+    }
+    v2 = *(ptr_u *)&g_14abcd238;
+    *(ptr_u *)&g_147c332e8 = v1;
+    sub_1401bd1f0(local_58, 0, 0);
+    *(uint64_u *)&local_58[29] = 0;
+    *(uint64_u *)&local_58[24] = 0;
+    *(uint32_u *)&local_58[37] = 1;
+    *(uint8_t *)&local_58[41] = 1;
+    *(uint64_u *)&local_58[44] = 0;
+    *(uint64_u *)&local_58[56] = 0;
+    *(v256_u *)local_d8 = v256(0, 0, 0, 0);
+    *(v256_u *)local_b8 = v256(0, 0, 0, 0);
+    *(v256_u *)local_98 = v256(0, 0, 0, 0);
+    *(v256_u *)local_78 = v256(0, 0, 0, 0);
+    *(uint64_u *)&local_58[16] = 0xffffffff000002a8;
+    v3 = v2->f0x4_32 + 1;
+    v4 = 0xffffffffffffff40;
+    for (;;) {
+        if (v3 == 1) {
+            v5 = (void *)v2 + 96;
+            break;
+        }
+        v6 = (void *)v2->f0x8_64;
+        v7 = v4 + 192;
+        if (*(uint32_u *)(v6 + v4 + 336) == 680) {
+            v5 = v6 + v7;
+            break;
+        }
+        v3 = v3 - 1;
+        v4 = v7;
+    }
+    sub_1403c9020(local_58);
+    if (v5->f0x94_32 != -1) {
+        if ((uint8_t)sub_145a4d8d0(*(uint64_u *)&g_14abcd240, v5, *(uint64_u *)&g_147c332e8) != 0) {
+            return;
+        }
+    }
+    v8 = *(ptr_u *)&g_147c332e8;
+    if (v8 != NULL) {
+        sub_142513d70(v8);
+        sub_144d9c130(v8);
+    }
+    *(uint64_u *)&g_147c332e8 = 0;
+    return;
+}

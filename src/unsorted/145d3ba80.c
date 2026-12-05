@@ -1,0 +1,44 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145d3ba80.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140064010.h"
+#include "unsorted/140adf130.h"
+#include "unsorted/14108ad20.h"
+#include "unsorted/144e634f0.h"
+#include "unsorted/144ef36c0.h"
+
+void sub_145d3ba80(struct s_145d3ba80_0 *a1, struct s_144ef4040_0 *a2, uint64_t a3)
+{
+    uint64_t v1;
+    uint8_t local_b8[136];
+
+    if ((uint8_t)sub_144ef4040(a2) == 0) {
+        if ((uint8_t)sub_144ef4040(a1) == 0) {
+            *(ptr_u *)local_b8 = a2;
+            *(uint64_u *)&local_b8[8] = 0xffffffff00000000;
+            *(uint128_t *)&local_b8[32] = 0;
+            *(uint64_u *)&local_b8[48] = 0;
+            *(uint64_u *)&local_b8[56] = 0x3f80000000000000;
+            *(uint128_t *)&local_b8[64] = 0;
+            *(uint64_u *)&local_b8[80] = 0;
+            *(uint64_u *)&local_b8[88] = 0x3f80000000000000;
+            *(uint16_u *)&local_b8[105] = 0;
+            *(uint32_u *)&local_b8[20] = 0xffffffff;
+            *(uint32_u *)&local_b8[128] = 0xbf800000;
+            *(uint8_t *)&local_b8[132] = 0;
+            *(uint16_u *)&local_b8[134] = 0;
+            *(uint32_u *)&local_b8[16] = (uint32_t)sub_14108d2a0(a3);
+            *(uint8_t *)&local_b8[104] = 1;
+            *(uint64_u *)&local_b8[96] = 0x79c846e1000001c2;
+            *(uint8_t *)&local_b8[133] = 1;
+            *(uint64_u *)&local_b8[112] = 0;
+            *(uint64_u *)&local_b8[120] = 0x3e80000000000000;
+            if ((uint8_t)sub_140adf130(a1, local_b8) != 0) {
+                v1 = sub_144e63d10(a1->f0x9c_32) + 568;
+                *(uint8_t *)v1 = *(uint8_t *)v1 | 0x80;
+            }
+        }
+    }
+    return;
+}

@@ -1,0 +1,32 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1433dcd40.h"
+#include "unsorted/1406fccb0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1433dcd40(void)
+{
+    struct s_1433dcd80_0 *v1;
+
+    v1 = (struct s_1433dcd80_0 *)sub_144d9c160(16);
+    if (v1 != NULL) {
+        sub_1433dcd80(v1);
+    }
+    return;
+}
+
+void sub_1433dcd70(uint64_t a1, struct s_1433dcd80_0 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    sub_1433dcd80(a2); return;
+}
+
+struct s_1433dcd80_0 *sub_1433dcd80(struct s_1433dcd80_0 *a1)
+{
+    a1->f0x0_16 = 6144;
+    a1->f0x4_64 = 0;
+    a1->f0xc_32 = 0;
+    return a1;
+}

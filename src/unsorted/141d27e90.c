@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141d27e90.h"
+#include "unsorted/14043a7c0.h"
+
+void sub_141d27e90(uint32_t a1, uint32_t a2)
+{
+    uint32_t local_c;
+
+    local_c = a1;
+    *(uint32_u *)sub_14043a8d0(&local_c) = a2;
+    return;
+}

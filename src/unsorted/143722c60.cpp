@@ -1,0 +1,49 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143722c60.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/1408e7310.h"
+#include "unsorted/140955a90.h"
+#include "unsorted/143026800.h"
+#include "unsorted/143026930.h"
+#include "unsorted/143722a00.h"
+#include "unsorted/143722bf0.h"
+#include "unsorted/144e6d7e0.h"
+#include "unsorted/144fe0120.h"
+
+int32_t class_1464f4010::vf4(struct s_14004dc20_0 *a2)
+{
+    struct s_143722c60_32 *v1;
+    struct s_143722c60_33 *v2;
+    uint64_t v3;
+    struct s_143722c60_34 *v4;
+    uint32_t v5;
+    uint8_t local_30[32];
+
+    v1 = (struct s_143722c60_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    if (v1 == NULL) {
+        return 0;
+    }
+    v2 = (struct s_143722c60_33 *)sub_144fe0500(v1->f0x9c_32);
+    if (v2 == NULL) {
+        return 0;
+    }
+    if (v2->f0x50_8 == 1) {
+        v3 = sub_140955a90(((struct s_140955a90_0 *)(((char *)((void *)v2)) + 56)), 0, 0, 0);
+        if ((uint8_t)v3 != 0) {
+            if (v2->f0x4c_32 == 1) {
+                return ((uint64_t)(uint32_t)v3 & 0xffffffffffffff00) | 1;
+            }
+        }
+    }
+    if (this->f0x14_8 == 0) {
+        v4 = (struct s_143722c60_34 *)sub_1408e7d50(v2->f0x20_32);
+        if (v4 != NULL) {
+            sub_143026800(((struct s_141a3f500_0 *)(local_30)), v4->f0x10_32, 1);
+            v5 = (uint32_t)sub_143027400(((struct s_1430269d0_0 *)(((char *)((void *)v4)) + 104)), ((struct s_143021490_1 *)(local_30)), v4->f0x184_32, v4->f0x1b0_32);
+            return v5;
+        }
+    }
+    return 0;
+}

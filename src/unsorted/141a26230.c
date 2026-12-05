@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141a26230.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1400f3720.h"
+#include "unsorted/140358c00.h"
+#include "unsorted/14140be00.h"
+
+void sub_141a26230(struct s_141a26230_0 *a1)
+{
+    if ((a1->f0xa0_8 & 1) != 0) {
+        sub_141a26240(); return;
+    }
+    return;
+}
+
+void sub_141a26240(void)
+{
+    uint32_t v1;
+    float v2;
+
+    v1 = *(uint32_u *)&g_14abbef40;
+    v2 = (float)(int64_t)(uint64_t)v1;
+    if (*(uint8_t *)&g_1475a1d26 != 1) {
+        if (v2 > (float)(int64_t)(uint64_t)*(uint32_u *)&g_14a9b33e8 + *(float_u *)(g_149dbe378 + ((uint64_t)*(uint8_t *)&g_149dbe384 << 2))) {
+            *(uint8_t *)&g_1475a1d26 = 1;
+        }
+        *(uint32_u *)&g_1475a1d28 = 0;
+        return;
+    }
+    if (v2 > (float)(int64_t)(uint64_t)*(uint32_u *)&g_14a9b33e4 + *(float_u *)(g_149dbe368 + ((uint64_t)*(uint8_t *)&g_149dbe374 << 2))) {
+        *(uint8_t *)&g_1475a1d26 = 0;
+        *(uint32_u *)&g_1475a1d28 = 0;
+        *(uint32_u *)&g_14a9b33e8 = v1;
+        return;
+    }
+    *(float_u *)&g_1475a1d28 = f32_max_x86(*(float_u *)(g_149dbe2c8 + ((uint64_t)*(uint8_t *)&g_149dbe2d4 << 2)) + *(float_u *)&g_1475a1d28, *(float_u *)(g_149dbe2b8 + ((uint64_t)*(uint8_t *)&g_149dbe2c4 << 2)));
+    return;
+}

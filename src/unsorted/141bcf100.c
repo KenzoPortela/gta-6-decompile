@@ -1,0 +1,33 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141bcf100.h"
+#include "unsorted/1401a0620.h"
+#include "unsorted/14133bc10.h"
+#include "unsorted/14153f2e0.h"
+#include "unsorted/144034a00.h"
+
+void *sub_141bcf100(uint64_t a1, void *a2, uint64_t a3)
+{
+    uint64_t v1, v4;
+    void *v2;
+    struct s_144034a00_0 *v3;
+    uint8_t local_28[23];
+
+    if (a1 == 0) {
+        return NULL;
+    }
+    v1 = *(uint64_u *)&g_149e24db0;
+    if (v1 == 0) {
+        v2 = NULL;
+    } else {
+        v3 = (struct s_144034a00_0 *)((fn_t)*(uint64_u *)(*(uint64_u *)&g_147455ff0 + 48))(v1, a1);
+        if (v3 == NULL) {
+            v2 = NULL;
+        } else {
+            sub_144034bb0(v3, local_28, *(uint32_u *)a2);
+            v4 = *(uint64_u *)local_28;
+            v2 = (void *)(v4 == 0 ? v4 : (*(uint8_t *)&local_28[22] == 7 ? a3 + *(uint64_u *)&local_28[8] : 0));
+        }
+    }
+    return v2;
+}

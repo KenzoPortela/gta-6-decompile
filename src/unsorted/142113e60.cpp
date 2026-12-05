@@ -1,0 +1,59 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142113e60.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140014250.h"
+#include "unsorted/140073760.h"
+#include "unsorted/1402529b0.h"
+#include "unsorted/1404184a0.h"
+#include "unsorted/1414498a0.h"
+#include "unsorted/144fb42c0.h"
+#include "unsorted/14502fdc0.h"
+#include "unsorted/1450563d0.h"
+
+void class_146336eb0::vf10(struct s_140252dd0_1 *a2, void *a3)
+{
+    struct s_142113e60_32 *v1;
+    struct s_142113e60_33 *v2;
+    struct s_142113e60_34 *v3;
+    struct s_142113e60_35 *v4;
+    struct s_142113e60_37 *v5;
+    float v6, v9, v11, v12;
+    struct s_142113e60_38 *v7;
+    uint64_t v8;
+    uint8_t v10;
+
+    v1 = (struct s_142113e60_32 *)sub_14502fdc0(a2);
+    v2 = (struct s_142113e60_33 *)v1->f0x0_64;
+    v3 = (struct s_142113e60_34 *)v1->f0x8_64;
+    v4 = (struct s_142113e60_35 *)v2->f0x8_64;
+    if (v3 == NULL) {
+        v3 = (struct s_142113e60_34 *)(v2->f0x10_64 + 8);
+    }
+    if (*(uint32_u *)(v4->f0x30_64 + (uint64_t)v3->f0x4_32 * 24) != 0xc647b0e0) {
+        return;
+    }
+    v5 = (struct s_142113e60_37 *)sub_1450572a0(*(uint32_u *)((*(uint64_u *)(this->f0x10_64 + 8) & 0xfffffffffffffff0) + 156));
+    if (v5 == NULL) {
+        return;
+    }
+    v6 = *(float_u *)sub_144fb42c0(&g_149e48950, a2);
+    v7 = (struct s_142113e60_38 *)sub_14502fdc0(a2);
+    v8 = v7->f0x8_64;
+    if (v8 == 0) {
+        v8 = *(uint64_u *)(v7->f0x0_64 + 16) + 8;
+    }
+    if ((v5->f0x10_8 & 4) != 0) {
+        v9 = *(float_u *)v8;
+        v10 = *(uint8_t *)((v5->f0x8_64 & 0xfffffffffffffff0) + 250);
+        if (v10 > 6 || !(((uint32_t)98 >> ((uint32_t)v10 & 0x1f)) & 1)) {
+            v11 = *(float_u *)(((char *)(sub_14502fdc0(a2))) + 16) + 1.0f;
+            v12 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v11 < v6), (uint128_t)as_u32(v6), (uint128_t)as_u32(f32_min_x86(v9, v11))));
+            *(float_u *)a3 = v12;
+            return;
+        }
+    }
+    v12 = f32_max_x86(v6, *(float_u *)(((char *)(sub_14502fdc0(a2))) + 16));
+    *(float_u *)a3 = v12;
+    return;
+}

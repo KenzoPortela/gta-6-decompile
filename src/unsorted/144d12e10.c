@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144d12e10.h"
+#include "unsorted/141496af0.h"
+#include "unsorted/1445c4280.h"
+#include "unsorted/1445f2b90.h"
+#include "unsorted/144d0abc0.h"
+
+void sub_144d12e10(struct s_144d12e10_0 *a1, uint32_t a2, void *a3)
+{
+    double v1;
+    struct s_144d12e10_32 *v2;
+    uint64_t v3;
+
+    v1 = (double)*(int32_u *)a3;
+    v2 = (struct s_144d12e10_32 *)a1->f0x8_64;
+    sub_1445f97b0(v2, v2->f0x18_64, v2->f0x8_64 + 1);
+    v3 = v2->f0x0_64 + (v2->f0x8_64 << 4);
+    *(double_u *)(v3 - 16) = v1;
+    *(uint32_u *)(v3 - 8) = a2;
+    return;
+}

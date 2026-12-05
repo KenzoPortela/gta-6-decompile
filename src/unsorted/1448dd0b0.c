@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1448dd0b0.h"
+#include "unsorted/1407f2800.h"
+#include "unsorted/1408af940.h"
+
+uint64_t sub_1448dd0b0(void)
+{
+    struct class_14669f9b0 *v1;
+
+    v1 = (struct class_14669f9b0 *)sub_1407f2880(64);
+    if (v1 != NULL) {
+        v1->vt = (void *)&g_14669fae0;
+        v1->f0x8_64 = 0;
+        v1->f0x18_64 = 127;
+        v1->f0x10_64 = 0xffffffff00000000;
+        v1->f0x20_32 = 0;
+        v1->f0x2c_32 = 1000;
+        v1->vt = (void *)&g_14669f9b0;
+    }
+    return (uint64_t)v1;
+}

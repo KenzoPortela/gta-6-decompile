@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144542310.h"
+
+uint64_t class_14662d010__vf8(void)
+{
+    return 0x9af1b6e8;
+}

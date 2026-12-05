@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145f36fa0.h"
+#include "unsorted/141902860.h"
+#include "unsorted/145e97c90.h"
+
+void sub_145f36fa0(void)
+{
+    uint64_t v1;
+
+    v1 = *(uint64_u *)&g_14abce390;
+    *(ptr_u *)&g_14abb9b40 = (void *)sub_145e97c90;
+    *(ptr_u *)&g_14abce390 = (void *)&g_14abb9b40;
+    *(uint64_u *)&g_14abb9b48 = v1;
+    return;
+}

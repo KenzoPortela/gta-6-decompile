@@ -1,0 +1,42 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14434e9d0.h"
+#include "unsorted/140004380.h"
+#include "unsorted/1400525e0.h"
+#include "unsorted/140057650.h"
+#include "unsorted/14016cf50.h"
+#include "unsorted/1408d04c0.h"
+#include "unsorted/141c7e8f0.h"
+#include "unsorted/1440aa8b0.h"
+#include "unsorted/144348e90.h"
+#include "unsorted/14434e8c0.h"
+#include "unsorted/14434ea80.h"
+#include "unsorted/145847d90.h"
+
+void class_1465e7c40::vf2(struct s_1400525e0_35 *a2)
+{
+    ((struct class_1465e7ba0 *)((struct class_1465e7ba0 *)this))->vf2(a2);
+    sub_14434ea10(a2, this->f0x40_32); return;
+}
+
+struct class_14659e650 *class_1465e7c40__vf3(void)
+{
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146ce2a78));
+}
+
+void sub_14434ea10(struct s_1440ab850_0 *a1, uint32_t a2)
+{
+    uint32_t local_34;
+    uint8_t local_30[12];
+    uint8_t local_20[32];
+
+    *(ptr_u *)local_20 = local_30;
+    *(ptr_u *)&local_20[8] = (void *)sub_14434ea80;
+    *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
+    *(ptr_u *)local_30 = a1;
+    *(uint32_u *)&local_30[8] = a2;
+    local_34 = a2;
+    *(ptr_u *)&local_20[24] = (void *)sub_140004380;
+    sub_14016cf50(a1, 0x99169ac0, ((uint64_t)(&local_34)), ((uint64_t)(sub_144348e90)), ((uint64_t)(local_20)), 0x53a83bf, 0x53a83bf);
+    return;
+}

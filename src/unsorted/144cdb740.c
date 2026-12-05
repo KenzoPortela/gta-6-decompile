@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144cdb740.h"
+#include "unsorted/140004380.h"
+#include "unsorted/14002d460.h"
+#include "unsorted/140096e60.h"
+#include "unsorted/144f9e6d0.h"
+
+void sub_144cdb740(struct s_144cdb740_0 *a1, struct s_144cdb740_1 *a2, uint32_t a3)
+{
+    struct s_144cdb740_32 *v1;
+    uint128_t v2;
+
+    v1 = (struct s_144cdb740_32 *)a2->f0x40_64;
+    if (v1 == NULL) {
+        return;
+    }
+    v2 = v1->f0x718_32;
+    sub_140004380();
+    sub_144f9e6d0(a1->f0x10_64, a3, v2); return;
+}

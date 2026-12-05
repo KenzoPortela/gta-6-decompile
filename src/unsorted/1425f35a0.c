@@ -1,0 +1,85 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1425f35a0.h"
+#include "unsorted/140118560.h"
+#include "unsorted/14013b5a0.h"
+#include "unsorted/14020ab20.h"
+#include "unsorted/14041cd20.h"
+#include "unsorted/1406fdbf0.h"
+#include "unsorted/14076b2d0.h"
+#include "unsorted/1407b4cb0.h"
+#include "unsorted/1407b4e10.h"
+#include "unsorted/1408738e0.h"
+#include "unsorted/140febd50.h"
+#include "unsorted/140fefe90.h"
+#include "unsorted/14162dda0.h"
+#include "unsorted/1417bd7f0.h"
+#include "unsorted/141df8700.h"
+#include "unsorted/1425bef70.h"
+#include "unsorted/1425d33f0.h"
+#include "unsorted/1428df390.h"
+#include "unsorted/1428ec050.h"
+#include "unsorted/1428f8810.h"
+#include "unsorted/1428f9d80.h"
+#include "unsorted/1428fcec0.h"
+#include "unsorted/1428fced0.h"
+#include "unsorted/1428fdf40.h"
+#include "unsorted/142906b90.h"
+#include "unsorted/14290b260.h"
+#include "unsorted/14504c1b0.h"
+#include "unsorted/145765bd0.h"
+#include "unsorted/14586efe0.h"
+#include "unsorted/145887bd0.h"
+#include "unsorted/145c06090.h"
+#include "unsorted/145cd5220.h"
+#include "unsorted/145eb67d0.h"
+
+void sub_1425f35a0(void)
+{
+    uint32_t v1, v2, v5, v6;
+    struct s_1407b4e10_0 *v3;
+    uint64_t v4, v7, v8;
+    uint8_t local_118[233];
+
+    *(uint8_t *)&g_14765a1c2 = 1;
+    *(uint8_t *)&g_14765a1c3 = 2;
+    if ((uint8_t)sub_1428fcec0() != 0) {
+        sub_1428fced0(0);
+        sub_14290b2a0();
+        sub_1428fdf40();
+        sub_140febd50();
+        v1 = *(uint32_u *)&g_148fdc558;
+        v2 = *(uint32_u *)&g_148fdc55c;
+        v3 = (struct s_1407b4e10_0 *)sub_14504c1b0();
+        sub_145eb7200(local_118);
+        sub_141df8700(v1, v2, local_118, v3);
+        sub_145c060d0();
+        sub_1428f8810();
+        sub_145cd5220();
+        v4 = *(uint32_u *)&g_14765a644;
+        v5 = *(uint32_u *)&g_1499fecf8;
+        v6 = *(uint32_u *)&g_1499fecfc;
+        *(uint32_u *)&g_147659800 = 3;
+        *(uint64_u *)&g_147b97550 = *(uint64_u *)(g_147b95760 + (v4 << 3));
+        sub_140873b20(local_118);
+        v7 = *(uint64_u *)&g_148d59c50;
+        v8 = *(uint64_u *)&g_148d59c08;
+        *(uint64_u *)&local_118[224] = 0;
+        *(uint32_u *)&local_118[224] = v5;
+        *(uint8_t *)&local_118[232] = 0;
+        *(uint32_u *)&local_118[228] = v6;
+        *(uint32_u *)&local_118[208] = (v5 + 15) >> 4;
+        *(uint32_u *)&local_118[212] = (v6 + 15) >> 4;
+        *(uint64_u *)&local_118[168] = v7;
+        *(uint64_u *)&local_118[176] = v8;
+        sub_1428e8050(*(uint64_u *)&g_149e24e70, local_118);
+        sub_1428ec110(*(uint64_u *)&g_14ab6cc68);
+        sub_1425d3940(*(uint64_u *)&g_149aae570);
+        sub_1429085c0();
+        sub_145765bd0(1);
+        sub_1428f9e70(v1, v2);
+        sub_14586efe0();
+        sub_145887bd0();
+    }
+    return;
+}

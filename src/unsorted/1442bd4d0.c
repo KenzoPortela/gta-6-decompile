@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1442bd4d0.h"
+#include "unsorted/14056e730.h"
+#include "unsorted/141a419a0.h"
+
+void sub_1442bd4d0(uint64_t a1, struct s_1442bd4d0_1 *a2)
+{
+    if (a2 != NULL) {
+        *(v256_u *)((void *)a2 + 16) = v256(0, 0, 0, 0);
+        *(v256_u *)a2 = v256(0, 0, 0, 0);
+        a2->f0x38_32 = 0;
+        a2->f0x30_64 = (uint64_t)&g_1465d80f0;
+        *(v256_u *)((void *)a2 + 96) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)a2 + 64) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)a2 + 112) = v256(0, 0, 0, 0);
+    }
+    return;
+}

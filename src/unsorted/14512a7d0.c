@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14512a7d0.h"
+#include "unsorted/144e4ba80.h"
+
+int8_t sub_14512a7d0(uint32_t a1, uint32_t a2)
+{
+    bool v1;
+
+    v1 = (uint32_t)sub_144e4ba80() - a1 > a2;
+    return v1;
+}

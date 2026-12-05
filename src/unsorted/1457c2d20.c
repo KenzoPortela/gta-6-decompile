@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1457c2d20.h"
+#include "unsorted/140ddc690.h"
+#include "unsorted/1457c2d30.h"
+
+void sub_1457c2d20(uint64_t a1, struct s_1457c2d30_0 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    sub_1457c2d30(a2); return;
+}

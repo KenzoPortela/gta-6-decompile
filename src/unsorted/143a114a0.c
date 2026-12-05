@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143a114a0.h"
+#include "unsorted/140095400.h"
+#include "unsorted/140358c00.h"
+#include "unsorted/1410cabd0.h"
+
+int8_t sub_143a114a0(struct s_143a114a0_0 *a1, struct s_143a114a0_1 *a2)
+{
+    void *v1;
+    uint32_t v2;
+    uint128_t local_28;
+
+    if ((a2->f0x125_8 & 4) == 0 || a2->f0xc4_32 == 0) {
+        v1 = *(ptr_u *)a1->f0x0_64;
+        local_28 = *(uint128_t *)((void *)a2 + 32);
+        if ((uint8_t)VCALL(v1, 22)(v1, &local_28)   != 0) {
+            v2 = a2->f0x124_32;
+            a2->f0x124_32 = (*(uint8_t *)a1->f0x8_64 == 0 ? v2 : v2 | 0x80000) | 0x200000;
+            sub_1410ce880(a2);
+        }
+    }
+    return 1;
+}

@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142974510.h"
+#include "unsorted/140004380.h"
+#include "unsorted/1401167b0.h"
+#include "unsorted/1402e5390.h"
+#include "unsorted/142974560.h"
+
+void sub_142974510(uint64_t a1)
+{
+    uint64_t local_28;
+    uint8_t local_20[32];
+
+    local_28 = a1;
+    *(ptr_u *)local_20 = &local_28;
+    *(ptr_u *)&local_20[8] = (void *)sub_142974560;
+    *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
+    *(ptr_u *)&local_20[24] = (void *)sub_140004380;
+    sub_1402e5b80(4, local_20);
+    return;
+}

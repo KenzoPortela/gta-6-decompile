@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1451621e0.h"
+#include "unsorted/14089c380.h"
+#include "unsorted/145073c10.h"
+#include "unsorted/145162240.h"
+
+int8_t class_14664cf90__vf4(void)
+{
+    void *v1;
+    struct s_1451621e0_33 *v2;
+
+    v1 = *(ptr_u *)(sub_145073c10() + 568);
+    if (v1 != NULL) {
+        if ((uint8_t)VCALL(v1, 1)(v1, 0x1f13c983)   == 0) {
+            if ((uint8_t)VCALL(v1, 1)(v1, 0xa2e92989)   == 0) {
+                return 0;
+            }
+        }
+        v2 = (struct s_1451621e0_33 *)sub_145162240(v1 + 408);
+        return v2->f0xb04_8;
+    }
+    return 0;
+}

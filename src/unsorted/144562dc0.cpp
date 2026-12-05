@@ -1,0 +1,40 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144562dc0.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/141a21970.h"
+
+void class_146630e30::vf4(struct s_140181530_1 *a2, struct s_141a21970_32 *a3)
+{
+    struct class_146630e30 *self = this;
+    uint32_t v1, v2;
+
+    if (a3 != NULL) {
+        if (self->f0xe0_32 != 0) {
+            v1 = a3->f0x10_32 & 0x7fffffff;
+            if (v1 != 0) {
+                self->f0x20_64 = a3->f0x0_64;
+                self->f0x28_64 = 0;
+                self->f0x30_16 = 0;
+                *(ptr_u *)a3->f0x8_64 = ((char *)((void *)self)) + 96;
+                self->f0x60_64 = a2->f0x0_64;
+                self->f0x68_64 = 0;
+                self->f0x70_16 = 0;
+                *(ptr_u *)a2->f0x8_64 = ((char *)((void *)self)) + 160;
+                self->f0xa8_64 = 0;
+                self->f0xb0_16 = 0;
+                v2 = v1 + (uint64_t)(a2->f0x10_32 & 0x7fffffff) + 3;
+                self->f0x10_32 = v2;
+                a2->f0x0_64 = (uint64_t)&self->f0x20_64;
+                a2->f0x8_64 = (uint64_t)&self->f0xa0_64;
+                a2->f0x10_32 = v2;
+                return;
+            }
+        }
+    }
+    self->f0x20_64 = 0;
+    self->f0x60_64 = a2->f0x0_64;
+    self->f0xa0_64 = a2->f0x8_64;
+    self->f0x10_32 = a2->f0x10_32 & 0x7fffffff;
+    return;
+}

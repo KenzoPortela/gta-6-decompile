@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144802190.h"
+
+int16_t sub_144802190(int32_t a1, void *a2, int32_t a3)
+{
+    uint16_t v1;
+    void *v2;
+
+    v1 = 0xffff;
+    if (a1 > a3) {
+        v2 = a2 + (uint64_t)(uint32_t)a3 * 144;
+        if ((*(uint16_u *)(v2 + 12) & 0x15) == 5) {
+            v1 = *(uint16_u *)(v2 + 80);
+        }
+    }
+    return v1;
+}

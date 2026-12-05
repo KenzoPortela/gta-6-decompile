@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140b5f2c0.h"
+#include "unsorted/1406ecac0.h"
+#include "unsorted/144faa920.h"
+
+void *sub_140b5f2c0(uint32_t a1)
+{
+    struct s_140b5f2c0_32 *v1;
+    void *v2;
+
+    v1 = (struct s_140b5f2c0_32 *)sub_144fab120(a1);
+    if (v1 == NULL) {
+        v2 = NULL;
+    } else {
+        v2 = (void *)v1->f0x138_64;
+    }
+    return v2;
+}

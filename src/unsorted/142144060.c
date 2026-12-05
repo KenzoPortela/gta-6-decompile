@@ -1,0 +1,35 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142144060.h"
+#include "unsorted/14000aa70.h"
+#include "unsorted/14036c0a0.h"
+#include "unsorted/140e9e6b0.h"
+#include "unsorted/144da10f0.h"
+#include "unsorted/144eb7510.h"
+
+void class_1463359b0__vf6(uint64_t a1, struct s_142144060_1 *a2, struct s_142144060_2 *a3)
+{
+    uint32_t v1;
+    uint64_t v2;
+    void *v3, *v5;
+    struct s_142144060_32 *v4;
+
+    v1 = a3->f0x1c_32;
+    if (v1 == 0) {
+        return;
+    }
+    v2 = 0;
+    do {
+        v3 = (void *)a3 + v2;
+        v4 = *(ptr_u *)(v3 + 88);
+        if ((*(uint8_t *)((v4 == NULL ? (uint64_t)&g_14a9b1b90 : ((*(uint8_t *)(v3 + 144) & 1) != 0 ? (uint64_t)v4 : (uint64_t)&g_14a9b1b90)) + 192) & 8) == 0) goto continue_b3;
+        if (!(0.0f >= *(float_u *)(v3 + 80))) goto continue_b3;
+        v5 = (void *)sub_144eb7510(*(uint64_u *)(sub_144da10f0(*(uint32_u *)(a2->f0x18_64 + 156)) + 1616), 156);
+        if (v5 != NULL) {
+            VCALL(v5, 132)(v5, 1);
+        }
+    continue_b3:
+        v2 = v2 + 120;
+    } while ((uint64_t)v1 * 120 != v2);
+    return;
+}

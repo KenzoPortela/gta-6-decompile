@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1400946d0.h"
+#include "unsorted/1400946a0.h"
+
+void class_14639cab0::vf5()
+{
+    this->f0x8_32 = 0;
+    this->f0x24_32 = 0;
+    this->f0x21_8 = 0;
+    return;
+}

@@ -1,0 +1,29 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142238450.h"
+#include "unsorted/14003aff0.h"
+#include "unsorted/1422383b0.h"
+#include "unsorted/142238600.h"
+
+void sub_142238450(struct s_142238450_0 *a1)
+{
+    int32_t v1;
+    uint64_t v2;
+    struct s_142238450_32 *v3;
+
+    v1 = a1->f0x20_32;
+    if (v1 == 0) {
+        return;
+    }
+    v2 = 0;
+    do {
+        v3 = *(ptr_u *)((void *)a1 + v2);
+        if (v3 == NULL) goto continue_b5;
+        if ((uint8_t)sub_142238600(v3->f0xbd8_32) != 0) {
+            v3->f0xbd8_32 = 0;
+        }
+    continue_b5:
+        v2 = v2 + 8;
+    } while ((uint64_t)((int64_t)v1 << 3) != v2);
+    return;
+}

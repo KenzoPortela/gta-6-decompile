@@ -1,0 +1,34 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140dde140.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140164600.h"
+#include "unsorted/14128a290.h"
+#include "unsorted/144e29d60.h"
+
+void sub_140dde140(struct s_140dde140_0 *a1)
+{
+    struct s_140dde140_32 *v1;
+    uint64_t v2, v3;
+    uint8_t local_38[16];
+
+    if (a1 != NULL) {
+        v1 = (struct s_140dde140_32 *)sub_144e29d60(a1->f0x9c_32);
+        if (v1 != NULL) {
+            sub_14128acf0((void *)v1 + 16, 0);
+            v2 = v1->f0x78_64;
+            v3 = v1->f0x8_64;
+            v1->f0x78_64 = v2 & 0xffffffffffffff7f;
+            sub_140dde1d0(v3, v1->f0x84_8, local_38);
+            VCALL(&v1->f0x10_64, 2)((void *)v1 + 16, local_38);
+            v1->f0x78_64 = (v1->f0x78_64 & 0xffffffffffffff7f) | ((uint32_t)v2 & 0x80);
+        }
+    }
+    return;
+}
+
+void sub_140dde1d0(uint64_t a1, uint8_t a2, void *a3)
+{
+    *(uint128_t *)a3 = 0;
+    sub_140164600(a1, a2, a3); return;
+}

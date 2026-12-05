@@ -1,0 +1,45 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142efb6b0.h"
+#include "unsorted/1401ff730.h"
+#include "unsorted/144d9a260.h"
+
+void sub_142efb6b0(uint64_t a1, struct s_142efb6b0_1 *a2)
+{
+    uint16_t v1;
+    struct s_142efb6b0_32 *v2, *v3;
+    void *v4;
+    uint32_t v5;
+    uint64_t v6;
+
+    v1 = a2->f0x12_16;
+    if (v1 == 0) {
+        return;
+    }
+    v2 = (struct s_142efb6b0_32 *)a2->f0x8_64;
+    v3 = v2;
+    do {
+        v4 = (void *)v3->f0x30_64;
+        v5 = v3->f0x2c_32;
+        if (v5 != 0) {
+            v6 = (uint64_t)v5 << 5;
+            do {
+                VCALL(v4, 0)(v4, 0);
+                v4 = v4 + 32;
+                v6 = v6 - 32;
+            } while (v6 != 0);
+            v4 = (void *)v3->f0x30_64;
+        }
+        v3->f0x2c_32 = 0;
+        if (v4 != NULL) {
+            sub_144d9c130(v4);
+        }
+        v3->f0x28_32 = 0;
+        v3->f0x30_64 = 0;
+        v3 = (void *)v3 + 56;
+    } while ((uint64_t)v3 != (uint64_t)v1 * 56 + (uint64_t)v2);
+    if (v2 != NULL) {
+        sub_144d9c130(v2); return;
+    }
+    return;
+}

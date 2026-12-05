@@ -1,0 +1,69 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14529bf60.h"
+#include "unsorted/140151c40.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/14047c690.h"
+#include "unsorted/1406feaa0.h"
+#include "unsorted/14503d800.h"
+#include "unsorted/14529c080.h"
+#include "unsorted/1453896f0.h"
+#include "unsorted/1456d2480.h"
+#include "unsorted/145f011a0.h"
+
+void sub_14529bf60(struct s_14529bf60_0 *a1)
+{
+    uint32_t v1;
+    uint64_t v2, v6;
+    struct s_14503e5c0_0 *v3;
+    struct s_14529bf60_32 *v4, *v8;
+    void *v5;
+    struct s_14503e5c0_0 *v7;
+
+    v1 = a1->f0x8_32;
+    a1->f0x8_32 = v1 - 1;
+    if (v1 != 1) {
+        return;
+    }
+    v2 = *(uint64_u *)a1->f0x0_64;
+    if (v2 != (uint64_t)class_146632ec0__deleting_dtor) {
+        if (v2 != (uint64_t)class_14656a520__vf0) {
+            ((fn_t)v2)(a1, 1); return;
+        }
+        v3 = (struct s_14503e5c0_0 *)a1->f0x40_64;
+        if (v3 != NULL) {
+            sub_14503e5c0(v3);
+        }
+        a1->f0x0_64 = (uint64_t)&g_146632e80;
+        v4 = (struct s_14529bf60_32 *)a1->f0x20_64;
+        if (v4 == NULL) {
+            ((struct class_146639ac0 *)((struct class_146639ac0 *)a1))->dtor();
+            v5 = *(ptr_u *)&g_14abcc310;
+            VCALL(v5, 12)(v5, a1); return;
+        }
+        v6 = *(uint64_u *)v4->f0x0_64;
+        if (v6 != (uint64_t)class_14656a440__vf0) {
+            ((fn_t)v6)(v4, 1);
+        } else {
+            class_14656a440__vf0((struct class_14656a440 *)v4, 1);
+        }
+    } else {
+        a1->f0x0_64 = (uint64_t)&g_146632ec0;
+        v7 = (struct s_14503e5c0_0 *)a1->f0x30_64;
+        if (v7 != NULL) {
+            sub_14503e5c0(v7);
+        }
+        a1->f0x0_64 = (uint64_t)&g_146632e80;
+        v8 = (struct s_14529bf60_32 *)a1->f0x20_64;
+        if (v8 == NULL) {
+            ((struct class_146639ac0 *)((struct class_146639ac0 *)a1))->dtor();
+            v5 = *(ptr_u *)&g_14abcc310;
+            VCALL(v5, 12)(v5, a1); return;
+        }
+        VCALL(v8, 0)(v8, 1);
+    }
+    a1->f0x20_64 = 0;
+    ((struct class_146639ac0 *)((struct class_146639ac0 *)a1))->dtor();
+    v5 = *(ptr_u *)&g_14abcc310;
+    VCALL(v5, 12)(v5, a1); return;
+}

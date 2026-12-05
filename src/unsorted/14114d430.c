@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14114d430.h"
+
+void sub_14114d430(struct s_14114d430_0 *a1)
+{
+    if (a1->f0x242_8 != 0) {
+        return;
+    }
+    a1->f0x242_8 = 1;
+    VCALL(a1, 138)(a1); return;
+}

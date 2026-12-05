@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1440574a0.h"
+#include "unsorted/140107ca0.h"
+#include "unsorted/1415dd550.h"
+#include "unsorted/145b63af0.h"
+
+void sub_1440574a0(void)
+{
+    uint8_t local_20[9];
+
+    sub_145b63af0(local_20);
+    *(uint8_t *)&local_20[8] = *(uint8_t *)&local_20[8] | 8;
+    sub_140107cf0(local_20, &g_1499a2f88, 0);
+    sub_140107cf0(local_20, &g_1499a3008, 0);
+    return;
+}

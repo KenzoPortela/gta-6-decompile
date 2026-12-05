@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145adfa20.h"
+#include "unsorted/14014ede0.h"
+
+void class_146562610__vf3(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
+{
+    struct s_145adfa20_32 *v1;
+
+    v1 = *(ptr_u *)&g_14abbe040;
+    v1->f0x100_64 = a3;
+    v1->f0x108_64 = a4;
+    return;
+}

@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14438e9b0.h"
+
+uint128_t sub_14438e9b0(uint64_t a1, void *a2)
+{
+    uint128_t v1;
+
+    v1 = v_shuffle32x4(0, *(uint128_u *)a2, 4, 1, 6, 3);
+    *(uint128_t *)a2 = v1;
+    return v1;
+}

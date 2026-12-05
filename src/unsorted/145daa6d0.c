@@ -1,0 +1,57 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145daa6d0.h"
+#include "unsorted/140004380.h"
+#include "unsorted/1401167b0.h"
+#include "unsorted/1401175d0.h"
+#include "unsorted/14079a840.h"
+#include "unsorted/140aeb590.h"
+#include "unsorted/141bf2cb0.h"
+#include "unsorted/143c20ab0.h"
+#include "unsorted/144d9a260.h"
+
+int32_t sub_145daa6d0(void *a1)
+{
+    uint64_t v1, v3, v4, v5, v6, v8;
+    uint16_t v2;
+    uint32_t v7;
+    uint8_t local_50[12];
+    uint64_t local_40;
+    uint8_t local_38[32];
+
+    *(uint16_u *)&local_50[8] = 0;
+    v1 = sub_144d9c140(4, 1024);
+    *(uint16_u *)&local_50[10] = 256;
+    *(uint64_u *)local_50 = v1;
+    *(ptr_u *)local_38 = &local_40;
+    local_40 = (uint64_t)local_50;
+    *(ptr_u *)&local_38[8] = (void *)sub_143c20ab0;
+    *(ptr_u *)&local_38[16] = (void *)sub_1401167b0;
+    *(ptr_u *)&local_38[24] = (void *)sub_140004380;
+    sub_141bf2cb0(147, local_38, sub_140004380, sub_1401167b0);
+    v2 = *(uint16_u *)&local_50[8];
+    v3 = sub_140aeb590(v2, 0, &g_14abc4288);
+    *(uint64_u *)a1 = v3;
+    v4 = *(uint64_u *)&g_14abce178;
+    if (v4 <= v3 && v4 + 0x1fffff >= v3) {
+        v5 = *(uint64_u *)&g_14abce1e8;
+        v6 = (uint64_t)a1 - v5;
+        if (((v6 > 0xffffff) | ((uint64_t)a1 < v5)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v6 >> 9)) = 1;
+            v3 = *(uint64_u *)a1;
+        }
+    }
+    if (v2 == 0 || v3 == 0) {
+        v7 = 0;
+    } else {
+        memcpy(v3 + 40, *(uint64_u *)local_50, (uint64_t)v2 << 2);
+        v7 = v2;
+    }
+    if (*(uint16_u *)&local_50[10] != 0) {
+        v8 = *(uint64_u *)local_50;
+        if (v8 != 0) {
+            sub_144d9c130(v8);
+        }
+    }
+    return v7;
+}

@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140f13e90.h"
+#include "unsorted/140003ab0.h"
+
+void sub_140f13e90(struct s_140f13e90_0 *a1)
+{
+    VCALL(&a1->f0x8_64, 0)((void *)a1 + 8, 0); return;
+}

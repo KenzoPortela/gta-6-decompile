@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144f52450.h"
+#include "unsorted/144f52490.h"
+
+uint64_t sub_144f52450(uint32_t a1)
+{
+    uint32_t v1;
+
+    v1 = ((uint8_t)a1 & 4) == 0 ? (a1 << 1) & 4 : 8;
+    if (((uint8_t)a1 & 0x18) == 0) {
+        return sub_144f52490(v1);
+    }
+    return sub_144f52490(((uint8_t)a1 & 0x10) == 0 ? (((uint8_t)a1 & 8) == 0 ? v1 : 16) : 2);
+}

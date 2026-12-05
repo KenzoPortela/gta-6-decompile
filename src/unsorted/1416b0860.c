@@ -1,0 +1,86 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1416b0860.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140003fc0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1416b0860(struct s_1416b0860_0 *a1, uint64_t a2)
+{
+    uint32_t v1, v4, v5, v6, v7;
+    void *v2, *v8, *v10;
+    struct s_1416b0860_32 *v3;
+    uint64_t v9, v11;
+
+    v1 = a1->f0x4_32;
+    v2 = (void *)a1->f0x8_64;
+    if ((uint8_t)sub_1416b0960(v1, v2, a2) != 0) {
+        return;
+    }
+    v3 = *(ptr_u *)&g_14abb6918;
+    v4 = (uint32_t)((a2 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
+    v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000;
+    if (v1 == a1->f0x0_32) {
+        v6 = (v1 > 1 ? v1 >> 1 : 1) + v1;
+        v2 = (void *)sub_144d9c140(4, (uint64_t)v6 << 2);
+        v7 = a1->f0x4_32;
+        v8 = (void *)a1->f0x8_64;
+        if (v7 != 0) {
+            v9 = 0;
+            do {
+                v10 = v2 + v9;
+                if (v10 != NULL) {
+                    *(uint32_u *)v10 = *(uint32_u *)(v8 + v9);
+                }
+                v9 = v9 + 4;
+            } while ((uint64_t)v7 << 2 != v9);
+            v8 = (void *)a1->f0x8_64;
+        }
+        if (v8 != NULL) {
+            sub_144d9c130(v8);
+        }
+        a1->f0x8_64 = (uint64_t)v2;
+        a1->f0x0_32 = v6;
+        v11 = a1->f0x4_32;
+    } else {
+        v11 = v1;
+    }
+    a1->f0x4_32 = v11 + 1;
+    if (v2 != NULL) {
+        *(uint32_u *)(v2 + ((uint64_t)(uint32_t)v11 << 2)) = v5 | v4;
+    }
+    return;
+}
+
+int8_t sub_1416b0960(uint32_t a1, void *a2, uint64_t a3)
+{
+    bool v1;
+
+    v1 = (uint32_t)sub_1416b0980(a1, a2, a3) != -1;
+    return v1;
+}
+
+int32_t sub_1416b0980(uint32_t a1, void *a2, uint64_t a3)
+{
+    struct s_1416b0980_32 *v1;
+    uint32_t v2, v3;
+    void *v4;
+    uint64_t v5;
+
+    if (a1 == 0) {
+        return 0xffffffff;
+    }
+    v1 = *(ptr_u *)&g_14abb6918;
+    v2 = (uint32_t)((a3 - v1->f0x0_64) / v1->f0x8_32) & 0x1ffff;
+    v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
+    v4 = a2;
+    v5 = (uint64_t)a1 << 2;
+    while (*(uint32_u *)v4 != v3) {
+        if (v5 == 4) {
+            return 0xffffffff;
+        }
+        v4 = v4 + 4;
+        v5 = v5 - 4;
+    }
+    return (uint32_t)(((uint64_t)v4 - (uint64_t)a2) >> 2);
+}

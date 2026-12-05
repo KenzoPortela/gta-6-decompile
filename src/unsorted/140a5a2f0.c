@@ -1,0 +1,57 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140a5a2f0.h"
+#include "unsorted/14002eb40.h"
+#include "unsorted/140039400.h"
+#include "unsorted/1403dc2f0.h"
+
+uint64_t sub_140a5a2f0(uint64_t a1)
+{
+    uint64_t v1, v10;
+    struct s_140a5a2f0_33 *v2, *v3, *v9;
+    struct s_140a5a2f0_34 *v4;
+    struct s_140a5a2f0_35 *v5;
+    uint8_t v6, v7;
+    bool v8;
+    uint128_t v11, v12;
+
+    v1 = (uint32_t)(uint16_t)a1 << 4;
+    v2 = *(ptr_u *)(*(uint64_u *)&g_14abbf348 + 40);
+    v3 = (void *)v2 + v1;
+    if (*(uint16_u *)((void *)v3 + 8) != (uint16_t)(a1 >> 16)) {
+        return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
+    }
+    v4 = *(ptr_u *)v3;
+    if (v4 == NULL) {
+        return ((uint64_t)v3 & 0xffffffffffffff00) | 1;
+    }
+    v2 = (struct s_140a5a2f0_33 *)v4->f0x8_64;
+    v5 = (struct s_140a5a2f0_35 *)v2->f0x20_64;
+    if (v5 == NULL) {
+        return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
+    }
+    v6 = v5->f0x10_8;
+    v7 = v6;
+    v8 = (uint16_t)(a1 >> 32) == 0xfffe;
+    if (!v8 && v6 == 6) {
+        v2 = (struct s_140a5a2f0_33 *)sub_1403dc2f0(v4, (uint16_t)(uint32_t)(a1 >> 32));
+        if ((uint16_t)(uint64_t)v2 == 0xffff || (uint16_t)(uint64_t)v2 >= v5->f0x9a_16) {
+            return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
+        }
+        v2 = (struct s_140a5a2f0_33 *)(uint64_t)(uint16_t)(uint64_t)v2;
+        if (*(uint64_u *)(v5->f0x70_64 + ((uint64_t)v2 << 3)) == 0) {
+            return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
+        }
+        v4 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + v1);
+        v9 = (struct s_140a5a2f0_33 *)v4->f0x8_64;
+        v5 = (struct s_140a5a2f0_35 *)v9->f0x20_64;
+        v7 = v5->f0x10_8;
+    }
+    if (!v8 && v7 == 6) {
+        v10 = sub_1403dc2f0(v4, a1 >> 32);
+        v5 = *(ptr_u *)(v5->f0x70_64 + ((uint64_t)(uint16_t)v10 << 3));
+    }
+    v11 = v_fsub32x4(*(uint128_t *)((void *)v5 + 32), *(uint128_u *)((void *)v5 + 48));
+    v12 = v_shuffle32x4(v11, v11, 1, 1, 3, 3);
+    return VCALL(v4, 88)(v4, insert128(v12, as_u32(as_f32((uint32_t)v12) * as_f32((uint32_t)v11) * as_f32((uint32_t)v_shuffle64x2(v11, v11, 1, 2))), 0, 32));
+}

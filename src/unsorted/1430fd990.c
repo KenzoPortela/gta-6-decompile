@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1430fd990.h"
+#include "unsorted/140470af0.h"
+#include "unsorted/1430f42b0.h"
+
+void sub_1430fd990(void)
+{
+    uint64_t v1;
+
+    if (*(uint32_u *)&g_14a951cbc != 0) {
+        v1 = 0;
+        do {
+            sub_1430f70c0(*(uint64_u *)(*(uint64_u *)&g_14a951cc0 + (v1 << 3)));
+            v1 = v1 + 1;
+        } while (v1 < *(uint32_u *)&g_14a951cbc);
+    }
+    return;
+}

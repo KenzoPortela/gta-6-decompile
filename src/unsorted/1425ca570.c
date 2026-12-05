@@ -1,0 +1,30 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1425ca570.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1425ca570(void)
+{
+    void *v1;
+
+    v1 = (void *)sub_144d9c160(24);
+    if (v1 != NULL) {
+        sub_1425ca5b0(v1);
+    }
+    return;
+}
+
+void sub_1425ca5a0(uint64_t a1, void *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    sub_1425ca5b0(a2); return;
+}
+
+void *sub_1425ca5b0(void *a1)
+{
+    *(uint128_u *)(a1 + 8) = 0;
+    *(uint32_u *)a1 = 0x5b3c6560;
+    return a1;
+}

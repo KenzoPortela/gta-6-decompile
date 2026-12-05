@@ -1,0 +1,47 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144bcb3e0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/1400548c0.h"
+#include "unsorted/1422d3120.h"
+#include "unsorted/144beb2b0.h"
+#include "unsorted/144d9dab0.h"
+#include "unsorted/14526e340.h"
+
+void sub_144bcb3e0(struct s_144bcb3e0_0 *a1)
+{
+    struct s_144bcb3e0_32 *v1;
+    uint64_t v2, v3, v5, v6, v8;
+    void *v4;
+    struct s_144beb2b0_0 *v7;
+    uint8_t local_20[16];
+
+    if ((int32_t)a1->f0x10_32 < 0) {
+        *(uint64_u *)a1->f0x0_64 = 0x14c1554868ed714e;
+    }
+    sub_140004b40(&g_14aad44e0);
+    v1 = (struct s_144bcb3e0_32 *)a1->f0x0_64;
+    v2 = v1->f0x10_64;
+    v3 = v1->f0x18_64;
+    *(uint64_u *)local_20 = v2;
+    *(uint64_u *)&local_20[8] = v3;
+    if (v2 == 0) {
+        v4 = NULL;
+    } else {
+        v4 = (void *)sub_14526e340(local_20);
+        v1 = (struct s_144bcb3e0_32 *)a1->f0x0_64;
+    }
+    v5 = v1->f0x0_64;
+    v6 = v1->f0x8_64;
+    *(uint64_u *)local_20 = v5;
+    *(uint64_u *)&local_20[8] = v6;
+    if (v5 == 0) {
+        v7 = NULL;
+    } else {
+        v7 = (struct s_144beb2b0_0 *)sub_14526e340(local_20);
+    }
+    v8 = sub_144beb2b0(v7, v4);
+    *(uint64_u *)a1->f0x8_64 = (uint8_t)v8;
+    sub_144d9dab0(&g_14aad44e0); return;
+}

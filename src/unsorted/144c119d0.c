@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144c119d0.h"
+#include "unsorted/145600780.h"
+
+int8_t class_1466fdce0__vf1(uint64_t a1, void *a2, void *a3)
+{
+    bool v1;
+
+    v1 = (uint32_t)sub_1456037a0(a2, a3) == 0x21a4eec3;
+    return v1;
+}

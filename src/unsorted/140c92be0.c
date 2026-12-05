@@ -1,0 +1,57 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140c92be0.h"
+#include "unsorted/140005420.h"
+#include "unsorted/1400f0e10.h"
+#include "unsorted/140299fc0.h"
+#include "unsorted/1450f85a0.h"
+#include "unsorted/145227760.h"
+
+void sub_140c92be0(struct s_140c92be0_0 *a1, uint8_t a2)
+{
+    uint64_t v1;
+    struct s_145100c00_0 *v2;
+    struct s_140c92be0_32 *v3;
+    uint64_t local_18;
+
+    v1 = a1->f0x88_64;
+    if (a2 == 0) {
+        a1->f0x88_64 = v1 & 0xffffffffffefffff;
+    } else {
+        a1->f0x88_64 = v1 | 0x100000;
+        v2 = (struct s_145100c00_0 *)a1->f0x48_64;
+        sub_145227d40(v2, &local_18);
+        v3 = (struct s_140c92be0_32 *)local_18;
+        if (v3 != NULL) {
+            v3->f0x69_8 = v3->f0x69_8 | 8;
+        }
+        sub_145100c00(v2, &local_18);
+        if (local_18 != 0) {
+            sub_145100c00(v2, &local_18);
+            sub_140c92c70(local_18);
+        }
+    }
+    return;
+}
+
+void sub_140c92c70(struct s_140c92c70_0 *a1)
+{
+    struct s_145100c00_0 *v1;
+    struct s_140c92c70_32 *v2;
+    uint64_t local_18;
+
+    a1->f0x8a_8 = a1->f0x8a_8 | 0x20;
+    v1 = (struct s_145100c00_0 *)a1->f0x48_64;
+    sub_145100c00(v1, &local_18);
+    if (local_18 != 0) {
+        for (;;) {
+            sub_145100c00(v1, &local_18);
+            v2 = (struct s_140c92c70_32 *)local_18;
+            v2->f0x8a_8 = v2->f0x8a_8 | 0x20;
+            v1 = (struct s_145100c00_0 *)v2->f0x48_64;
+            sub_145100c00(v1, &local_18);
+            if (local_18 == 0) break;
+        }
+    }
+    return;
+}

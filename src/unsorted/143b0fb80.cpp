@@ -1,0 +1,65 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143b0fb80.h"
+#include "unsorted/14000a040.h"
+#include "unsorted/140073ea0.h"
+#include "unsorted/140093630.h"
+#include "unsorted/14047ee80.h"
+#include "unsorted/140651480.h"
+#include "unsorted/1408faca0.h"
+#include "unsorted/140995080.h"
+#include "unsorted/144edc1d0.h"
+#include "unsorted/14529e990.h"
+
+int32_t class_1465290c0::vf5(uint8_t a2)
+{
+    uint64_t rsi;
+    uint32_t v1;
+    void *v2, *v3;
+    struct s_143b0fb80_32 *v4;
+    int32_t v5, v7;
+    struct s_143b0fb80_33 *v6;
+
+    v1 = (rsi & 0xffffffffffffff00) | 1;
+    v2 = (void *)(this->f0x8_64 & 0xfffffffffffffff0);
+    v3 = ((char *)(v2)) + 233;
+    if ((*(uint8_t *)v3 & 8) != 0) {
+        return v1;
+    }
+    if ((uint8_t)sub_143b0fc20(this, a2) == 0) {
+        v1 = 0;
+    } else {
+        v4 = (struct s_143b0fb80_32 *)this->f0x70_64;
+        v5 = v4->f0x10_32;
+        if (v5 >= 0 && *(uint64_u *)(((char *)((void *)v4)) + ((int64_t)v5 << 3) + 32) != 0) {
+            *(uint8_t *)v3 = *(uint8_t *)v3 | 8;
+            return v1;
+        }
+        v6 = (struct s_143b0fb80_33 *)this->f0x78_64;
+        v7 = v6->f0x10_32;
+        if (v7 < 0 || *(uint64_u *)(((char *)((void *)v6)) + ((int64_t)v7 << 3) + 32) == 0) {
+            if ((uint8_t)sub_144edc1d0(*(uint32_u *)(((char *)(v2)) + 156)) != 0) {
+                sub_140651480(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), ((struct s_1400016d0_33 *)(v2)), 0x10018, 1, 1, 5);
+            }
+        }
+        *(uint8_t *)v3 = *(uint8_t *)v3 | 8;
+    }
+    return v1;
+}
+
+int8_t sub_143b0fc20(struct class_1465290c0 *a1, uint8_t a2)
+{
+    uint64_t v1, v2;
+
+    a1->f0x155_8 = a2;
+    if (*(uint32_u *)&g_149c3a8f0 != 0 || *(uint8_t *)&g_14a9514e0 != 1) {
+        v1 = 0;
+    } else {
+        v1 = *(uint8_t *)&g_149251860;
+    }
+    v2 = sub_14529e990(((struct class_1463cbe70 *)(((char *)((void *)a1)) + 96)), *(uint32_u *)&g_14abbef4c, 0, v1, 0, 0, 0);
+    if ((uint8_t)v2 != 0) {
+        a1->f0x155_8 = 0;
+    }
+    return v2;
+}

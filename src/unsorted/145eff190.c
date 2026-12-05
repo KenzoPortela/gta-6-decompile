@@ -1,0 +1,23 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145eff190.h"
+#include "unsorted/1410ff6f0.h"
+#include "unsorted/142ebd1a0.h"
+
+int8_t sub_145eff190(struct class_1466246a0 *a1, struct s_145eff190_1 *a2)
+{
+    bool v1;
+
+    v1 = *(uint64_u *)(a2->f0x0_64 + 16) == 0x9d558bedbaf47087;
+    if (v1) {
+        a1->f0x10_32 = a2->f0x8_32;
+        a1->f0x14_8 = 1;
+        a1->f0x8_64 = a2->f0xc_64;
+        sub_1410ff7b0((void *)a2 + 20, (void *)a1 + 24);
+        sub_1410ff7b0((void *)a2 + 36, (void *)a1 + 40);
+        a1->f0x44_32 = a2->f0x34_32;
+        a1->f0x38_64 = a2->f0x38_64;
+        a1->f0x10_32 = 0xdfadcfb3;
+    }
+    return v1;
+}

@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1422add30.h"
+#include "unsorted/1422a69d0.h"
+#include "unsorted/144d9a260.h"
+
+struct s_1422aa590_0 *sub_1422add30(struct s_1422aa590_0 *a1, uint32_t a2)
+{
+    sub_1422aa590(a1);
+    if (a2 != 0) {
+        sub_144d9c130(a1);
+    }
+    return a1;
+}

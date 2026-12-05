@@ -1,0 +1,104 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140dea3f0.h"
+#include "unsorted/140047d40.h"
+#include "unsorted/140810cc0.h"
+#include "unsorted/140dea5e0.h"
+#include "unsorted/144d9a260.h"
+
+void class_14652bd80::ctor_2()
+{
+    void *v1, *v4, *v5, *v6, *v7, *v8, *v9, *v10, *v11, *v12, *v13, *v14, *v15, *v16, *v17, *v18, *v19;
+    uint32_t v2;
+    uint64_t v3, v20;
+
+    this->vt = ((struct class_14652bd80_vtbl *)((void *)&g_14652bd80));
+    this->sub_140dea5e0();
+    v1 = (void *)this->f0x40_64;
+    v2 = this->f0x38_32;
+    if (v2 != 0) {
+        v3 = 0;
+        do {
+            v4 = ((char *)(v1)) + v3;
+            if (!sub_overflow_s8(0, *(uint8_t *)v4)) {
+                *(uint8_t *)v4 = 128;
+            }
+            v5 = ((char *)(v4)) + 1;
+            if (!sub_overflow_s8(0, *(uint8_t *)v5)) {
+                *(uint8_t *)v5 = 128;
+            }
+            v6 = ((char *)(v4)) + 2;
+            if (!sub_overflow_s8(0, *(uint8_t *)v6)) {
+                *(uint8_t *)v6 = 128;
+            }
+            v7 = ((char *)(v4)) + 3;
+            if (!sub_overflow_s8(0, *(uint8_t *)v7)) {
+                *(uint8_t *)v7 = 128;
+            }
+            v8 = ((char *)(v4)) + 4;
+            if (!sub_overflow_s8(0, *(uint8_t *)v8)) {
+                *(uint8_t *)v8 = 128;
+            }
+            v9 = ((char *)(v4)) + 5;
+            if (!sub_overflow_s8(0, *(uint8_t *)v9)) {
+                *(uint8_t *)v9 = 128;
+            }
+            v10 = ((char *)(v4)) + 6;
+            if (!sub_overflow_s8(0, *(uint8_t *)v10)) {
+                *(uint8_t *)v10 = 128;
+            }
+            v11 = ((char *)(v4)) + 7;
+            if (!sub_overflow_s8(0, *(uint8_t *)v11)) {
+                *(uint8_t *)v11 = 128;
+            }
+            v12 = ((char *)(v4)) + 8;
+            if (!sub_overflow_s8(0, *(uint8_t *)v12)) {
+                *(uint8_t *)v12 = 128;
+            }
+            v13 = ((char *)(v4)) + 9;
+            if (!sub_overflow_s8(0, *(uint8_t *)v13)) {
+                *(uint8_t *)v13 = 128;
+            }
+            v14 = ((char *)(v4)) + 10;
+            if (!sub_overflow_s8(0, *(uint8_t *)v14)) {
+                *(uint8_t *)v14 = 128;
+            }
+            v15 = ((char *)(v4)) + 11;
+            if (!sub_overflow_s8(0, *(uint8_t *)v15)) {
+                *(uint8_t *)v15 = 128;
+            }
+            v16 = ((char *)(v4)) + 12;
+            if (!sub_overflow_s8(0, *(uint8_t *)v16)) {
+                *(uint8_t *)v16 = 128;
+            }
+            v17 = ((char *)(v4)) + 13;
+            if (!sub_overflow_s8(0, *(uint8_t *)v17)) {
+                *(uint8_t *)v17 = 128;
+            }
+            v18 = ((char *)(v4)) + 14;
+            if (!sub_overflow_s8(0, *(uint8_t *)v18)) {
+                *(uint8_t *)v18 = 128;
+            }
+            v19 = ((char *)(v4)) + 15;
+            if (!sub_overflow_s8(0, *(uint8_t *)v19)) {
+                *(uint8_t *)v19 = 128;
+            }
+            v3 = v3 + 272;
+        } while ((uint64_t)v2 * 272 != v3);
+        v1 = (void *)this->f0x40_64;
+    }
+    this->f0x3c_32 = 0;
+    if (v1 != NULL) {
+        sub_144d9c130(((uint64_t)(v1)));
+    }
+    this->f0x38_32 = 0;
+    this->f0x40_64 = 0;
+    this->f0x2c_32 = 0;
+    v20 = this->f0x30_64;
+    if (v20 != 0) {
+        sub_144d9c130(v20);
+    }
+    this->f0x28_32 = 0;
+    this->f0x30_64 = 0;
+    return;
+}

@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140448540.h"
+#include "unsorted/1404485a0.h"
+
+uint64_t class_14641ad10__vf1(uint64_t a1, struct s_140448540_1 *a2)
+{
+    struct s_1404485f0_0 *v1;
+    uint128_t local_18;
+
+    v1 = (struct s_1404485f0_0 *)a2->f0x438_64;
+    local_18 = *(uint128_t *)((void *)a2 + 1024);
+    return sub_1404485f0(v1, &local_18);
+}

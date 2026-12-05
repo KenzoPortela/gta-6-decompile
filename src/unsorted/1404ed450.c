@@ -1,0 +1,49 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1404ed450.h"
+#include "unsorted/1400946a0.h"
+#include "unsorted/140094800.h"
+#include "unsorted/1409e4820.h"
+#include "unsorted/141fe91a0.h"
+#include "unsorted/142f14870.h"
+#include "unsorted/144f25d40.h"
+
+void class_14639cab0__vf66(struct class_14639cab0 *self, struct s_1404ed450_1 *a2)
+{
+    uint32_t v1;
+
+    if (a2 == NULL) {
+        return;
+    }
+    if (self->f0x20_8 != 1) {
+        return;
+    }
+    v1 = a2->f0x8_32 - 1;
+    if (v1 > 5) {
+        return;
+    }
+    switch ((uint64_t)v1) {
+    case 0:
+        self->f0x21_8 = 1;
+        sub_1409e4820((void *)self + 36, a2); return;
+    case 1:
+        self->f0x21_8 = 1;
+        sub_144f26070((void *)self + 36, a2); return;
+    case 2:
+        self->f0x21_8 = 1;
+        sub_142f14cb0((void *)self + 36, a2); return;
+    case 3:
+        self->f0x21_8 = 1;
+        sub_141fe91a0((void *)self + 36, a2->f0x0_64); return;
+    case 4:
+        self->f0x21_8 = 1;
+        sub_140094800((void *)self + 36, a2->f0x0_64); return;
+    case 5:
+        self->vt->vf5__purecall(self);
+        self->f0x21_8 = 1;
+        break;
+    default:
+        __unreachable();
+    }
+    return;
+}

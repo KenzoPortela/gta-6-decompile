@@ -1,0 +1,35 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140a8b920.h"
+#include "unsorted/14002cb00.h"
+#include "unsorted/1400763f0.h"
+#include "unsorted/142680800.h"
+#include "unsorted/144e24ee0.h"
+
+int8_t sub_140a8b920(struct s_140a8b920_0 *a1, struct s_140a8b920_1 *a2, uint32_t a3)
+{
+    uint64_t v1;
+    uint8_t v2;
+    uint32_t v3;
+
+    v1 = sub_140a8b990(sub_144e258f0(a1->f0x320_64), a3);
+    v2 = 1;
+    if (a1->f0x328_32 == (uint32_t)v1) {
+        return v2;
+    }
+    if (a1->f0x32c_8 == 1) {
+        v3 = *(uint64_u *)(a2->f0x88_64 + ((uint32_t)(uint16_t)a3 << 4));
+        if (!((v3 >> 25) & 1) && ((uint8_t)v3 & 0x40) != 0) {
+            return v2;
+        }
+    }
+    return 0;
+}
+
+int32_t sub_140a8b990(struct s_140a8b990_0 *a1, uint64_t a2)
+{
+    uint64_t v1;
+
+    v1 = VCALL(a1, 130)(a1, a2);
+    return sub_142695740(a1, (uint16_t)v1);
+}

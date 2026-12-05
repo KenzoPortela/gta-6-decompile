@@ -1,0 +1,43 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_1420302c0_36 s_140004430_0
+#define s_1420302c0_34 s_140032520_39
+#define s_1420302c0_37 s_140032520_39
+#define s_1420302c0_39 s_140032520_39
+#define s_1420302c0_40 s_140032520_39
+#define s_1420302c0_41 s_140032520_39
+#define s_1420302c0_43 s_140032520_39
+#define s_1420302c0_46 s_140032520_39
+#define s_1420302c0_47 s_140032520_39
+#define s_1420302c0_48 s_140032520_39
+#define s_1420302c0_49 s_140032520_39
+#define s_1420302c0_50 s_140032520_39
+#define s_1420302c0_52 s_140032520_39
+#define s_1420302c0_54 s_140032520_39
+#define s_1420302c0_56 s_140032520_39
+#define s_1420302c0_58 s_140032520_39
+#define s_1420302c0_32 s_140001550_32
+#define s_1420302c0_33 s_140003a10_33
+#define s_1420302c0_35 s_1400313f0_36
+#define s_1420302c0_38 s_14005a470_37
+#define s_1420302c0_42 s_1401218b0_32
+#define s_1420302c0_45 s_1401218b0_32
+#define s_1420302c0_51 s_14005a470_37
+#define s_1420302c0_53 s_1401218b0_32
+#define s_1420302c0_55 s_1401218b0_32
+#define s_1420302c0_57 s_1401218b0_32
+
+struct s_1420302c0_44 {
+    uint8_t _pad_0x0[40];
+    uint64_t f0x28_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1420302c0_44) == 48, "");
+
+void sub_1420302c0(void);
+
+#ifdef __cplusplus
+}
+#endif

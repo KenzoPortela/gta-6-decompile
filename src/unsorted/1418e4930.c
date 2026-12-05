@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1418e4930.h"
+#include "unsorted/14081c8b0.h"
+
+int8_t sub_1418e4930(struct s_1418e4930_0 *a1, struct s_1418e4930_1 *a2)
+{
+    if (a2->f0x10_32 != a1->f0x10_32) {
+        return 0;
+    }
+    return a2->f0x28_64 == a1->f0x28_64;
+}

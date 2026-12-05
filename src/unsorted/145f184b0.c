@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145f184b0.h"
+#include "unsorted/1402a3650.h"
+#include "unsorted/140ba1e50.h"
+
+int32_t sub_145f184b0(void)
+{
+    struct s_145f184b0_32 *v1;
+    int32_t v2;
+
+    v1 = *(ptr_u *)&g_14a94b7a8;
+    if (v1 == NULL) {
+        return 1;
+    }
+    v2 = v1->f0x194_32;
+    if (v2 > 1) {
+        return 2;
+    }
+    if (v2 == 0) {
+        return 0;
+    }
+    return 1;
+}

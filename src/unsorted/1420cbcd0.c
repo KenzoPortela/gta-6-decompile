@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1420cbcd0.h"
+#include "unsorted/14001bb90.h"
+#include "unsorted/144e46cc0.h"
+#include "unsorted/145f0a2e0.h"
+
+void class_1465ea650__vf19(struct class_1465ea650 *self, void *a2, uint64_t a3)
+{
+    struct s_1420cbcd0_32 *v1;
+    uint64_t v2;
+
+    v1 = (struct s_1420cbcd0_32 *)self->f0x40_64;
+    v2 = *(uint64_u *)(v1->f0x0_64 + 152);
+    if (v2 != (uint64_t)class_1465e6e10__vf19) {
+        if (v2 == (uint64_t)sub_144e47ed0) {
+            sub_144e47ed0(v1, a2, a3);
+        } else if (v2 != (uint64_t)sub_144e48520) {
+            ((fn_t)v2)(v1, a2, a3, sub_144e48520);
+        } else {
+            sub_144e48520(v1, a2);
+        }
+    } else {
+        *(uint64_u *)a2 = 0x3f8000003f800000;
+        *(uint64_u *)(a2 + 8) = 0x3f8000003f800000;
+    }
+    return;
+}

@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1405ec2c0.h"
+#include "unsorted/140132370.h"
+#include "unsorted/1403ac710.h"
+#include "unsorted/144dc06c0.h"
+
+void sub_1405ec2c0(void)
+{
+    sub_1405ec2d0(); return;
+}
+
+int8_t sub_1405ec2d0(void)
+{
+    uint64_t v1;
+
+    if ((uint32_t)sub_144dc06c0(*(uint32_u *)&g_1477b1070) > 133) {
+        v1 = sub_1401323b0();
+        if ((uint8_t)v1 != 0) {
+            return *(uint8_t *)&g_14997837d;
+        }
+    }
+    return 0;
+}

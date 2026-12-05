@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144d19640.h"
+#include "unsorted/1404a4970.h"
+#include "unsorted/141a1b690.h"
+#include "unsorted/145282af0.h"
+
+void sub_144d19640(void *a1, struct s_144d19640_1 *a2)
+{
+    uint32_t v1;
+
+    VCALL(a1, 1)(a1, 2, "The method XMLList::AS3propertyIsEnumerable() is not implemented\n");
+    v1 = a2->f0x0_32;
+    if ((v1 & 0x1e) >= 10) {
+        if ((v1 >> 9) & 1) {
+            sub_141a1bbd0(a2);
+        } else {
+            sub_145282af0(a2);
+        }
+    }
+    a2->f0x0_32 = (a2->f0x0_32 & 0xffffffe0) + 1;
+    a2->f0x10_8 = 0;
+    return;
+}

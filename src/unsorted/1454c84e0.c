@@ -1,0 +1,54 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1454c84e0.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/14000aa70.h"
+#include "unsorted/140685160.h"
+#include "unsorted/140ea5ce0.h"
+#include "unsorted/144d9dab0.h"
+
+void sub_1454c84e0(struct class_1461f7650 *a1)
+{
+    int32_t v1;
+    uint64_t v2, v5;
+    void *v3, *v4, *v6, *v7;
+
+    if (a1 == NULL) {
+        return;
+    }
+    sub_140004b40(&g_1492e3568);
+    v1 = *(uint32_u *)&g_1493f3590;
+    v2 = (int64_t)v1 * 544;
+    v3 = (void *)g_1492e3590 + v2;
+    if (v1 == 0) {
+        v4 = (void *)g_1492e3590;
+        sub_140ea5d20(v4, v3);
+        sub_144d9dab0(&g_1492e3568); return;
+    }
+    v5 = 0;
+    for (;;) {
+        v4 = (void *)g_1492e3590 + v5;
+        if (*(uint64_u *)v4 == (uint64_t)a1) break;
+        v5 = v5 + 544;
+        if (v2 == v5) {
+            v4 = v3;
+            sub_140ea5d20(v4, v3);
+            sub_144d9dab0(&g_1492e3568); return;
+        }
+    }
+    if (v2 - 544 == v5) {
+        sub_140ea5d20(v4, v3);
+        sub_144d9dab0(&g_1492e3568); return;
+    }
+    v6 = (void *)(v5 + 544);
+    do {
+        v7 = (void *)g_1492e3590 + (uint64_t)v6;
+        if (*(uint64_u *)v7 != (uint64_t)a1) {
+            memcpy(v4, v7, 544);
+            v4 = v4 + 544;
+        }
+        v6 = v6 + 544;
+    } while (v2 != (uint64_t)v6);
+    sub_140ea5d20(v4, v3);
+    sub_144d9dab0(&g_1492e3568); return;
+}

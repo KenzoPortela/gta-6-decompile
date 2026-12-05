@@ -1,0 +1,71 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143f424f0.h"
+#include "unsorted/1400065c0.h"
+#include "unsorted/14001ae10.h"
+#include "unsorted/1407625d0.h"
+#include "unsorted/141d344e0.h"
+#include "unsorted/144e98dd0.h"
+
+void sub_143f424f0(struct s_143f424f0_0 *a1, uint64_t a2)
+{
+    struct s_143f424f0_33 *v1;
+    struct s_143f424f0_34 *v2;
+    struct s_143f424f0_35 *v3;
+    uint32_t v4, v7, v8, v10, v14, v15;
+    uint8_t v5, v9;
+    uint64_t v6, v11, v13, v16, v17, v18;
+    struct s_143f424f0_36 *v12;
+
+    if ((int32_t)a1->f0x4_32 < 7) {
+        return;
+    }
+    v1 = *(ptr_u *)(a1->f0x8_64 + 48);
+    if (v1 == NULL) {
+        return;
+    }
+    v2 = (struct s_143f424f0_34 *)v1->f0x10_64;
+    if (v2 == NULL) {
+        return;
+    }
+    v3 = *(ptr_u *)&g_149974910;
+    v4 = (a2 - v3->f0x0_64) / v3->f0x8_32;
+    if (v1->f0x8_16 == 0) {
+        v5 = (uint8_t)v4 & 0x1f;
+        v6 = (v4 >> 5) & 0x7ff;
+        v7 = shl32(1, v5);
+        v8 = rol32(0xfffffffe, v5);
+    } else {
+        v9 = (uint8_t)v4 & 0x1f;
+        v10 = shl32(1, v9);
+        v6 = (v4 >> 5) & 0x7ff;
+        v11 = 0;
+        do {
+            v12 = *(ptr_u *)(v1->f0x0_64 + (v11 << 3));
+            v13 = v12->f0x10_64 + (v6 << 2);
+            if ((*(uint32_u *)v13 & v10) == 0) goto continue_b6;
+            v14 = *(uint32_u *)v13;
+            v15 = v4 & 0x1f;
+            *(uint32_u *)v13 = v14 & ~shl32(1, v15);
+            if (lshr32(v14, v15) & 1) {
+                v12->f0x20_32 = v12->f0x20_32 - 1;
+                sub_144e98dd0(v12, v4, 0);
+            }
+        continue_b6:
+            v11 = v11 + 1;
+        } while (v11 < v1->f0x8_16);
+        v2 = (struct s_143f424f0_34 *)v1->f0x10_64;
+        if (v2 == NULL) {
+            return;
+        }
+        v7 = v10;
+        v8 = rol32(0xfffffffe, v9);
+    }
+    v16 = (uint32_t)v6 << 2;
+    v17 = v2->f0x10_64 + v16;
+    *(uint32_u *)v17 = *(uint32_u *)v17 | v7;
+    sub_144e98dd0(v2, v4, 2);
+    v18 = v2->f0x10_64 + v16;
+    *(uint32_u *)v18 = *(uint32_u *)v18 & v8;
+    return;
+}

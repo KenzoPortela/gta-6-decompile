@@ -1,0 +1,109 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14142f650.h"
+#include "unsorted/140007980.h"
+#include "unsorted/140188d30.h"
+#include "unsorted/1412d3a70.h"
+#include "unsorted/1413ca580.h"
+#include "unsorted/144d9a260.h"
+
+struct class_14659d3e0 *class_14659d3e0::vf0(uint32_t a2)
+{
+    struct s_14142f650_32 *v1;
+    uint32_t v2, v4, v5;
+    uint64_t v3, v6, v7;
+    bool v8;
+
+    this->ctor_2();
+    if (a2 == 0) {
+        return this;
+    }
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999b200));
+    v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
+    v3 = v1->f0x20_64;
+    v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x7f000000) | v2) + 0x1000000;
+    v5 = (v4 & 0x7f000000) != 0 ? v4 : (v2 & 0xffffff) | 0x1000000;
+    v1->f0x10_32 = v1->f0x10_32 - 1;
+    v6 = v5 & 0xffffff;
+    for (;;) {
+        *(uint32_u *)(v1->f0x28_64 + (v6 << 2)) = ((uint32_t)v3 & 0xffffff) | (v5 & 0x7f000000);
+        v7 = v1->f0x20_64;
+        v8 = v3 == v7;
+        v1->f0x20_64 = v8 ? ((v3 & 0xffffffff00000000) | v6) + 0x100000000 : v7;
+        if (v3 != v7) {
+            v3 = v8 ? v3 : v7;
+        } else {
+            break;
+        }
+    }
+    if (v1->f0x18_64 != 0) {
+        sub_140189080(v1, this);
+    }
+    return this;
+}
+
+void class_14659d3e0::ctor_2()
+{
+    int64_t v1;
+    struct s_14142f860_0 *v2;
+    struct s_14142f730_32 *v3;
+    uint32_t v4, v5, v7;
+    uint64_t v6, v8, v9, v11;
+    bool v10;
+
+    this->vt = ((struct class_14659d3e0_vtbl *)((void *)&g_14659d3e0));
+    if ((int32_t)this->f0x14_32 >= 1) {
+        v1 = 0;
+        do {
+            v2 = ((struct s_1412d3cd0_0 *)(*(ptr_u *)(this->f0x18_64 + (v1 << 3))));
+            if (v2 == NULL) goto continue_b6;
+            sub_14142f860(v2);
+            v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999b1f8));
+            v4 = ((uint64_t)v2 - v3->f0x0_64) / v3->f0x8_32;
+            v5 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
+            v6 = v3->f0x20_64;
+            v7 = v5 < 0xfffe0000 ? v5 + 0x20000 : (v4 & 0x1ffff) | 0x20000;
+            v3->f0x10_32 = v3->f0x10_32 - 1;
+            v8 = v7 & 0x1ffff;
+            for (;;) {
+                *(uint32_u *)(v3->f0x28_64 + (v8 << 2)) = ((uint32_t)v6 & 0x1ffff) | (v7 & 0xfffe0000);
+                v9 = v3->f0x20_64;
+                v10 = v6 == v9;
+                v3->f0x20_64 = v10 ? ((v6 & 0xffffffff00000000) | v8) + 0x100000000 : v9;
+                if (v6 != v9) {
+                    v6 = v10 ? v6 : v9;
+                } else {
+                    break;
+                }
+            }
+            if (v3->f0x18_64 != 0) {
+                sub_140189080(v3, v2);
+            }
+        continue_b6:
+            v1 = v1 + 1;
+        } while (v1 < (int32_t)this->f0x14_32);
+    }
+    this->f0x14_32 = 0;
+    v11 = this->f0x18_64;
+    if (v11 != 0) {
+        sub_144d9c130(v11);
+    }
+    this->f0x10_32 = 0;
+    this->f0x18_64 = 0;
+    return;
+}
+
+void sub_14142f860(struct s_14142f860_0 *a1)
+{
+    uint64_t v1;
+
+    sub_1412d3d00(a1);
+    a1->f0x14_32 = 0;
+    v1 = a1->f0x18_64;
+    if (v1 != 0) {
+        sub_144d9c130(v1);
+    }
+    a1->f0x10_32 = 0;
+    a1->f0x18_64 = 0;
+    return;
+}

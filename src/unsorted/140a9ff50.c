@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140a9ff50.h"
+#include "unsorted/145463c30.h"
+
+void sub_140a9ff50(struct s_140a9ff50_0 *a1)
+{
+    uint32_t v1;
+
+    v1 = a1->f0x214_32;
+    a1->f0x214_64 = (uint128_t)*(uint64_u *)&g_14ab73188 & insert128((uint128_t)(((v1 << 1) & 0x8000) | v1), a1->f0x218_32, 32, 32);
+    a1->f0x21c_32 = a1->f0x21c_32 & *(uint32_u *)&g_14ab73190;
+    sub_145463c30(a1); return;
+}

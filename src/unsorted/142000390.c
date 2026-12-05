@@ -1,0 +1,65 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142000390.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140003fc0.h"
+#include "unsorted/1400095e0.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/1455db8cc.h"
+
+struct s_142000390_0 *sub_142000390(struct s_142000390_0 *a1, struct s_142000390_1 *a2)
+{
+    uint32_t v1;
+    void *v2, *v5, *v8, *v9;
+    uint64_t v3, v4, v6, v7;
+
+    if ((void *)a2 == a1) {
+        return a1;
+    }
+    a1->f0x4_32 = 0;
+    v1 = a2->f0x4_32;
+    if (v1 == 0) {
+        return a1;
+    }
+    v2 = (void *)a2->f0x8_64;
+    if (a1->f0x0_32 < v1) {
+        v3 = a1->f0x8_64;
+        if (v3 != 0) {
+            sub_144d9c130(v3);
+        }
+        a1->f0x8_64 = 0;
+        a1->f0x0_32 = 0;
+        v4 = sub_144d9c140(4, (uint64_t)v1 << 3);
+        a1->f0x8_64 = v4;
+        if (v4 == 0) {
+            __trap("bp");
+        }
+        a1->f0x0_32 = v1;
+    }
+    v5 = (void *)a1->f0x8_64;
+    v6 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
+    v7 = 0;
+    do {
+        v8 = v5 + v7;
+        if (v8 == NULL) goto continue_b15;
+        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+            sub_1455db994();
+        }
+        if (*(uint64_u *)v6 == 0) {
+            *(uint32_u *)v8 = 0;
+        }
+        v9 = v2 + v7;
+        *(uint32_u *)v8 = *(uint32_u *)v9;
+        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+            sub_1455db994();
+        }
+        if (*(uint64_u *)v6 == 0) {
+            *(uint32_u *)(v8 + 4) = 0;
+        }
+        *(uint32_u *)(v8 + 4) = *(uint32_u *)(v9 + 4);
+    continue_b15:
+        v7 = v7 + 8;
+    } while ((uint64_t)v1 << 3 != v7);
+    a1->f0x4_32 = v1;
+    return a1;
+}

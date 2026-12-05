@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1457971f0.h"
+#include "unsorted/1400856c0.h"
+#include "unsorted/14168bd30.h"
+#include "unsorted/14168c4c0.h"
+
+void sub_1457971f0(struct s_1457971f0_0 *a1)
+{
+    uint64_t v1, v2;
+    uint32_t v3;
+    uint32_t local_4c;
+    uint8_t local_48[16];
+
+    if (a1->f0x48_16 != 0) {
+        v1 = 0;
+        v2 = 0;
+        do {
+            local_4c = *(uint32_u *)(a1->f0x40_64 + v1);
+            sub_14168c4c0((void *)a1 + 296, local_48, &local_4c);
+            v3 = *(uint32_u *)&local_48[12];
+            sub_14168bd30((v3 & 0xf) * 48 + ((uint64_t)(v3 >> 4) * 784 + *(uint64_u *)local_48) + 24, a1->f0x40_64 + v1);
+            v2 = v2 + 1;
+            v1 = v1 + 64;
+        } while (v2 < a1->f0x48_16);
+    }
+    return;
+}

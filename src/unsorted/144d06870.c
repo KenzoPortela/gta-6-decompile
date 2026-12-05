@@ -1,0 +1,57 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144d06870.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/1404a4970.h"
+#include "unsorted/140b57090.h"
+#include "unsorted/140d078b0.h"
+#include "unsorted/141a1b690.h"
+#include "unsorted/144d19d70.h"
+#include "unsorted/145282af0.h"
+
+void sub_144d06870(uint64_t a1, struct s_144d06870_1 *a2, struct s_144d06870_2 *a3, struct s_144d06870_3 *a4, uint64_t a5, uint64_t a6)
+{
+    struct s_144d06870_37 *v1;
+    struct s_144d06870_32 *v2;
+    void *v3, *v4;
+    struct s_144d06870_34 *v5;
+    struct s_144d06870_1 *v6;
+    uint32_t v7, v8;
+
+    v1 = (struct s_144d06870_37 *)a6;
+    v2 = (struct s_144d06870_32 *)v1->f0x10_64;
+    if (((v2 == NULL) & ((v1->f0x0_32 & 0x1f) == 12)) != 1) {
+        v3 = (void *)v2 + 24;
+    } else {
+        v4 = *(ptr_u *)(a2->f0x10_64 + 536);
+        v3 = v4 + 152;
+        v2 = v4 + 128;
+    }
+    v5 = (struct s_144d06870_34 *)a3->f0x10_64;
+    *(uint32_u *)v3 = *(uint32_u *)v3 + 1;
+    if (a2->f0xb8_8 != 0) {
+        v6 = a2;
+    } else {
+        sub_144d19d70(*(uint64_u *)(*(uint64_u *)(v5->f0x28_64 + 152) + 56));
+        v6 = (struct s_144d06870_1 *)__clobbered_rdx;
+    }
+    v7 = v2->f0x18_32;
+    v2->f0x18_32 = v7 - 1;
+    if (v7 == 1) {
+        sub_140d0a190(v2, v6);
+    }
+    if (a2->f0xb8_8 != 0) {
+        return;
+    }
+    v8 = a4->f0x0_32;
+    if ((v8 & 0x1e) >= 10) {
+        if ((v8 >> 9) & 1) {
+            sub_141a1bbd0(a4);
+        } else {
+            sub_145282af0(a4);
+        }
+    }
+    a4->f0x0_32 = (a4->f0x0_32 & 0xffffffe0) + 1;
+    a4->f0x10_8 = 0;
+    return;
+}

@@ -1,0 +1,68 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1453ab2d0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140003fc0.h"
+#include "unsorted/14002cd70.h"
+#include "unsorted/140350610.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/144e4f2a0.h"
+#include "unsorted/144f998c0.h"
+
+void sub_1453ab2d0(struct s_1453ab2d0_0 *a1, uint64_t a2, struct s_1453ab2d0_2 *a3)
+{
+    void *v1;
+    uint32_t v2, v5, v6;
+    uint64_t v3, v7, v8;
+    struct s_1453ab2d0_32 *v4;
+    struct s_1453ab2d0_33 *v9;
+
+    do {
+        v1 = (void *)a3->f0x8_64;
+        v2 = a3->f0x4_32;
+        if (v2 != 0) {
+            v3 = 0;
+            do {
+                if (*(uint64_u *)(v1 + v3) == (uint64_t)a1) {
+                    return;
+                }
+                v3 = v3 + 8;
+            } while ((uint64_t)v2 << 3 != v3);
+        }
+        v4 = (struct s_1453ab2d0_32 *)a1->f0x38_64;
+        if (v4 != NULL && v4->f0x10_32 != 0) {
+            if (v2 == a3->f0x0_32) {
+                v5 = (v2 > 1 ? v2 >> 1 : 1) + v2;
+                v1 = (void *)sub_144d9c140(8, (uint64_t)v5 << 3);
+                v6 = a3->f0x4_32;
+                if (v6 != 0) {
+                    memcpy(v1, a3->f0x8_64, (uint64_t)v6 << 3);
+                }
+                v7 = a3->f0x8_64;
+                if (v7 != 0) {
+                    sub_144d9c130(v7);
+                }
+                a3->f0x8_64 = (uint64_t)v1;
+                a3->f0x0_32 = v5;
+                v8 = a3->f0x4_32;
+                a2 = (uint32_t)a2;
+            } else {
+                v8 = v2;
+            }
+            a3->f0x4_32 = (uint32_t)v8 + 1;
+            *(ptr_u *)(v1 + (v8 << 3)) = a1;
+        }
+        if (a1->f0x30_8 != 2) break;
+        if ((uint8_t)a2 != 0) goto continue_b12;
+        v9 = (struct s_1453ab2d0_33 *)sub_144f99da0(a1->f0x9c_32);
+        if (v9 == NULL) goto continue_b12;
+        do {
+            sub_1453ab2d0(v9, 0, a3);
+            v9 = (struct s_1453ab2d0_33 *)sub_144f99dc0(v9->f0x9c_32);
+        } while (v9 != NULL);
+    continue_b12:
+        a1 = (struct s_1453ab2d0_0 *)sub_144e4f2a0(a1->f0x9c_32);
+        a2 = (uint32_t)a2;
+    } while (a1 != NULL);
+    return;
+}

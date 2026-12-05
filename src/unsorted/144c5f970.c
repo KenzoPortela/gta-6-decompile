@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144c5f970.h"
+
+void sub_144c5f970(void *a1)
+{
+    struct s_144c5f970_32 *v1;
+
+    v1 = *(ptr_u *)a1;
+    v1->f0x194_32 = v1->f0x194_32 | 0x200;
+    v1->f0x1d0_32 = 0x1ffff;
+    return;
+}

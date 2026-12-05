@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14206d6b0.h"
+#include "unsorted/140051bc0.h"
+#include "unsorted/1450e52e0.h"
+
+void sub_14206d6b0(uint32_t a1, uint32_t a2, void *a3, struct s_14206d6b0_3 *a4)
+{
+    uint32_t v1;
+    uint8_t v2;
+    uint16_t v3;
+
+    a4->f0x0_32 = a1;
+    v1 = *(uint16_u *)a3;
+    v2 = a4->f0x9_8 & 0xe0;
+    a4->f0x9_8 = ((uint8_t)(-v1 & v1) & 0x1f) | v2;
+    a4->f0x9_8 = (*(uint8_t *)a3 & 0x1f) | v2;
+    v3 = *(uint16_u *)a3;
+    a4->f0xa_16 = (v3 >> 13) & 1 ? ((uint32_t)v3 >> 5) & 0xff : 0xffff;
+    a4->f0xc_32 = 1;
+    a4->f0x10_32 = a2;
+    a4->f0x14_32 = 1;
+    a4->f0x18_32 = (uint32_t)(uint8_t)((uint32_t)1 << ((uint8_t)a2 & 0x1f)) | 0x100;
+    a4->f0x1c_32 = (uint32_t)sub_1450e52e0(*(uint64_u *)(*(uint64_u *)&g_149c3b740 + 1312), a1);
+    return;
+}

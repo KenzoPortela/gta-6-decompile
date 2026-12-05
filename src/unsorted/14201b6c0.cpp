@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14201b6c0.h"
+#include "unsorted/14000ae60.h"
+#include "unsorted/1400637d0.h"
+#include "unsorted/14050c660.h"
+#include "unsorted/144e66b30.h"
+#include "unsorted/144ecf830.h"
+
+int32_t class_1463fc780::vf28()
+{
+    uint32_t v1, v2, v4, v5;
+    struct s_14201b6c0_32 *v3;
+
+    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    if ((this->f0xd0_32 & 0x1fc0000) == 0x40000) {
+        v1 = 0;
+        sub_144ecf9b0();
+        return v1;
+    }
+    v2 = this->f0x138_32;
+    if (v2 != 0x1ffff) {
+        v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14ab7f648));
+        v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v2 & 0x1ffff) << 2));
+        if ((v2 ^ v4) <= 0x1ffff && (v5 = v3->f0x30_32, (v4 & v5) == v5) && v3->f0x0_64 != 0) {
+            v1 = 0;
+            sub_144ecf9b0();
+            return v1;
+        }
+    }
+    if ((uint8_t)sub_144e66b80(this->f0x168_16, 0) == 0) {
+        v1 = 1;
+        sub_144ecf9b0();
+        return v1;
+    }
+    v1 = 0;
+    sub_144ecf9b0();
+    return v1;
+}

@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143e33960.h"
+#include "unsorted/141408da0.h"
+#include "unsorted/14239abd0.h"
+
+int8_t sub_143e33960(uint64_t a1, uint32_t a2)
+{
+    uint8_t v1;
+
+    v1 = 1;
+    if (*(uint32_u *)&g_1498d4ab8 != a2 && *(uint32_u *)&g_1498d4abc != a2 && *(uint32_u *)&g_1498d5348 != a2 && *(uint32_u *)&g_1498d534c != a2) {
+        v1 = *(uint32_u *)&g_1498d5378 == a2;
+    }
+    return v1;
+}

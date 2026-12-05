@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14053b9f0.h"
+#include "unsorted/140072420.h"
+#include "unsorted/14053b7e0.h"
+#include "unsorted/14053b7f0.h"
+
+int32_t sub_14053b9f0(struct s_14053b9f0_0 *a1, uint32_t a2)
+{
+    uint64_t v1, v2, v3, v4;
+    uint128_t local_38;
+
+    v1 = a1->f0x8_64;
+    v2 = a2;
+    v3 = (uint64_t)a1->f0x4_32 & 0x7fffffff;
+    if (v3 != 0) {
+        v4 = 0;
+        do {
+            local_38 = *(uint128_t *)((v1 != 1 ? v1 + (uint64_t)a1 + 8 : 0) + v4);
+            v2 = sub_14053b7e0(&local_38, (uint32_t)v2);
+            v4 = v4 + 16;
+        } while (v3 << 4 != v4);
+    }
+    return v2;
+}

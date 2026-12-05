@@ -1,0 +1,104 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1435e5df0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/1404e81d0.h"
+#include "unsorted/1405e8bc0.h"
+#include "unsorted/1408e02c0.h"
+#include "unsorted/144d9dab0.h"
+
+void sub_1435e5df0(uint32_t a1, uint8_t a2)
+{
+    if (a1 != 0) {
+        sub_1435e5e00(a1, a2); return;
+    }
+    return;
+}
+
+void sub_1435e5e00(uint32_t a1, uint8_t a2)
+{
+    uint32_t v1;
+    uint16_t v2, v6, v9, v12, v15;
+    void *v3, *v7, *v10, *v13, *v16;
+    uint64_t v4, v8, v11, v14, v17;
+    struct s_1435e5e00_32 *v5;
+
+    sub_140004b40(&g_14ab5ce68);
+    v1 = (uint32_t)a2 - 1;
+    if (v1 > 4) {
+        sub_144d9dab0(&g_14ab5ce68); return;
+    }
+    switch ((uint64_t)v1) {
+    case 0:
+        v2 = *(uint16_u *)&g_14ab5ce90;
+        if (v2 != 0) {
+            v3 = *(ptr_u *)&g_14ab5ce88;
+            v4 = 0;
+            do {
+                v5 = *(ptr_u *)(v3 + (v4 << 3));
+                if (v5->f0x20_32 == a1) goto L_b22;
+                v4 = v4 + 1;
+            } while (v2 != v4);
+        }
+        break;
+    case 1:
+        v6 = *(uint16_u *)&g_14ab5cea0;
+        if (v6 != 0) {
+            v7 = *(ptr_u *)&g_14ab5ce98;
+            v8 = 0;
+            do {
+                v5 = *(ptr_u *)(v7 + (v8 << 3));
+                if (v5->f0x20_32 == a1) goto L_b22;
+                v8 = v8 + 1;
+            } while (v6 != v8);
+        }
+        break;
+    case 2:
+        v9 = *(uint16_u *)&g_14ab5ceb0;
+        if (v9 != 0) {
+            v10 = *(ptr_u *)&g_14ab5cea8;
+            v11 = 0;
+            do {
+                v5 = *(ptr_u *)(v10 + (v11 << 3));
+                if (v5->f0x20_32 == a1) goto L_b22;
+                v11 = v11 + 1;
+            } while (v9 != v11);
+        }
+        break;
+    case 3:
+        v12 = *(uint16_u *)&g_14ab5cec0;
+        if (v12 != 0) {
+            v13 = *(ptr_u *)&g_14ab5ceb8;
+            v14 = 0;
+            do {
+                v5 = *(ptr_u *)(v13 + (v14 << 3));
+                if (v5->f0x20_32 == a1) goto L_b22;
+                v14 = v14 + 1;
+            } while (v12 != v14);
+        }
+        break;
+    case 4:
+        v15 = *(uint16_u *)&g_14ab5ced0;
+        if (v15 != 0) {
+            v16 = *(ptr_u *)&g_14ab5cec8;
+            v17 = 0;
+            do {
+                v5 = *(ptr_u *)(v16 + (v17 << 3));
+                if (v5->f0x20_32 == a1) goto L_b22;
+                v17 = v17 + 1;
+            } while (v15 != v17);
+        }
+        break;
+    default:
+        __unreachable();
+    }
+    sub_144d9dab0(&g_14ab5ce68); return;
+L_b22:
+    if (v5->f0x1c_32 != 1) {
+        sub_144d9dab0(&g_14ab5ce68); return;
+    }
+    v5->f0x1c_32 = 4;
+    v5->f0x18_32 = *(uint32_u *)&g_14abbef40;
+    sub_144d9dab0(&g_14ab5ce68); return;
+}

@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141b223d0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_141b223d0(struct s_141b223d0_0 *a1)
+{
+    uint64_t v1, v2;
+
+    v1 = a1->f0x20_64;
+    if (v1 != 0) {
+        ((fn_t)v1)(a1->f0x0_64);
+    }
+    if (a1->f0x18_8 == 1) {
+        v2 = a1->f0x10_64;
+        if (v2 != 0) {
+            sub_144d9c130(v2); return;
+        }
+    }
+    return;
+}

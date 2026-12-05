@@ -1,0 +1,45 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1453c7f30.h"
+#include "unsorted/1401175d0.h"
+#include "unsorted/14079a840.h"
+#include "unsorted/1408f6da0.h"
+#include "unsorted/1453c7fe0.h"
+
+uint64_t sub_1453c7f30(struct s_1453c7f30_0 *a1, uint32_t a2, void *a3)
+{
+    uint64_t v1, v2, v3, v4, v5, v8;
+    struct s_1453c7f30_32 *v6;
+    void *v7;
+
+    if ((a1->f0x14_8 & 1) != 0) {
+        v1 = *(uint64_u *)a3;
+        v2 = a2;
+        v3 = (uint64_t)a1 + (v2 << 3) + 40;
+        *(uint64_u *)v3 = v1;
+        v4 = *(uint64_u *)&g_14abce178;
+        if (((v4 + 0x1fffff >= v1) & (v4 <= v1)) == 1) {
+            v5 = *(uint64_u *)&g_14abce1e8;
+            v2 = v3 - v5;
+            if (v3 >= v5 && v2 <= 0xffffff) {
+                v2 = v2 >> 9;
+                *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + v2) = 1;
+            }
+        }
+    } else {
+        v6 = (struct s_1453c7f30_32 *)a1->f0x20_64;
+        v2 = v6->f0x70_16;
+        v7 = (void *)a1 + a2 * a1->f0x10_32 + 40;
+        if ((v6->f0x6c_8 & 1) != 0) {
+            return memcpy(v7, a3, v2);
+        }
+        v8 = *(uint64_u *)&g_14abce1e8;
+        if ((uint64_t)v7 >= v8 && (uint64_t)v7 - v8 <= 0xffffff) {
+            return sub_1453c7fe0(v7, a3, v2);
+        }
+        if (v7 != a3) {
+            return memmove(v7, a3, v2);
+        }
+    }
+    return v2;
+}

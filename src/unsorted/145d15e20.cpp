@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145d15e20.h"
+#include "unsorted/140095a70.h"
+#include "unsorted/1403d5cf0.h"
+#include "unsorted/141cc7f80.h"
+#include "unsorted/145247960.h"
+
+void sub_145d15e20(void)
+{
+    struct class_146501de0 *v1;
+    uint8_t v2;
+
+    v1 = (struct class_146501de0 *)sub_141cc7f80();
+    ((struct class_146501de0 *)(v1))->ctor_2();
+    v1->f0x60_64 = 0xc686280b006f6b0;
+    v1->vt->vf1(v1);
+    v2 = (v1->f0x84_8 & 0xf8) | 4;
+    v1->f0x9a_8 = (v1->f0x9a_8 & 0x80) | 4;
+    v1->f0x3c_32 = 0x43af0000;
+    v1->f0x84_8 = v2;
+    sub_1403d5cf0(((struct s_1402af170_0 *)(v1)));
+    v1->vt->vf14(v1, 1); return;
+}

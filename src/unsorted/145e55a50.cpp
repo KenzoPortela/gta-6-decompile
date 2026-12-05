@@ -1,0 +1,34 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145e55a50.h"
+#include "unsorted/140003c30.h"
+#include "unsorted/140007d70.h"
+#include "unsorted/1401a3280.h"
+#include "unsorted/141691570.h"
+#include "unsorted/144dd1230.h"
+
+void class_14662f2f0::vf31()
+{
+    uint32_t v1, v3;
+    struct s_145e55a50_33 *v2;
+    uint8_t v4;
+
+    v1 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
+    v2 = (struct s_145e55a50_33 *)sub_144dd1230(v1);
+    if (v2 == NULL) {
+        this->f0xcb_16 = 0;
+        v3 = *(uint32_u *)(g_149e2fac8 + ((uint64_t)*(uint8_t *)&g_149e2fad4 << 2));
+    } else {
+        v4 = v2->f0x10_8 & 1;
+        this->f0xcc_8 = v4;
+        this->f0xcb_8 = v4;
+        if (v4 != 0) {
+            v3 = 0;
+        } else {
+            v3 = *(uint32_u *)(g_149e2fac8 + ((uint64_t)*(uint8_t *)&g_149e2fad4 << 2));
+        }
+    }
+    this->f0xec_32 = v3;
+    this->f0xdc_8 = 1;
+    return;
+}

@@ -1,0 +1,44 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145598310.h"
+#include "unsorted/14000ae60.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/1420eab30.h"
+#include "unsorted/144e6d7e0.h"
+
+int8_t class_146606a10::vf4(struct s_14004dc20_0 *a2)
+{
+    struct s_145598310_32 *v1;
+    struct s_145598310_33 *v2;
+    uint16_t v3;
+    uint64_t v4, v6;
+    void *v5;
+    bool v7;
+
+    v1 = (struct s_145598310_32 *)sub_144e6ea20(a2, this->f0x10_32);
+    if (v1 == NULL) {
+        return 0;
+    }
+    v2 = (struct s_145598310_33 *)v1->f0x20_64;
+    if (v2 == NULL) {
+        return 0;
+    }
+    v3 = this->f0x20_16;
+    if (v3 != 0) {
+        v4 = v2->f0x60_64;
+        v5 = (void *)this->f0x18_64;
+        v6 = 0;
+        for (;;) {
+            v7 = *(uint64_u *)(((char *)(v5)) + (v6 << 3)) == v4;
+            v2 = (struct s_145598310_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v7);
+            if (v7) {
+                return (uint64_t)v2;
+            }
+            if ((uint64_t)v3 - 1 == v6) {
+                return (uint64_t)v2;
+            }
+            v6 = v6 + 1;
+        }
+    }
+    return 0;
+}

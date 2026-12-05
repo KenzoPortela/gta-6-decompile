@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1405e8cd0.h"
+#include "unsorted/1405e8d20.h"
+
+void *sub_1405e8cd0(void *a1)
+{
+    void *v1;
+    uint128_t local_18;
+
+    local_18 = *(uint128_t *)a1;
+    v1 = (void *)sub_1405e8d20(&local_18);
+    if (v1 != NULL) {
+        if ((uint8_t)VCALL(v1, 1)(v1, 0xc1732c1b)   != 0) {
+            return v1;
+        }
+    }
+    return NULL;
+}

@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1459400a0.h"
+#include "unsorted/141c67ec0.h"
+#include "unsorted/141c67f30.h"
+
+void sub_1459400a0(void *a1, struct s_1459400a0_1 *a2)
+{
+    sub_141c67ec0(a1 + 1480, a2->f0x0_64, a2->f0x8_64);
+    sub_141c67f30(a1 - 264); return;
+}

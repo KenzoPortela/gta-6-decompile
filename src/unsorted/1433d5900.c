@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1433d5900.h"
+#include "unsorted/145834a30.h"
+
+void sub_1433d5900(void)
+{
+    struct s_145834a30_0 *v1;
+
+    v1 = *(ptr_u *)&g_14875dc98;
+    if (v1 != NULL) {
+        sub_145834a30(v1, &g_14875dc78); return;
+    }
+    return;
+}

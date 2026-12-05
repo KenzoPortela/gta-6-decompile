@@ -1,0 +1,38 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144d072c0.h"
+#include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/14041fc70.h"
+#include "unsorted/140d04d10.h"
+#include "unsorted/140ea7550.h"
+#include "unsorted/144d199c0.h"
+
+void sub_144d072c0(uint64_t a1, uint64_t a2, struct s_144d072c0_2 *a3, uint64_t a4)
+{
+    struct s_144d199c0_0 *v1;
+    struct s_144d072c0_33 *v2;
+    struct s_140ea9f40_0 *v3;
+    uint8_t local_28[24];
+    uint64_t local_10;
+
+    v1 = (struct s_144d199c0_0 *)a3->f0x10_64;
+    *(uint64_u *)&local_28[8] = a2;
+    *(uint64_u *)&local_28[16] = a4;
+    local_10 = 0;
+    sub_144d199c0(v1, &local_10);
+    if (*(uint8_t *)(*(uint64_u *)&local_28[8] + 184) != 0) {
+        sub_1445dbb40(&local_10);
+        return;
+    }
+    v2 = (struct s_144d072c0_33 *)local_10;
+    v3 = *(ptr_u *)&local_28[16];
+    *(ptr_u *)local_28 = v2;
+    if (v2 != NULL) {
+        v2->f0x8_32 = (v2->f0x8_32 + 1) & 0x8fffffff;
+    }
+    sub_140ea9f40(v3, v2);
+    sub_1445dbb40(local_28);
+    sub_1445dbb40(&local_10);
+    return;
+}

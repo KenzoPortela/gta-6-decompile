@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1406f6b30.h"
+#include "unsorted/1453883b0.h"
+
+int32_t sub_1406f6b30(uint32_t a1, uint64_t a2)
+{
+    uint32_t v1;
+
+    v1 = sub_145388840(a1) + (uint32_t)(((uint32_t)(a2 * 3) << 5) + ((uint64_t)a1 << 2)) + 48;
+    return v1;
+}

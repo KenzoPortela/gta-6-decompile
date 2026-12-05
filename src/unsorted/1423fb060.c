@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1423fb060.h"
+
+void sub_1423fb060(void)
+{
+    *(uint64_u *)&g_1475a1014 = 32;
+    *(uint64_u *)&g_1475a0f8c = 32;
+    return;
+}

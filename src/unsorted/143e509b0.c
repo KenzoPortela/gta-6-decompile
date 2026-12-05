@@ -1,0 +1,73 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143e509b0.h"
+#include "unsorted/143e508f0.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/144fc2180.h"
+
+void sub_143e509b0(void)
+{
+    struct s_143e50a60_0 *v1;
+
+    v1 = (struct s_143e50a60_0 *)sub_144d9c160(368);
+    if (v1 != NULL) {
+        sub_143e50a60(v1);
+    }
+    return;
+}
+
+void sub_143e509e0(uint64_t a1, struct s_143e50a60_0 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    sub_143e50a60(a2); return;
+}
+
+void sub_143e509f0(uint64_t a1, struct s_143e509f0_1 *a2)
+{
+    uint16_t v1;
+    void *v2, *v4;
+    uint64_t v3, v5;
+
+    v1 = a2->f0x162_16;
+    if (v1 == 0) {
+        return;
+    }
+    v2 = (void *)a2->f0x158_64;
+    v3 = 0;
+    do {
+        v4 = v2 + v3;
+        if (*(uint16_u *)(v4 + 210) == 0) goto continue_b5;
+        v5 = *(uint64_u *)(v4 + 200);
+        if (v5 != 0) {
+            sub_144d9c130(v5);
+        }
+    continue_b5:
+        v3 = v3 + 216;
+    } while ((uint64_t)v1 * 216 != v3);
+    if (v2 != NULL) {
+        sub_144d9c130(v2); return;
+    }
+    return;
+}
+
+struct s_143e50a60_0 *sub_143e50a60(struct s_143e50a60_0 *a1)
+{
+    a1->f0x148_64 = 0;
+    a1->f0x150_32 = 0;
+    a1->f0x158_64 = 0;
+    a1->f0x160_32 = 0;
+    sub_143e50aa0(a1);
+    return a1;
+}
+
+void sub_143e50aa0(struct s_143e50aa0_0 *a1)
+{
+    *(v256_u *)((void *)a1 + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)a1 = v256(0, 0, 0, 0);
+    a1->f0x84_32 = (uint32_t)sub_144fc21d0(a1, 0);
+    a1->f0x88_8 = 0;
+    a1->f0xc8_8 = 0;
+    return;
+}

@@ -1,0 +1,42 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fc4cb0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14003c8e0.h"
+#include "unsorted/14118eaf0.h"
+
+void *sub_141fc4cb0(uint32_t a1, void *a2, void *a3, struct s_141fc4cb0_3 *a4)
+{
+    uint8_t v1;
+    struct s_141fc4cb0_32 *v2;
+    uint32_t v3, v4, v6, v9;
+    uint128_t v5;
+    uint64_t v7;
+    struct s_141fc4cb0_33 *v8;
+    void *v10;
+    uint128_t local_58;
+
+    v1 = a4->f0x30_8;
+    v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
+    v3 = ((uint64_t)a4 - v2->f0x0_64) / v2->f0x8_32;
+    if (a1 == 0) {
+        return NULL;
+    }
+    v4 = v3 & 0x1ffff;
+    v5 = *(uint128_t *)a3;
+    v6 = (((uint32_t)v1 & 0x1f) << 17) | v4 | ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v4 << 2)) << 5) & 0xffc00000);
+    v7 = 0;
+    do {
+        v8 = *(ptr_u *)(a2 + v7);
+        if (v8->f0x10_32 == v6) {
+            v9 = v8->f0xa4_32;
+            v10 = (void *)v8->f0xa8_64;
+            local_58 = v5;
+            if ((uint8_t)sub_14118eba0(v9, v10, &local_58) != 0) {
+                return (void *)v8;
+            }
+        }
+        v7 = v7 + 8;
+    } while ((uint64_t)a1 << 3 != v7);
+    return NULL;
+}

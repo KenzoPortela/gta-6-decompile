@@ -1,0 +1,62 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1452e4ee0.h"
+#include "unsorted/140007980.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/140035fd0.h"
+#include "unsorted/14004c030.h"
+#include "unsorted/1400637d0.h"
+#include "unsorted/140090e10.h"
+#include "unsorted/140511b70.h"
+#include "unsorted/144f83050.h"
+#include "unsorted/14513c8c0.h"
+
+uint64_t sub_1452e4ee0(struct s_1452e4ee0_0 *a1, uint64_t a2, uint8_t a3, uint8_t a4, uint64_t a5)
+{
+    void *v1, *v11, *v12;
+    struct s_1452e4ee0_32 *v2;
+    uint32_t v3, v4;
+    struct s_1452e4ee0_33 *v5;
+    uint64_t v6, v7, v8, v10;
+    bool v9;
+
+    v1 = (void *)a5;
+    v2 = *(ptr_u *)&g_14ab5d000;
+    if (sub_14513c8c0(v2->f0x0_32, v2->f0x8_64, a1->f0x0_64) != 0) {
+        v3 = 47;
+    } else {
+        v4 = (a1->f0x10_32 >> 24) & 1;
+        if ((uint8_t)sub_144f830d0((uint8_t)v4) != 0) {
+            v5 = *(ptr_u *)&g_14ab7f648;
+            v6 = v5->f0x20_64;
+            for (;;) {
+                if ((uint32_t)v6 == 0x1fffe) break;
+                v7 = (uint64_t)(uint32_t)v6 << 2;
+                v8 = v5->f0x20_64;
+                v9 = v6 == v8;
+                v5->f0x20_64 = v9 ? (*(uint32_u *)(v5->f0x28_64 + v7) & 0x1ffff) | (v6 & 0xffffffff00000000) : v8;
+                if (v6 == v8) {
+                    v5->f0x10_32 = v5->f0x10_32 + 1;
+                    v10 = v5->f0x28_64 + v7;
+                    *(uint32_u *)v10 = *(uint32_u *)v10 | v5->f0x30_32;
+                    v11 = (void *)v5->f0x0_64;
+                    if (v11 == NULL) break;
+                    v12 = v11 + v5->f0x8_32 * (uint32_t)v6;
+                    if (v5->f0x18_64 != 0) {
+                        sub_14004c030(v5, v12);
+                    }
+                    sub_140511b70(v12, a1, a2, a3, a4);
+                    v3 = v12 != NULL ? (uint32_t)0 : 48;
+                    *(uint32_u *)v1 = v3;
+                    return (uint64_t)v12;
+                }
+                v6 = v9 ? v6 : v8;
+            }
+            __trap("bp");
+        }
+        v3 = v4 | 0x30;
+    }
+    v12 = NULL;
+    *(uint32_u *)v1 = v3;
+    return (uint64_t)v12;
+}

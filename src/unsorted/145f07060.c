@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145f07060.h"
+#include "unsorted/1442bca60.h"
+
+void sub_145f07060(uint64_t a1, struct class_1465d8200 *a2)
+{
+    if (a2 != NULL) {
+        *(uint128_u *)((void *)a2 + 8) = 0;
+        a2->vt = (void *)&g_1465d8200;
+    }
+    return;
+}

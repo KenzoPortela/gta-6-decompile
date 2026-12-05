@@ -1,0 +1,37 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1422ce450.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1422ce450(void)
+{
+    struct class_1461a6d80 *v1;
+
+    v1 = (struct class_1461a6d80 *)sub_144d9c160(232);
+    if (v1 != NULL) {
+        *(v256_u *)((void *)v1 + 188) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)v1 + 168) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)v1 + 136) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)v1 + 104) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)v1 + 72) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)v1 + 40) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)v1 + 8) = v256(0, 0, 0, 0);
+        v1->vt = (void *)&g_1461a6d80;
+    }
+    return;
+}
+
+void sub_1422ce4b0(uint64_t a1, struct class_1461a6d80 *a2)
+{
+    if (a2 != NULL) {
+        *(v256_u *)((void *)a2 + 188) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)a2 + 168) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)a2 + 136) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)a2 + 104) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)a2 + 72) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)a2 + 40) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)a2 + 8) = v256(0, 0, 0, 0);
+        a2->vt = (void *)&g_1461a6d80;
+    }
+    return;
+}

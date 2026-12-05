@@ -1,0 +1,32 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142fffc10.h"
+#include "unsorted/1401a3710.h"
+#include "unsorted/140735dc0.h"
+#include "unsorted/142fffca0.h"
+#include "unsorted/144ecf830.h"
+#include "unsorted/144f9fd70.h"
+
+int8_t class_1463b60c0::vf21()
+{
+    uint64_t v1;
+    struct s_142fffc10_33 *v2;
+
+    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_143008bb0(this);
+    v1 = sub_1430035e0(this);
+    if (this->vf155() != 0) {
+        sub_143008ce0(this);
+        if ((int32_t)(this->f0xd0_32 << 7) <= 67108863) {
+            sub_143008da0(this);
+        }
+    }
+    if ((int32_t)(this->f0xd0_32 << 7) <= 100663295) {
+        v2 = (struct s_142fffc10_33 *)sub_144fa1860(*(uint32_u *)(this->f0x10_64 + 156));
+        if (v2 != NULL) {
+            v2->f0xe69_8 = v2->f0xe69_8 | 8;
+        }
+    }
+    sub_144ecf9b0();
+    return (uint8_t)v1 ^ 1;
+}

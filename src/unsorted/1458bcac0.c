@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1458bcac0.h"
+#include "unsorted/140c884b0.h"
+#include "unsorted/143177e40.h"
+#include "unsorted/1457dc460.h"
+
+uint64_t sub_1458bcac0(void)
+{
+    return sub_1458bcad0();
+}
+
+uint64_t sub_1458bcad0(void)
+{
+    uint64_t v1;
+
+    v1 = *(uint64_u *)&g_146abae70;
+    if (v1 == 0) {
+        return sub_140c884b0(&g_146abae70, sub_1457dc460);
+    }
+    return v1;
+}

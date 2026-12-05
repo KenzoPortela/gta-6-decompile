@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145822c70.h"
+#include "unsorted/144d9a260.h"
+
+void sub_145822c70(void)
+{
+    void *v1;
+
+    v1 = (void *)sub_144d9c160(28);
+    if (v1 != NULL) {
+        sub_145822ca0(v1);
+    }
+    return;
+}
+
+void *sub_145822ca0(void *a1)
+{
+    *(uint128_u *)(a1 + 12) = 0;
+    *(uint128_u *)a1 = 0;
+    return a1;
+}

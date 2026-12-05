@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1423c19a0.h"
+#include "unsorted/14235a510.h"
+#include "unsorted/1423c16e0.h"
+#include "unsorted/1423c19e0.h"
+
+int8_t class_1461ca200::vf0(void *a2)
+{
+    uint64_t rax;
+    uint32_t v1;
+    uint64_t v2;
+    uint32_t local_20;
+    uint32_t local_1c;
+
+    sub_1423c19e0(&local_1c);
+    v1 = *(uint32_u *)a2;
+    if (local_1c == v1) {
+        v2 = (rax & 0xffffffffffffff00) | 1;
+    } else {
+        local_20 = v1;
+        v2 = class_1461ca140__vf0(((uint64_t)((struct class_1461ca140 *)__noarg)), &local_20);
+    }
+    return v2;
+}

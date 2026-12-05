@@ -1,0 +1,41 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14042a850.h"
+#include "unsorted/140005420.h"
+#include "unsorted/1400f0e10.h"
+#include "unsorted/1400f9c40.h"
+#include "unsorted/14026ae90.h"
+#include "unsorted/14042a930.h"
+#include "unsorted/14042a940.h"
+
+struct class_146687ad0 *sub_14042a850(struct s_14042a850_0 *a1, void *a2)
+{
+    struct class_146687ad0 *v1;
+
+    v1 = ((struct class_146687ad0 *)(*(ptr_u *)a2));
+    v1->f0x8_64 = (uint64_t)a1;
+    v1->f0x10_8 = v1->f0x10_8 & 0xfc;
+    v1->vt = ((struct class_146687ad0_vtbl *)((void *)&g_146687200));
+    *(v256_u *)(((char *)((void *)v1)) + 24) = v256(0, 0, 0, 0);
+    v1->f0x38_64 = 0;
+    v1->f0x48_64 = 0;
+    v1->f0x50_64 = (uint64_t)&g_146300e48;
+    *(v256_u *)(((char *)((void *)v1)) + 88) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)v1)) + 120) = v256(0, 0, 0, 0);
+    v1->f0x98_64 = 0;
+    ((struct class_1463cda50 *)((struct class_1463cda50 *)((uint64_t)v1 + 160)))->ctor();
+    *(uint128_u *)(((char *)((void *)v1)) + 240) = 0;
+    v1->f0x100_8 = 0;
+    v1->f0x101_8 = v1->f0x101_8 & 0xc0;
+    v1->f0x104_32 = 0;
+    sub_14042a950(((struct class_146687200 *)(v1)));
+    v1->vt = ((struct class_146687ad0_vtbl *)((void *)&g_146687ad0));
+    v1->f0x108_8 = a1->f0x38_8;
+    v1->f0x110_32 = 0;
+    v1->f0x109_32 = 0;
+    v1->f0x10d_16 = 0;
+    v1->f0x10_8 = v1->f0x10_8 | 2;
+    *(uint64_u *)a2 = *(uint64_u *)a2 + 288;
+    sub_14042a930(((struct class_146687200 *)(v1)), a2);
+    return v1;
+}

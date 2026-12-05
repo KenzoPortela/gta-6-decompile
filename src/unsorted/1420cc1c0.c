@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1420cc1c0.h"
+#include "unsorted/14001cc30.h"
+
+void *sub_1420cc1c0(uint32_t a1, void *a2, uint32_t a3)
+{
+    void *v1;
+    uint64_t v2, v4;
+    struct s_1420cc1c0_32 *v3;
+
+    if (a1 == 0) {
+        v1 = NULL;
+    } else {
+        v2 = 0;
+        for (;;) {
+            v3 = *(ptr_u *)(a2 + v2);
+            if ((uint8_t)VCALL(v3, 15)(v3, 6, a3)   != 0) break;
+            v2 = v2 + 8;
+            if ((uint64_t)a1 << 3 == v2) {
+                return NULL;
+            }
+        }
+        v4 = v3->f0x20_64;
+        v1 = (void *)(v4 == 0 ? v4 : (uint64_t)v3);
+    }
+    return v1;
+}

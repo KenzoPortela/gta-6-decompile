@@ -1,0 +1,23 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14206d250.h"
+#include "unsorted/140346ea0.h"
+#include "unsorted/1418be980.h"
+
+uint64_t sub_14206d250(struct s_14206d250_0 *a1, uint8_t a2)
+{
+    void *rax;
+    uint32_t v1;
+
+    if (a2 == 0 || a1->f0x575_8 == 0) {
+        rax = (void *)a1->f0x8_64;
+        if (rax != NULL) {
+            v1 = a1->f0x4f8_32;
+            if ((v1 & 5) == 1) {
+                a1->f0x4f8_32 = (v1 & 0xffffffb8) | 2;
+                return ((uint64_t (*)(FD_ANYARGS))sub_1418be980)(rax);
+            }
+        }
+    }
+    return   (uint64_t)rax;
+}

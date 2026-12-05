@@ -1,0 +1,36 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14157b710.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1400738c0.h"
+#include "unsorted/140155f70.h"
+
+void *sub_14157b710(struct s_14157b710_0 *a1)
+{
+    uint32_t v1, v3;
+    uint64_t v2, v6, v7;
+    uint8_t v4;
+    uint16_t v5;
+    void *v8;
+
+    v1 = a1->f0x9c_32;
+    v2 = (uint64_t)((v1 >> 17) & 0x1f) * 568;
+    v3 = *(uint32_u *)(g_14abbf3c4 + v2);
+    if (v3 == 0) {
+        return NULL;
+    }
+    v4 = *(uint8_t *)(g_14abbf3ff + v2);
+    if (v4 == 255) {
+        return NULL;
+    }
+    v5 = *(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v2) + ((uint64_t)(v3 * (v1 & 0x1ffff) + v4) << 1));
+    if (v5 != 0xffff) {
+        v6 = *(uint64_u *)(g_14abbf3e0 + v2) + ((uint32_t)v4 << 4);
+        v7 = *(uint64_u *)v6;
+        if (v7 != 0) {
+            return (void *)(v7 + v5 * *(uint64_u *)(v6 + 8));
+        }
+    }
+    v8 = *(ptr_u *)(*(uint64_u *)(g_14abbf3b8 + v2) + ((uint64_t)v4 << 3));
+    return VCALL(v8, 1)(v8, a1, v1, 0);
+}

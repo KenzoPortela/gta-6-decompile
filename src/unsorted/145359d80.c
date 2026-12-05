@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145359d80.h"
+#include "unsorted/14050c330.h"
+
+void sub_145359d80(struct s_145359d80_0 *a1, uint32_t a2)
+{
+    while (a1 != NULL) {
+        a1->f0x148_32 = a1->f0x148_32 | a2;
+        a1 = (struct s_145359d80_0 *)a1->f0x70_64;
+    }
+    return;
+}

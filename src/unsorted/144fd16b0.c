@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144fd16b0.h"
+#include "unsorted/140a45890.h"
+
+void sub_144fd16b0(struct s_144fd16b0_0 *a1, uint32_t a2)
+{
+    uint64_t v1;
+
+    v1 = (uint64_t)a1 + ((uint64_t)a2 << 1) + 46;
+    *(uint16_u *)v1 = *(uint16_u *)v1 + 1;
+    a1->f0x2c_16 = a1->f0x2c_16 | (uint16_t)((uint32_t)1 << ((uint8_t)a2 & 0x1f));
+    return;
+}

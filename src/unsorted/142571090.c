@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142571090.h"
+
+int8_t sub_142571090(struct s_142571090_0 *a1, uint64_t a2)
+{
+    int32_t v1;
+    uint64_t v2, v3;
+
+    v1 = a1->f0x50_32;
+    if (v1 < 1) {
+        return 0;
+    }
+    if (a1->f0x20_64 == a2) {
+        return 1;
+    }
+    v2 = 0;
+    for (;;) {
+        if ((uint64_t)((int64_t)v1 - 1) == v2) {
+            v3 = v1;
+            break;
+        }
+        v3 = v2 + 1;
+        if (*(uint64_u *)((void *)a1 + (v2 << 3) + 40) == a2) break;
+        v2 = v3;
+    }
+    return v3 < (uint64_t)v1;
+}

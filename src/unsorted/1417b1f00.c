@@ -1,0 +1,30 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1417b1f00.h"
+#include "unsorted/1401774e0.h"
+
+void sub_1417b1f00(struct s_1417b1f00_0 *a1)
+{
+    int32_t v1, v3;
+    int64_t v2;
+    void *v4;
+
+    v1 = a1->f0xb8_32;
+    if (v1 <= 0) {
+        a1->f0xb8_32 = 0;
+        return;
+    }
+    v2 = 0;
+    v3 = v1;
+    for (;;) {
+        v4 = *(ptr_u *)((void *)a1 + (v2 << 3) + 112);
+        if (v4 != NULL) {
+            VCALL(v4, 0)(v4, 1);
+            v3 = a1->f0xb8_32;
+        }
+        v2 = v2 + 1;
+        if (v2 >= v3) break;
+    }
+    a1->f0xb8_32 = 0;
+    return;
+}

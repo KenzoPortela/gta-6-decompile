@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14461b3e0.h"
+#include "unsorted/14006b940.h"
+
+void sub_14461b3e0(struct s_14461b3e0_0 *a1)
+{
+    uint8_t v1;
+
+    if (a1->f0xa4_8 == 0) {
+        v1 = (uint8_t)VCALL(a1, 13)(a1);
+        a1->f0xa4_8 = v1;
+        if (v1 == 1) {
+            VCALL(a1, 2)(a1); return;
+        }
+    }
+    return;
+}

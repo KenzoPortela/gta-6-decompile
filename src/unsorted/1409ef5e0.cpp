@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1409ef5e0.h"
+#include "unsorted/1408f70f0.h"
+
+struct class_14655d110 *class_14655d110::ctor(struct class_14655d110 *a2)
+{
+    uint32_t v1;
+    void *v2, *v3;
+    uint64_t v4;
+
+    v1 = a2->f0x8_32;
+    this->f0x8_32 = v1;
+    this->vt = ((struct class_14655d110_vtbl *)((void *)&g_14655d110));
+    this->f0x10_8 = a2->f0x10_8;
+    v2 = (void *)a2->f0x18_64;
+    if (v2 != NULL) {
+        v3 = *(ptr_u *)v2;
+        v4 = VTCALL(v3, 1)(v2, v3, v1);
+    } else {
+        v4 = 0;
+    }
+    this->f0x18_64 = v4;
+    return this;
+}

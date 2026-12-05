@@ -1,0 +1,40 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14018ace0.h"
+#include "unsorted/14018ac70.h"
+#include "unsorted/140835770.h"
+
+void class_1465a95e0::vf7(uint32_t a2, uint8_t a3)
+{
+    uint32_t v1, v2, v4;
+    uint64_t v3, v6;
+    void *v5;
+
+    if (a2 > 10) {
+        return;
+    }
+    v1 = this->f0x110_32;
+    v2 = (uint32_t)1 << ((uint8_t)a2 & 0x1f);
+    if (a3 == 0) {
+        this->f0x110_32 = ~v2 & v1;
+        if ((v1 & v2) == 0) {
+            return;
+        }
+    } else {
+        this->f0x110_32 = v1 | v2;
+        if ((v1 & v2) != 0) {
+            return;
+        }
+    }
+    v3 = (uint64_t)a2 << 5;
+    v4 = *(uint32_u *)(g_1499f9ab4 + v3);
+    if (v4 != 0) {
+        v5 = *(ptr_u *)(g_1499f9ab8 + v3);
+        v6 = 0;
+        do {
+            sub_140835b70(((struct class_146629d10 *)(this)), *(uint32_u *)(((char *)(v5)) + v6), a3);
+            v6 = v6 + 4;
+        } while ((uint64_t)v4 << 2 != v6);
+    }
+    return;
+}

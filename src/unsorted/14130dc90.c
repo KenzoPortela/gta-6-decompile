@@ -1,0 +1,46 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14130dc90.h"
+#include "unsorted/1401175d0.h"
+#include "unsorted/140d2e6c0.h"
+#include "unsorted/141371a30.h"
+#include "unsorted/144e295e0.h"
+
+void sub_14130dc90(struct s_14130dc90_0 *a1)
+{
+    struct s_14130dc90_32 *v1;
+    uint64_t v2, v4, v5, v6;
+    struct s_14130dc90_33 *v3;
+    uint64_t local_10;
+
+    v1 = (struct s_14130dc90_32 *)a1->f0x0_64;
+    v2 = *(uint64_u *)&g_14abce178;
+    v3 = (struct s_14130dc90_33 *)v1->f0x0_64;
+    local_10 = (uint64_t)v3;
+    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+        v4 = *(uint64_u *)&g_14abce1e8;
+        v5 = (uint64_t)&local_10 - v4;
+        if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
+            v1 = (struct s_14130dc90_32 *)a1->f0x0_64;
+            v3 = (struct s_14130dc90_33 *)local_10;
+        }
+    }
+    v6 = sub_14130dd30(v3->f0x10_64, v3->f0x20_8, v1->f0x8_32, v1->f0x10_64);
+    *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
+    return;
+}
+
+int32_t sub_14130dd30(struct s_14130dd30_0 *a1, uint8_t a2, uint32_t a3, void *a4)
+{
+    struct s_14130dd30_32 *v1;
+
+    if ((a2 & 1) != 0) {
+        return sub_144e295e0((void *)a1 + (uint64_t)a1->f0x648_32 * 48 + 1616, a3, a4);
+    }
+    v1 = (struct s_14130dd30_32 *)VCALL(a1, 2)(a1);
+    if (v1 == NULL) {
+        return 0;
+    }
+    return sub_141372080(v1->f0x10_64, a3, a4);
+}

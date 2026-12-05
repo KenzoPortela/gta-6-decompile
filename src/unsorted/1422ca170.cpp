@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1422ca170.h"
+#include "unsorted/140669c40.h"
+#include "unsorted/14132b5d0.h"
+#include "unsorted/1419e9770.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/1457988c0.h"
+
+void class_14619e0a8::vf0(uint32_t a2)
+{
+    void *v1;
+
+    v1 = ((char *)((void *)this)) - 32;
+    *(ptr_u *)v1 = (void *)&g_14619de90;
+    *(ptr_u *)(((char *)((void *)this)) - 24) = (void *)&g_14619e078;
+    *(ptr_u *)(((char *)((void *)this)) - 16) = (void *)&g_14619e088;
+    *(ptr_u *)(((char *)((void *)this)) - 8) = (void *)&g_14619e098;
+    this->vt = ((struct class_14619e0a8_vtbl *)((void *)&g_14619e0a8));
+    this->f0x8_64 = (uint64_t)&g_14619e0b8;
+    this->f0x148_64 = (uint64_t)&g_14619e0d0;
+    sub_1419e9a40(((struct s_1404f4210_37 *)(((char *)((void *)this)) + 336)));
+    ((struct class_14630f060 *)((struct class_14630f060 *)v1))->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(((uint64_t)(v1)));
+    }
+    return;
+}

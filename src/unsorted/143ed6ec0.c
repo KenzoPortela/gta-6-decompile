@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143ed6ec0.h"
+#include "unsorted/140976e30.h"
+
+void sub_143ed6ec0(struct s_143ed6ec0_0 *a1)
+{
+    struct s_143ed6ec0_32 *v1;
+    uint64_t local_18;
+
+    if ((int32_t)a1->f0x10_32 < 0) {
+        *(uint64_u *)a1->f0x0_64 = 0x972f65b47fa3c102;
+    }
+    v1 = (struct s_143ed6ec0_32 *)a1->f0x0_64;
+    sub_140976e30(&local_18, v1->f0x0_64, v1->f0x8_64);
+    *(uint64_u *)a1->f0x8_64 = local_18;
+    return;
+}

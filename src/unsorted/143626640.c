@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143626640.h"
+#include "unsorted/140008a30.h"
+
+int32_t sub_143626640(struct s_143626640_0 *a1, struct s_143626640_1 *a2)
+{
+    float v1, v2;
+
+    v1 = a1->f0x0_f32;
+    v2 = a2->f0x0_f32;
+    if (v2 > v1) {
+        return 0xffffffff;
+    }
+    if (v1 == v2) {
+        if (a2->f0x4_f32 > a1->f0x4_f32) {
+            return 0xffffffff;
+        }
+    }
+    return 1;
+}

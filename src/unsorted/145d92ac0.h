@@ -1,0 +1,41 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+
+extern uint8_t g_146bc33e0[];
+extern uint8_t g_146bc3400[];
+extern uint8_t g_146bc3420[];
+extern uint8_t g_146bc3440[];
+extern uint8_t g_146bc3460[];
+extern uint8_t g_146bc3480[];
+extern uint8_t g_146bc34a0[];
+extern uint8_t g_146bc34c0[];
+extern uint8_t g_146bc34e0[];
+extern uint8_t g_146bc3500[];
+extern uint8_t g_146bc3520[];
+extern uint8_t g_146bc3540[];
+extern uint8_t g_146bc3560[];
+extern uint8_t g_146bc3580[];
+extern uint8_t g_146bc35a0[];
+
+void sub_145d92ac0(void);
+void sub_145d92ad0(void);
+void sub_145d92ae0(void);
+void sub_145d92af0(void);
+void sub_145d92b00(void);
+void sub_145d92b10(void);
+void sub_145d92b20(void);
+void sub_145d92b30(void);
+void sub_145d92b40(void);
+void sub_145d92b50(void);
+void sub_145d92b60(void);
+void sub_145d92b70(void);
+void sub_145d92b80(void);
+void sub_145d92b90(void);
+void sub_145d92ba0(void);
+
+#ifdef __cplusplus
+}
+#endif

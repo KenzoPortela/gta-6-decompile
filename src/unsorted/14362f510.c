@@ -1,0 +1,46 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14362f510.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14283ebe0.h"
+#include "unsorted/14362d260.h"
+#include "unsorted/144da6540.h"
+
+uint64_t sub_14362f510(struct s_14362f510_0 *a1, uint32_t a2)
+{
+    uint16_t v1;
+    void *v2, *v4;
+    uint64_t v3;
+
+    if (a2 == 0) {
+        return 0;
+    }
+    v1 = a1->f0x98_16;
+    if (v1 != 0) {
+        v2 = (void *)a1->f0x90_64;
+        v3 = 0;
+        do {
+            v4 = *(ptr_u *)(v2 + v3);
+            if (*(uint32_u *)v4 == a2) {
+                return (uint64_t)v4;
+            }
+            v3 = v3 + 8;
+        } while ((uint32_t)v1 << 3 != v3);
+    }
+    return 0;
+}
+
+uint64_t sub_14362f550(struct s_14362f550_0 *a1, struct s_14362f510_0 *a2, uint32_t a3)
+{
+    uint64_t v1;
+    uint32_t local_1c;
+
+    if (a2 != NULL) {
+        v1 = sub_144da6540(a1->f0x9c_32);
+        if (v1 != 0) {
+            sub_14283ebe0(v1 + 160, &local_1c, a3);
+            return sub_14362f510(a2, local_1c);
+        }
+    }
+    return 0;
+}

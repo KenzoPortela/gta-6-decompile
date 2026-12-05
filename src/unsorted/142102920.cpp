@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142102920.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/1401d5fa0.h"
+#include "unsorted/144e6d7e0.h"
+#include "unsorted/144ea4d00.h"
+
+int8_t class_146646300::vf4(struct s_14004dc20_0 *a2)
+{
+    uint8_t v1;
+    struct s_142102920_32 *v2;
+
+    if (sub_144e6ea20(a2, this->f0x10_32) == 0) {
+        v1 = 0;
+    } else {
+        v2 = (struct s_142102920_32 *)sub_144ea4d00();
+        v1 = v2->f0x12c_32 == 4;
+    }
+    return v1;
+}

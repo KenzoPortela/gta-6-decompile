@@ -1,0 +1,51 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14169c3e0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1400b0ec0.h"
+#include "unsorted/140369600.h"
+#include "unsorted/144ecf830.h"
+#include "unsorted/14519f120.h"
+#include "unsorted/1452cbb00.h"
+
+void *sub_14169c3e0(struct s_14169c3e0_0 *a1, struct s_14169c3e0_1 *a2)
+{
+    uint32_t v1;
+    void *v2, *v4;
+    uint64_t v3;
+    struct class_146600350 *v5;
+    uint8_t local_130[258];
+
+    *(uint16_u *)local_130 = 0;
+    *(uint8_t *)&local_130[2] = 1;
+    *(v256_u *)&local_130[8] = v256(0, 0, 0, 0);
+    *(v256_u *)&local_130[40] = v256(0, 0, 0, 0);
+    *(uint16_u *)&local_130[72] = 0;
+    *(v256_u *)&local_130[80] = v256(0, 0, 0, 0);
+    *(uint32_u *)&local_130[112] = 0;
+    *(v256_u *)&local_130[216] = v256(0, 0, 0, 0);
+    *(v256_u *)&local_130[120] = v256(0, 0, 0, 0);
+    *(v256_u *)&local_130[152] = v256(0, 0, 0, 0);
+    *(v256_u *)&local_130[184] = v256(0, 0, 0, 0);
+    *(v256_u *)&local_130[226] = v256(0, 0, 0, 0);
+    sub_144ed0120(local_130, 0, a2);
+    sub_144ed0120(local_130, 1, sub_1452ccfb0(a2->f0x9c_32));
+    v1 = a1->f0x34_32;
+    if (v1 == 0) {
+        return NULL;
+    }
+    v2 = (void *)a1->f0x38_64;
+    v3 = 0;
+    do {
+        v4 = *(ptr_u *)(v2 + v3);
+        v5 = *(ptr_u *)v4;
+        if (v5 == NULL) {
+            return v4;
+        }
+        if ((uint8_t)sub_14519fae0(v5, local_130) != 0) {
+            return v4;
+        }
+        v3 = v3 + 8;
+    } while ((uint64_t)v1 << 3 != v3);
+    return NULL;
+}

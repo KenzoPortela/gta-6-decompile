@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1453bc4e0.h"
+#include "unsorted/140d9c530.h"
+
+int8_t sub_1453bc4e0(void)
+{
+    uint32_t v1, v3, v4, v5, v8, v9, v10, v11;
+    void *v2, *v6;
+    uint128_t v7;
+
+    v1 = *(uint32_u *)&g_14ab83cb8;
+    if (v1 == 0) {
+        return 0;
+    }
+    v2 = *(ptr_u *)&g_14ab83cc0;
+    v3 = v1 - 1;
+    v4 = 0x137c781;
+    for (;;) {
+        v5 = v4 & v3;
+        v6 = v2 + (uint64_t)v5 * 272;
+        v7 = *(uint128_t *)v6;
+        v8 = movemask8x16(v_eq8x16(v7, u128(0x3c3c3c3c3c3c3c3c, 0x3c3c3c3c3c3c3c3c)));
+        if (v8 != 0) {
+            v9 = (uint16_t)v8;
+            do {
+                v10 = ctz32(v9);
+                if (*(uint32_u *)(v6 + 16 + (v10 << 4)) == 0x9be3c0bc) {
+                    return (v10 | (v5 << 4)) != -1;
+                }
+                v11 = (v9 - 1) & v9;
+                v9 = v11;
+            } while (v9 != 0);
+        }
+        if (movemask8x16(v_select8x16(v7, v_neg8x16(v7), v7) & v_ne8x16(v7, 0)) != 0) break;
+        v4 = v5 + 1;
+    }
+    return 0;
+}

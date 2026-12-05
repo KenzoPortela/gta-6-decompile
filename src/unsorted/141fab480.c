@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fab480.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140004430.h"
+#include "unsorted/140035d50.h"
+#include "unsorted/140035fd0.h"
+#include "unsorted/1408cf630.h"
+#include "unsorted/145378ae0.h"
+#include "unsorted/1455db8cc.h"
+
+uint64_t sub_141fab480(void)
+{
+    uint64_t v1;
+    struct s_145378ae0_1 *v2;
+
+    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        sub_1455db994();
+    }
+    v1 = sub_140035d50();
+    v2 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
+    if ((uint8_t)v1 == 0) {
+        return sub_1408cf630(v2, 0, sub_1400366d0);
+    }
+    return sub_145378ae0(*(uint64_u *)&g_1478a9a38, v2, 0, sub_1400366d0);
+}

@@ -1,0 +1,35 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ebebe0.h"
+#include "unsorted/1400548c0.h"
+#include "unsorted/1404f9e70.h"
+#include "unsorted/1414b51b0.h"
+#include "unsorted/145220e00.h"
+
+void sub_145ebebe0(struct s_145ebebe0_0 *a1, struct s_145ebebe0_1 *a2)
+{
+    uint64_t v1, v2, v3;
+
+    v1 = a1->f0x60_64;
+    if (v1 != 0) {
+        ((fn_t)v1)(((uint64_t)a1 + 47) & 0xfffffffffffffff0);
+    }
+    v2 = a2->f0x0_64;
+    if (v2 == 0) {
+        v3 = a2->f0x8_64;
+        if (v3 == 0) {
+            *(uint128_u *)&a1->f0x50_64 = 0;
+        } else {
+            *(uint64_u *)(((uint64_t)a1 + 47) & 0xfffffffffffffff0) = v3;
+            a1->f0x50_64 = (uint64_t)sub_1404f9e70;
+            a1->f0x58_64 = (uint64_t)sub_145220e00;
+        }
+        a1->f0x60_64 = 0;
+    } else {
+        ((fn_t)a2->f0x10_64)(((uint64_t)a1 + 47) & 0xfffffffffffffff0, v2);
+        a1->f0x50_64 = a2->f0x8_64;
+        a1->f0x58_64 = a2->f0x10_64;
+        a1->f0x60_64 = a2->f0x18_64;
+    }
+    return;
+}

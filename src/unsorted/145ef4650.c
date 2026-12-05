@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ef4650.h"
+#include "unsorted/14001ae10.h"
+
+uint128_t sub_145ef4650(uint128_t a1, struct s_145ef4650_1 *a2)
+{
+    if (a2 != NULL) {
+        a2->f0x0_64 = 0;
+        a2->f0x8_32 = 0;
+        *(uint128_u *)((void *)a2 + 16) = 0;
+        a1 = 0;
+    }
+    return a1;
+}

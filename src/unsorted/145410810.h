@@ -1,0 +1,70 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_145410810_33 s_14002cd70_0
+#define s_145410810_39 s_14002eb40_47
+#define s_145410810_44 s_1402357a0_36
+#define s_145410810_32 s_140001550_32
+#define s_145410810_34 s_140003a10_33
+#define s_145410810_35 s_14002dab0_33
+#define s_145410810_36 s_140003a10_33
+#define s_145410810_37 s_140003a10_33
+#define s_145410810_38 s_140003a10_33
+#define s_145410810_40 s_140003a10_33
+#define s_145410810_41 s_140038110_0
+#define s_145410810_42 s_140003a10_33
+#define s_145410810_43 s_140003a10_33
+#define s_145410810_45 s_140003a10_33
+#define s_145410810_48 s_14000bb40_32
+#define s_145410810_49 s_140003a10_33
+#define s_145410810_50 s_140003a10_33
+#define s_145410810_51 s_140003a10_33
+#define s_145410810_52 s_140003a10_33
+#define s_145410810_53 s_140038110_0
+#define s_145410810_54 s_140003a10_33
+#define s_145410810_55 s_140003a10_33
+#define s_145410810_56 s_140003a10_33
+#define s_145410810_57 s_140003a10_33
+#define s_145410810_58 s_140003a10_33
+#define s_145410810_59 s_140003a10_33
+#define s_145410810_60 s_140003a10_33
+#define s_145410810_61 s_140003a10_33
+#define s_145410810_62 s_140003a10_33
+#define s_145410810_63 s_140003a10_33
+#define s_145410810_64 s_1400095e0_35
+#define s_145410810_65 s_140003a10_33
+#define s_145410810_66 s_140003a10_33
+#define s_145410810_67 s_140096f50_165
+#define s_145410810_68 s_140003a10_33
+#define s_145410810_69 s_140003a10_33
+#define s_145410810_70 s_140003a10_33
+#define s_145410810_71 s_1400095e0_35
+#define s_145410810_72 s_140003a10_33
+#define s_145410810_73 s_140003a10_33
+#define s_145410810_74 s_140003a10_33
+#define s_145410810_75 s_1400095e0_35
+#define s_145410810_76 s_140003a10_33
+
+struct s_145410810_46 {
+    uint8_t _pad_0x0[128];
+    uint64_t f0x80_64;
+    uint64_t f0x88_64;
+    uint8_t _pad_0x90[24];
+    uint64_t f0xa8_64;
+    uint64_t f0xb0_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_145410810_46) == 184, "");
+struct s_145410810_47 {
+    uint8_t _pad_0x0[128];
+    uint64_t f0x80_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_145410810_47) == 136, "");
+
+struct class_14653e240;
+
+
+#ifdef __cplusplus
+}
+#endif

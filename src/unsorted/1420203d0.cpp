@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1420203d0.h"
+#include "unsorted/1400525e0.h"
+#include "unsorted/1402769a0.h"
+#include "unsorted/144e295e0.h"
+#include "unsorted/145306060.h"
+
+void class_146401a10::vf8(uint8_t a2)
+{
+    struct s_1420203d0_33 *v1;
+    uint8_t local_11;
+
+    if (a2 == 3) {
+        v1 = (struct s_1420203d0_33 *)sub_145306060(((void *)(*(uint64_u *)(this->f0x8_64 + 8))), 3);
+        local_11 = 0;
+        sub_144e295e0(((struct s_14003bdc0_0 *)(((char *)((void *)v1)) + (uint64_t)v1->f0x78_32 * 48 + 128)), 0xa76980c7, &local_11);
+        this->f0x330_8 = (this->f0x330_8 & 0xfe) + local_11;
+    }
+    return;
+}

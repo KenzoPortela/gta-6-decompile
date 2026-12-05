@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1458d2ad0.h"
+#include "unsorted/140341340.h"
+#include "unsorted/1403e4590.h"
+#include "unsorted/1403f7e30.h"
+
+int8_t sub_1458d2ad0(struct s_1458d2ad0_0 *a1, void *a2)
+{
+    void *v1;
+
+    a1->f0x400_64 = *(uint64_u *)((void *)a1 - 248);
+    sub_140406bd0((void *)a1 + 984, a2, 0.0, 0.0, 0);
+    a1->f0x414_32 = 0x40400000;
+    if ((uint8_t)sub_1403e9fc0((void *)a1 - 264, 23) == 0) {
+        v1 = (void *)a1 - 68;
+        *(uint8_t *)v1 = *(uint8_t *)v1 | 1;
+    }
+    return 1;
+}

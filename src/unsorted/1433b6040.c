@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1433b6040.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14020c490.h"
+
+void sub_1433b6040(uint64_t a1)
+{
+    struct s_1433b6040_32 *v1;
+    uint64_t v2;
+
+    v1 = *(ptr_u *)&g_14ab56668;
+    v2 = v1->f0x28_64 + ((uint64_t)((uint32_t)((a1 - v1->f0x0_64) / v1->f0x8_32) & 0x1ffff) << 2);
+    *(uint32_u *)v2 = *(uint32_u *)v2 + 0x20000;
+    return;
+}

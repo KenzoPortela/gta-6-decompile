@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144a0ad50.h"
+#include "unsorted/1404732d0.h"
+#include "unsorted/1451b9ca0.h"
+
+void sub_144a0ad50(struct s_144a0ad50_0 *a1, void *a2)
+{
+    uint32_t v1;
+    void *v2, *v3;
+
+    v1 = a1->f0x4c4_32;
+    if (v1 != 4) {
+        a1->f0x4c4_32 = v1 + 1;
+        v2 = (void *)a1 + (uint64_t)v1 * 80;
+        v3 = v2 + 1280;
+        *(v256_u *)(v2 + 1240) = v256(0, 0, 0, 0);
+        *(uint32_u *)(v2 + 1272) = 0;
+        *(ptr_u *)(v2 + 1232) = (void *)&g_1466c7008;
+        *(v256_u *)v3 = v256(0, 0, 0, 0);
+        sub_1451b9ca0(v3, a2);
+        a1->f0x2c0_8 = 1;
+    }
+    return;
+}

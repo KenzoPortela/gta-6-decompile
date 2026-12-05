@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14123ecb0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140d9c1b0.h"
+
+void *sub_14123ecb0(struct s_14123ecb0_0 *a1, void *a2)
+{
+    void *v1, *v2;
+    v256_t v3;
+
+    v1 = (void *)a1->f0x58_64;
+    if (v1 != NULL) {
+        v2 = v1 + 64;
+    } else {
+        v2 = (void *)a1 + 16;
+    }
+    v3 = *(v256_u *)v2;
+    *(v256_u *)(a2 + 32) = *(v256_u *)(v2 + 32);
+    *(v256_u *)a2 = v3;
+    return v2;
+}

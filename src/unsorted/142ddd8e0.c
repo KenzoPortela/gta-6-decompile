@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142ddd8e0.h"
+#include "unsorted/14007a980.h"
+#include "unsorted/1400bf270.h"
+#include "unsorted/145d0ff50.h"
+
+void sub_142ddd8e0(struct s_142ddd8e0_0 *a1, struct s_142ddd8e0_1 *a2)
+{
+    uint32_t v1;
+
+    if (a2 != NULL) {
+        v1 = a1->f0x58_32;
+        if (((uint8_t)v1 & 0xe0) == 0 && (a2->f0x54_32 >> (v1 & 0x1f)) & 1) {
+            sub_145d102c0(a1, 3); return;
+        }
+    }
+    return;
+}

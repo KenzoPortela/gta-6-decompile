@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145a92590.h"
+#include "unsorted/141d11210.h"
+
+void sub_145a92590(struct s_145a92590_0 *a1)
+{
+    uint32_t v1;
+    void *v2, *v4;
+    uint64_t v3;
+    uint32_t local_24;
+
+    v1 = a1->f0x1044_32;
+    if (v1 != 0) {
+        v2 = (void *)a1->f0x1048_64;
+        v3 = 0;
+        do {
+            v4 = *(ptr_u *)(v2 + v3);
+            VCALL(v4, 5)(v4);
+            v3 = v3 + 8;
+        } while ((uint64_t)v1 << 3 != v3);
+    }
+    local_24 = 0;
+    sub_141d11210(a1->f0x30_64, a1->f0x38_64, 2, &local_24);
+    return;
+}

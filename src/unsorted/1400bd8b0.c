@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1400bd8b0.h"
+#include "unsorted/1400525e0.h"
+#include "unsorted/140092750.h"
+#include "unsorted/140092760.h"
+#include "unsorted/140092790.h"
+#include "unsorted/1413ce1c0.h"
+#include "unsorted/144da64a0.h"
+
+void sub_1400bd8b0(struct s_144da64b0_0 *a1, void *a2)
+{
+    uint64_t local_18;
+
+    sub_140092750(&local_18, sub_140092790(a1, 0x3165b05d, 0xff06455f));
+    sub_1413ce1c0(a2, 0);
+    sub_140092760(local_18, a2);
+    return;
+}

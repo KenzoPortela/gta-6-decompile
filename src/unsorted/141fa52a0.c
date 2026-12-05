@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fa52a0.h"
+#include "unsorted/1401a2360.h"
+
+int8_t sub_141fa52a0(void)
+{
+    uint64_t v1;
+    bool v2;
+
+    v1 = ((fn_t)*(uint64_u *)(*(uint64_u *)&g_14aa56540 + 24))(&g_14aa56540);
+    v2 = (uint32_t)v1 > (uint32_t)((fn_t)*(uint64_u *)(*(uint64_u *)&g_14aa56540 + 32))(&g_14aa56540);
+    return v2;
+}

@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144787850.h"
+#include "unsorted/140014c60.h"
+#include "unsorted/140138e50.h"
+#include "unsorted/14016cf40.h"
+#include "unsorted/144dc9ca0.h"
+
+void sub_144787850(struct s_144dc9cb0_0 *a1, struct class_146677800 *a2, uint32_t a3, uint32_t a4, uint32_t a5)
+{
+    uint32_t local_14;
+
+    if ((uint8_t)sub_144dc9ca0(a1, a3, a5, &local_14) == 0) {
+        return;
+    }
+    ((struct class_146677800 *)(a2))->vf23(a4, local_14); return;
+}

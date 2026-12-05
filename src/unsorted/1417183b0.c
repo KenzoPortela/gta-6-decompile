@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1417183b0.h"
+#include "unsorted/14012d480.h"
+#include "unsorted/1413df810.h"
+
+uint64_t sub_1417183b0(uint32_t a1, uint16_t a2)
+{
+    struct s_1417183b0_32 *v1;
+
+    if (a2 != 256) {
+        if (a2 != 128) {
+            return a2;
+        }
+    }
+    v1 = (struct s_1417183b0_32 *)sub_1413df910(a1);
+    if (v1 != NULL) {
+        return sub_1417183f0(v1->f0x28_64);
+    }
+    return (uint64_t)v1;
+}
+
+uint64_t sub_1417183f0(struct s_14012e770_0 *a1)
+{
+    return sub_14012e770(a1);
+}

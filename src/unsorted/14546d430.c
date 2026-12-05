@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14546d430.h"
+
+void sub_14546d430(uint64_t a1, void *a2)
+{
+    *(uint64_u *)a2 = 0x3f80000000000000;
+    *(uint64_u *)(a2 + 8) = 0;
+    return;
+}

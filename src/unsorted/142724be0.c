@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142724be0.h"
+#include "unsorted/140269d30.h"
+#include "unsorted/1412ec740.h"
+
+void sub_142724be0(void)
+{
+    struct class_14633d7c0 *v1;
+    uint32_t v2, v3;
+
+    v1 = *(ptr_u *)&g_149fee410;
+    if (v1 != NULL) {
+        v2 = v1->f0x8_32;
+        v1->f0x8_32 = v2 - 1;
+        if (v2 == 1) {
+            v1->vt->vf1(v1);
+            v3 = v1->f0xc_32;
+            v1->f0xc_32 = v3 - 1;
+            if (v3 == 1) {
+                v1->vt->vf2(v1); return;
+            }
+        }
+    }
+    return;
+}

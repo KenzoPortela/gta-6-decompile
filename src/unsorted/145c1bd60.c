@@ -1,0 +1,30 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145c1bd60.h"
+#include "unsorted/140107ca0.h"
+#include "unsorted/141285aa0.h"
+#include "unsorted/141621a70.h"
+#include "unsorted/141e0bac0.h"
+#include "unsorted/145aa3e60.h"
+
+void sub_145c1bd60(void *a1)
+{
+    uint8_t local_a8[9];
+    uint8_t local_90[127];
+
+    sub_145c1bdc0(local_a8);
+    *(uint8_t *)&local_a8[8] = *(uint8_t *)&local_a8[8] | 1;
+    *(ptr_u *)local_90 = (void *)&g_14ab47eb8;
+    *(uint64_u *)&local_90[8] = 0;
+    *(uint32_u *)&local_90[120] = 0;
+    *(uint32_u *)&local_90[123] = 0;
+    sub_141621a70(local_a8, a1, "zmt", local_90);
+    return;
+}
+
+void sub_145c1bdc0(struct s_145c1bdc0_0 *a1)
+{
+    sub_141285aa0(a1);
+    a1->f0x0_64 = *(uint64_u *)&g_146cd97a8;
+    return;
+}

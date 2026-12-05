@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1446aa2f0.h"
+#include "unsorted/145b87220.h"
+
+void sub_1446aa2f0(uint64_t a1, struct s_145b87220_0 *a2)
+{
+    if (a2 != NULL) {
+        sub_145b87220(a2); return;
+    }
+    return;
+}

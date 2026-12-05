@@ -1,0 +1,67 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14055f820.h"
+#include "unsorted/140007980.h"
+#include "unsorted/14001ae10.h"
+#include "unsorted/14004c030.h"
+#include "unsorted/14014ede0.h"
+#include "unsorted/140151fc0.h"
+#include "unsorted/140152120.h"
+
+uint64_t sub_14055f820(void *a1, uint64_t a2, uint32_t a3, struct class_1465287e0 *a4)
+{
+    struct s_14055f820_32 *v1;
+    uint64_t v2, v3, v4, v6;
+    bool v5;
+    void *v7;
+    struct s_14055f820_33 *v8;
+
+    if ((a3 & 0x3e0000) == 0x80000 && *(uint16_u *)(*(uint64_u *)&g_14abbe030 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbe024 + 4) << 1)) != 0xffff) {
+        if (*(uint64_u *)(*(uint64_u *)&g_14abbe040 + 64) != 0) {
+            a4 = NULL;
+            return (uint64_t)a4;
+        }
+    }
+    if (a4 == NULL) {
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499aaf48));
+        v2 = v1->f0x20_64;
+        for (;;) {
+            if ((uint32_t)v2 == 0x1fffe) break;
+            v3 = (uint64_t)(uint32_t)v2 << 2;
+            v4 = v1->f0x20_64;
+            v5 = v2 == v4;
+            v1->f0x20_64 = v5 ? (*(uint32_u *)(v1->f0x28_64 + v3) & 0x1ffff) | (v2 & 0xffffffff00000000) : v4;
+            if (v2 == v4) {
+                v1->f0x10_32 = v1->f0x10_32 + 1;
+                v6 = v1->f0x28_64 + v3;
+                *(uint32_u *)v6 = *(uint32_u *)v6 | v1->f0x30_32;
+                v7 = (void *)v1->f0x0_64;
+                if (v7 == NULL) break;
+                a4 = ((struct class_1465287e0 *)(((char *)(v7)) + v1->f0x8_32 * (uint32_t)v2));
+                if (v1->f0x18_64 != 0) {
+                    sub_14004c030(v1, a4);
+                }
+                ((struct class_1465287e0 *)(a4))->ctor();
+                goto L_b10;
+            }
+            v2 = v5 ? v2 : v4;
+        }
+        __trap("bp");
+    }
+L_b10:
+    v8 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499aaf48));
+    *(uint16_u *)(*(uint64_u *)&g_14abbe030 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbe024 + 4) << 1)) = ((uint64_t)a4 - v8->f0x0_64) / v8->f0x8_32;
+    VCALL(a1, 4)(a1, a2, a4);
+    return (uint64_t)a4;
+}
+
+struct class_1465287e0 *class_1465287e0::ctor()
+{
+    this->f0x8_64 = 0;
+    this->vt = ((struct class_1465287e0_vtbl *)((void *)&g_1465287e0));
+    this->f0x10_64 = 0xbf800000ffffffff;
+    this->f0x18_32 = 0xffffffff;
+    this->f0x1c_16 = 0;
+    this->f0x1e_8 = 0;
+    return this;
+}

@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145cf7910.h"
+#include "unsorted/140049600.h"
+#include "unsorted/141d98940.h"
+
+void sub_145cf7910(struct s_145cf7910_0 *a1)
+{
+    void *v1;
+    uint64_t v2;
+
+    if (a1->f0x21_8 == 1 && a1->f0x20_8 == 1) {
+        v1 = (void *)a1->f0x18_64;
+        v2 = a1->f0x14_32;
+        sub_141d98940(v1, v1 + (v2 << 2), v2);
+        a1->f0x21_8 = 0;
+    }
+    return;
+}

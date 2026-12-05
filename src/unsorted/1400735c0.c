@@ -1,0 +1,89 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1400735c0.h"
+#include "unsorted/140006180.h"
+#include "unsorted/1400063f0.h"
+#include "unsorted/140054df0.h"
+#include "unsorted/1400716e0.h"
+#include "unsorted/144f16960.h"
+#include "unsorted/144f16a00.h"
+#include "unsorted/144f16a90.h"
+
+uint64_t sub_1400735c0(struct s_1400735c0_0 *a1)
+{
+    uint64_t v1, v3, v7;
+    struct s_1400735c0_33 *v2;
+    uint32_t v4, v5, v8, v10, v12;
+    bool v6, v9, v14, v18;
+    int64_t v11, v13, v15, v16, v17;
+    uint64_t local_38;
+
+    v1 = a1->f0x18_64;
+    if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) != 1) {
+        v2 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+        v2->f0x1440_8 = 1;
+        v3 = sub_1400063f0();
+        v2->f0x1438_64 = v3;
+    } else {
+        v3 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5176);
+    }
+    if (v3 == v1) {
+        return v3;
+    }
+    if ((uint8_t)sub_144f16960(a1) != 0) {
+        return sub_144f16a00(a1);
+    }
+    v4 = a1->f0x0_32;
+    for (;;) {
+        if ((v4 & 0x1ff0000) == 0) {
+            v5 = a1->f0x0_32;
+            v6 = v4 == v5;
+            a1->f0x0_32 = v6 ? v4 + 1 : v5;
+            if (v4 == v5) {
+                sub_144f16a90(a1);
+                break;
+            }
+            v4 = v6 ? (uint64_t)v4 : (uint64_t)v5;
+        } else {
+            v7 = v4;
+            v8 = a1->f0x0_32;
+            v9 = v4 == v8;
+            a1->f0x0_32 = v9 ? v4 + 256 : v8;
+            if (v4 != v8) {
+                v4 = v9 ? v7 : (uint64_t)v8;
+                continue;
+            }
+            v10 = ((uint32_t)a1->f0x8_64 >> 7) & 0xffffff;
+            v11 = a1->f0x8_64;
+            v12 = v10;
+            while (v12 != 0) {
+                if (v11 < 4294967296) {
+                    pause();
+                    v11 = a1->f0x8_64;
+                } else {
+                    v13 = a1->f0x8_64;
+                    v14 = v11 == v13;
+                    a1->f0x8_64 = v14 ? v11 + -4294967296 : v13;
+                    v15 = v14 ? v11 : v13;
+                    if (v11 == v15) goto L_b20;
+                    v11 = v15;
+                }
+                v12 = v12 - 1;
+            }
+            v16 = a1->f0x8_64;
+            do {
+                local_38 = v16;
+                for (; v16 <= 4294967295; v16 = local_38) {
+                    if ((uint8_t)sub_140006180((void *)a1 + 8, 1, &local_38) != 0) goto L_b20;
+                }
+                v17 = a1->f0x8_64;
+                v18 = v16 == v17;
+                a1->f0x8_64 = v18 ? v16 + -4294967296 : v17;
+                v16 = v18 ? v16 : v17;
+            } while (local_38 != (uint64_t)v16);
+        L_b20:
+            v4 = v7;
+        }
+    }
+    return sub_144f16a00(a1);
+}

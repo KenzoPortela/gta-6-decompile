@@ -1,0 +1,59 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1411cc9a0.h"
+#include "unsorted/140004380.h"
+#include "unsorted/1408d04c0.h"
+#include "unsorted/141484d20.h"
+#include "unsorted/1419c0dc0.h"
+#include "unsorted/1451cd980.h"
+#include "unsorted/1457f8a50.h"
+
+void class_1465b9cd0::vf8()
+{
+    uint64_t v1, v2, v3;
+
+    if (this->f0x45_8 != 0) {
+        this->f0x45_8 = 0;
+    } else if ((uint32_t)this->vt->vf2(this)   == 0) {
+        if ((uint8_t)sub_1451cd980() != 0) {
+            this->vt->vf9(this);
+            this->vt->vf5(this);
+        }
+    }
+    v1 = this->vt->vf12(this);
+    v2 = this->f0x58_64;
+    v3 = this->vt->vf2(this);
+    if ((uint8_t)v1 == 0 || v2 != 0) {
+        if ((uint32_t)v3 != 2) {
+            sub_1411cca50(this);
+            if ((uint32_t)this->vt->vf2(this)   == 2) {
+                sub_141484dd0(((struct s_140007f80_0 *)(this))); return;
+            }
+        }
+    } else if ((uint32_t)v3 != 2) {
+        this->vt->vf9(this); return;
+    }
+    return;
+}
+
+void sub_1411cca50(struct class_1465b9cd0 *a1)
+{
+    uint8_t local_41;
+    uint8_t local_40[16];
+    uint8_t local_30[32];
+
+    if (a1->f0x30_32 == 1) {
+        *(ptr_u *)local_30 = local_40;
+        *(ptr_u *)&local_30[8] = (void *)sub_1457f8a50;
+        *(ptr_u *)local_40 = &local_41;
+        *(ptr_u *)&local_30[16] = (void *)sub_1408d04c0;
+        local_41 = 0;
+        *(ptr_u *)&local_40[8] = a1;
+        *(ptr_u *)&local_30[24] = (void *)sub_140004380;
+        sub_1419c0dc0(((struct class_146647b60 *)(a1->f0x48_64)), ((struct s_140007b80_0 *)(local_30)));
+        if (local_41 == 0) {
+            a1->f0x30_32 = 2;
+        }
+    }
+    return;
+}

@@ -1,0 +1,57 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145b85250.h"
+#include "unsorted/14073a4f0.h"
+#include "unsorted/141d97310.h"
+#include "unsorted/1425bef70.h"
+#include "unsorted/1425c2120.h"
+#include "unsorted/144d9a260.h"
+
+void sub_145b85250(void)
+{
+    *(uint64_u *)&g_14ab43088 = 56;
+    *(uint64_u *)&g_14ab43250 = 56;
+    *(uint128_u *)&g_14ab43348 = 0;
+    *(uint8_t *)&g_14ab43358 = 1;
+    *(uint128_u *)&g_14ab43360 = 0;
+    *(uint32_u *)&g_14ab4336f = 0;
+    *(v256_u *)&g_14ab43378 = v256(0, 0, 0, 0);
+    *(v256_u *)&g_14ab43388 = v256(0, 0, 0, 0);
+    sub_141d97310();
+    if (*(uint32_u *)&g_14765b190 > 0x5fff) {
+        return;
+    }
+    sub_145b852d0(0x6000); return;
+}
+
+void sub_145b852d0(uint32_t a1)
+{
+    uint64_t v1, v4, v6;
+    void *v2, *v5;
+    uint32_t v3;
+
+    v1 = sub_144d9c140(16, (uint64_t)a1 << 5);
+    v2 = *(ptr_u *)&g_14765b198;
+    if (*(uint32_u *)&g_14765b194 != 0) {
+        v3 = *(uint32_u *)&g_14765b194;
+        if (v3 != 0) {
+            v4 = 0;
+            do {
+                v5 = (void *)(v1 + v4);
+                if (v5 != NULL) {
+                    v6 = (uint64_t)v2 + 16 + v4;
+                    *(uint128_t *)v5 = *(uint128_t *)(v6 - 16);
+                    *(uint128_t *)(v5 + 16) = *(uint128_t *)v6;
+                }
+                v4 = v4 + 32;
+            } while ((uint64_t)v3 << 5 != v4);
+            v2 = *(ptr_u *)&g_14765b198;
+        }
+    }
+    if (v2 != NULL) {
+        sub_144d9c130(v2);
+    }
+    *(uint64_u *)&g_14765b198 = v1;
+    *(uint32_u *)&g_14765b190 = a1;
+    return;
+}

@@ -1,0 +1,47 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1400518a0.h"
+
+void *sub_1400518a0(uint32_t a1, void *a2, uint32_t a3)
+{
+    uint64_t v1, v5, v7;
+    uint32_t v2, v3, v4, v6, v8;
+    uint8_t v9, v10;
+
+    if (a1 == 0) {
+        v1 = 0;
+        return (void *)(v1 == 0 ? v1 : v1 + 8);
+    }
+    if (a3 == 0) {
+        v1 = 0;
+        return (void *)(v1 == 0 ? v1 : v1 + 8);
+    }
+    v2 = a1 - 1;
+    v3 = ((a3 >> 16) ^ a3) * 0x85ebca6b;
+    v4 = ((v3 >> 13) ^ v3) * 0xc2b2ae35;
+    v5 = ((v4 >> 16) ^ v4) & v2;
+    v1 = (uint64_t)a2 + (v5 << 5);
+    v6 = *(uint32_u *)v1;
+    if (((v6 == a3) | (v6 == 0)) == 0) {
+        for (;;) {
+            v5 = (uint32_t)(((v5 << 5) + ((uint64_t)a2 + 32) - (uint64_t)a2) >> 5) & v2;
+            v7 = v5 << 5;
+            v1 = (uint64_t)a2 + v7;
+            v8 = *(uint32_u *)v1;
+            v9 = v8 != 0;
+            if ((v9 & (v8 != a3)) == 0) {
+                v10 = v9;
+                if (v10 == 0) {
+                    v1 = 0;
+                }
+                return (void *)(v1 == 0 ? v1 : v1 + 8);
+            }
+        }
+    }
+    v10 = v6 != 0;
+    if (v10 != 0) {
+        return (void *)(v1 == 0 ? v1 : v1 + 8);
+    }
+    v1 = 0;
+    return (void *)(v1 == 0 ? v1 : v1 + 8);
+}

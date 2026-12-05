@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1458b98a0.h"
+#include "unsorted/1400042c0.h"
+#include "unsorted/141704df0.h"
+#include "unsorted/141704e90.h"
+
+void sub_1458b98a0(uint8_t a1)
+{
+    sub_1458b98c0(*(uint64_u *)(sub_141704e40() + 8), a1); return;
+}
+
+void sub_1458b98c0(struct s_1458b98c0_0 *a1, uint8_t a2)
+{
+    uint64_t v1;
+
+    v1 = sub_141704e20();
+    sub_141704e90(a1, (uint32_t)v1);
+    a1->f0x10_8 = a2;
+    return;
+}

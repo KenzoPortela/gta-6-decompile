@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1448b5d70.h"
+#include "unsorted/1404b8350.h"
+#include "unsorted/144ea3070.h"
+
+struct class_14668bd40 *class_14668bd40::vf0(uint32_t a2)
+{
+    this->ctor();
+    if (a2 != 0) {
+        sub_1448b5da0(this);
+    }
+    return this;
+}
+
+void sub_1448b5da0(struct class_14668bd40 *a1)
+{
+    sub_144ea30b0(96, ((struct class_146675620 *)(a1))); return;
+}

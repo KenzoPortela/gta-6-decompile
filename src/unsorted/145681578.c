@@ -1,0 +1,180 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145681578.h"
+#include "unsorted/14218ff2c.h"
+#include "unsorted/145676980.h"
+
+void sub_145681578(struct s_145681578_0 *a1, struct s_145681578_1 *a2, uint64_t a3)
+{
+    uint64_t v1, v2, v3, v4, v5, v7, v8, v9, v10, v11, v13, v14, v15, v16, v17, v19, v20, v21, v22, v23,
+        v25, v26, v27, v28, v29, v31, v32, v33, v34, v35, v37, v38, v39, v40, v41, v43, v44, v45, v46,
+        v47, v49, v50, v51, v52, v53, v55, v56, v57, v58, v59, v61, v62, v63, v64, v65, v67, v68, v69,
+        v70, v71, v73, v74, v75, v76, v77, v79, v80, v81, v82, v83, v85, v86, v87, v88, v89, v91, v92,
+        v93, v94, v95, v97, v98, v99, v100, v101, v103, v104, v105, v106, v107, v109, v110, v111, v112,
+        v113, v115, v116, v117, v118, v119, v121, v122, v123, v124, v125, v127, v128, v129, v130, v131,
+        v133, v134, v135;
+    bool v6, v12, v18, v24, v30, v36, v42, v48, v54, v60, v66, v72, v78, v84, v90, v96, v102, v108, v114,
+        v120, v126, v132;
+
+    v1 = a2->f0x0_64;
+    v2 = mulhi_u64(a3, v1);
+    a1->f0x0_64 = a3 * v1;
+    v3 = a2->f0x8_64;
+    v4 = a3 * v3;
+    v5 = mulhi_u64(a3, v3);
+    v6 = add_carry_u64(v2, v4);
+    a1->f0x8_64 = v2 + v4;
+    v7 = v5 + v6;
+    v8 = adc_carry_u64(v5, 0, v6);
+    v9 = a2->f0x10_64;
+    v10 = a3 * v9;
+    v11 = mulhi_u64(a3, v9);
+    v12 = add_carry_u64(v7, v10);
+    a1->f0x10_64 = v7 + v10;
+    v13 = v8 + v11 + v12;
+    v14 = adc_carry_u64(v8, v11, v12);
+    v15 = a2->f0x18_64;
+    v16 = a3 * v15;
+    v17 = mulhi_u64(a3, v15);
+    v18 = add_carry_u64(v13, v16);
+    a1->f0x18_64 = v13 + v16;
+    v19 = v14 + v17 + v18;
+    v20 = adc_carry_u64(v14, v17, v18);
+    v21 = a2->f0x20_64;
+    v22 = a3 * v21;
+    v23 = mulhi_u64(a3, v21);
+    v24 = add_carry_u64(v19, v22);
+    a1->f0x20_64 = v19 + v22;
+    v25 = v20 + v23 + v24;
+    v26 = adc_carry_u64(v20, v23, v24);
+    v27 = a2->f0x28_64;
+    v28 = a3 * v27;
+    v29 = mulhi_u64(a3, v27);
+    v30 = add_carry_u64(v25, v28);
+    a1->f0x28_64 = v25 + v28;
+    v31 = v26 + v29 + v30;
+    v32 = adc_carry_u64(v26, v29, v30);
+    v33 = a2->f0x30_64;
+    v34 = a3 * v33;
+    v35 = mulhi_u64(a3, v33);
+    v36 = add_carry_u64(v31, v34);
+    a1->f0x30_64 = v31 + v34;
+    v37 = v32 + v35 + v36;
+    v38 = adc_carry_u64(v32, v35, v36);
+    v39 = a2->f0x38_64;
+    v40 = a3 * v39;
+    v41 = mulhi_u64(a3, v39);
+    v42 = add_carry_u64(v37, v40);
+    a1->f0x38_64 = v37 + v40;
+    v43 = v38 + v41 + v42;
+    v44 = adc_carry_u64(v38, v41, v42);
+    v45 = a2->f0x40_64;
+    v46 = a3 * v45;
+    v47 = mulhi_u64(a3, v45);
+    v48 = add_carry_u64(v43, v46);
+    a1->f0x40_64 = v43 + v46;
+    v49 = v44 + v47 + v48;
+    v50 = adc_carry_u64(v44, v47, v48);
+    v51 = a2->f0x48_64;
+    v52 = a3 * v51;
+    v53 = mulhi_u64(a3, v51);
+    v54 = add_carry_u64(v49, v52);
+    a1->f0x48_64 = v49 + v52;
+    v55 = v50 + v53 + v54;
+    v56 = adc_carry_u64(v50, v53, v54);
+    v57 = a2->f0x50_64;
+    v58 = a3 * v57;
+    v59 = mulhi_u64(a3, v57);
+    v60 = add_carry_u64(v55, v58);
+    a1->f0x50_64 = v55 + v58;
+    v61 = v56 + v59 + v60;
+    v62 = adc_carry_u64(v56, v59, v60);
+    v63 = a2->f0x58_64;
+    v64 = a3 * v63;
+    v65 = mulhi_u64(a3, v63);
+    v66 = add_carry_u64(v61, v64);
+    a1->f0x58_64 = v61 + v64;
+    v67 = v62 + v65 + v66;
+    v68 = adc_carry_u64(v62, v65, v66);
+    v69 = a2->f0x60_64;
+    v70 = a3 * v69;
+    v71 = mulhi_u64(a3, v69);
+    v72 = add_carry_u64(v67, v70);
+    a1->f0x60_64 = v67 + v70;
+    v73 = v68 + v71 + v72;
+    v74 = adc_carry_u64(v68, v71, v72);
+    v75 = a2->f0x68_64;
+    v76 = a3 * v75;
+    v77 = mulhi_u64(a3, v75);
+    v78 = add_carry_u64(v73, v76);
+    a1->f0x68_64 = v73 + v76;
+    v79 = v74 + v77 + v78;
+    v80 = adc_carry_u64(v74, v77, v78);
+    v81 = a2->f0x70_64;
+    v82 = a3 * v81;
+    v83 = mulhi_u64(a3, v81);
+    v84 = add_carry_u64(v79, v82);
+    a1->f0x70_64 = v79 + v82;
+    v85 = v80 + v83 + v84;
+    v86 = adc_carry_u64(v80, v83, v84);
+    v87 = a2->f0x78_64;
+    v88 = a3 * v87;
+    v89 = mulhi_u64(a3, v87);
+    v90 = add_carry_u64(v85, v88);
+    a1->f0x78_64 = v85 + v88;
+    v91 = v86 + v89 + v90;
+    v92 = adc_carry_u64(v86, v89, v90);
+    v93 = a2->f0x80_64;
+    v94 = a3 * v93;
+    v95 = mulhi_u64(a3, v93);
+    v96 = add_carry_u64(v91, v94);
+    a1->f0x80_64 = v91 + v94;
+    v97 = v92 + v95 + v96;
+    v98 = adc_carry_u64(v92, v95, v96);
+    v99 = a2->f0x88_64;
+    v100 = a3 * v99;
+    v101 = mulhi_u64(a3, v99);
+    v102 = add_carry_u64(v97, v100);
+    a1->f0x88_64 = v97 + v100;
+    v103 = v98 + v101 + v102;
+    v104 = adc_carry_u64(v98, v101, v102);
+    v105 = a2->f0x90_64;
+    v106 = a3 * v105;
+    v107 = mulhi_u64(a3, v105);
+    v108 = add_carry_u64(v103, v106);
+    a1->f0x90_64 = v103 + v106;
+    v109 = v104 + v107 + v108;
+    v110 = adc_carry_u64(v104, v107, v108);
+    v111 = a2->f0x98_64;
+    v112 = a3 * v111;
+    v113 = mulhi_u64(a3, v111);
+    v114 = add_carry_u64(v109, v112);
+    a1->f0x98_64 = v109 + v112;
+    v115 = v110 + v113 + v114;
+    v116 = adc_carry_u64(v110, v113, v114);
+    v117 = a2->f0xa0_64;
+    v118 = a3 * v117;
+    v119 = mulhi_u64(a3, v117);
+    v120 = add_carry_u64(v115, v118);
+    a1->f0xa0_64 = v115 + v118;
+    v121 = v116 + v119 + v120;
+    v122 = adc_carry_u64(v116, v119, v120);
+    v123 = a2->f0xa8_64;
+    v124 = a3 * v123;
+    v125 = mulhi_u64(a3, v123);
+    v126 = add_carry_u64(v121, v124);
+    a1->f0xa8_64 = v121 + v124;
+    v127 = v122 + v125 + v126;
+    v128 = adc_carry_u64(v122, v125, v126);
+    v129 = a2->f0xb0_64;
+    v130 = a3 * v129;
+    v131 = mulhi_u64(a3, v129);
+    v132 = add_carry_u64(v127, v130);
+    a1->f0xb0_64 = v127 + v130;
+    v133 = v128 + v131 + v132;
+    v134 = a2->f0xb8_64;
+    v135 = a3 * v134;
+    a1->f0xb8_64 = v133 + v135;
+    a1->f0xc0_64 = adc_carry_u64(v128, v131, v132) + mulhi_u64(a3, v134) + add_carry_u64(v133, v135);
+    return;
+}

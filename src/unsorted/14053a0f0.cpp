@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14053a0f0.h"
+#include "unsorted/1401f73c0.h"
+#include "unsorted/1402b5780.h"
+
+void sub_14053a0f0(void)
+{
+    ((struct class_14651c9a0 *)(*(uint64_u *)&g_1499a9f80))->sub_14053a100(); return;
+}
+
+void class_14651c9a0::sub_14053a100()
+{
+    this->f0x968_32 = 6;
+    this->f0xa00_32 = this->f0xa00_32 + 1;
+    sub_1402b5780(((struct class_146186550 *)(this)), this->f0x988_32, 0); return;
+}

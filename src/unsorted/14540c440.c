@@ -1,0 +1,30 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14540c440.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14002cb00.h"
+#include "unsorted/14016a100.h"
+#include "unsorted/1408bb230.h"
+#include "unsorted/144e24ee0.h"
+#include "unsorted/144e404f0.h"
+#include "unsorted/14540c4c0.h"
+
+void sub_14540c440(struct s_14540c440_0 *a1, struct s_14540c440_1 *a2, uint32_t a3)
+{
+    struct s_14540c440_32 *v1;
+    uint8_t local_28[8];
+
+    v1 = (struct s_14540c440_32 *)sub_144e258f0(a2);
+    if (v1 == NULL) {
+        sub_1408bb230(a1, a2->f0x38_64); return;
+    }
+    if (v1->f0x10_32 != 0) {
+        sub_14540c4c0(v1, local_28, a3);
+        if (*(uint32_u *)local_28 == 0) {
+            sub_144e43930(v1, a1); return;
+        }
+        a1->f0x0_64 = *(uint64_u *)local_28;
+        return;
+    }
+    sub_1408bb230(a1, a2->f0x38_64); return;
+}

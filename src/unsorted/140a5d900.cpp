@@ -1,0 +1,77 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140a5d900.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140003c30.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/1402191e0.h"
+#include "unsorted/140264ac0.h"
+#include "unsorted/1407ce9d0.h"
+#include "unsorted/140997a10.h"
+#include "unsorted/140c58fe0.h"
+#include "unsorted/140e28840.h"
+#include "unsorted/14316bec0.h"
+#include "unsorted/1431802b0.h"
+#include "unsorted/143180310.h"
+#include "unsorted/144d9f7c0.h"
+#include "unsorted/144e6d7e0.h"
+#include "unsorted/144f11ef0.h"
+
+void class_1463cf3a0::vf3(struct s_140001440_32 *a2)
+{
+    uint64_t v1, v4, v7;
+    struct s_140e408b0_0 *v2;
+    struct s_143180310_0 *v3;
+    struct s_140a5d900_32 *v5;
+    void *v6;
+    struct s_140264ac0_0 *v8;
+    uint8_t local_11;
+
+    if (a2 == NULL) {
+        return;
+    }
+    if (this->f0x45_8 == 1) {
+        v1 = ((uint64_t)(sub_144d9f7c0(a2->f0x9c_32)));
+        if (v1 != 0) {
+            sub_1409981c0(((struct s_1402bbcf0_0 *)(v1 + 8144)), this);
+        }
+    }
+    if (this->f0x70_32 != -1) {
+        sub_140c5ad70(a2->f0x9c_32, ((char *)((void *)this)) + 112);
+    }
+    if (this->f0x6d_8 == 1) {
+        v2 = (struct s_140e408b0_0 *)sub_144f12500(a2->f0x9c_32);
+        if (v2 != NULL) {
+            sub_1431802b0(((struct s_1431802b0_0 *)(sub_140e408b0(v2))));
+        }
+    }
+    v3 = (struct s_143180310_0 *)this->f0x30_64;
+    if (v3 != NULL) {
+        sub_143180310(v3, a2->f0x9c_32);
+    }
+    if (this->f0x44_8 == 1) {
+        v4 = sub_144e6ea40(a2->f0x9c_32);
+        if (v4 != 0) {
+            sub_1402191e0(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v4))))), 0xaaab67ff);
+        }
+    }
+    if (this->f0x6e_8 == 1) {
+        v5 = (struct s_140a5d900_32 *)sub_144f12500(a2->f0x9c_32);
+        if (v5 != NULL) {
+            v6 = (void *)v5->f0x7d0_64;
+            if (v6 != NULL) {
+                sub_14316d960(v6);
+            }
+        }
+    }
+    if (this->f0x6f_8 == 1) {
+        v7 = sub_144e6ea40(a2->f0x9c_32);
+        if (v7 != 0) {
+            v8 = (struct s_140264ac0_0 *)sub_144e6e9f0(((void *)(v7)));
+            local_11 = 0;
+            sub_140264ac0(v8, 0xea14c228, &local_11, 0x8000);
+        }
+        this->f0x6f_8 = 0;
+    }
+    return;
+}

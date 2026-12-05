@@ -1,0 +1,466 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+
+#define FD_SLOTS_class_1465fbc50 \
+    fn_t vf0_deleting_dtor; \
+    fn_t vf1; \
+    fn_t vf2; \
+    fn_t vf3; \
+    fn_t vf4;
+struct class_1465fbc50_vtbl { FD_SLOTS_class_1465fbc50 } __attribute__((packed));
+_Static_assert(sizeof(struct class_1465fbc50_vtbl) == 40, "");
+#define FD_FIELDS_class_1465fbc50 \
+    union { \
+        struct __attribute__((packed)) { \
+            uint8_t _pad_0x8[40]; \
+            uint32_t f0x30_32; \
+            uint8_t f0x34_8; \
+            uint8_t _pad_0x35[107]; \
+            uint64_t f0xa0_64; \
+            uint64_t f0xa8_64; \
+            uint32_t f0xb0_32; \
+            uint8_t f0xb4_8; \
+            uint8_t _pad_0xb5[3]; \
+            uint64_t f0xb8_64; \
+            uint8_t _pad_0xc0[20]; \
+            uint8_t f0xd4_8; \
+            uint8_t _pad_0xd5[3]; \
+            uint64_t f0xd8_64; \
+            uint8_t f0xe0_8; \
+            uint8_t _pad_0xe1[111]; \
+            uint64_t f0x150_64; \
+            uint64_t f0x158_64; \
+            uint32_t f0x160_32; \
+            uint8_t f0x164_8; \
+            uint8_t _pad_0x165[3]; \
+            uint64_t f0x168_64; \
+            uint8_t _pad_0x170[20]; \
+            uint8_t f0x184_8; \
+            uint8_t _pad_0x185[3]; \
+            uint64_t f0x188_64; \
+            uint8_t f0x190_8; \
+            uint8_t _pad_0x191[111]; \
+            uint64_t f0x200_64; \
+            uint64_t f0x208_64; \
+            uint32_t f0x210_32; \
+            uint8_t f0x214_8; \
+            uint8_t _pad_0x215[3]; \
+            uint64_t f0x218_64; \
+            uint8_t _pad_0x220[20]; \
+            uint8_t f0x234_8; \
+            uint8_t _pad_0x235[3]; \
+            uint64_t f0x238_64; \
+            uint8_t f0x240_8; \
+        }; \
+        struct __attribute__((packed)) { \
+            uint8_t _pad1_0x8[204]; \
+            uint32_t f0xd4_32; \
+            uint8_t _pad1_0xd8[172]; \
+            uint32_t f0x184_32; \
+            uint8_t _pad1_0x188[172]; \
+            uint32_t f0x234_32; \
+        }; \
+    };
+struct class_1465fbc50 { union { struct class_1465fbc50_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465fbc50 
+#ifdef __cplusplus
+int8_t vf2(); int8_t vf3(); struct class_1465fbc50 * deleting_dtor(uint32_t a2); uint64_t vf1();
+#endif
+} __attribute__((packed));
+_Static_assert(sizeof(struct class_1465fbc50) == 577, "");
+
+extern const uint8_t g_1465faed0[];
+extern const uint8_t g_1465fbc50[];
+extern uint64_t g_149ce48f8;
+extern uint32_t g_149ce48fc;
+extern uint64_t g_149ce4d00;
+extern uint32_t g_149ce4d04;
+extern uint64_t g_149ce6108;
+extern uint32_t g_149ce610c;
+extern uint64_t g_149ce7510;
+extern uint64_t g_149ce7d18;
+extern uint64_t g_149ce7d20;
+extern uint32_t g_149ce7d28;
+extern uint32_t g_149ce7d34;
+extern uint64_t g_149ce7d38;
+extern uint64_t g_149ce7d40;
+extern uint32_t g_149ce7d48;
+extern uint32_t g_149ce7d54;
+extern uint64_t g_149ce7d58;
+extern uint64_t g_149ce7d60;
+extern uint32_t g_149ce7d68;
+extern uint32_t g_149ce7d74;
+extern uint8_t g_14aa415f8[];
+extern uint8_t g_14aa41606[];
+extern uint8_t g_14aa41610[];
+extern uint64_t g_14aa4161e;
+extern uint8_t g_14aa41628[];
+extern uint64_t g_14aa41636;
+extern uint8_t g_14aa41640[];
+extern uint64_t g_14aa4164e;
+extern uint8_t g_14aa41658[];
+extern uint64_t g_14aa41666;
+extern uint8_t g_14aa41670[];
+extern uint64_t g_14aa4167e;
+extern uint8_t g_14aa41688[];
+extern uint64_t g_14aa41696;
+extern uint8_t g_14aa416a0[];
+extern uint64_t g_14aa416ae;
+extern uint8_t g_14aa416b8[];
+extern uint64_t g_14aa416c6;
+extern uint8_t g_14aa416d0[];
+extern uint64_t g_14aa416de;
+extern v128_t g_14aa416fc;
+extern v128_t g_14aa41710;
+extern v128_t g_14aa4171c;
+extern v128_t g_14aa41730;
+extern v128_t g_14aa4173c;
+extern v128_t g_14aa41750;
+extern v128_t g_14aa4175c;
+extern v128_t g_14aa41770;
+extern v128_t g_14aa4177c;
+extern v128_t g_14aa41790;
+extern v128_t g_14aa4179c;
+extern v128_t g_14aa417b0;
+extern v128_t g_14aa417bc;
+extern v128_t g_14aa417d0;
+extern v128_t g_14aa417dc;
+extern v128_t g_14aa417f0;
+extern v128_t g_14aa417fc;
+extern v128_t g_14aa41810;
+extern v128_t g_14aa4181c;
+extern uint16_t g_14aa41844;
+extern uint8_t g_14aa41846;
+extern uint32_t g_14aa41848;
+extern uint8_t g_14aa41850[];
+extern uint8_t g_14aa41860[];
+extern uint32_t g_14aa41870;
+extern uint16_t g_14aa41874;
+extern uint8_t g_14aa41876;
+extern uint32_t g_14aa41878;
+extern v128_t g_14aa41880;
+extern uint16_t g_14aa41890;
+extern uint32_t g_14aa418a0;
+extern uint16_t g_14aa418a4;
+extern uint8_t g_14aa418a6;
+extern uint32_t g_14aa418a8;
+extern v128_t g_14aa418b0;
+extern uint16_t g_14aa418c0;
+extern uint32_t g_14aa418d0;
+extern uint16_t g_14aa418d4;
+extern uint8_t g_14aa418d6;
+extern uint32_t g_14aa418d8;
+extern v128_t g_14aa418e0;
+extern uint16_t g_14aa418f0;
+extern uint32_t g_14aa41900;
+extern uint16_t g_14aa41904;
+extern uint8_t g_14aa41906;
+extern uint32_t g_14aa41908;
+extern v128_t g_14aa41910;
+extern uint16_t g_14aa41920;
+extern uint32_t g_14aa41930;
+extern uint16_t g_14aa41934;
+extern uint8_t g_14aa41936;
+extern uint32_t g_14aa41938;
+extern v128_t g_14aa41940;
+extern uint16_t g_14aa41950;
+extern uint32_t g_14aa41960;
+extern uint16_t g_14aa41964;
+extern uint8_t g_14aa41966;
+extern uint32_t g_14aa41968;
+extern v128_t g_14aa41970;
+extern uint16_t g_14aa41980;
+extern uint32_t g_14aa41990;
+extern uint16_t g_14aa41994;
+extern uint8_t g_14aa41996;
+extern uint32_t g_14aa41998;
+extern v128_t g_14aa419a0;
+extern uint16_t g_14aa419b0;
+extern uint32_t g_14aa419c0;
+extern uint16_t g_14aa419c4;
+extern uint8_t g_14aa419c6;
+extern uint32_t g_14aa419c8;
+extern v128_t g_14aa419d0;
+extern uint16_t g_14aa419e0;
+extern uint32_t g_14aa419f0;
+extern uint16_t g_14aa419f4;
+extern uint8_t g_14aa419f6;
+extern uint32_t g_14aa419f8;
+extern v128_t g_14aa41a00;
+extern uint16_t g_14aa41a10;
+extern uint32_t g_14aa41a20;
+extern uint16_t g_14aa41a24;
+extern uint8_t g_14aa41a26;
+extern uint32_t g_14aa41a28;
+extern v128_t g_14aa41a30;
+extern uint16_t g_14aa41a40;
+extern uint32_t g_14aa41a50;
+extern uint16_t g_14aa41a54;
+extern uint8_t g_14aa41a56;
+extern uint32_t g_14aa41a58;
+extern v128_t g_14aa41a60;
+extern uint16_t g_14aa41a70;
+extern uint32_t g_14aa41a80;
+extern uint16_t g_14aa41a84;
+extern uint8_t g_14aa41a86;
+extern uint32_t g_14aa41a88;
+extern v128_t g_14aa41a90;
+extern uint16_t g_14aa41aa0;
+extern uint32_t g_14aa41ab0;
+extern uint16_t g_14aa41ab4;
+extern uint8_t g_14aa41ab6;
+extern uint32_t g_14aa41ab8;
+extern v128_t g_14aa41ac0;
+extern uint16_t g_14aa41ad0;
+extern uint32_t g_14aa41ae0;
+extern uint16_t g_14aa41ae4;
+extern uint8_t g_14aa41ae6;
+extern uint32_t g_14aa41ae8;
+extern v128_t g_14aa41af0;
+extern uint16_t g_14aa41b00;
+extern uint32_t g_14aa41b10;
+extern uint16_t g_14aa41b14;
+extern uint8_t g_14aa41b16;
+extern uint32_t g_14aa41b18;
+extern v128_t g_14aa41b20;
+extern uint16_t g_14aa41b30;
+extern uint32_t g_14aa41b40;
+extern uint16_t g_14aa41b44;
+extern uint8_t g_14aa41b46;
+extern uint32_t g_14aa41b48;
+extern v128_t g_14aa41b50;
+extern uint16_t g_14aa41b60;
+extern uint32_t g_14aa41b70;
+extern uint16_t g_14aa41b74;
+extern uint8_t g_14aa41b76;
+extern uint32_t g_14aa41b78;
+extern v128_t g_14aa41b80;
+extern uint16_t g_14aa41b90;
+extern uint32_t g_14aa41ba0;
+extern uint16_t g_14aa41ba4;
+extern uint8_t g_14aa41ba6;
+extern uint32_t g_14aa41ba8;
+extern v128_t g_14aa41bb0;
+extern uint16_t g_14aa41bc0;
+extern uint32_t g_14aa41bd0;
+extern uint16_t g_14aa41bd4;
+extern uint8_t g_14aa41bd6;
+extern uint32_t g_14aa41bd8;
+extern v128_t g_14aa41be0;
+extern uint16_t g_14aa41bf0;
+extern uint8_t g_14aa41c30[];
+extern uint8_t g_14aa436e4[];
+extern uint8_t g_14aa436f0[];
+extern uint8_t g_14aa43710[];
+extern uint8_t g_14aa43714[];
+extern uint16_t g_14aa43720;
+extern uint32_t g_14aa43724;
+extern v256_t g_14aa43730;
+extern uint8_t g_14aa43750;
+extern uint32_t g_14aa43754;
+extern uint16_t g_14aa43760;
+extern uint32_t g_14aa43764;
+extern v256_t g_14aa43770;
+extern uint8_t g_14aa43790;
+extern uint32_t g_14aa43794;
+extern uint16_t g_14aa437a0;
+extern uint32_t g_14aa437a4;
+extern v256_t g_14aa437b0;
+extern uint8_t g_14aa437d0;
+extern uint32_t g_14aa437d4;
+extern uint16_t g_14aa437e0;
+extern uint32_t g_14aa437e4;
+extern v256_t g_14aa437f0;
+extern uint8_t g_14aa43810;
+extern uint32_t g_14aa43814;
+extern uint16_t g_14aa43820;
+extern uint32_t g_14aa43824;
+extern v256_t g_14aa43830;
+extern uint8_t g_14aa43850;
+extern uint32_t g_14aa43854;
+extern uint16_t g_14aa43860;
+extern uint32_t g_14aa43864;
+extern v256_t g_14aa43870;
+extern uint8_t g_14aa43890;
+extern uint32_t g_14aa43894;
+extern uint16_t g_14aa438a0;
+extern uint32_t g_14aa438a4;
+extern v256_t g_14aa438b0;
+extern uint8_t g_14aa438d0;
+extern uint32_t g_14aa438d4;
+extern uint16_t g_14aa438e0;
+extern uint32_t g_14aa438e4;
+extern v256_t g_14aa438f0;
+extern uint8_t g_14aa43910;
+extern uint32_t g_14aa43914;
+extern uint16_t g_14aa43920;
+extern uint32_t g_14aa43924;
+extern v256_t g_14aa43930;
+extern uint8_t g_14aa43950;
+extern uint32_t g_14aa43954;
+extern uint16_t g_14aa43960;
+extern uint32_t g_14aa43964;
+extern v256_t g_14aa43970;
+extern uint8_t g_14aa43990;
+extern uint32_t g_14aa43994;
+extern uint16_t g_14aa439a0;
+extern uint32_t g_14aa439a4;
+extern v256_t g_14aa439b0;
+extern uint8_t g_14aa439d0;
+extern uint32_t g_14aa439d4;
+extern uint16_t g_14aa439e0;
+extern uint32_t g_14aa439e4;
+extern v256_t g_14aa439f0;
+extern uint8_t g_14aa43a10;
+extern uint32_t g_14aa43a14;
+extern uint16_t g_14aa43a20;
+extern uint32_t g_14aa43a24;
+extern v256_t g_14aa43a30;
+extern uint8_t g_14aa43a50;
+extern uint32_t g_14aa43a54;
+extern uint16_t g_14aa43a60;
+extern uint32_t g_14aa43a64;
+extern v256_t g_14aa43a70;
+extern uint8_t g_14aa43a90;
+extern uint32_t g_14aa43a94;
+extern uint16_t g_14aa43aa0;
+extern uint32_t g_14aa43aa4;
+extern v256_t g_14aa43ab0;
+extern uint8_t g_14aa43ad0;
+extern uint32_t g_14aa43ad4;
+extern uint16_t g_14aa43af4;
+extern uint8_t g_14aa43af6;
+extern uint8_t g_14aa43af8[];
+extern uint8_t g_14aa43b00[];
+extern uint64_t g_14aa43b10;
+extern uint32_t g_14aa43b20;
+extern uint16_t g_14aa43b24;
+extern uint8_t g_14aa43b26;
+extern uint32_t g_14aa43b28;
+extern v128_t g_14aa43b30;
+extern uint64_t g_14aa43b40;
+extern uint32_t g_14aa43b50;
+extern uint16_t g_14aa43b54;
+extern uint8_t g_14aa43b56;
+extern uint32_t g_14aa43b58;
+extern v128_t g_14aa43b60;
+extern uint64_t g_14aa43b70;
+extern uint32_t g_14aa43b80;
+extern uint16_t g_14aa43b84;
+extern uint8_t g_14aa43b86;
+extern uint32_t g_14aa43b88;
+extern v128_t g_14aa43b90;
+extern uint64_t g_14aa43ba0;
+extern uint32_t g_14aa43bb0;
+extern uint16_t g_14aa43bb4;
+extern uint8_t g_14aa43bb6;
+extern uint32_t g_14aa43bb8;
+extern v128_t g_14aa43bc0;
+extern uint64_t g_14aa43bd0;
+extern uint32_t g_14aa43be0;
+extern uint16_t g_14aa43be4;
+extern uint8_t g_14aa43be6;
+extern uint32_t g_14aa43be8;
+extern v128_t g_14aa43bf0;
+extern uint64_t g_14aa43c00;
+extern uint32_t g_14aa43c10;
+extern uint16_t g_14aa43c14;
+extern uint8_t g_14aa43c16;
+extern uint32_t g_14aa43c18;
+extern v128_t g_14aa43c20;
+extern uint64_t g_14aa43c30;
+extern uint32_t g_14aa43c40;
+extern uint16_t g_14aa43c44;
+extern uint8_t g_14aa43c46;
+extern uint32_t g_14aa43c48;
+extern v128_t g_14aa43c50;
+extern uint64_t g_14aa43c60;
+extern uint32_t g_14aa43c70;
+extern uint16_t g_14aa43c74;
+extern uint8_t g_14aa43c76;
+extern uint32_t g_14aa43c78;
+extern v128_t g_14aa43c80;
+extern uint64_t g_14aa43c90;
+extern uint32_t g_14aa43ca0;
+extern uint16_t g_14aa43ca4;
+extern uint8_t g_14aa43ca6;
+extern uint32_t g_14aa43ca8;
+extern v128_t g_14aa43cb0;
+extern uint64_t g_14aa43cc0;
+extern uint32_t g_14aa43cd0;
+extern uint16_t g_14aa43cd4;
+extern uint8_t g_14aa43cd6;
+extern uint32_t g_14aa43cd8;
+extern v128_t g_14aa43ce0;
+extern uint64_t g_14aa43cf0;
+extern uint32_t g_14aa43d00;
+extern uint16_t g_14aa43d04;
+extern uint8_t g_14aa43d06;
+extern uint32_t g_14aa43d08;
+extern v128_t g_14aa43d10;
+extern uint64_t g_14aa43d20;
+extern uint32_t g_14aa43d30;
+extern uint16_t g_14aa43d34;
+extern uint8_t g_14aa43d36;
+extern uint32_t g_14aa43d38;
+extern v128_t g_14aa43d40;
+extern uint64_t g_14aa43d50;
+extern uint32_t g_14aa43d60;
+extern uint16_t g_14aa43d64;
+extern uint8_t g_14aa43d66;
+extern uint32_t g_14aa43d68;
+extern v128_t g_14aa43d70;
+extern uint64_t g_14aa43d80;
+extern uint32_t g_14aa43d90;
+extern uint16_t g_14aa43d94;
+extern uint8_t g_14aa43d96;
+extern uint32_t g_14aa43d98;
+extern v128_t g_14aa43da0;
+extern uint64_t g_14aa43db0;
+extern uint32_t g_14aa43dc0;
+extern uint16_t g_14aa43dc4;
+extern uint8_t g_14aa43dc6;
+extern uint32_t g_14aa43dc8;
+extern v128_t g_14aa43dd0;
+extern uint64_t g_14aa43de0;
+extern uint32_t g_14aa43df0;
+extern uint16_t g_14aa43df4;
+extern uint8_t g_14aa43df6;
+extern uint32_t g_14aa43df8;
+extern v128_t g_14aa43e00;
+extern uint64_t g_14aa43e10;
+extern uint32_t g_14aa43e20;
+extern uint16_t g_14aa43e24;
+extern uint8_t g_14aa43e26;
+extern uint32_t g_14aa43e28;
+extern v128_t g_14aa43e30;
+extern uint64_t g_14aa43e40;
+extern uint32_t g_14aa43e50;
+extern uint16_t g_14aa43e54;
+extern uint8_t g_14aa43e56;
+extern uint32_t g_14aa43e58;
+extern v128_t g_14aa43e60;
+extern uint64_t g_14aa43e70;
+extern uint32_t g_14aa43e80;
+extern uint16_t g_14aa43e84;
+extern uint8_t g_14aa43e86;
+extern uint32_t g_14aa43e88;
+extern v128_t g_14aa43e90;
+extern uint64_t g_14aa43ea0;
+extern uint32_t g_14aa43eb8;
+extern uint64_t g_14aa43ee0;
+extern uint32_t g_14aa43ee8;
+extern uint32_t g_14aa43ef4;
+extern uint32_t g_14aa43f04;
+extern uint8_t g_14aa43f08[];
+extern uint8_t g_14aa43f40[];
+extern uint8_t g_14aa43f78[];
+
+void sub_141e73170(void);
+void sub_141e73220(void);
+
+#ifdef __cplusplus
+}
+#endif

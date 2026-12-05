@@ -1,0 +1,58 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#include "unsorted/1424cec10.h"
+
+#define FD_SLOTS_class_146334570 FD_SLOTS_class_1461f6a70
+struct class_146334570_vtbl { FD_SLOTS_class_146334570 } __attribute__((packed));
+_Static_assert(sizeof(struct class_146334570_vtbl) == 24, "");
+#define FD_FIELDS_class_146334570 FD_FIELDS_class_1461f6a70 \
+    uint8_t _pad_0x38[16]; \
+    uint32_t f0x48_32; \
+    uint8_t _pad_0x4c[20]; \
+    uint32_t f0x60_32; \
+    uint8_t _pad_0x64[20]; \
+    uint32_t f0x78_32; \
+    uint8_t _pad_0x7c[20]; \
+    uint32_t f0x90_32; \
+    uint8_t _pad_0x94[20]; \
+    uint32_t f0xa8_32; \
+    uint8_t _pad_0xac[20]; \
+    uint32_t f0xc0_32; \
+    uint8_t _pad_0xc4[20]; \
+    uint32_t f0xd8_32; \
+    uint8_t _pad_0xdc[20]; \
+    uint32_t f0xf0_32; \
+    uint8_t _pad_0xf4[20]; \
+    uint32_t f0x108_32; \
+    uint8_t _pad_0x10c[20]; \
+    uint32_t f0x120_32; \
+    uint8_t _pad_0x124[20]; \
+    uint32_t f0x138_32; \
+    uint8_t _pad_0x13c[20]; \
+    uint32_t f0x150_32; \
+    uint8_t _pad_0x154[20]; \
+    uint32_t f0x168_32; \
+    uint8_t _pad_0x16c[20]; \
+    uint32_t f0x180_32; \
+    uint8_t _pad_0x184[20]; \
+    uint32_t f0x198_32; \
+    uint8_t _pad_0x19c[20]; \
+    uint32_t f0x1b0_32; \
+    uint8_t _pad_0x1b4[20]; \
+    uint16_t f0x1c8_16;
+struct class_146334570 { union { struct class_146334570_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146334570 
+#ifdef __cplusplus
+struct class_146334570 * ctor(); void vf2();
+#endif
+} __attribute__((packed));
+_Static_assert(sizeof(struct class_146334570) == 458, "");
+
+struct class_146334570;
+
+
+#ifdef __cplusplus
+}
+#endif

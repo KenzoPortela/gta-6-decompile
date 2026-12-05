@@ -1,0 +1,32 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143314e90.h"
+
+void sub_143314e90(uint32_t a1, void *a2, void *a3, uint32_t a4, uint32_t a5)
+{
+    uint32_t v1, v2, v4, v6;
+    uint64_t v3;
+    uint8_t v5;
+
+    v1 = a5;
+    if (((a1 == 0) | (a4 == 0)) != 0) {
+        *(uint32_u *)a3 = v1;
+        return;
+    }
+    v2 = a1 - 1;
+    v3 = v2 & a4;
+    v4 = *(uint32_u *)(a2 + (v3 << 3));
+    v5 = v4 != 0;
+    if (((v4 == a4) | (v4 == 0)) == 0) {
+        do {
+            v3 = (uint32_t)(((uint64_t)a2 + 8 + (v3 << 3) - (uint64_t)a2) >> 3) & v2;
+            v6 = *(uint32_u *)(a2 + (v3 << 3));
+            v5 = v6 != 0;
+        } while (v6 != 0 && v6 != a4);
+    }
+    if (v5 != 0) {
+        v1 = *(uint32_u *)(a2 + (v3 << 3) + 4);
+    }
+    *(uint32_u *)a3 = v1;
+    return;
+}

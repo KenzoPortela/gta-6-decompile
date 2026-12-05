@@ -1,0 +1,55 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141cfc6f0.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/140008e10.h"
+#include "unsorted/14006be10.h"
+#include "unsorted/144d9dab0.h"
+#include "unsorted/144dd57c0.h"
+#include "unsorted/145765fb0.h"
+#include "unsorted/145876ff0.h"
+#include "unsorted/145896050.h"
+#include "unsorted/145896100.h"
+
+void sub_141cfc6f0(struct s_141cfc6f0_0 *a1, struct s_141cfc6f0_1 *a2)
+{
+    void *v1, *v2;
+    uint64_t v3, v4, v6, v7;
+    uint128_t v5;
+    uint64_t local_70;
+    uint8_t local_68[32];
+    uint8_t local_48[32];
+
+    v1 = (void *)a1 + 8;
+    sub_140004b40(v1);
+    sub_145765fb0(a1);
+    v2 = (void *)a1 + 80;
+    if (v2 != a2) {
+        v3 = a1->f0xb0_64;
+        if (v3 != 0) {
+            ((fn_t)v3)(v2);
+        }
+        v4 = a2->f0x58_64;
+        if (v4 != 0) {
+            ((fn_t)v4)(v2, ((uint64_t)a2 + 15) & 0xfffffffffffffff0);
+        }
+        a1->f0xa0_64 = a2->f0x50_64;
+        a1->f0xa8_64 = v4;
+        a1->f0xb0_64 = a2->f0x60_64;
+    }
+    local_70 = (uint64_t)sub_1458961e0;
+    sub_144dd57c0(local_48, a1, 0, &local_70, 8);
+    *(ptr_u *)&local_48[24] = (void *)sub_145896050;
+    v5 = *(uint128_u *)local_48;
+    v6 = *(uint64_u *)&local_48[16];
+    *(uint64_u *)&local_68[24] = *(uint64_u *)&local_48[24];
+    *(uint64_u *)&local_68[16] = v6;
+    *(uint128_u *)local_68 = v5;
+    sub_145876ff0((void *)a1 + 320, local_68);
+    sub_144d9dab0(v1);
+    v7 = a2->f0x60_64;
+    if (v7 != 0) {
+        ((fn_t)v7)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
+    }
+    return;
+}

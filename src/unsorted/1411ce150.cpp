@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1411ce150.h"
+#include "unsorted/140345430.h"
+#include "unsorted/140518660.h"
+
+void class_14631faf0::vf5()
+{
+    struct s_1411ce150_32 *v1;
+    struct s_1411ce150_33 *v2;
+
+    v1 = (struct s_1411ce150_32 *)this->f0x20_64;
+    if (v1 == NULL) {
+        return;
+    }
+    v2 = (struct s_1411ce150_33 *)v1->f0x1c8_64;
+    if (v2 != NULL && (v1->f0x1f8_32 == 9 || v2->f0x1e8_32 == 3)) {
+        v1->f0x2b0_8 = v1->f0x2b0_8 | 0x10;
+    }
+    return;
+}

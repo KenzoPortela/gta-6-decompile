@@ -1,0 +1,23 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145eff3a0.h"
+#include "unsorted/140103740.h"
+#include "unsorted/1408f70f0.h"
+#include "unsorted/140bfe220.h"
+#include "unsorted/141dcc7f0.h"
+#include "unsorted/144f97130.h"
+
+int8_t sub_145eff3a0(struct class_14655d1a0 *a1, struct s_145eff3a0_1 *a2)
+{
+    bool v1;
+    struct class_146396800 *v2;
+
+    v1 = *(uint64_u *)(a2->f0x0_64 + 16) == 0x352d510bccdee26d;
+    if (v1) {
+        v2 = (struct class_146396800 *)sub_144f97130(16);
+        ((struct class_146396800 *)(v2))->ctor();
+        a1->f0x28_64 = (uint64_t)v2;
+        v2->f0x8_64 = a2->f0x8_64;
+    }
+    return v1;
+}

@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143795dc0.h"
+#include "unsorted/140086830.h"
+#include "unsorted/1409c7b80.h"
+#include "unsorted/140a21470.h"
+#include "unsorted/140efbab0.h"
+
+int32_t class_14650cbd0__vf5(uint64_t a1, struct s_143795dc0_1 *a2)
+{
+    uint64_t rsi;
+    struct s_143795dc0_32 *v1;
+    uint32_t v2;
+    int32_t v3;
+
+    v1 = (struct s_143795dc0_32 *)sub_140a22e70(a2->f0x0_64, a2->f0x8_8);
+    v2 = (rsi & 0xffffffffffffff00) | 2;
+    if (v1 != NULL) {
+        v3 = v1->f0xfaa0_32;
+        if ((uint8_t)sub_1409c7c50(v1, (uint32_t)v3) != 0) {
+            v2 = (uint8_t)(((*(uint8_t *)((void *)v1 + (int64_t)v3 * 1744 + 0xfafc) & 0x20) == 0) + 1);
+        }
+    }
+    return v2;
+}

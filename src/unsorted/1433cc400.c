@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1433cc400.h"
+#include "unsorted/14005c700.h"
+
+void sub_1433cc400(struct s_1433cc400_0 *a1)
+{
+    uint64_t v1;
+
+    v1 = a1->f0x598_64;
+    if (!((v1 >> 54) & 1)) {
+        a1->f0x598_64 = v1 | 0x40000000000000;
+    }
+    return;
+}

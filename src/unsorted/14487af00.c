@@ -1,0 +1,62 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14487af00.h"
+
+int32_t sub_14487af00(struct s_14487af00_0 *a1)
+{
+    uint64_t rax;
+    uint32_t v1, v2, v4, v5, v6, v11, v12;
+    void *v3, *v10;
+    uint64_t v7, v8, v9;
+
+    v1 = (rax & 0xffffffffffffff00) | 4;
+    if (a1->f0x4fc_32 == 0) {
+        return v1;
+    }
+    v2 = a1->f0x4f8_32;
+    v3 = (void *)a1->f0x500_64;
+    v4 = v2 << 4;
+    if (v4 == 0) {
+        v5 = 0;
+    } else {
+        v5 = 0;
+        for (;;) {
+            if (!sub_overflow_s8(0, *(uint8_t *)(v3 + (uint64_t)(v5 >> 4) * 528 + (v5 & 0xf)))) break;
+            v6 = v5 + 1;
+            if (v4 == v6) {
+                v5 = v4;
+                break;
+            }
+            v5 = v6;
+        }
+    }
+    v7 = (uint64_t)(v2 & 0xfffffff) * 528;
+    v8 = (uint64_t)(v5 >> 4) * 528 + ((v5 & 0xf) << 5);
+    if (v8 == v7) {
+        return v1;
+    }
+    v9 = v8 + 16;
+    do {
+        v10 = v3 + v9;
+        if (*(uint8_t *)(v10 + 24) == 0) {
+            v11 = *(uint32_u *)(v10 + 8);
+            v1 = (uint8_t)v1 < (uint8_t)v11 ? (uint32_t)(uint8_t)v1 : v11;
+        }
+        if (v5 == v4) {
+            v12 = v4;
+            goto continue_b19;
+        }
+        v12 = v5 + 1;
+        for (;;) {
+            if (v12 >= v4) {
+                if (v12 == v4) break;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(v3 + (uint64_t)(v12 >> 4) * 528 + (v12 & 0xf)))) goto continue_b19;
+            v12 = v12 + 1;
+        }
+        v12 = v4;
+    continue_b19:
+        v9 = (uint64_t)(v12 >> 4) * 528 + ((v12 & 0xf) << 5) + 16;
+        v5 = v12;
+    } while (v9 != v7 + 16);
+    return v1;
+}

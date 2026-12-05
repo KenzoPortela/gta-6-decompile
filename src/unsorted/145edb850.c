@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145edb850.h"
+#include "unsorted/14007a8f0.h"
+#include "unsorted/144de5260.h"
+
+void sub_145edb850(void *a1, struct s_144de5400_0 *a2, uint64_t a3)
+{
+    uint64_t v1;
+
+    v1 = *(uint64_u *)a1;
+    if (v1 != (uint64_t)sub_144de5400) {
+        ((fn_t)v1)(a2, (uint32_t)a3, a3); return;
+    }
+    sub_144de5400(a2); return;
+}

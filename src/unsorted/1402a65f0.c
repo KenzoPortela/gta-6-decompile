@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1402a65f0.h"
+#include "unsorted/14001cc30.h"
+
+void sub_1402a65f0(struct s_1402a65f0_0 *a1)
+{
+    sub_1402a6600(a1->f0x20_64); return;
+}
+
+int8_t sub_1402a6600(void *a1)
+{
+    uint64_t rax;
+
+    if (a1 != NULL) {
+        rax = VCALL(a1, 16)(a1, &g_1492516b0);
+        if ((uint8_t)rax != 0) {
+            return 3;
+        }
+    }
+    return 2;
+}

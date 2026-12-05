@@ -1,0 +1,38 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1408b9290.h"
+#include "unsorted/140395c70.h"
+#include "unsorted/140396330.h"
+#include "unsorted/14060a3e0.h"
+
+int8_t sub_1408b9290(void)
+{
+    sub_1408b92a0();
+    return 1;
+}
+
+void sub_1408b92a0(void)
+{
+    void *v1;
+    uint64_t v2, v4;
+    uint32_t v3;
+    struct s_140395c70_0 *v5;
+
+    v1 = *(ptr_u *)&g_147bbccb8;
+    v2 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2145;
+    *(uint8_t *)v2 = 1;
+    v3 = *(uint32_u *)&g_147bbccb4;
+    if (v3 != 0) {
+        v4 = 0;
+        for (;;) {
+            v5 = *(ptr_u *)(v1 + v4);
+            sub_140395c70(v5, 0, 0);
+            sub_140396330(v5);
+            v4 = v4 + 8;
+            if ((uint64_t)v3 << 3 == v4) break;
+        }
+    }
+    *(uint32_u *)&g_147bbcc98 = 0;
+    *(uint8_t *)v2 = 0;
+    return;
+}

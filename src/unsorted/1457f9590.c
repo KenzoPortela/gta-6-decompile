@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1457f9590.h"
+#include "unsorted/141667c00.h"
+#include "unsorted/1457f95e0.h"
+
+int8_t sub_1457f9590(struct class_1463c9130 *a1, uint16_t a2)
+{
+    uint64_t v1;
+
+    if (a1->f0x348_64 == 0) {
+        return 0;
+    }
+    v1 = sub_1457f95e0(a1->f0x410_32);
+    if (v1 != 0 && (a2 >> 14) & 1) {
+        if ((a1->f0x4fc_8 & 0x20) == 0) {
+            return 1;
+        }
+    }
+    return 0;
+}

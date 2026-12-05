@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141cbb980.h"
+#include "unsorted/14193b8b0.h"
+#include "unsorted/14580ffc0.h"
+#include "unsorted/1458e20f0.h"
+
+int8_t sub_141cbb980(uint32_t a1)
+{
+    uint64_t v1, v3;
+    void *v2;
+
+    v1 = sub_14193b8b0(a1);
+    if ((uint32_t)v1 <= 1) {
+        v2 = ((uint8_t)v1 & 1) != 0 ? (void *)&g_1478b2718 : (void *)&g_1478b2700;
+        if (*(uint32_u *)(v2 + 8) != 1) {
+            sub_145810100(v2, (uint32_t)v1);
+            v3 = sub_1458e20f0(v2);
+            if ((uint8_t)v3 != 0) {
+                return 1;
+            }
+        }
+    }
+    return 0;
+}

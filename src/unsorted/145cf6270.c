@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145cf6270.h"
+#include "unsorted/1406d14d0.h"
+
+void sub_145cf6270(void)
+{
+    sub_1406d14d0(&g_146c30838); return;
+}
+
+void sub_145cf6280(void)
+{
+    sub_1406d14d0(&g_146c30858); return;
+}

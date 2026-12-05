@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144ff0d50.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14014ede0.h"
+
+void sub_144ff0d50(struct s_144ff0d50_0 *a1)
+{
+    sub_144ff0d60(a1->f0x9c_32); return;
+}
+
+int8_t sub_144ff0d60(uint32_t a1)
+{
+    if ((a1 & 0x3e0000) != 0x80000 || *(uint16_u *)(*(uint64_u *)&g_14abbe030 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbe024 + 28) << 1)) == 0xffff) {
+        return 0;
+    }
+    return *(uint64_u *)(*(uint64_u *)&g_14abbe040 + 448) != 0;
+}

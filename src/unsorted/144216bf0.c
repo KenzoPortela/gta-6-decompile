@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144216bf0.h"
+
+void sub_144216bf0(void *a1, void *a2)
+{
+    void *v1;
+    uint128_t v2;
+
+    v1 = *(ptr_u *)a1;
+    v2 = VCALL(a2, 7)(a2);
+    *(float_u *)*(uint64_u *)a1 = f32_max_x86(as_f32((uint32_t)v2), *(float_u *)v1);
+    return;
+}

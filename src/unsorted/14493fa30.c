@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14493fa30.h"
+
+void sub_14493fa30(uint64_t a1, struct class_1466a2680 *a2)
+{
+    if (a2 != NULL) {
+        a2->vt = (void *)&g_1466a2680;
+    }
+    return;
+}

@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1447b5d30.h"
+#include "unsorted/140cba630.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1447b5d30(void)
+{
+    struct s_1447b5d30_32 *v1;
+
+    v1 = (struct s_1447b5d30_32 *)sub_144d9c160(16);
+    if (v1 != NULL) {
+        v1->f0x0_32 = 0xffffffff;
+        v1->f0x4_16 = 0xffff;
+        v1->f0x8_64 = 0;
+    }
+    return;
+}

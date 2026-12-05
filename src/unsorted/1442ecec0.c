@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1442ecec0.h"
+
+int8_t class_1465d59f0__vf1(uint64_t a1, uint32_t a2)
+{
+    uint8_t v1;
+
+    v1 = 1;
+    if (a2 != 0xb3b01a2c && a2 != 0x6a3f9694) {
+        v1 = (a2 == 0xcf7f956f) | (a2 == 0xa24954f7);
+    }
+    return v1;
+}

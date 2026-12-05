@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145c8f4c0.h"
+#include "unsorted/1452685b0.h"
+
+int32_t sub_145c8f4c0(void)
+{
+    return sub_1452685b0(254);
+}

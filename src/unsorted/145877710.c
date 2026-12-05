@@ -1,0 +1,43 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145877710.h"
+#include "unsorted/140014c50.h"
+#include "unsorted/140180fe0.h"
+
+void sub_145877710(struct s_145877710_0 *a1, uint64_t a2)
+{
+    uint64_t v1, v2, v4, v5, v6;
+    void *v3, *v7, *v8;
+    uint32_t local_14;
+
+    if (a1->f0x10_64 == a2) {
+        return;
+    }
+    if (a2 == 0) {
+        v1 = a1->f0x0_64;
+        if (v1 == 0) {
+            v2 = 0;
+            a1->f0x10_64 = v2;
+            return;
+        }
+        v3 = *(ptr_u *)&g_14abcc310;
+        VCALL(v3, 12)(v3, v1);
+        v4 = 0;
+        v2 = 0;
+    } else {
+        v5 = a1->f0x0_64;
+        v2 = (a2 + 3) & 0xfffffffffffffffc;
+        v6 = v2 << 4;
+        if (v5 == 0) {
+            v7 = *(ptr_u *)&g_14abcc310;
+            local_14 = 2;
+            v4 = VCALL(v7, 10)(v7, v6, &local_14);
+        } else {
+            v8 = *(ptr_u *)&g_14abcc310;
+            v4 = VCALL(v8, 11)(v8, v5, v6);
+        }
+    }
+    a1->f0x0_64 = v4;
+    a1->f0x10_64 = v2;
+    return;
+}

@@ -1,0 +1,43 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_145c499e0_32 s_141818570_33
+#define s_145c499e0_33 s_141818570_33
+#define s_145c499e0_34 s_141818570_33
+#define s_145c499e0_35 s_141818570_33
+#define s_145c499e0_36 s_141818570_33
+#define s_145c499e0_37 s_141818570_33
+#define s_145c499e0_38 s_141818570_33
+#define s_145c499e0_39 s_141818570_33
+#define s_145c499e0_40 s_141818570_33
+#define s_145c499e0_41 s_141818570_33
+#define s_145c499e0_42 s_141818570_33
+#define s_145c499e0_43 s_141818570_33
+#define s_145c499e0_44 s_141818570_33
+#define s_145c499e0_45 s_141818570_33
+#define s_145c499e0_46 s_141818570_33
+#define s_145c499e0_47 s_141818570_33
+#define s_145c49730_32 s_14547b440_35
+#define s_145c49730_33 s_14547b440_35
+#define s_145c49730_34 s_14547b440_35
+#define s_145c49730_35 s_14547b440_35
+#define s_145c49730_36 s_14547b440_35
+#define s_145c49730_37 s_14547b440_35
+#define s_145c49730_38 s_14547b440_35
+#define s_145c49730_39 s_14547b440_35
+#define s_145c49730_40 s_14547b440_35
+#define s_145c49730_41 s_14547b440_35
+#define s_145c49730_42 s_14547b440_35
+
+
+extern uint16_t g_1499faea4;
+
+int32_t sub_145c49690(void);
+void sub_145c49730(void);
+void sub_145c499e0(void);
+
+#ifdef __cplusplus
+}
+#endif

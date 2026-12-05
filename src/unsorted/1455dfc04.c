@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1455dfc04.h"
+#include "unsorted/1455db8cc.h"
+#include "unsorted/1456a2070.h"
+
+int32_t sub_1455dfc04(uint64_t a1)
+{
+    int32_t v1;
+    uint32_t v2;
+    uint64_t local_18;
+    uint64_t shadow_2;
+
+    local_18 = 0xfffffffffffffffe;
+    shadow_2 = 0;
+    v1 = (uint32_t)sub_1455de048();
+    if (v1 < 0) {
+        v2 = v1;
+    } else {
+        v2 = (uint32_t)sub_1456a2070();
+        sub_1456a2070();
+    }
+    return v2;
+}

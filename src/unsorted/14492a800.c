@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14492a800.h"
+#include "unsorted/14212eb00.h"
+
+void sub_14492a800(void *a1, struct s_14492a800_1 *a2)
+{
+    struct s_14492a800_32 *v1;
+
+    v1 = (struct s_14492a800_32 *)a2->f0x50_64;
+    if (v1 != NULL) {
+        v1->f0x69c_32 = (*(uint32_u *)a1 & 3) | (v1->f0x69c_32 & 0xfffffffc);
+    }
+    return;
+}

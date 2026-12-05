@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1457a7a70.h"
+#include "unsorted/140095400.h"
+
+void sub_1457a7a70(struct s_1457a7a70_0 *a1)
+{
+    void *v1, *v2;
+
+    v1 = (void *)a1->f0x0_64;
+    if (v1 != NULL) {
+        VCALL(v1, 0)(v1, 1);
+    }
+    v2 = (void *)a1->f0x8_64;
+    if (v2 != NULL) {
+        VCALL(v2, 0)(v2, 1); return;
+    }
+    return;
+}

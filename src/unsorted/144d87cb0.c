@@ -1,0 +1,47 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144d87cb0.h"
+#include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/1402bc1e0.h"
+#include "unsorted/140d04d10.h"
+#include "unsorted/140d078b0.h"
+#include "unsorted/1412c7770.h"
+#include "unsorted/1417f52e0.h"
+#include "unsorted/141a1b690.h"
+#include "unsorted/1445df7b0.h"
+#include "unsorted/144d31060.h"
+#include "unsorted/145282af0.h"
+
+void sub_144d87cb0(uint64_t a1, struct s_144d87cb0_1 *a2, struct s_140d3fc30_0 *a3, struct s_1412c7770_0 *a4, uint32_t a5, uint64_t a6)
+{
+    struct s_144d87cb0_33 *v1;
+    uint32_t v2, v3, v4;
+    uint8_t local_40[16];
+    uint8_t local_20[16];
+
+    *(uint32_u *)local_40 = 0;
+    *(uint64_u *)&local_40[8] = 0;
+    if ((uint8_t)sub_140d3fbd0(a3, local_40) == 0) {
+        sub_1417f52e0(local_20, 1034, *(uint64_u *)(a2->f0x10_64 + 536));
+        sub_1445df7b0(a2, local_20);
+        v1 = *(ptr_u *)&local_20[8];
+        v2 = v1->f0x18_32;
+        v1->f0x18_32 = v2 - 1;
+        if (v2 == 1) {
+            sub_140d0a190(v1, __noarg);
+        }
+    } else {
+        v3 = a5;
+        sub_144d330c0((uint8_t)v3, a2, local_40, a4, v3, a6);
+    }
+    v4 = *(uint32_u *)local_40;
+    if ((v4 & 0x1e) >= 10) {
+        if ((v4 >> 9) & 1) {
+            sub_141a1bbd0(local_40);
+        } else {
+            sub_145282af0(local_40);
+        }
+    }
+    return;
+}

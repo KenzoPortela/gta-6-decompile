@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143203120.h"
+#include "unsorted/140080df0.h"
+#include "unsorted/140188ad0.h"
+#include "unsorted/144d9f7c0.h"
+
+uint64_t sub_143203120(struct s_140188ad0_0 *a1, uint32_t a2)
+{
+    struct s_143203120_32 *v1;
+
+    v1 = (struct s_143203120_32 *)sub_144d9f7c0(a2);
+    if (v1 == NULL) {
+        return   (uint64_t)v1;
+    }
+    return ((uint64_t (*)(FD_ANYARGS))sub_140188ad0)(a1, *(uint32_u *)((void *)v1 + ((uint64_t)v1->f0x40_8 << 2) + 20));
+}

@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141a1b630.h"
+#include "unsorted/144d9a260.h"
+
+void sub_141a1b630(void)
+{
+    struct s_141a1b660_0 *v1;
+
+    v1 = (struct s_141a1b660_0 *)sub_144d9c160(80);
+    if (v1 != NULL) {
+        sub_141a1b660(v1);
+    }
+    return;
+}
+
+struct s_141a1b660_0 *sub_141a1b660(struct s_141a1b660_0 *a1)
+{
+    a1->f0x0_8 = 0;
+    *(v256_u *)((void *)a1 + 8) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a1 + 28) = v256(0, 0, 0, 0);
+    a1->f0x3c_64 = 0x300000001;
+    return a1;
+}

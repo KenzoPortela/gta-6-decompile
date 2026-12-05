@@ -1,0 +1,29 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1425ad440.h"
+#include "unsorted/1405372c0.h"
+#include "unsorted/140e4a2e0.h"
+#include "unsorted/1425a2010.h"
+
+struct s_1425ad440_0 *sub_1425ad440(struct s_1425ad440_0 *a1, struct s_1425a21f0_1 *a2)
+{
+    uint16_t v1;
+    void *v2;
+    uint64_t v3;
+
+    a1->f0x0_64 = 0;
+    a1->f0x8_32 = 0;
+    a1->f0x10_8 = a1->f0x10_8 & 0x80;
+    a1->f0x14_8 = a1->f0x14_8 & 0xfe;
+    sub_1425a21f0(a1, a2);
+    v1 = a1->f0x8_16;
+    if (v1 != 0) {
+        v2 = (void *)a1->f0x0_64;
+        v3 = 0;
+        do {
+            sub_140e4aba0(*(uint32_u *)(v2 + v3));
+            v3 = v3 + 4;
+        } while ((uint32_t)v1 << 2 != v3);
+    }
+    return a1;
+}

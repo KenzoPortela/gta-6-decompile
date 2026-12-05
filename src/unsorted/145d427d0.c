@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145d427d0.h"
+#include "unsorted/1406a8720.h"
+#include "unsorted/144d9a260.h"
+
+void sub_145d427d0(uint32_t a1)
+{
+    uint64_t v1;
+    void *v2, *v4;
+    uint32_t v3;
+
+    v1 = a1;
+    v2 = (void *)sub_144d9c140(4, (v1 << 4) + (v1 << 5));
+    v3 = *(uint32_u *)&g_14840644c;
+    v4 = *(ptr_u *)&g_148406450;
+    if (v3 != 0) {
+        memcpy(v2, v4, ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5));
+    }
+    if (v4 != NULL) {
+        sub_144d9c130(v4);
+    }
+    *(ptr_u *)&g_148406450 = v2;
+    *(uint32_u *)&g_148406448 = a1;
+    return;
+}

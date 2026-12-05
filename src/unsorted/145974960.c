@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145974960.h"
+#include "unsorted/144cb4850.h"
+#include "unsorted/144cb4890.h"
+
+void sub_145974960(void *a1, struct s_145974960_1 *a2)
+{
+    sub_145974970(a2->f0x40_64, *(uint8_t *)a1); return;
+}
+
+int8_t sub_145974970(struct s_145974970_0 *a1, uint8_t a2)
+{
+    a1->f0xba4_32 = (a1->f0xba4_32 & 0xfffffffe) | a2;
+    return a2;
+}

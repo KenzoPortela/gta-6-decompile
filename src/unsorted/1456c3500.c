@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1456c3500.h"
+
+int32_t sub_1456c3500(uint32_t a1)
+{
+    return a1 & 3;
+}

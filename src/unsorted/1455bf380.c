@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1455bf380.h"
+
+uint128_t sub_1455bf380(uint128_t a1, uint128_t a2, uint8_t a3, uint8_t a4)
+{
+    if (a3 == 0) {
+        a2 = 0x3f800000;
+    }
+    if (((a4 ^ 1) | a3) == 0) {
+        a2 = a1;
+    }
+    return a2;
+}

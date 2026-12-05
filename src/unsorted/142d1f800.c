@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142d1f800.h"
+#include "unsorted/14015dbd0.h"
+#include "unsorted/142d1e150.h"
+#include "unsorted/144d9a260.h"
+
+struct class_1463711e0 *sub_142d1f800(struct class_1463711e0 *a1, uint32_t a2)
+{
+    a1->vt = (void *)&g_1463711e0;
+    a1->f0x50_64 = (uint64_t)&g_1463710b0;
+    a1->f0xb0_64 = (uint64_t)&g_1461f6a70;
+    a1->f0xe0_64 = 6;
+    if (a2 != 0) {
+        sub_144d9c130(a1);
+    }
+    return a1;
+}

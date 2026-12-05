@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1454aa3e0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140003730.h"
+
+void *sub_1454aa3e0(uint32_t a1)
+{
+    struct s_1454aa3e0_32 *v1;
+    uint32_t v2, v3, v4, v5, v6;
+
+    if (a1 == 0x1ffff) {
+        return NULL;
+    }
+    v1 = *(ptr_u *)&g_14abbe2e8;
+    v2 = a1 & 0xfffe0000;
+    v3 = a1 & 0x1ffff;
+    v4 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v3 << 2));
+    v5 = ~v4 & v1->f0x30_32;
+    v6 = v4 & 0x7fe0000;
+    if ((v5 == 0 && v6 == v2) || ((v5 == 0) & (v6 == v2)) == 1) {
+        return (void *)(v3 * v1->f0x8_32 + v1->f0x0_64);
+    }
+    return NULL;
+}

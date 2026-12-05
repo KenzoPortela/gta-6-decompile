@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144cc7730.h"
+#include "unsorted/140096e60.h"
+
+void sub_144cc7730(struct s_144cc7730_0 *a1)
+{
+    void *v1;
+
+    v1 = (void *)a1->f0x50_64;
+    if (v1 == NULL) {
+        return;
+    }
+    VCALL(v1, 14)(v1); return;
+}

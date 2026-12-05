@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141263fd0.h"
+#include "unsorted/14008c650.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/1412640e0.h"
+#include "unsorted/14503d800.h"
+
+void class_146632900::vf1(uint64_t a2, uint16_t a3)
+{
+    void *v1;
+    struct s_141263fd0_32 *v2;
+    struct s_141263fd0_33 *v3;
+    uint32_t v4, v5, v6;
+
+    if ((a3 >> 10) & 1) {
+        v1 = (void *)this->f0x98_64;
+        if (v1 != NULL) {
+            VCALL(v1, 3)(v1, a2, ((char *)((void *)this)) + 112);
+        }
+        sub_1412640e0(((struct class_1466324c0 *)(((char *)((void *)this)) + 208)));
+    }
+    if (((uint8_t)a3 & 0x20) == 0) {
+        return;
+    }
+    v2 = (struct s_141263fd0_32 *)this->f0x30_64;
+    v3 = (struct s_141263fd0_33 *)sub_14503e0d0(((void *)(this->f0x28_64)));
+    if (v2 == NULL) {
+        v4 = 4;
+    } else {
+        v5 = (uint32_t)v2->f0x4a_16 & 0xc;
+        if (v5 == 12) {
+            this->vt->vf7(this, a2, 12); return;
+        }
+        v4 = v5;
+    }
+    v6 = (uint32_t)v3->f0xa_16 & 0xc;
+    this->vt->vf7(this, a2, v6 == 0 ? v4 : v6); return;
+}

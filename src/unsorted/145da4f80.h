@@ -1,0 +1,13 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+
+extern uint8_t g_146c19cf0[];
+
+void sub_145da4f80(void);
+
+#ifdef __cplusplus
+}
+#endif

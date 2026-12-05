@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14148f6a0.h"
+#include "unsorted/14050c330.h"
+#include "unsorted/1405c63d0.h"
+#include "unsorted/14148f720.h"
+#include "unsorted/14551c790.h"
+
+void class_1461b1c30__vf7(uint64_t a1, struct s_14148f6b0_0 *a2, uint32_t a3)
+{
+    sub_14148f6b0(a2, a3); return;
+}
+
+void sub_14148f6b0(struct s_14148f6b0_0 *a1, int32_t a2)
+{
+    struct s_14148f6b0_32 *v1;
+    uint64_t local_20;
+
+    v1 = (struct s_14148f6b0_32 *)sub_1405c63d0(a1->f0x16c_32, a1->f0x170_64, (int64_t)a2);
+    local_20 = (uint64_t)v1;
+    if (v1 != NULL) {
+        if ((uint8_t)sub_14148f720(a1, v1, (uint32_t)a2, 10) != 0) {
+            v1->f0x134_32 = 0;
+            sub_14551c790((void *)a1 + 424, &local_20);
+        }
+    }
+    return;
+}

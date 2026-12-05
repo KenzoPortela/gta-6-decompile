@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140d60600.h"
+
+uint64_t sub_140d60600(void *a1, void *a2)
+{
+    uint64_t v1;
+    uint32_t local_c;
+
+    if (*(uint8_t *)a1 == 1) {
+        v1 = VCALL(a2, 4)(a2, &local_c);
+        return (v1 & 0xffffffffffffff00) | (uint8_t)(local_c == 0x9a113595);
+    }
+    return VCALL(a2, 3)(a2, 0x9a113595);
+}

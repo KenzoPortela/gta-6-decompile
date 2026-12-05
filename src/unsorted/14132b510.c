@@ -1,0 +1,54 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14132b510.h"
+#include "unsorted/14002eb40.h"
+#include "unsorted/1400c2400.h"
+#include "unsorted/14017df60.h"
+#include "unsorted/1403dc2f0.h"
+
+uint64_t sub_14132b510(uint64_t a1)
+{
+    uint64_t v1, v2;
+    struct class_14651c7e0 *v3;
+    struct s_14132b510_32 *v4;
+    struct s_14132b510_34 *v5;
+    uint16_t v6;
+    uint32_t v7;
+
+    v1 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)a1 << 4);
+    if (*(uint16_u *)(v1 + 8) != (uint16_t)(a1 >> 16)) {
+        v2 = 0;
+        v3 = *(ptr_u *)&g_14a9b33c0;
+        return v3->vt->vf13(v3, v2, 0x13d55654);
+    }
+    v4 = *(ptr_u *)v1;
+    if (v4 == NULL) {
+        v2 = 0;
+        v3 = *(ptr_u *)&g_14a9b33c0;
+        return v3->vt->vf13(v3, v2, 0x13d55654);
+    }
+    v5 = *(ptr_u *)(v4->f0x8_64 + 32);
+    if (v5 == NULL) {
+        v2 = 0;
+        v3 = *(ptr_u *)&g_14a9b33c0;
+        return v3->vt->vf13(v3, v2, 0x13d55654);
+    }
+    if ((uint16_t)(a1 >> 32) != 0xfffe && v5->f0x10_8 == 6) {
+        v6 = (uint16_t)sub_1403dc2f0(v4, a1 >> 32);
+        if (v6 == 0xffff || v6 >= v5->f0x9a_16) {
+            v2 = 0;
+            v3 = *(ptr_u *)&g_14a9b33c0;
+            return v3->vt->vf13(v3, v2, 0x13d55654);
+        }
+        v5 = *(ptr_u *)(v5->f0x70_64 + ((uint64_t)v6 << 3));
+        if (v5 == NULL) {
+            v2 = 0;
+            v3 = *(ptr_u *)&g_14a9b33c0;
+            return v3->vt->vf13(v3, v2, 0x13d55654);
+        }
+    }
+    v7 = a1 >> 48;
+    VCALL(v5, 9)(v5, v7 != 0xffff ? v7 : 0,   &v2);
+    v3 = *(ptr_u *)&g_14a9b33c0;
+    return v3->vt->vf13(v3, v2, 0x13d55654);
+}

@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1459b25d0.h"
+#include "unsorted/1412ec180.h"
+
+void sub_1459b25d0(void)
+{
+    sub_1412ec180(158, 1, 0);
+    sub_1412ec180(162, 1, 0);
+    sub_1412ec180(291, 1, 0);
+    sub_1412ec180(184, 1, 0);
+    sub_1412ec180(122, 1, 0); return;
+}

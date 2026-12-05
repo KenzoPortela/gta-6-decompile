@@ -1,0 +1,23 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142753cf0.h"
+#include "unsorted/1403365c0.h"
+#include "unsorted/14501d4d0.h"
+
+void sub_142753cf0(void)
+{
+    uint32_t v1;
+    void *v2;
+    uint64_t v3;
+
+    v1 = *(uint32_u *)&g_1477dcf14;
+    if (v1 != 0) {
+        v2 = *(ptr_u *)&g_1477dcf18;
+        v3 = 0;
+        do {
+            sub_14501d4d0(*(uint64_u *)(v2 + v3));
+            v3 = v3 + 8;
+        } while ((uint64_t)v1 << 3 != v3);
+    }
+    return;
+}

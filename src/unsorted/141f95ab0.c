@@ -1,0 +1,32 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141f95ab0.h"
+#include "unsorted/14039db50.h"
+#include "unsorted/1407c8e00.h"
+#include "unsorted/144d9a260.h"
+
+void sub_141f95ab0(uint32_t a1)
+{
+    uint64_t v1, v2, v3, v4, v5, v6;
+
+    v1 = a1;
+    *(uint8_t *)(g_1476d57b0 + v1) = 0;
+    v2 = v1 << 4;
+    *(uint32_u *)(g_1476d55d4 + v2) = 0;
+    v3 = v2 + (uint64_t)g_1476d55d8;
+    v4 = *(uint64_u *)v3;
+    if (v4 != 0) {
+        sub_144d9c130(v4);
+    }
+    *(uint64_u *)v3 = 0;
+    *(uint32_u *)(g_1476d56c4 + v2) = 0;
+    *(uint32_u *)(g_1476d55d0 + v2) = 0;
+    v5 = v2 + (uint64_t)g_1476d56c8;
+    v6 = *(uint64_u *)v5;
+    if (v6 != 0) {
+        sub_144d9c130(v6);
+    }
+    *(uint64_u *)v5 = 0;
+    *(uint32_u *)(g_1476d56c0 + v2) = 0;
+    return;
+}

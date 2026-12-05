@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14095e510.h"
+#include "unsorted/140049600.h"
+#include "unsorted/1417c5bb0.h"
+
+void sub_14095e510(struct s_14095e510_0 *a1)
+{
+    void *v1;
+    uint64_t v2;
+
+    if (a1->f0x21_8 == 1 && a1->f0x20_8 == 1) {
+        v1 = (void *)a1->f0x18_64;
+        v2 = a1->f0x14_32;
+        sub_1417c5bb0(v1, v1 + (v2 << 2), v2);
+        a1->f0x21_8 = 0;
+    }
+    return;
+}

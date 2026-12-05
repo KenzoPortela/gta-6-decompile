@@ -1,0 +1,55 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14573cb50.h"
+#include "unsorted/140040120.h"
+#include "unsorted/14014ca70.h"
+#include "unsorted/1401808c0.h"
+#include "unsorted/14111fb20.h"
+#include "unsorted/1412140a0.h"
+#include "unsorted/1417e2020.h"
+
+void sub_14573cb50(uint32_t a1, struct s_14573cb50_1 *a2, uint8_t a3)
+{
+    struct s_14573cb50_1 *v1;
+    int32_t v2, v7;
+    uint32_t v3;
+    struct s_14573cb50_32 *v4;
+    void *v5;
+    uint64_t v6;
+    struct s_14573cb50_33 *v8;
+
+    if (a1 == 0) {
+        return;
+    }
+    v1 = a2;
+    for (;;) {
+        v2 = v1->f0x0_32;
+        v3 = v1->f0xc_32;
+        if (v3 != 0) {
+            if (v2 >= 0) {
+                if (v2 < *(uint16_u *)&g_14a951d10) {
+                    v4 = *(ptr_u *)(*(uint64_u *)&g_14a951d08 + ((uint64_t)(uint32_t)v2 << 3));
+                    if (v4 != NULL) {
+                        v5 = (void *)v1->f0x10_64;
+                        v6 = 0;
+                        do {
+                            v7 = *(uint32_u *)(v5 + v6);
+                            if (v7 < 0 || v7 >= v4->f0x8_16) goto continue_b15;
+                            v8 = *(ptr_u *)(v4->f0x0_64 + ((int64_t)v7 << 3));
+                            if (v8 != NULL && v8->f0x5d_8 != a3) {
+                                sub_1417e2ae0(v8, a3);
+                            }
+                        continue_b15:
+                            v6 = v6 + 4;
+                        } while ((uint64_t)v3 << 2 != v6);
+                    }
+                }
+            }
+        } else {
+            sub_1411207d0((uint32_t)v2, a3);
+        }
+        v1 = (void *)v1 + 24;
+        if ((uint64_t)v1 == (uint64_t)a2 + (uint64_t)a1 * 24) break;
+    }
+    return;
+}

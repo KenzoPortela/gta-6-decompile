@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1434e53d0.h"
+#include "unsorted/1401d5fa0.h"
+
+int32_t class_146412c90::vf29()
+{
+    uint16_t v1, v2, v4;
+    uint32_t v3;
+
+    v1 = this->f0x708_16;
+    v2 = v1 & 0x200;
+    if (v2 != 0) {
+        v3 = (uint32_t)v1 & 0xfdff;
+    } else {
+        v3 = v1;
+    }
+    v4 = (uint16_t)v3 & 8;
+    if (v4 != 0) {
+        v3 = v3 & 0xfff7;
+    }
+    if ((v2 | v4) != 0) {
+        this->f0x708_16 = v3;
+    }
+    return 0;
+}

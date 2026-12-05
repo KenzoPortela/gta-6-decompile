@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142144910.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1400c0460.h"
+#include "unsorted/144dd1230.h"
+
+int32_t sub_142144910(struct s_142144910_0 *a1)
+{
+    struct s_142144910_32 *v1;
+
+    if (a1 != NULL) {
+        v1 = (struct s_142144910_32 *)sub_144dd1230(a1->f0x9c_32);
+        if (v1 != NULL) {
+            return (uint32_t)(1.0f == v1->f0x44_f32);
+        }
+    }
+    return 0;
+}

@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141a58910.h"
+#include "unsorted/140040870.h"
+#include "unsorted/1400c3d00.h"
+#include "unsorted/14025e3c0.h"
+#include "unsorted/145159190.h"
+#include "unsorted/14515ba70.h"
+
+void class_146636ac0::vf31(void *a2)
+{
+    struct s_14515ba70_0 *v1;
+    struct s_141a58910_32 *v2;
+    struct s_141a58910_33 *v3;
+
+    this->f0x21f0_32 = *(uint32_u *)a2;
+    v1 = (struct s_14515ba70_0 *)this->f0x90_64;
+    v2 = (struct s_141a58910_32 *)sub_145159620(v1);
+    if (v2->f0xcc_32 != this->f0x21f0_32) {
+        v3 = (struct s_141a58910_33 *)sub_14515ba70(v1, 4096);
+        v3->f0xcc_32 = this->f0x21f0_32;
+    }
+    return;
+}

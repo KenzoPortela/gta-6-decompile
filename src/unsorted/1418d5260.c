@@ -1,0 +1,79 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1418d5260.h"
+#include "unsorted/140003fc0.h"
+#include "unsorted/1401db7a0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1418d5260(void *a1)
+{
+    uint32_t v1;
+    uint64_t v2;
+    void *v3, *v4;
+
+    v1 = *(uint32_u *)&g_148d4500c;
+    if (v1 == *(uint32_u *)&g_148d45008) {
+        sub_1418d52f0(&g_148d45008, (v1 > 1 ? v1 >> 1 : 1) + v1);
+        v2 = *(uint32_u *)&g_148d4500c;
+    } else {
+        v2 = v1;
+    }
+    v3 = *(ptr_u *)&g_148d45010;
+    *(uint32_u *)&g_148d4500c = v2 + 1;
+    if (v3 == NULL) {
+        return;
+    }
+    v4 = v3 + (uint64_t)(uint32_t)v2 * 4064;
+    *(uint128_u *)v4 = *(uint128_u *)a1;
+    *(uint128_u *)a1 = 0;
+    memcpy(v4 + 16, a1 + 16, 4048); return;
+}
+
+void sub_1418d52f0(struct s_1418d52f0_0 *a1, uint32_t a2)
+{
+    uint64_t v1, v4, v5, v8, v12;
+    uint32_t v2, v10, v11;
+    void *v3, *v6, *v7;
+    struct s_1418d52f0_32 *v9;
+
+    v1 = sub_144d9c140(8, (uint64_t)a2 * 4064);
+    v2 = a1->f0x4_32;
+    if (v2 != 0) {
+        v3 = (void *)a1->f0x8_64;
+        v4 = (uint64_t)v2 * 4064;
+        v5 = 0;
+        do {
+            v6 = (void *)(v1 + v5);
+            if (v6 != NULL) {
+                v7 = v3 + v5;
+                *(uint128_u *)v6 = *(uint128_u *)v7;
+                *(uint128_u *)v7 = 0;
+                memcpy(v6 + 16, v7 + 16, 4048);
+            }
+            v5 = v5 + 4064;
+        } while (v4 != v5);
+        v8 = 0;
+        do {
+            v9 = *(ptr_u *)(v3 + v8 + 8);
+            if (v9 == NULL) goto continue_b7;
+            v10 = v9->f0x8_32;
+            v9->f0x8_32 = v10 - 1;
+            if (v10 != 1) goto continue_b7;
+            VCALL(v9, 1)(v9);
+            v11 = v9->f0xc_32;
+            v9->f0xc_32 = v11 - 1;
+            if (v11 == 1) {
+                VCALL(v9, 2)(v9);
+            }
+        continue_b7:
+            v8 = v8 + 4064;
+        } while (v4 != v8);
+    }
+    v12 = a1->f0x8_64;
+    if (v12 != 0) {
+        sub_144d9c130(v12);
+    }
+    a1->f0x8_64 = v1;
+    a1->f0x0_32 = a2;
+    return;
+}

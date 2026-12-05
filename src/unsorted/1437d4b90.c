@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1437d4b90.h"
+#include "unsorted/14130e3d0.h"
+
+void sub_1437d4b90(struct s_1437d4b90_0 *a1)
+{
+    sub_14130e3d0(a1->f0x0_64, a1->f0x10_64, *(uint32_u *)(a1->f0x8_64 + 156), a1->f0x18_64); return;
+}

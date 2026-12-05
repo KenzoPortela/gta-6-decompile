@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14013ef90.h"
+
+int32_t sub_14013ef90(uint64_t a1, uint32_t a2)
+{
+    if ((uint32_t)(a1 - 22) > 6) {
+        if ((uint32_t)a1 != 48 && (uint32_t)a1 != 85) {
+            return 0;
+        }
+    }
+    return a2;
+}

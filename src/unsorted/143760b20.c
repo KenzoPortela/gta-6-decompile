@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143760b20.h"
+#include "unsorted/1400c8190.h"
+#include "unsorted/141894cf0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_143760b20(void)
+{
+    struct s_141894d00_0 *v1;
+
+    v1 = (struct s_141894d00_0 *)sub_144d9c160(88);
+    if (v1 != NULL) {
+        sub_141894d00(v1);
+    }
+    return;
+}

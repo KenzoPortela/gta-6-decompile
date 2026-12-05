@@ -1,0 +1,30 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14033e660.h"
+#include "unsorted/14000aa70.h"
+#include "unsorted/14033c250.h"
+
+float sub_14033e660(struct s_14033e660_0 *a1)
+{
+    uint32_t v1, v2;
+    void *v3;
+    uint64_t v4;
+
+    if (a1 == NULL) {
+        v1 = 0;
+    } else {
+        v2 = a1->f0x1c4_32;
+        if (v2 == 0) {
+            v1 = 0;
+        } else {
+            v3 = (void *)a1->f0x1c8_64;
+            v1 = 0;
+            v4 = 0;
+            do {
+                v1 = as_u32(f32_max_x86(as_f32(v1), *(float_u *)(v3 + v4 + 324)));
+                v4 = v4 + 656;
+            } while ((uint64_t)v2 * 656 != v4);
+        }
+    }
+    return as_f32(v1);
+}

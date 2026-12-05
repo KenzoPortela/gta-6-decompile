@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144ad3810.h"
+#include "unsorted/144ad3800.h"
+
+uint64_t class_1466d1d50__vf4(void)
+{
+    return (uint64_t)&g_146dcebd0;
+}

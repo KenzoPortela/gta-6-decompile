@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1420fff70.h"
+#include "unsorted/1404332f0.h"
+#include "unsorted/1415a3970.h"
+
+void sub_1420fff70(struct s_1420fff70_0 *a1, uint32_t a2)
+{
+    struct s_1420fff70_32 *v1;
+
+    v1 = (struct s_1420fff70_32 *)a1->f0xd8_64;
+    if (v1 == NULL) {
+        a1->f0xd0_32 = a2;
+        return;
+    }
+    sub_1404333d0(v1->f0x30_64);
+    a1->f0xd0_32 = a2;
+    sub_1415a3970(*(uint64_u *)(a1->f0xd8_64 + 56));
+    sub_1404333e0((void *)v1 + 16); return;
+}

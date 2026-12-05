@@ -1,0 +1,30 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_141924000_0 s_1400016d0_33
+
+struct s_141924000_32 {
+    union {
+        struct __attribute__((packed)) {
+            uint8_t _pad_0x0[196];
+            uint8_t f0xc4_8;
+            uint8_t _pad_0xc5[3];
+            uint8_t f0xc8_8;
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad1_0x0[196];
+            uint32_t f0xc4_32;
+        };
+    };
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_141924000_32) == 201, "");
+
+struct s_1400016d0_33;
+
+int32_t sub_141924000(struct s_141924000_0 *a1, uint32_t a2);
+
+#ifdef __cplusplus
+}
+#endif

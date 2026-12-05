@@ -1,0 +1,43 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_14364f570_32 s_140001550_32
+#define s_14364f570_33 s_140003a10_33
+#define s_14364f570_34 s_140003fc0_33
+
+#define FD_SLOTS_class_14647c050 \
+    fn_t vf0; \
+    fn_t vf1; \
+    fn_t vf2; \
+    fn_t vf3; \
+    fn_t vf4; \
+    fn_t vf5; \
+    fn_t vf6;
+struct class_14647c050_vtbl { FD_SLOTS_class_14647c050 } __attribute__((packed));
+_Static_assert(sizeof(struct class_14647c050_vtbl) == 56, "");
+#define FD_FIELDS_class_14647c050 \
+    uint32_t f0x8_32; \
+    uint8_t _pad_0xc[4]; \
+    uint64_t f0x10_64; \
+    uint32_t f0x18_32; \
+    uint8_t f0x1c_8; \
+    uint8_t _pad_0x1d[3];
+struct class_14647c050 { union { struct class_14647c050_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14647c050 
+#ifdef __cplusplus
+struct class_14647c050 * ctor(); void vf1();
+#endif
+} __attribute__((packed));
+_Static_assert(sizeof(struct class_14647c050) == 32, "");
+
+struct class_14647c050;
+
+extern const uint8_t g_14647c050[];
+
+void sub_14364f530(void);
+void sub_14364f560(uint64_t a1, struct class_14647c050 *a2);
+
+#ifdef __cplusplus
+}
+#endif

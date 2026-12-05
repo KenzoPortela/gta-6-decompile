@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1422a4730.h"
+#include "unsorted/14168bc30.h"
+
+uint128_t sub_1422a4730(uint128_t a1, struct s_1422a4730_1 *a2)
+{
+    if (a2 != NULL) {
+        a2->f0x18_64 = 0;
+        a2->f0x20_32 = 0;
+        a2->f0x10_32 = 0;
+        *(uint128_u *)a2 = 0;
+        a1 = 0;
+    }
+    return a1;
+}

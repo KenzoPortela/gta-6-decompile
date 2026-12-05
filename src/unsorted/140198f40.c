@@ -1,0 +1,44 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140198f40.h"
+#include "unsorted/140007980.h"
+#include "unsorted/14004c030.h"
+#include "unsorted/14484f6f0.h"
+
+void *sub_140198f40(void)
+{
+    struct s_140198f40_32 *v1;
+    uint64_t v2, v4, v5, v7;
+    void *v3, *v8;
+    bool v6, v9;
+
+    v1 = *(ptr_u *)&g_149e575a0;
+    v2 = v1->f0x20_64;
+    for (;;) {
+        if ((uint32_t)v2 == 0xfffffe) {
+            v3 = NULL;
+            break;
+        }
+        v4 = (uint64_t)(uint32_t)v2 << 2;
+        v5 = v1->f0x20_64;
+        v6 = v2 == v5;
+        v1->f0x20_64 = v6 ? (*(uint32_u *)(v1->f0x28_64 + v4) & 0xffffff) | (v2 & 0xffffffff00000000) : v5;
+        if (v2 == v5) {
+            v1->f0x10_32 = v1->f0x10_32 + 1;
+            v7 = v1->f0x28_64 + v4;
+            *(uint32_u *)v7 = *(uint32_u *)v7 | v1->f0x30_32;
+            v8 = (void *)v1->f0x0_64;
+            v3 = v8 + v1->f0x8_32 * (uint32_t)v2;
+            v9 = v8 == NULL;
+            if (v9 || v1->f0x18_64 == 0) {
+                if (v9) break;
+            } else {
+                sub_14004c030(v1, v3);
+            }
+            sub_144850860(v3);
+            return v3;
+        }
+        v2 = v6 ? v2 : v5;
+    }
+    return v3;
+}

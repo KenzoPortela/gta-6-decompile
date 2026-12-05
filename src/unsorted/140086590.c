@@ -1,0 +1,74 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140086590.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/140092ca0.h"
+#include "unsorted/144df2420.h"
+#include "unsorted/144efb730.h"
+#include "unsorted/144efb740.h"
+#include "unsorted/144efb930.h"
+#include "unsorted/14505b070.h"
+#include "unsorted/14505b0d0.h"
+#include "unsorted/145077900.h"
+#include "unsorted/145218550.h"
+#include "unsorted/14528b500.h"
+
+void sub_140086590(struct s_140086590_0 *a1)
+{
+    uint64_t r14;
+    uint8_t v1;
+    uint64_t v2, v4;
+    void *v3;
+    uint64_t local_38;
+
+    v1 = a1->f0x5f4_8;
+    if (v1 == 1) {
+        QueryPerformanceCounter(&local_38);
+        r14 = local_38;
+    }
+    if (a1->f0x608_8 != 0) {
+        v2 = 0;
+        v3 = (void *)a1 + 8;
+        do {
+            v4 = (uint64_t)a1 + (v2 << 3) + 456;
+            sub_144efb730(*(uint64_u *)v4);
+            sub_140086640(*(uint64_u *)v4, v3, (void *)a1 + 1096);
+            v2 = v2 + 1;
+            v3 = v3 + 64;
+        } while (v2 < a1->f0x608_8);
+    }
+    if (v1 != 0) {
+        QueryPerformanceCounter(&local_38);
+        a1->f0x5e8_64 = a1->f0x5e8_64 + (local_38 - r14);
+    }
+    return;
+}
+
+void sub_140086640(struct s_140086640_0 *a1, void *a2, struct s_140086640_2 *a3)
+{
+    void *v1, *v4, *v6;
+    struct s_140086640_34 *v2;
+    struct s_145077900_1 *v3;
+    uint64_t v5;
+
+    if ((uint8_t)sub_144efb740(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152)) == 0) {
+        return;
+    }
+    v1 = (void *)a1 + 376;
+    v2 = (struct s_140086640_34 *)sub_144df8430(v1);
+    v3 = (struct s_145077900_1 *)sub_140092ca0(v2->f0x2a0_64, 0x275822c4, 0);
+    if (v3 != NULL) {
+        if (sub_145077900(v2, v3) != 0) {
+            if (a1->f0x428_64 != 0) {
+                sub_144efb930(a1);
+                sub_14528b500((void *)a1 + 136, v1, a2);
+                v4 = (void *)sub_145218550(a1->f0x28_64, a1->f0x428_64);
+                v5 = VCALL(v4, 2)(v4);
+                v6 = (void *)sub_14505db30(a3->f0x10_32, a3->f0x18_64, (uint32_t)v5);
+                sub_14505b070(v2, a3);
+                sub_14505b390(v1, v6, a1->f0x6bc_32, 0, 0);
+            }
+        }
+    }
+    return;
+}

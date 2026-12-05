@@ -1,0 +1,77 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1452399b0.h"
+#include "unsorted/1403ac700.h"
+#include "unsorted/14085e800.h"
+#include "unsorted/141f77f70.h"
+
+void sub_1452399b0(uint64_t a1, uint32_t a2, void *a3)
+{
+    uint32_t v1, v7, v8;
+    uint64_t v2, v3, v4;
+    uint8_t v5, v6;
+
+    *(uint32_u *)a3 = 0;
+    v1 = a2 & 0xf000;
+    if (v1 != 0) {
+        if (v1 == 4096 || v1 == 8192) {
+            sub_145239a60(a2, a3); return;
+        }
+    } else {
+        v2 = *(uint32_u *)&g_149ab1ae8;
+        v3 = a2;
+        v4 = v3 + (uint64_t)g_149ab17e8;
+        v5 = *(uint8_t *)(g_149ab18e8 + v3) ^ *(uint8_t *)v4;
+        v6 = *(uint8_t *)((v2 << 8) + v4);
+        if ((v5 & v6) != 0) {
+            v7 = 4;
+        } else {
+            v7 = 0;
+        }
+        if ((*(uint8_t *)(g_149ab17e8 + ((v2 ^ 1) << 8) + v3) & v5) != 0) {
+            v8 = 8;
+        } else {
+            v8 = 0;
+        }
+        *(uint32_u *)a3 = v8 | v7;
+    }
+    return;
+}
+
+float sub_145239a60(uint64_t a1, void *a2)
+{
+    uint32_t v1, v2;
+
+    v1 = a1 - 4096;
+    if (v1 > 11) {
+        v2 = (uint32_t)a1 - 8192;
+        if (v2 > 3) {
+            return 0.0f;
+        }
+        switch ((uint64_t)v2) {
+        case 0:
+            return 0.0f * *(float_u *)&g_14a9e8890;
+        case 1:
+            return 0.0f * *(float_u *)&g_14a9e8894;
+        case 2:
+            break;
+        case 3:
+            return 1.0f;
+        default:
+            __unreachable();
+        }
+    } else {
+        switch ((uint64_t)v1) {
+        case 0: case 1: case 2: case 3: case 4: case 5: case 6: case 7:
+            break;
+        case 8: case 10: case 11:
+            return 0.0f;
+        case 9:
+            return -0.0f;
+        default:
+            __unreachable();
+        }
+    }
+    sub_1403ac700(a2);
+    return 0.0f;
+}

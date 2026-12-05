@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143ce9f00.h"
+#include "unsorted/143ce9ec0.h"
+
+int8_t sub_143ce9f00(uint32_t a1, uint32_t a2, void *a3)
+{
+    void *v1;
+    uint32_t local_1c;
+
+    v1 = (void *)sub_143ce9ec0(a1, a2);
+    if (v1 != NULL) {
+        VCALL(v1, 9)(v1, &local_1c);
+        *(uint32_u *)a3 = local_1c;
+    }
+    return v1 != NULL;
+}

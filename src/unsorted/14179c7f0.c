@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14179c7f0.h"
+#include "unsorted/1405618f0.h"
+
+void class_146622470__vf4(void)
+{
+    sub_14179c800(); return;
+}
+
+int8_t sub_14179c800(void)
+{
+    return *(float_u *)&g_14ab49f68 > 0.0f;
+}

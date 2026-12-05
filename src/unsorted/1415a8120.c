@@ -1,0 +1,43 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1415a8120.h"
+#include "unsorted/140003c10.h"
+#include "unsorted/140003c80.h"
+#include "unsorted/14013ff40.h"
+#include "unsorted/142bc7d00.h"
+#include "unsorted/145002800.h"
+
+void sub_1415a8120(struct s_1415a8120_0 *a1, uint32_t a2)
+{
+    struct s_14013ff40_0 *v1;
+    uint32_t v2, v3, v5;
+    uint64_t v4;
+    uint32_t local_2c;
+
+    v1 = (struct s_14013ff40_0 *)a1->f0x0_64;
+    if (v1 == NULL) {
+        return;
+    }
+    v2 = a1->f0x8_32;
+    if ((uint32_t)(int8_t)v2 == a2) {
+        return;
+    }
+    v3 = (v2 & 0xffffff00) | (uint8_t)a2;
+    a1->f0x8_32 = v3;
+    sub_14013ff40(v1, &local_2c);
+    if (a2 == -1) {
+        v4 = sub_142bc7d00(local_2c);
+        if (v4 == 0) {
+            v5 = 3;
+        } else {
+            v5 = *(uint32_u *)v4;
+        }
+    } else {
+        v5 = a2;
+    }
+    a1->f0x8_32 = (v3 & 0xffff00ff) | (uint16_t)(v5 << 8);
+    if ((uint8_t)v5 != (uint8_t)(v2 >> 8)) {
+        sub_145002800(v1, (uint32_t)(int8_t)(uint8_t)(v2 >> 8), (uint32_t)(int8_t)v5); return;
+    }
+    return;
+}

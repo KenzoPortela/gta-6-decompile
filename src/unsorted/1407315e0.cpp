@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1407315e0.h"
+#include "unsorted/140103630.h"
+#include "unsorted/1408f70f0.h"
+
+void class_14655d070::vf3(void *a2)
+{
+    this->sub_1407315f0(a2); return;
+}
+
+struct class_14655d070 *class_14655d070::sub_1407315f0(void *a2)
+{
+    uint64_t v1;
+
+    v1 = VCALL(a2, 2)(a2);
+    if ((uint32_t)v1 == (uint32_t)this->vt->vf2(this)) {
+        this->sub_1408f9fd0(a2);
+    }
+    return this;
+}

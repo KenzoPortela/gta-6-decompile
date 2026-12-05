@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1420b0ac0.h"
+#include "unsorted/14003aff0.h"
+#include "unsorted/141713b40.h"
+
+void sub_1420b0ac0(uint64_t a1, struct s_1420b0ac0_1 *a2)
+{
+    if (a2 != NULL) {
+        sub_141713b40(a2);
+        a2->f0x20_32 = 0;
+    }
+    return;
+}

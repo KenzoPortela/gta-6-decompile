@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143bf2c20.h"
+#include "unsorted/141f9cb60.h"
+#include "unsorted/1454bc500.h"
+
+void class_146340860__vf3(uint64_t a1, void *a2)
+{
+    struct s_143bf2c20_33 *v1;
+    uint16_t v2;
+
+    v1 = (struct s_143bf2c20_33 *)sub_1454bc500(*(uint32_u *)(*(uint64_u *)a2 + 156));
+    if (v1 != NULL) {
+        v2 = v1->f0x298_16;
+        if (((uint8_t)v2 & 0x20) == 0) {
+            v1->f0x298_16 = v2 | 0x20;
+        }
+    }
+    return;
+}

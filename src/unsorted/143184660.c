@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143184660.h"
+
+void *class_1463d19d0__vf67(uint64_t a1, void *a2)
+{
+    *(uint32_u *)a2 = 0x2778c70c;
+    return a2;
+}

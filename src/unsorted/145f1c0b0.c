@@ -1,0 +1,57 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145f1c0b0.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/1401ca7b0.h"
+#include "unsorted/1445c4280.h"
+
+void sub_145f1c0b0(struct s_145f1c0b0_0 *a1, uint64_t a2)
+{
+    uint64_t r8;
+    void *v1, *v4, *v6, *v7, *v8, *v10, *v12, *v14;
+    uint64_t v2, v3, v9, v13;
+    uint32_t v5, v11;
+
+    v1 = (void *)a1->f0x0_64;
+    v2 = a1->f0x8_64;
+    if (v2 != 1) {
+        v3 = a2 << 3;
+        v4 = *(ptr_u *)(v1 + v3);
+        if (v4 != NULL) {
+            v5 = *(uint32_u *)v4;
+            *(uint32_u *)v4 = v5 - 1;
+            if (v5 == 1) {
+                v6 = *(ptr_u *)&g_14abcc310;
+                v7 = *(ptr_u *)v6;
+                VTCALL(v7, 12)(v6, v4, v7, v1);
+                v2 = a1->f0x8_64;
+                v1 = (void *)a1->f0x0_64;
+            }
+        }
+        v8 = v1 + v3;
+        memmove(v8, v8 + 8, (~a2 + v2) << 3);
+        v9 = a1->f0x8_64 - 1;
+    } else {
+        v10 = *(ptr_u *)v1;
+        if (v10 != NULL) {
+            v11 = *(uint32_u *)v10;
+            *(uint32_u *)v10 = v11 - 1;
+            if (v11 == 1) {
+                v12 = *(ptr_u *)&g_14abcc310;
+                VCALL(v12, 12)(v12, v10, r8, v1);
+            }
+        }
+        if (a1->f0x10_64 >= 2) {
+            v13 = a1->f0x0_64;
+            if (v13 != 0) {
+                v14 = *(ptr_u *)&g_14abcc310;
+                VCALL(v14, 12)(v14, v13);
+                a1->f0x0_64 = 0;
+            }
+            a1->f0x10_64 = 0;
+        }
+        v9 = 0;
+    }
+    a1->f0x8_64 = v9;
+    return;
+}

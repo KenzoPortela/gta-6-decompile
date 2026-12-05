@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143dfc9e0.h"
+#include "unsorted/140095400.h"
+
+void sub_143dfc9e0(struct s_143dfc9e0_0 *a1)
+{
+    *(double_u *)a1->f0x8_64 = (double)*(int64_u *)*(uint64_u *)a1->f0x0_64 * 1.6666666666666667e-5;
+    return;
+}

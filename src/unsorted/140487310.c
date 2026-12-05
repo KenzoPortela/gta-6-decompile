@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140487310.h"
+#include "unsorted/140001000.h"
+#include "unsorted/144db5e10.h"
+
+void sub_140487310(struct s_140487310_0 *a1)
+{
+    sub_140487320(a1->f0x9c_32); return;
+}
+
+int8_t sub_140487320(uint32_t a1)
+{
+    uint8_t v1;
+
+    v1 = ((*(uint8_t *)(sub_144db6340(a1) + 1712) & 2) == 0) + 1;
+    return v1;
+}

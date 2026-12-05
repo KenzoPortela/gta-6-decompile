@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14042a0a0.h"
+#include "unsorted/1400042c0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_14042a0a0(struct s_14042a0a0_0 *a1, int32_t a2, uint32_t a3)
+{
+    void *v1, *v2;
+
+    v1 = (void *)a1->f0x0_64;
+    if (a2 == 0) {
+        v2 = NULL;
+    } else {
+        v2 = (void *)sub_144d9c140(1, (int64_t)a2);
+    }
+    if (a3 != 0) {
+        memcpy(v2, v1, a3);
+    }
+    if (v1 != NULL) {
+        sub_144d9c130(v1);
+    }
+    a1->f0xa_16 = a2;
+    a1->f0x0_64 = (uint64_t)v2;
+    return;
+}

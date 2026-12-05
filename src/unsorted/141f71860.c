@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141f71860.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/141a15460.h"
+#include "unsorted/144d9dab0.h"
+
+void class_1461df280__vf5(uint64_t a1, uint8_t a2)
+{
+    if (a2 == 0) {
+        sub_144d9dab0(&g_149e44458); return;
+    }
+    sub_140004b40(&g_149e44458); return;
+}

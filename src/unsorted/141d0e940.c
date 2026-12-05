@@ -1,0 +1,58 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141d0e940.h"
+#include "unsorted/14001ae10.h"
+#include "unsorted/14003ef50.h"
+#include "unsorted/1402150f0.h"
+#include "unsorted/14095c640.h"
+#include "unsorted/1417f48d0.h"
+#include "unsorted/141d0ea20.h"
+#include "unsorted/143e58230.h"
+#include "unsorted/143e583a0.h"
+#include "unsorted/145a8ddb0.h"
+
+void sub_141d0e940(void)
+{
+    struct s_141d0e940_32 *v1;
+    uint32_t v2;
+    uint64_t v3;
+    struct s_141d0e940_1 *v4;
+    void *v5;
+    uint8_t local_138[12];
+
+    if (*(uint32_u *)&g_147f4b644 != 0) {
+        v1 = *(ptr_u *)&g_147f4b648;
+        *(uint32_u *)local_138 = v1->f0x0_32;
+        *(uint64_u *)&local_138[4] = v1->f0x4_64;
+        sub_141d0ea20(local_138);
+        v2 = *(uint32_u *)&g_147f4b644;
+        v3 = v2 - 1;
+        if (v2 != 1) {
+            v4 = *(ptr_u *)&g_147f4b648;
+            v5 = (void *)v4 + v3 * 12;
+            v4->f0x8_32 = *(uint32_u *)(v5 + 8);
+            v4->f0x0_64 = *(uint64_u *)v5;
+        } else {
+            v3 = 0;
+        }
+        *(uint32_u *)&g_147f4b644 = v3;
+    }
+    if (*(uint32_u *)&g_14a210c54 != 0) {
+        if (*(uint32_u *)&g_14a210c50 == *(uint32_u *)&g_14abbef44) {
+            sub_145a8ddb0();
+        }
+    }
+    if (*(uint8_t *)&g_147f563ae != 0) {
+        sub_1417f48d0(local_138, 1);
+        sub_143e58230(local_138, 2048);
+    } else {
+        if (*(uint8_t *)&g_147f563ad == 0) {
+            return;
+        }
+        sub_1417f48d0(local_138, 1);
+        sub_143e583a0();
+    }
+    *(uint8_t *)&g_147f563ae = 0;
+    *(uint8_t *)&g_147f563ad = 0;
+    return;
+}

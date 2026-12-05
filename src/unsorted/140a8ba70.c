@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140a8ba70.h"
+#include "unsorted/140989c90.h"
+#include "unsorted/144f3aef0.h"
+
+void sub_140a8ba70(uint32_t a1)
+{
+    struct s_14098c330_0 *v1;
+
+    v1 = (struct s_14098c330_0 *)sub_144f3aef0(a1);
+    if (v1 != NULL) {
+        sub_140a8ba90(v1); return;
+    }
+    return;
+}
+
+void sub_140a8ba90(struct s_14098c330_0 *a1)
+{
+    sub_14098c330(a1); return;
+}

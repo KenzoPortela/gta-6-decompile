@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1419f92c0.h"
+
+float class_14625e700__vf175(void)
+{
+    return *(float_u *)&g_1477b2924;
+}

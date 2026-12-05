@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145848500.h"
+#include "unsorted/1436044c0.h"
+
+struct class_146478410 *class_146478410::ctor()
+{
+    this->vt = ((struct class_146478410_vtbl *)((void *)&g_146478410));
+    this->f0x8_8 = 1;
+    return this;
+}

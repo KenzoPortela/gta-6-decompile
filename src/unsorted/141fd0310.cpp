@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fd0310.h"
+#include "unsorted/140aca100.h"
+#include "unsorted/140aca120.h"
+
+uint128_t class_14634ce60::vf2(uint64_t a2, uint128_t a3)
+{
+    struct s_140aca120_1 *v1;
+
+    v1 = (struct s_140aca120_1 *)this->f0x28_64;
+    if (v1 == NULL) {
+        return 0x42340000;
+    }
+    return ((uint128_t)(((uint128_t (*)(FD_ANYARGS))sub_140aca120)(a3, v1)));
+}

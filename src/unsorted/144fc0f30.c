@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144fc0f30.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14003eee0.h"
+#include "unsorted/1420862f0.h"
+#include "unsorted/144fc0620.h"
+#include "unsorted/144fc0fb0.h"
+#include "unsorted/144fe0120.h"
+
+int32_t sub_144fc0f30(struct s_144fe0120_0 *a1, uint8_t a2, uint32_t a3)
+{
+    uint64_t v1;
+    struct s_144fe0120_0 *v2;
+    struct s_144fc0f30_32 *v3;
+    uint32_t v4;
+    void *v5;
+
+    v1 = a3;
+    v2 = (struct s_144fe0120_0 *)sub_144fc0fb0(a2, a3);
+    if (v2 == NULL) {
+        return 0;
+    }
+    if ((void *)v2 == a1) {
+        v3 = (struct s_144fc0f30_32 *)sub_144fc0920(a3);
+        if (v3 != NULL) {
+            v4 = v3->f0x14_32;
+            v5 = (void *)v3->f0x18_64;
+            if (((v5 == NULL) | (v4 == 0)) == 0) {
+                if ((*(uint8_t *)(v5 + (uint64_t)(v4 - 1) * 48 + 36) & 2) == 0) {
+                    return (v1 & 0xffffffffffffff00) | 1;
+                }
+            }
+        }
+    } else if ((uint8_t)sub_1420862f0(a1, v2, 1, __noarg) != 0) {
+        return (v1 & 0xffffffffffffff00) | 1;
+    }
+    return 0;
+}

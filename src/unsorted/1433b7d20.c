@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1433b7d20.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14006a130.h"
+#include "unsorted/141134ca0.h"
+#include "unsorted/141187220.h"
+#include "unsorted/144e6d7e0.h"
+
+int32_t class_1463fe230__vf4(uint64_t a1, struct s_1433b7d20_1 *a2)
+{
+    struct s_1433b7d20_32 *v1;
+    void *v2;
+    uint64_t v3;
+    struct s_1433b7d20_33 *v4;
+    uint8_t local_e8[190];
+
+    v1 = (struct s_1433b7d20_32 *)a2->f0x58_64;
+    if (v1 == NULL) {
+        return 0;
+    }
+    v2 = (void *)a2->f0x50_64;
+    if (v2 == NULL) {
+        return 0;
+    }
+    if ((v1->f0xd0_32 & 0x7ff) != 114) {
+        v3 = 0;
+    } else {
+        sub_141134ca0(local_e8);
+        v4 = (struct s_1433b7d20_33 *)sub_144e6ea00(a2, 0);
+        if (v4 != NULL) {
+            VCALL(v2, 109)(v2, v4, local_e8);
+        }
+        *(uint32_u *)&local_e8[152] = 0;
+        *(uint8_t *)&local_e8[189] = 1;
+        v3 = sub_141187220(local_e8, v4->f0x9c_32);
+    }
+    return v3;
+}

@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1411a15b0.h"
+#include "unsorted/140067750.h"
+#include "unsorted/140067900.h"
+
+int32_t class_146370990::vf3(void *a2, struct s_1411a15b0_2 *a3)
+{
+    struct s_1411a15b0_32 *v1;
+    uint64_t v2, v6;
+    uint16_t v3;
+    void *v4, *v8;
+    uint32_t v5;
+    int32_t v7, v9;
+
+    v1 = (struct s_1411a15b0_32 *)a3->f0x8_64;
+    v2 = *(uint64_u *)a2;
+    v3 = v1->f0x20_16;
+    if (v3 != 0) {
+        v4 = (void *)v1->f0x18_64;
+        v5 = 2 - (uint32_t)this->f0x40_8;
+        v6 = 0;
+        v7 = 0;
+        for (;;) {
+            v8 = ((char *)(v4)) + v6;
+            if (*(uint32_u *)(((char *)(v8)) + 72) == v5) {
+                v7 = v7 + *(uint32_u *)(((char *)(v8)) + 48);
+            }
+            v6 = v6 + 80;
+            if ((uint64_t)((uint32_t)v3 << 4) * 5 == v6) {
+                v9 = v2 == 0 ? (uint32_t)72 : 96;
+                return v7 < v9 ? v7 : v9;
+            }
+        }
+    }
+    v7 = 0;
+    v9 = v2 == 0 ? (uint32_t)72 : 96;
+    return v7 < v9 ? v7 : v9;
+}

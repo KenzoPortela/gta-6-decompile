@@ -1,0 +1,29 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145e8e8e0.h"
+#include "unsorted/1406d14d0.h"
+
+void sub_145e8e8e0(void)
+{
+    sub_1406d14d0(&g_146dd44f0); return;
+}
+
+void sub_145e8e8f0(void)
+{
+    sub_1406d14d0(&g_146dd4510); return;
+}
+
+void sub_145e8e900(void)
+{
+    sub_1406d14d0(&g_146dd4530); return;
+}
+
+void sub_145e8e910(void)
+{
+    sub_1406d14d0(&g_146dd4550); return;
+}
+
+void sub_145e8e920(void)
+{
+    sub_1406d14d0(&g_146dd4570); return;
+}

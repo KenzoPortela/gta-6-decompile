@@ -1,0 +1,37 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_141413c90_38 s_14033e820_38
+#define s_141413c90_32 s_140001550_32
+#define s_141413c90_35 s_140003a10_33
+#define s_141413c90_36 s_140064630_40
+#define s_141413c90_37 s_140003a10_33
+#define s_141413c90_39 s_140003a10_33
+#define s_141413c90_40 s_140003a10_33
+#define s_141413c90_41 s_1400095e0_35
+#define s_141413c90_42 s_140003a10_33
+#define s_141413c90_43 s_140003a10_33
+#define s_141413c90_44 s_140003a10_33
+#define s_141413c90_45 s_140003a10_33
+#define s_141413c90_46 s_140003a10_33
+#define s_141413c90_47 s_140038110_0
+#define s_141413c90_48 s_140003a10_33
+#define s_141413c90_49 s_140003a10_33
+#define s_141413c90_50 s_140003a10_33
+#define s_141413c90_51 s_140003a10_33
+#define s_141413c90_52 s_140096f50_165
+
+#define s_141413c90_0 class_1462e6510
+#define s_141413c90_34 class_14651c380
+#define s_141413c90_33 class_14653e240
+
+#define s_141413c90_0 class_1462e6510
+struct class_1462e6510;
+
+void sub_141413c90(struct s_141413c90_0 *a1, uint8_t a2);
+
+#ifdef __cplusplus
+}
+#endif

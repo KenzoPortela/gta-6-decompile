@@ -1,0 +1,52 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141a673e0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/144e6d7e0.h"
+#include "unsorted/1452da260.h"
+
+void class_1463644a0::vf19(struct s_14004dc20_0 *a2)
+{
+    uint64_t v1, v4, v5, v8, v9;
+    uint16_t v2, v6;
+    void *v3, *v7;
+
+    v1 = sub_141a67460(this->f0x8_32, a2);
+    if (v1 == 0) {
+        return;
+    }
+    v2 = this->f0x18_16;
+    if (v2 != 0) {
+        v3 = (void *)this->f0x10_64;
+        v4 = 0;
+        do {
+            v5 = v4 + 4;
+            *(uint32_u *)(v1 + ((uint64_t)*(uint32_u *)(((char *)(v3)) + v4) << 2) + 7432) = *(uint32_u *)&g_14abbef40;
+            v4 = v5;
+        } while ((uint32_t)v2 << 2 != v4);
+    }
+    v6 = this->f0x28_16;
+    if (v6 != 0) {
+        v7 = (void *)this->f0x20_64;
+        v8 = 0;
+        for (;;) {
+            v9 = v8 + 4;
+            *(uint32_u *)(v1 + ((uint64_t)*(uint32_u *)(((char *)(v7)) + v8) << 2) + 7432) = 0;
+            if ((uint32_t)v6 << 2 == v9) break;
+            v8 = v9;
+        }
+    }
+    return;
+}
+
+uint64_t sub_141a67460(uint32_t a1, struct s_14004dc20_0 *a2)
+{
+    struct s_1452da260_0 *v1;
+
+    v1 = (struct s_1452da260_0 *)sub_144e6ea00(a2, a1);
+    if (v1 == NULL) {
+        return 0;
+    }
+    return ((uint64_t)(sub_1452da260(v1)));
+}

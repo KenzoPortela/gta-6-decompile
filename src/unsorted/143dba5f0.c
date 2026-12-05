@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143dba5f0.h"
+#include "unsorted/145972bb0.h"
+#include "unsorted/145efdbe0.h"
+
+int32_t sub_143dba5f0(void)
+{
+    uint64_t rsi;
+    uint64_t v1;
+
+    if (*(uint8_t *)&g_14984561c == 1) {
+        v1 = sub_145972bb0();
+        if ((uint8_t)sub_145efdbe0((uint32_t)v1) == 0) {
+            __trap("bp");
+        }
+    }
+    return (rsi & 0xffffffffffffff00) | 1;
+}

@@ -1,0 +1,119 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14183b5b0.h"
+#include "unsorted/140019da0.h"
+#include "unsorted/14001ae10.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/1400535c0.h"
+#include "unsorted/1400c7b50.h"
+#include "unsorted/1400c7ff0.h"
+#include "unsorted/14019bf70.h"
+#include "unsorted/14019c160.h"
+#include "unsorted/140dab790.h"
+#include "unsorted/144da42e0.h"
+#include "unsorted/144df2420.h"
+#include "unsorted/144f838a0.h"
+#include "unsorted/14505b090.h"
+#include "unsorted/14505b0d0.h"
+#include "unsorted/145218550.h"
+
+void sub_14183b5b0(struct s_14183b5b0_0 *a1)
+{
+    uint8_t v1;
+    uint64_t v2, v3, v5;
+    void *v4;
+    uint8_t local_8c[12];
+    uint8_t local_80[12];
+    uint64_t local_70;
+
+    v1 = a1->f0x5f4_8;
+    if (v1 == 1) {
+        QueryPerformanceCounter(&local_70);
+        *(uint64_u *)&local_8c[4] = local_70;
+    }
+    if (a1->f0x608_8 != 0) {
+        v2 = 0;
+        v3 = 0;
+        v4 = (void *)a1 + 8;
+        do {
+            *(uint64_u *)local_80 = a1->f0x600_64 + v2;
+            *(uint32_u *)&local_80[8] = 8;
+            v5 = (uint64_t)a1 + (v3 << 3) + 456;
+            sub_140019da0(*(uint32_u *)(*(uint64_u *)v5 + 1712), local_8c);
+            sub_14183b6d0(&local_70, v4, (void *)a1 + 1096, (void *)a1 + 560, *(uint32_u *)local_8c, local_80);
+            sub_14183b710(*(uint64_u *)v5, &local_70);
+            v3 = v3 + 1;
+            v2 = v2 + 8320;
+            v4 = v4 + 64;
+        } while (v3 < a1->f0x608_8);
+    }
+    if (v1 != 0) {
+        QueryPerformanceCounter(&local_70);
+        a1->f0x5e8_64 = a1->f0x5e8_64 + (local_70 - *(uint64_u *)&local_8c[4]);
+    }
+    return;
+}
+
+struct s_14183b6d0_0 *sub_14183b6d0(struct s_14183b6d0_0 *a1, void *a2, void *a3, void *a4, uint32_t a5, uint64_t a6)
+{
+    struct s_14183b6d0_32 *v1;
+    uint32_t v2, v3;
+
+    v1 = (struct s_14183b6d0_32 *)a6;
+    v2 = a5;
+    a1->f0x0_64 = (uint64_t)a2;
+    a1->f0x8_64 = (uint64_t)a3;
+    a1->f0x10_64 = (uint64_t)a4;
+    a1->f0x18_32 = v2;
+    a1->f0x20_64 = 0;
+    a1->f0x28_32 = 0;
+    v3 = v1->f0x8_32;
+    a1->f0x20_64 = v1->f0x0_64;
+    a1->f0x28_32 = v3;
+    return a1;
+}
+
+void sub_14183b710(struct s_14183b710_0 *a1, struct s_14183b710_1 *a2)
+{
+    void *v1, *v3, *v9, *v12;
+    struct s_14505b2f0_0 *v2;
+    struct s_14183b710_34 *v4;
+    uint64_t v5, v7;
+    uint32_t v6;
+    struct s_14183b710_36 *v8;
+    uint8_t v10;
+    struct s_14183b710_32 *v11;
+    uint8_t local_46[1];
+    uint8_t local_45[1];
+    uint8_t local_44[12];
+
+    a1->f0x6c0_8 = a1->f0x6c0_8 & 0xfb;
+    v1 = (void *)a1 + 376;
+    sub_144f838a0(v1);
+    sub_140dab9b0(a1->f0x690_64);
+    v2 = (struct s_14505b2f0_0 *)sub_144df8960(v1);
+    sub_14505b2f0(v2, a2->f0x20_64, a2->f0x28_32);
+    v3 = (void *)sub_145218550(a1->f0x28_64, a1->f0x428_64);
+    v4 = (struct s_14183b710_34 *)a2->f0x8_64;
+    v5 = VCALL(v3, 2)(v3);
+    v6 = v4->f0x10_32;
+    v7 = sub_14505db30(v6, v4->f0x18_64, (uint32_t)v5);
+    if ((uint8_t)sub_144da4370(((uint64_t)v6 & 0xffffffffffffff00) | *(uint8_t *)(*(uint64_u *)&g_14ab7ef10 + 566)) == 0) {
+        v8 = (struct s_14183b710_36 *)sub_144df8430(v1);
+    } else {
+        v8 = (struct s_14183b710_36 *)sub_144df8430(v1);
+        sub_145060b70(v8, v1, v7 + 16, a2->f0x0_64, 0, a1->f0x6bc_32, 0);
+        sub_14505b410((void *)a1 + 136, v1, a2->f0x0_64);
+    }
+    sub_14505b2b0(v8->f0x4_32, v8->f0x8_64, 1);
+    v9 = *(ptr_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152);
+    sub_14505b6f0((void *)a1 + 136, v1, *(uint64_u *)(*(uint64_u *)(v9 + ((uint64_t)*(uint8_t *)(v9 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 40));
+    v10 = (uint8_t)sub_144da4370((__clobbered_rcx & 0xffffffffffffff00) | *(uint8_t *)(*(uint64_u *)&g_14ab7ef10 + 578));
+    sub_14019bf70(local_44, v3, a1->f0x6bc_32, a1->f0x6b0_32, v10);
+    v11 = (struct s_14183b710_32 *)a1->f0x690_64;
+    v12 = *(ptr_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152);
+    sub_14505b760(*(uint64_u *)(*(uint64_u *)(v12 + ((uint64_t)*(uint8_t *)(v12 + *(uint8_t *)&g_14abc3b50 + 192) << 3) + 16) + 128), local_45);
+    sub_14505b090(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152), local_46);
+    VCALL(v11, 8)(v11, v7, v1, a2->f0x10_64, local_44, local_46, 0, local_45);
+    return;
+}

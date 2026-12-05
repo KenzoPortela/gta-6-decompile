@@ -1,0 +1,51 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1441a7ee0.h"
+#include "unsorted/140004380.h"
+#include "unsorted/140019da0.h"
+#include "unsorted/140187c20.h"
+#include "unsorted/141b12140.h"
+#include "unsorted/141b7b630.h"
+#include "unsorted/1441a7fd0.h"
+
+void sub_1441a7ee0(uint32_t a1, void *a2, uint32_t a3, uint64_t a4)
+{
+    uint64_t v1;
+    struct s_1441a7ee0_32 *v2;
+    uint32_t local_3c;
+
+    if (a1 == 0) {
+        return;
+    }
+    v1 = 0;
+    for (;;) {
+        v2 = *(ptr_u *)(a2 + v1);
+        sub_140019da0(*(uint32_u *)v2->f0x0_64, &local_3c);
+        if (local_3c == a3) break;
+        v1 = v1 + 8;
+        if ((uint64_t)a1 << 3 == v1) {
+            return;
+        }
+    }
+    sub_1441a7f60(v2->f0xc_32, v2->f0x10_64, a4); return;
+}
+
+int8_t sub_1441a7f60(uint32_t a1, void *a2, uint64_t a3)
+{
+    uint8_t local_45;
+    uint32_t local_44;
+    uint8_t local_40[24];
+    uint8_t local_28[32];
+
+    *(ptr_u *)local_40 = &local_44;
+    *(ptr_u *)&local_40[8] = &local_45;
+    *(uint64_u *)&local_40[16] = a3;
+    local_44 = 0x3ae2eb4c;
+    local_45 = 0;
+    *(ptr_u *)local_28 = local_40;
+    *(ptr_u *)&local_28[8] = (void *)sub_1441a7fd0;
+    *(ptr_u *)&local_28[16] = (void *)sub_141b7b630;
+    *(ptr_u *)&local_28[24] = (void *)sub_140004380;
+    sub_141b12140(a1, a2, local_28, 1);
+    return local_45;
+}

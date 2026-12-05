@@ -1,0 +1,34 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140355c00.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/140355c70.h"
+
+uint64_t sub_140355c00(uint32_t a1, void *a2, uint64_t a3)
+{
+    uint64_t v1, v3, v4;
+    void *v2, *v6;
+    struct s_140355c00_32 *v5;
+
+    if (a1 == 0) {
+        v1 = 0;
+        v2 = a2;
+    } else {
+        v1 = a1;
+        v3 = v1 << 3;
+        v2 = a2;
+        v4 = v3;
+        do {
+            v5 = *(ptr_u *)v2;
+            if ((uint8_t)sub_140355c70(v5->f0xc_32, v5->f0x10_64, a3) != 0) {
+                v6 = a2 + (v1 << 3);
+                return ((uint64_t)v6 & 0xffffffffffffff00) | (uint8_t)(v2 != v6);
+            }
+            v2 = v2 + 8;
+            v4 = v4 - 8;
+        } while (v4 != 0);
+        v2 = a2 + v3;
+    }
+    v6 = a2 + (v1 << 3);
+    return ((uint64_t)v6 & 0xffffffffffffff00) | (uint8_t)(v2 != v6);
+}

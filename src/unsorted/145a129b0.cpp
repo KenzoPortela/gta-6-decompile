@@ -1,0 +1,23 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145a129b0.h"
+#include "unsorted/1419181c0.h"
+#include "unsorted/144caee30.h"
+#include "unsorted/14579e940.h"
+
+void sub_145a129b0(uint64_t a1, struct class_14671f9d0 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_14671f9d0 *)(a2))->ctor(); return;
+}
+
+struct class_14671f9d0 *class_14671f9d0::ctor()
+{
+    this->vt = ((struct class_14671f9d0_vtbl *)((void *)&g_14671f9d0));
+    this->f0x8_64 = (uint64_t)&g_146720420;
+    this->f0x10_32 = 0;
+    this->f0x18_64 = 0;
+    return this;
+}

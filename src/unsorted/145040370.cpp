@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145040370.h"
+#include "unsorted/14001b0b0.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/1400715f0.h"
+#include "unsorted/145097b50.h"
+
+void class_1465e67d0::vf27(struct s_1400715f0_34 *a2, struct s_145097b50_2 *a3)
+{
+    struct s_145040370_32 *v1;
+
+    v1 = (struct s_145040370_32 *)this->f0x28_64;
+    if (v1->f0x28_32 == 13) {
+        VCALL(v1, 7)(v1, a2, a3); return;
+    }
+    sub_145097b50(a2, v1, a3); return;
+}

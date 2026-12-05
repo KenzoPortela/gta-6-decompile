@@ -1,0 +1,45 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1454f4750.h"
+#include "unsorted/14012c410.h"
+#include "unsorted/1408661b0.h"
+#include "unsorted/145046490.h"
+
+struct s_1454f4750_16 *sub_1454f4750(struct s_1454f4750_0 *a1, void *a2, void *a3)
+{
+    struct s_1454f4750_16 *v1;
+    struct s_1454f4750_32 *v2;
+    uint64_t v3, v4, v6;
+    bool v5;
+
+    v1 = (struct s_1454f4750_16 *)a1->f0x8_64;
+    if (v1 != NULL) {
+        a1->f0x8_64 = 0;
+    } else {
+        v2 = (struct s_1454f4750_32 *)a1->f0x20_64;
+        v3 = v2->f0x10_64;
+        for (;;) {
+            v1 = (struct s_1454f4750_16 *)(v2->f0x8_64 + ((uint32_t)v3 & 0x1ffff) * v2->f0x18_32);
+            v4 = v2->f0x10_64;
+            v5 = v3 == v4;
+            v2->f0x10_64 = v5 ? (*(uint32_u *)v1 & 0x1ffff) | (((v3 + 0x20000) & 0x3fffe0000) | (v3 & 0xfffffffc00000000)) : v4;
+            if (v3 != v4) {
+                v3 = v5 ? v3 : v4;
+            } else {
+                break;
+            }
+        }
+        v6 = v2->f0x0_64 + (uint32_t)((int64_t)((uint64_t)v1 - v2->f0x8_64) / v2->f0x18_32);
+        *(uint8_t *)v6 = *(uint8_t *)v6 | 1;
+        *(v256_u *)&v1->f0x20_64 = v256(0, 0, 0, 0);
+        *(v256_u *)v1 = v256(0, 0, 0, 0);
+    }
+    v1->f0x20_64 = 0;
+    v1->f0x30_64 = (uint64_t)a3;
+    v1->f0x38_64 = 0;
+    v1->f0x28_16 = 1;
+    *(v256_u *)v1 = *(v256_u *)a2;
+    sub_145046490(a1, a1->f0x0_64, v1);
+    a1->f0x10_32 = a1->f0x10_32 + 1;
+    return v1;
+}

@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145d65b20.h"
+#include "unsorted/14360db80.h"
+#include "unsorted/1457429e0.h"
+
+void sub_145d65b20(uint64_t a1, struct class_146479640 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    a2->f0x8_32 = 0;
+    a2->vt = (void *)&g_146479640;
+    sub_1457429e0((void *)a2 + 16);
+    sub_1457429e0((void *)a2 + 28); return;
+}

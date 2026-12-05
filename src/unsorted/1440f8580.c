@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1440f8580.h"
+#include "unsorted/14003c8e0.h"
+#include "unsorted/140769500.h"
+#include "unsorted/140bb09f0.h"
+
+int32_t sub_1440f8580(void)
+{
+    uint64_t rsi;
+    uint32_t v1;
+
+    if (*(uint64_u *)&g_14ab56e38 == 0) {
+        v1 = 0;
+    } else {
+        if ((uint8_t)sub_140769500() == 0) {
+            return sub_140bb0ad0();
+        }
+        v1 = (rsi & 0xffffffffffffff00) | 1;
+    }
+    return v1;
+}

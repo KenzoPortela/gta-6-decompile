@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144a46120.h"
+#include "unsorted/1401d5fa0.h"
+#include "unsorted/1403f7e30.h"
+#include "unsorted/141a753f0.h"
+
+void class_1465304f0::class_1466ca4b0__deleting_dtor_thunk(uint32_t a2)
+{
+    ((struct class_1466ca4b0 *)((struct class_1466ca4b0 *)((uint64_t)this - 256)))->deleting_dtor(a2); return;
+}

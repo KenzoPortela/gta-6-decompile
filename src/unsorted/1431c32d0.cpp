@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1431c32d0.h"
+#include "unsorted/140428560.h"
+#include "unsorted/141c16610.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1431c32d0(void)
+{
+    struct class_1463d8690 *v1;
+
+    v1 = (struct class_1463d8690 *)sub_144d9c160(464);
+    if (v1 != NULL) {
+        ((struct class_1463d5c40 *)((struct class_1463d5c40 *)v1))->ctor();
+        v1->vt = ((struct class_1463d8690_vtbl *)((void *)&g_1463d8690));
+    }
+    return;
+}

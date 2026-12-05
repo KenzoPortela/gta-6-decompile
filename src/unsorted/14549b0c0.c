@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14549b0c0.h"
+
+void sub_14549b0c0(void *a1)
+{
+    struct s_14549b0c0_32 *v1;
+    uint32_t v2;
+    uint64_t v3;
+
+    v1 = *(ptr_u *)a1;
+    v2 = v1->f0xf8c_32;
+    if ((int32_t)v2 < 1) {
+        return;
+    }
+    v3 = 0;
+    do {
+        if (*(uint8_t *)(a1 + v3 + 0x9628) == 1) {
+            *(uint8_t *)(*(uint64_u *)(v1->f0xf90_64 + (v3 << 3)) + 114) = 0;
+        }
+        v3 = v3 + 1;
+    } while ((v2 < 16 ? v2 : 16) != v3);
+    return;
+}

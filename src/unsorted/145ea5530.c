@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ea5530.h"
+#include "unsorted/141166db0.h"
+
+void sub_145ea5530(void)
+{
+    *(uint64_u *)&g_14ab56570 = 127;
+    *(uint64_u *)&g_14ab56568 = 0xffffffff00000000;
+    *(uint32_u *)&g_14ab56578 = 0;
+    *(uint32_u *)&g_14ab56584 = 1000;
+    return;
+}

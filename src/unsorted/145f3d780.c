@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145f3d780.h"
+#include "__w/1/s/Source/Shared/global_state.h"
+#include "unsorted/140302d90.h"
+
+void sub_145f3d780(uint64_t a1, struct s_145f3d780_1 *a2)
+{
+    sub_1455f5c00(a2->f0x1a0_64 + 56); return;
+}

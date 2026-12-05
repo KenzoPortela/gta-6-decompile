@@ -1,0 +1,54 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1427de7f0.h"
+#include "unsorted/140008d70.h"
+#include "unsorted/140863ea0.h"
+#include "unsorted/1427de780.h"
+#include "unsorted/1428ad490.h"
+#include "unsorted/14402c550.h"
+
+void class_1462f0760__vf1(uint64_t a1, void *a2)
+{
+    uint32_t v1;
+    uint32_t local_18;
+    uint32_t local_14;
+
+    sub_1427de8b0(&local_14);
+    v1 = *(uint32_u *)a2;
+    if (local_14 != v1) {
+        local_18 = v1;
+        sub_14402c660(((uint64_t)((struct class_146209118 *)__noarg)), &local_18);
+    }
+    return;
+}
+
+void class_1462f0760__vf2(uint64_t a1, void *a2)
+{
+    sub_1427de8b0(a2);
+    return;
+}
+
+void class_1462f0760::vf9()
+{
+    uint32_t v1;
+
+    v1 = (uint32_t)sub_1428bc440();
+    this->f0x20_32 = v1;
+    if (v1 == 1) {
+        if ((uint8_t)sub_1428bc0b0() == 0) {
+            this->f0x20_32 = 2;
+        }
+    }
+    return;
+}
+
+uint64_t sub_1427de890(struct s_1427de890_0 *a1)
+{
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140864100)(a1, a1->f0x20_32 == 0 ? (uint32_t)0x4bcd2941 : 0x728e4b44)));
+}
+
+void sub_1427de8b0(void *a1)
+{
+    *(uint32_u *)a1 = *(uint32_u *)&g_146919190;
+    return;
+}

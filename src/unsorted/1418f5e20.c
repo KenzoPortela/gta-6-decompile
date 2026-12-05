@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1418f5e20.h"
+#include "unsorted/14001ae10.h"
+
+void sub_1418f5e20(uint64_t a1, struct s_1418f5e30_0 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    sub_1418f5e30(a2); return;
+}
+
+struct s_1418f5e30_0 *sub_1418f5e30(struct s_1418f5e30_0 *a1)
+{
+    a1->f0x0_64 = 0x4120000000000000;
+    a1->f0x8_32 = 0;
+    return a1;
+}

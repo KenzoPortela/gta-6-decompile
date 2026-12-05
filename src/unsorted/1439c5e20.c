@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1439c5e20.h"
+#include "unsorted/143981e50.h"
+#include "unsorted/144e6a3a0.h"
+#include "unsorted/144e6a930.h"
+
+void sub_1439c5e20(void)
+{
+    sub_144e6a930(&g_149099780, 0, 7, 0);
+    sub_144e6a930(&g_149099780, 1, 7, 0);
+    sub_144e6a930(&g_149099780, 2, 7, 0);
+    sub_144e6a930(&g_149099780, 3, 7, 0);
+    sub_144e6a4b0(&g_149099780, 0xffffffff); return;
+}

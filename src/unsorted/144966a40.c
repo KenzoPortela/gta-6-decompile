@@ -1,0 +1,36 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144966a40.h"
+#include "unsorted/140095400.h"
+#include "unsorted/1401175d0.h"
+#include "unsorted/1443652e0.h"
+
+uint64_t sub_144966a40(uint32_t a1)
+{
+    uint64_t local_10;
+
+    sub_144365470(a1, &local_10);
+    return local_10;
+}
+
+void sub_144966a60(struct s_144966a60_0 *a1)
+{
+    uint64_t v1, v3, v4, v5;
+    struct s_144966a60_32 *v2;
+    uint64_t local_10;
+
+    v1 = *(uint64_u *)&g_14abce178;
+    v2 = *(ptr_u *)a1->f0x0_64;
+    local_10 = (uint64_t)v2;
+    if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
+        v3 = *(uint64_u *)&g_14abce1e8;
+        v4 = (uint64_t)&local_10 - v3;
+        if (((v4 > 0xffffff) | ((uint64_t)&local_10 < v3)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
+            v2 = (struct s_144966a60_32 *)local_10;
+        }
+    }
+    v5 = sub_144966a40(*(uint32_u *)(v2->f0x10_64 + 40));
+    *(uint64_u *)a1->f0x8_64 = v5;
+    return;
+}

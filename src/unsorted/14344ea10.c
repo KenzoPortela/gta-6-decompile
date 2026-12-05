@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14344ea10.h"
+#include "unsorted/140d7b100.h"
+#include "unsorted/141457ba0.h"
+
+int32_t sub_14344ea10(void *a1, void *a2)
+{
+    uint64_t v1;
+    struct s_14344ea10_32 *v2;
+
+    v1 = VCALL(a2, 57)(a2);
+    if (v1 == 0) {
+        return 0;
+    }
+    v2 = *(ptr_u *)a1;
+    return sub_141457ba0(v2->f0x39c_32, v2->f0x3a0_64, v1);
+}

@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1418fb860.h"
+#include "unsorted/140bf6040.h"
+
+void class_14659f150::vf28(uint64_t a2, uint64_t a3, struct s_1418fb860_3 *a4)
+{
+    uint64_t v1;
+
+    v1 = *(uint64_u *)(a4->f0x8_64 + 16);
+    this->vt->vf19(this, v1 + this->f0x8_64, this->f0x10_64 + v1, a4); return;
+}

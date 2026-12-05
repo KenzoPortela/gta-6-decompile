@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1412b7e10.h"
+
+uint64_t sub_1412b7e10(uint64_t a1, uint8_t a2)
+{
+    if (a2 != 3 && a2 != 1) {
+        a1 = 0;
+    }
+    return a1;
+}

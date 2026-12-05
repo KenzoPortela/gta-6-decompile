@@ -1,0 +1,59 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fd04d0.h"
+#include "unsorted/1400682f0.h"
+#include "unsorted/1400b1120.h"
+#include "unsorted/14013d990.h"
+
+void sub_141fd04d0(struct s_141fd04d0_0 *a1)
+{
+    uint64_t r15;
+    uint64_t v1, v4, v7, v9, v15;
+    void *v2, *v5;
+    uint32_t v3, v6, v8, v10, v11, v13, v14;
+    uint8_t v12;
+    uint8_t local_50[16];
+
+    if (a1->f0x10_16 == 0) {
+        return;
+    }
+    v1 = 0;
+    do {
+        v2 = (void *)a1->f0x8_64;
+        v3 = *(uint32_u *)&g_149fefaf8;
+        v4 = v1 << 2;
+        v5 = v2 + v4;
+        if (v3 != 0) {
+            v6 = *(uint32_u *)v5;
+            if (v6 != 0) {
+                v7 = *(uint64_u *)&g_149fefb00;
+                v8 = v3 - 1;
+                v9 = v6 & v8;
+                v10 = *(uint32_u *)(v7 + (v9 << 3));
+                r15 = (r15 & 0xffffffffffffff00) | (uint8_t)(v10 != 0);
+                if (v10 != 0 && v10 != v6) {
+                    do {
+                        v9 = (uint32_t)((v7 + 8 + (v9 << 3) - v7) >> 3) & v8;
+                        v11 = *(uint32_u *)(v7 + (v9 << 3));
+                        v12 = v11 != 0;
+                        r15 = (r15 & 0xffffffffffffff00) | v12;
+                    } while ((v12 & (v11 != v6)) != 0);
+                }
+                if ((uint8_t)r15 != 0) goto continue_b9;
+            }
+        }
+        v13 = *(uint32_u *)&g_147c23878;
+        *(uint32_u *)&g_147c23878 = v13 + 1;
+        sub_14013dc10(&g_149fefaf8, local_50, v5);
+        *(uint32_u *)(*(uint64_u *)local_50 + ((uint64_t)*(uint32_u *)&local_50[12] << 3) + 4) = v13;
+        v2 = (void *)a1->f0x8_64;
+        r15 = v13;
+    continue_b9:
+        sub_14013dc10(&g_149fefaf8, local_50, v2 + v4);
+        v1 = v1 + 1;
+        v14 = *(uint32_u *)(*(uint64_u *)local_50 + ((uint64_t)*(uint32_u *)&local_50[12] << 3) + 4);
+        v15 = (uint64_t)a1 + ((uint64_t)(v14 >> 5) << 2) + 24;
+        *(uint32_u *)v15 = *(uint32_u *)v15 | ((uint32_t)1 << ((uint8_t)v14 & 0x1f));
+    } while (v1 < a1->f0x10_16);
+    return;
+}

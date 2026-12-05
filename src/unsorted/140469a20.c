@@ -1,0 +1,82 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140469a20.h"
+#include "unsorted/14001cc30.h"
+
+void sub_140469a20(void *a1, void *a2, int32_t a3)
+{
+    uint32_t v1, v3, v5, v7, v8, v10, v11, v14, v15, v16, v17, v18, v19, v20;
+    void *v2, *v6, *v12;
+    struct s_140469a20_32 *v4;
+    uint128_t v9, v13;
+    uint64_t v21;
+
+    if (a1 == NULL) {
+        v1 = 0;
+    } else {
+        v2 = a1 + ((int64_t)a3 << 2);
+        v3 = *(uint32_u *)(v2 + 72);
+        *(uint32_u *)a2 = v3;
+        if (v3 != 0) {
+            return;
+        }
+        v4 = *(ptr_u *)&g_148d47538;
+        v5 = v4->f0x10_32;
+        if (v5 == 0) {
+            v6 = (void *)v4->f0x18_64;
+            v7 = v5 << 4;
+        } else {
+            v8 = *(uint32_u *)(v2 + 8);
+            v6 = (void *)v4->f0x18_64;
+            v9 = (uint8_t)v8 & 0x7f;
+            v10 = v8 >> 7;
+            for (;;) {
+                v11 = v10 & (v5 - 1);
+                v12 = v6 + (uint64_t)v11 * 1424;
+                v13 = *(uint128_t *)v12;
+                v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+                if (v14 != 0) {
+                    v15 = (uint16_t)v14;
+                    do {
+                        v16 = ctz32(v15);
+                        if (*(uint32_u *)(v12 + 16 + (uint64_t)v16 * 88) != v8) goto continue_140469aa8;
+                        v17 = v16 | (v11 << 4);
+                        if (v17 == -1) {
+                            v7 = v5 << 4;
+                            goto L_b12;
+                        }
+                        v18 = v5 << 4;
+                        if (v17 == v18) {
+                            v7 = v17;
+                            goto L_b12;
+                        }
+                        v7 = v17;
+                        for (;;) {
+                            if (!sub_overflow_s8(0, *(uint8_t *)(v6 + (uint64_t)(v7 >> 4) * 1424 + (v7 & 0xf)))) goto L_b12;
+                            v19 = v7 + 1;
+                            if (v18 == v19) {
+                                v7 = v18;
+                                goto L_b12;
+                            }
+                            v7 = v19;
+                        }
+                    continue_140469aa8:
+                        v20 = (v15 - 1) & v15;
+                        v15 = v20;
+                    } while (v15 != 0);
+                }
+                if (movemask8x16(v_select8x16(v13, v_neg8x16(v13), v13) & v_ne8x16(v13, 0)) != 0) break;
+                v10 = v11 + 1;
+            }
+            v7 = v5 << 4;
+        }
+    L_b12:
+        v21 = (uint64_t)(v7 >> 4) * 1424 + (v7 & 0xf) * 88;
+        if (v21 == (uint64_t)(v5 & 0xfffffff) * 1424) {
+            return;
+        }
+        v1 = *(uint32_u *)(v6 + (v21 + 16) + 80);
+    }
+    *(uint32_u *)a2 = v1;
+    return;
+}

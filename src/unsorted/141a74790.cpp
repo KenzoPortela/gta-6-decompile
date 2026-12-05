@@ -1,0 +1,47 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141a74790.h"
+#include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
+#include "unsorted/1404874f0.h"
+#include "unsorted/140bd38a0.h"
+#include "unsorted/140df0230.h"
+#include "unsorted/14186f180.h"
+
+void *sub_141a74790(void *a1, struct s_141a74790_1 *a2)
+{
+    void *v1;
+    struct class_146728580 *v2;
+    struct class_146732110 *v3;
+    struct class_146729cc0 *v4;
+
+    v1 = (void *)a2->f0x48_64;
+    v2 = (struct class_146728580 *)VCALL(v1, 10)(v1, 216, 0);
+    if (v2 != NULL) {
+        ((struct class_146728580 *)(v2))->ctor_19(a2);
+    }
+    *(ptr_u *)a1 = v2;
+    v3 = (struct class_146732110 *)VCALL(v1, 10)(v1, 248, 0);
+    if (v3 != NULL) {
+        ((struct class_146732110 *)(v3))->ctor(a2);
+    }
+    sub_140bd81c0(((struct class_146728ed0 *)(v2)), ((struct class_146728ed0 *)(v3)));
+    v4 = (struct class_146729cc0 *)VCALL(v1, 10)(v1, 80, 0);
+    if (v4 != NULL) {
+        ((struct class_146729cc0 *)(v4))->ctor(v2);
+    }
+    return a1;
+}
+
+struct class_146732110 *class_146732110::ctor(struct class_14663eae8 *a2)
+{
+    ((struct class_1467282b0 *)((struct class_1467282b0 *)this))->ctor(a2, ((struct s_140df08c0_2 *)(&g_1467321c0)));
+    this->vt = ((struct class_146732110_vtbl *)((void *)&g_146732110));
+    return this;
+}
+
+struct class_146728580 *class_146728580::ctor_19(struct class_14663eae8 *a2)
+{
+    this->ctor_9(a2, ((struct s_140df03f0_2 *)(&g_1467321c0)));
+    this->vt = ((struct class_146728580_vtbl *)((void *)&g_146728580));
+    return this;
+}

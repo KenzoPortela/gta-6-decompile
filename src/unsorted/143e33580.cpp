@@ -1,0 +1,71 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143e33580.h"
+#include "unsorted/141408c00.h"
+#include "unsorted/141408d40.h"
+#include "unsorted/141408da0.h"
+#include "unsorted/14231ecd0.h"
+#include "unsorted/1423981d0.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/145812900.h"
+
+uint64_t sub_143e33580(uint64_t a1, uint32_t a2)
+{
+    if (*(uint32_u *)&g_1498d4ac0 == a2) {
+        return (uint64_t)&g_1498d56ac;
+    }
+    if (*(uint32_u *)&g_1498d4ac4 == a2) {
+        return (uint64_t)&g_146c5a20c;
+    }
+    if (*(uint32_u *)&g_1498d5550 == a2) {
+        return (uint64_t)&g_1498d56b0;
+    }
+    if (*(uint32_u *)&g_1498d5380 != a2) {
+        return *(uint32_u *)&g_1498d5368 == a2 ? (uint64_t)&g_1498d56b1 : 0;
+    }
+    return (uint64_t)&g_146c5a210;
+}
+
+void sub_143e335e0(void)
+{
+    struct class_1465585c8 *v1;
+
+    v1 = (struct class_1465585c8 *)sub_144d9c160(328);
+    if (v1 != NULL) {
+        ((struct class_1465585c8 *)(v1))->ctor();
+    }
+    return;
+}
+
+void sub_143e33610(uint64_t a1, struct class_1465585c8 *a2)
+{
+    if (a2 != NULL) {
+        ((struct class_1465585c8 *)(a2))->ctor(); return;
+    }
+    return;
+}
+
+int8_t sub_143e33620(uint64_t a1, uint32_t a2)
+{
+    uint8_t v1;
+
+    v1 = 1;
+    if (*(uint32_u *)&g_1498d4ac8 != a2 && *(uint32_u *)&g_1498d4acc != a2 && *(uint32_u *)&g_14abcd7b0 != a2) {
+        v1 = *(uint32_u *)&g_1498d5380 == a2;
+    }
+    return v1;
+}
+
+uint64_t sub_143e33650(uint64_t a1, uint32_t a2)
+{
+    if (*(uint32_u *)&g_1498d4ac8 == a2) {
+        return (uint64_t)&g_146c5a1f8;
+    }
+    if (*(uint32_u *)&g_1498d4acc == a2) {
+        return (uint64_t)&g_146c5a1fc;
+    }
+    if (*(uint32_u *)&g_14abcd7b0 != a2) {
+        return *(uint32_u *)&g_1498d5380 == a2 ? (uint64_t)&g_146c5a204 : 0;
+    }
+    return (uint64_t)&g_146c5a200;
+}

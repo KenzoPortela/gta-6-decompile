@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1422b2810.h"
+#include "unsorted/14005bce0.h"
+
+void sub_1422b2810(uint64_t a1, struct s_1422b2810_1 *a2)
+{
+    struct s_1422b2810_32 *v1;
+
+    v1 = (struct s_1422b2810_32 *)a2->f0x20_64;
+    ((fn_t)v1->f0x50_64)(((uint64_t)v1 + 15) & 0xfffffffffffffff0, a2); return;
+}

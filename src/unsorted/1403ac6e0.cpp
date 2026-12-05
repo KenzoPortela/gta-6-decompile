@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1403ac6e0.h"
+#include "unsorted/14002e380.h"
+
+int8_t class_146535930::vf189()
+{
+    uint64_t rdx;
+    uint8_t v1;
+
+    v1 = (uint8_t)this->vt->vf187(this, rdx)   ^ 1;
+    return v1;
+}

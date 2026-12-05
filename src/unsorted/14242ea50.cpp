@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14242ea50.h"
+#include "unsorted/140d8f4e0.h"
+
+void class_14654d7e0::vf2(uint64_t a2)
+{
+    uint32_t v1;
+
+    v1 = this->f0x30_32;
+    this->f0x30_32 = a2;
+    this->f0x34_8 = 1;
+    if (v1 != (uint32_t)a2) {
+        ((fn_t)this->f0x88_64)(((uint64_t)this + 71) & 0xfffffffffffffff0, a2); return;
+    }
+    return;
+}

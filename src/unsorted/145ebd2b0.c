@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ebd2b0.h"
+
+uint128_t sub_145ebd2b0(void *a1)
+{
+    uint128_t xmm0;
+    uint128_t ymm0h;
+    v256_t v1, v2;
+
+    v1 = concat256_128(ymm0h, xmm0);
+    v2 = v_eq32x8(v1, v1);
+    *(v256_u *)(a1 + 96) = v2;
+    return trunc128_256(v2);
+}

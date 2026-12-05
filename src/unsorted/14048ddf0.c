@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14048ddf0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/144db5e10.h"
+
+void sub_14048ddf0(struct s_14048ddf0_0 *a1)
+{
+    sub_14048de00(a1->f0x9c_32); return;
+}
+
+int8_t sub_14048de00(uint32_t a1)
+{
+    uint8_t v1;
+
+    v1 = ((*(uint8_t *)(sub_144db6340(a1) + 1712) & 0x10) == 0) + 1;
+    return v1;
+}

@@ -1,0 +1,33 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1445e8b10.h"
+#include "unsorted/140007b80.h"
+#include "unsorted/14052fa30.h"
+#include "unsorted/141127550.h"
+
+void sub_1445e8b10(struct s_1445e8b10_0 *a1, uint64_t a2, struct s_1445e8b10_2 *a3)
+{
+    uint64_t r9;
+    uint64_t v1, v2, v4, v5;
+    int64_t v3;
+
+    v1 = a3->f0x8_64;
+    v2 = a3->f0x0_64 + 32;
+    v3 = v2 - v1;
+    if (v2 == v1) {
+        return;
+    }
+    v4 = v3 >> 5;
+    for (;;) {
+        v3 = v3 - 32;
+        sub_1411276e0(a1, a2, v1 + v3, r9);
+        if ((a1->f0x10_8 & 0x1f) != 0) {
+            v5 = a1->f0x0_64;
+            if (((v5 != 2) & ((v5 > 1) | (((uint8_t)v5 & 1) == 0))) != 0) break;
+        }
+        if (v4 == 1) break;
+        v4 = v4 - 1;
+        v1 = a3->f0x8_64;
+    }
+    return;
+}

@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14041ddc0.h"
+#include "unsorted/1400948a0.h"
+
+uint64_t class_14639b880::vf56()
+{
+    uint64_t rsi;
+    void *v1, *v3;
+    uint32_t v2;
+
+    v1 = (void *)this->f0x8_64;
+    v2 = (rsi & 0xffffffffffffff00) | 1;
+    if (v1 == NULL) {
+        return v2;
+    }
+    if ((uint8_t)VCALL(v1, 56)(v1)   == 0) {
+        v3 = (void *)this->vt->vf66__purecall(this);
+        if (v3 != NULL) {
+            return VCALL(v3, 56)(v3);
+        }
+        v2 = 0;
+    }
+    return v2;
+}

@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144ec7bc0.h"
+#include "unsorted/1400065c0.h"
+#include "unsorted/1401083f0.h"
+
+void class_1466d2390::vf14(struct s_1400065c0_32 *a2)
+{
+    sub_144ec7bd0(this, ((struct s_144ec7bd0_1 *)(a2)), ((void *)(a2->f0x10_64 + 0xd8f0))); return;
+}
+
+void sub_144ec7bd0(struct class_1466d2390 *a1, struct s_144ec7bd0_1 *a2, void *a3)
+{
+    void *v1;
+    uint128_t v2, v5;
+    uint32_t v3;
+    uint64_t v4;
+
+    *(uint128_t *)a3 = 0;
+    v1 = ((char *)(a3)) + 33;
+    *(uint8_t *)v1 = 0;
+    v2 = (uint128_t)as_u32(*(float_u *)(a2->f0x8_64 + 128) * *(float_u *)(a2->f0x0_64 + 692));
+    *(uint128_t *)(((char *)(a3)) + 16) = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
+    v3 = a1->f0x108_32;
+    if (v3 == 1) {
+        v4 = a2->f0x0_64 + 3132;
+    } else {
+        if (v3 != 2) {
+            *(uint8_t *)(((char *)(a3)) + 32) = *(uint8_t *)(*(uint64_u *)(a2->f0x8_64 + 144) + 1041) == 1;
+            return;
+        }
+        v4 = a2->f0x8_64 + 616;
+    }
+    v5 = *(uint32_u *)v4;
+    *(uint128_t *)a3 = v_fmin_x86_32x4(v_fmax_x86_32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0), 0), u128(0x3f8000003f800000, 0x3f8000003f800000));
+    *(uint8_t *)v1 = 1;
+    *(uint8_t *)(((char *)(a3)) + 32) = *(uint8_t *)(*(uint64_u *)(a2->f0x8_64 + 144) + 1041) == 1;
+    return;
+}

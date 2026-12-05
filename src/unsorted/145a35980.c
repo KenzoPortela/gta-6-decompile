@@ -1,0 +1,38 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145a35980.h"
+#include "unsorted/1403c9020.h"
+#include "unsorted/140573640.h"
+#include "unsorted/1428723e0.h"
+#include "unsorted/1428783b0.h"
+#include "unsorted/142893900.h"
+#include "unsorted/1428ad490.h"
+
+void sub_145a35980(uint32_t a1)
+{
+    if (a1 == 8) {
+        *(uint32_u *)&g_14692cf10 = 3;
+        *(uint8_t *)&g_1478ccafc = 0;
+        *(uint8_t *)&g_1478ccafd = 0;
+        sub_145a359e0(); return;
+    }
+    if (a1 == 2) {
+        *(uint64_u *)&g_1478ccb18 = 0;
+        *(ptr_u *)&g_1478ccb20 = (void *)sub_1428b9740;
+        *(uint64_u *)&g_1478ccb50 = 0;
+        *(ptr_u *)&g_1478ccb58 = (void *)sub_1428b97e0;
+    }
+    return;
+}
+
+void sub_145a359e0(void)
+{
+    sub_145a359f0(); return;
+}
+
+void sub_145a359f0(void)
+{
+    sub_1403c9020(&g_1478ccac8);
+    *(uint32_u *)&g_1478ccad8 = 3;
+    return;
+}

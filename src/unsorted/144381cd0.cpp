@@ -1,0 +1,29 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144381cd0.h"
+#include "unsorted/141de8c20.h"
+#include "unsorted/14434bde0.h"
+#include "unsorted/14434be20.h"
+#include "unsorted/144f97130.h"
+
+void *sub_144381cd0(void *a1, uint32_t a2, uint32_t a3, void *a4, uint8_t a5)
+{
+    uint8_t v1;
+    struct class_1465e7f40 *v2;
+    uint8_t local_40;
+    uint128_t local_38;
+
+    v1 = a5;
+    local_38 = *(uint128_t *)a4;
+    v2 = (struct class_1465e7f40 *)sub_144f97130(64);
+    if (v2 == NULL) {
+        local_40 = v1;
+        v2 = NULL;
+    } else {
+        ((struct class_1465e7f40 *)(v2))->ctor();
+        local_40 = v1;
+    }
+    sub_141de8c20(a1, ((struct class_1465e7f20 *)(v2)), 3, a3, ((uint64_t)(&local_38)), local_40);
+    *(uint32_u *)(*(uint64_u *)a1 + 48) = a2;
+    return a1;
+}

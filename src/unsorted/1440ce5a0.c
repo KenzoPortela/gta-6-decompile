@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1440ce5a0.h"
+#include "unsorted/141bffd90.h"
+
+void sub_1440ce5a0(struct s_141bffd90_0 *a1, void *a2)
+{
+    uint64_t v1;
+
+    v1 = sub_141bffd90(a1);
+    if (v1 != 0) {
+        *(uint128_t *)(v1 + 2928) = *(uint128_t *)a2;
+    }
+    return;
+}

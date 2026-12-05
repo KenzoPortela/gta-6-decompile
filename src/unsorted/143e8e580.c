@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143e8e580.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/143e9a760.h"
+
+void sub_143e8e580(struct s_143e8e580_0 *a1)
+{
+    uint128_t v1;
+
+    if ((int32_t)a1->f0x10_32 < 0) {
+        *(uint64_u *)a1->f0x0_64 = 0x955c8f255c4b8419;
+    }
+    v1 = sub_143e9a760(*(uint32_u *)a1->f0x0_64);
+    *(uint64_u *)a1->f0x8_64 = 0;
+    *(uint32_u *)a1->f0x8_64 = v1;
+    return;
+}

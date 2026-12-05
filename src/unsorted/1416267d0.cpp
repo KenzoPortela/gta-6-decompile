@@ -1,0 +1,40 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1416267d0.h"
+#include "unsorted/140007b80.h"
+#include "unsorted/140051f40.h"
+#include "unsorted/140066af0.h"
+#include "unsorted/1450e0480.h"
+
+uint64_t class_146481530::vf22(struct s_140007b80_0 *a2)
+{
+    struct s_1416267d0_32 *v1;
+    uint32_t v2;
+    void *v3;
+    uint64_t v4, v5, v6, v7, v8;
+    uint8_t local_58[32];
+
+    v1 = (struct s_1416267d0_32 *)this->f0xc8_64;
+    v2 = v1->f0x8c_32;
+    if (v2 != 0) {
+        v3 = (void *)v1->f0x90_64;
+        v4 = 0;
+        do {
+            v5 = *(uint64_u *)(((char *)(v3)) + v4);
+            v6 = a2->f0x0_64;
+            v7 = a2->f0x8_64;
+            if (v6 == 0) {
+                v8 = ((fn_t)v7)(v5);
+            } else {
+                v8 = ((fn_t)v7)(v6, v5);
+            }
+            if ((uint8_t)v8 != 0) {
+                return v5;
+            }
+            v4 = v4 + 8;
+        } while ((uint64_t)v2 << 3 != v4);
+    }
+    *(v256_u *)local_58 = *(v256_u *)a2;
+    v5 = ((uint64_t)(class_14647c600__vf22((struct class_14647c600 *)this, ((struct s_140007b80_0 *)(local_58)))));
+    return v5;
+}

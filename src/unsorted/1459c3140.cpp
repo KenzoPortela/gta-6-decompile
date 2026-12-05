@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1459c3140.h"
+#include "unsorted/1443f09e0.h"
+
+void sub_1459c3140(uint64_t a1, struct class_1465fed50 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_1465fed50 *)(a2))->ctor(); return;
+}
+
+struct class_1465fed50 *class_1465fed50::ctor()
+{
+    this->f0x8_32 = 0xffff0000;
+    this->f0xc_8 = 1;
+    this->vt = ((struct class_1465fed50_vtbl *)((void *)&g_1465fed50));
+    this->f0x10_64 = 0;
+    return this;
+}

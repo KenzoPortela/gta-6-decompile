@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1439cfff0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1439cfff0(void)
+{
+    uint64_t v1;
+
+    v1 = sub_144d9c160(32);
+    if (v1 != 0) {
+        *(uint64_u *)v1 = 0x40e00000;
+        *(uint64_u *)((void *)v1 + 8) = 0x3e8000003e19999a;
+        *(uint128_u *)(v1 + 16) = 0;
+    }
+    return;
+}

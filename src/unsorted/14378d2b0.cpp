@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14378d2b0.h"
+#include "unsorted/14378d260.h"
+
+void class_14650ec60::vf6(uint64_t a2, void *a3)
+{
+    *(uint32_u *)a3 = this->f0x8_32;
+    return;
+}

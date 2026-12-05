@@ -1,0 +1,61 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142ceef70.h"
+#include "unsorted/1400042c0.h"
+#include "unsorted/140057650.h"
+#include "unsorted/140164010.h"
+#include "unsorted/1412db420.h"
+#include "unsorted/144d9a260.h"
+
+void sub_142ceef70(uint64_t a1, struct s_142ceef70_1 *a2)
+{
+    sub_142ceef80(a2->f0x8_64, a2->f0x12_16); return;
+}
+
+void sub_142ceef80(void *a1, uint16_t a2)
+{
+    uint64_t v1;
+    void *v2;
+
+    if (a2 == 0) {
+        return;
+    }
+    v1 = 0;
+    do {
+        v2 = a1 + v1;
+        sub_142ceefd0(*(uint64_u *)(v2 + 8), *(uint16_u *)(v2 + 18));
+        v1 = v1 + 24;
+    } while ((uint64_t)((uint32_t)a2 << 3) * 3 != v1);
+    if (a1 != NULL) {
+        sub_144d9c130(a1); return;
+    }
+    return;
+}
+
+void sub_142ceefd0(void *a1, uint16_t a2)
+{
+    uint64_t v1;
+
+    if (a2 == 0) {
+        return;
+    }
+    v1 = 0;
+    do {
+        sub_140164010(*(uint64_u *)(a1 + v1));
+        v1 = v1 + 64;
+    } while ((uint32_t)a2 << 6 != v1);
+    if (a1 != NULL) {
+        sub_144d9c130(a1); return;
+    }
+    return;
+}
+
+struct class_14659e650 *sub_142cef020(void)
+{
+    return *(ptr_u *)&g_1469ed438;
+}
+
+void sub_142cef030(uint64_t a1, struct s_142cef030_1 *a2)
+{
+    sub_142ceefd0(a2->f0x0_64, a2->f0xa_16); return;
+}

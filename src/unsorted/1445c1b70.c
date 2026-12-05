@@ -1,0 +1,47 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1445c1b70.h"
+#include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/140ea7550.h"
+
+int32_t sub_1445c1b70(void *a1, uint64_t a2, uint64_t a3, uint8_t a4)
+{
+    uint32_t v1;
+    uint64_t v2, v4, v7;
+    void *v3, *v5, *v8, *v9;
+    struct s_1445c1b70_32 *v6;
+    uint8_t local_438[512];
+    uint8_t local_238[512];
+
+    v1 = (uint32_t)sub_140d42760(*(uint64_u *)a1);
+    if (v1 < 250) {
+        v2 = (uint64_t)local_238;
+    } else {
+        v3 = *(ptr_u *)&g_14abcc310;
+        v2 = VCALL(v3, 10)(v3, ((uint64_t)v1 << 1) + 2, 0);
+    }
+    if (a3 < 250) {
+        v4 = (uint64_t)local_438;
+    } else {
+        v5 = *(ptr_u *)&g_14abcc310;
+        v4 = VCALL(v5, 10)(v5, (a3 << 1) + 2, 0);
+    }
+    v6 = *(ptr_u *)a1;
+    sub_140eb5b50(v2, (uint64_t)v1 + 1, v6->f0x0_64, v6->f0x20_32);
+    sub_140eb5b50(v4, a3 + 1, a2, a3);
+    if (a4 == 0) {
+        v7 = _wcsicoll(v2, v4);
+    } else {
+        v7 = wcscoll(v2, v4);
+    }
+    if (v2 != (uint64_t)local_238) {
+        v8 = *(ptr_u *)&g_14abcc310;
+        VCALL(v8, 12)(v8, v2);
+    }
+    if (v4 != (uint64_t)local_438) {
+        v9 = *(ptr_u *)&g_14abcc310;
+        VCALL(v9, 12)(v9, v4);
+    }
+    return v7;
+}

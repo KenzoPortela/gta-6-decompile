@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1406092a0.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/144d9dab0.h"
+
+void sub_1406092a0(void)
+{
+    sub_1406092b0(); return;
+}
+
+int32_t sub_1406092b0(void)
+{
+    uint64_t rbx;
+    uint32_t v1;
+
+    sub_140004b40(&g_147bdbf88);
+    v1 = (rbx & 0xffffffffffffff00) | (uint8_t)(*(uint32_u *)&g_14a9e8b14 != 0);
+    sub_144d9dab0(&g_147bdbf88);
+    return v1;
+}

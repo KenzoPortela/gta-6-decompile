@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142a81170.h"
+#include "unsorted/1400535c0.h"
+#include "unsorted/14530d380.h"
+
+void sub_142a81170(void *a1, struct s_142a81170_1 *a2)
+{
+    VCALL(a2, 1)(a2);
+    sub_14530d380(a2, *(uint32_u *)a1, 3, 1);
+    VCALL(a2, 2)(a2); return;
+}

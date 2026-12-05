@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14296b960.h"
+
+void sub_14296b960(struct s_14296b960_0 *a1)
+{
+    struct s_14296b960_32 *v1, *v2;
+
+    v1 = (struct s_14296b960_32 *)a1->f0x38_64;
+    if (v1 != NULL) {
+        v1->f0x70_32 = v1->f0x70_32 | 4;
+        v2 = (struct s_14296b960_32 *)a1->f0x38_64;
+        if ((v2->f0x71_8 & 0x40) == 0) {
+            v2->f0x68_64 = 0x1e00000078;
+        }
+    }
+    return;
+}

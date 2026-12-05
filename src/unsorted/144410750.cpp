@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144410750.h"
+#include "unsorted/140096e60.h"
+#include "unsorted/14050c850.h"
+#include "unsorted/1405583d0.h"
+#include "unsorted/1444106c0.h"
+
+int8_t class_14660e2d0::vf4(struct s_140096f50_41 *a2)
+{
+    void *v1;
+    struct s_144410750_32 *v2;
+    uint32_t v3;
+
+    v1 = (void *)a2->f0x98_64;
+    if (v1 != NULL) {
+        v2 = (struct s_144410750_32 *)sub_14055a9a0(((struct s_14055a920_0 *)(((char *)(v1)) + 8)));
+        if (v2 != NULL) {
+            if ((uint8_t)VCALL(v2, 0)(v2, 7)   != 0) {
+                v3 = v2->f0xd0_32;
+                return v3 == this->f0x10_32;
+            }
+        }
+    }
+    return 0;
+}

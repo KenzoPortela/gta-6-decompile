@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1445b9400.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/1445f0b50.h"
+
+void sub_1445b9400(void *a1)
+{
+    ((struct class_14663d940 *)((struct class_14663d940 *)((uint64_t)a1 - 80)))->vf26(); return;
+}

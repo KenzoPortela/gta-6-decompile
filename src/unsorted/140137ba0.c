@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140137ba0.h"
+
+uint64_t sub_140137ba0(uint64_t a1, uint16_t a2)
+{
+    return *(uint64_u *)(g_1466760c0 + ((uint64_t)a2 << 3));
+}

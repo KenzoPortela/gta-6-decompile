@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14373f460.h"
+#include "unsorted/14006a130.h"
+#include "unsorted/142b62940.h"
+#include "unsorted/1433b7ea0.h"
+
+int8_t class_1463fe0d0::vf4(struct s_14373f460_1 *a2)
+{
+    struct s_14373f460_32 *v1;
+    struct s_14373f460_33 *v2;
+
+    v1 = (struct s_14373f460_32 *)a2->f0x50_64;
+    if (v1 == NULL) {
+        return 0;
+    }
+    if (v1->f0x10_32 == 285 && v1->f0xc4_32 == this->f0x10_32) {
+        v2 = (struct s_14373f460_33 *)a2->f0x58_64;
+        if (v2 != NULL) {
+            if ((v2->f0xd0_32 & 0x7ff) == 114) {
+                return 1;
+            }
+        }
+    }
+    return 0;
+}

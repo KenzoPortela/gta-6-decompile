@@ -1,0 +1,62 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142071660.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14005c700.h"
+#include "unsorted/1402a1900.h"
+#include "unsorted/144e9e800.h"
+
+int8_t sub_142071660(struct s_142071660_0 *a1, struct s_144e9fea0_0 *a2, void *a3, float a4, uint32_t a5)
+{
+    uint8_t v1;
+    struct s_142071660_32 *v2;
+    void *v3, *v12;
+    uint128_t v4, v9, v10, v11;
+    int32_t v5;
+    uint64_t v6, v8;
+    float v7;
+    uint128_t local_38;
+
+    if ((a1->f0x1b_8 & 8) == 0) {
+        return 0;
+    }
+    v1 = a5;
+    sub_144e9fea0(a2, a1, &local_38);
+    v2 = *(ptr_u *)a3;
+    v3 = (void *)v2 + 352;
+    if ((v1 & 1) == 0 || (a1->f0x18_32 & 0x10000000) == 0) {
+        v4 = local_38;
+        v5 = v2->f0x660_32;
+        if (v5 < 1) {
+            v6 = v5;
+            v7 = 1000.0f;
+        } else {
+            v8 = 0;
+            do {
+                v9 = v_fsub32x4(*(uint128_u *)(v3 + v8), v4);
+                v10 = v_shuffle32x4(v_fmul32x4(v9, v9), 0, 0, 1, 2, 7);
+                v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));
+                if (4.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7)))) {
+                    return 0;
+                }
+                v8 = v8 + 20;
+            } while ((uint64_t)(((int64_t)v5 << 2) + ((int64_t)v5 << 4)) != v8);
+            v6 = v5;
+            v7 = 1000.0f;
+        }
+    } else {
+        v6 = v2->f0x660_32;
+        v4 = local_38;
+        v7 = 0.0f;
+    }
+    v2->f0x660_32 = v6 + 1;
+    v12 = v3 + (int64_t)(int32_t)v6 * 20;
+    *(uint64_u *)v12 = v4;
+    *(uint32_u *)(v12 + 8) = (uint32_t)(v4 >> 64);
+    *(float_u *)(v12 + 12) = v7 + a4;
+    *(float_u *)(v12 + 16) = a4;
+    if ((int32_t)v6 >= 63) {
+        return 1;
+    }
+    return 0;
+}

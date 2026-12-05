@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1442c0a60.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/140b78e60.h"
+#include "unsorted/1442c0a30.h"
+#include "unsorted/144e6d7e0.h"
+
+void class_1465cd810::vf1(struct s_14004dc20_0 *a2)
+{
+    struct s_140b78e60_0 *v1;
+
+    v1 = (struct s_140b78e60_0 *)sub_144e6ea00(a2, 0);
+    if (this->f0x10_32 == 0) {
+        sub_140b78e60(v1, this->f0x14_8, (__clobbered_r8 & 0xffffffffffff0000) | 0xffff); return;
+    }
+    return;
+}

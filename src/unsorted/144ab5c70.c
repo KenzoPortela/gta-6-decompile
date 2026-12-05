@@ -1,0 +1,36 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144ab5c70.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140d95330.h"
+#include "unsorted/1413a4c00.h"
+#include "unsorted/145171ef0.h"
+#include "unsorted/1455db8cc.h"
+#include "unsorted/145baf100.h"
+#include "unsorted/145d53770.h"
+
+uint64_t sub_144ab5c70(uint32_t a1, uint64_t a2, uint64_t a3)
+{
+    uint64_t v1;
+    uint64_t local_78;
+    uint8_t local_70[24];
+    uint8_t local_58[32];
+    uint8_t local_38[17];
+
+    local_78 = a2;
+    sub_145d53770(local_70, &local_78, a3);
+    if ((uint8_t)sub_1413a4ce0(local_58) == 0) {
+        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+            sub_1455db994();
+        }
+        *(uint8_t *)local_38 = 0;
+        *(uint8_t *)&local_38[16] = 0;
+        sub_145baf100(a1 & 3, local_38, local_58);
+    }
+    v1 = *(uint64_u *)&local_70[16];
+    sub_140d95680(local_58);
+    if (*(uint64_u *)local_70 != 0) {
+        sub_145171ef0(*(uint32_u *)&local_70[8]);
+    }
+    return v1;
+}

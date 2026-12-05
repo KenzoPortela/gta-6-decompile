@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140622f70.h"
+#include "unsorted/14052fa30.h"
+#include "unsorted/144e35ec0.h"
+
+void sub_140622f70(struct s_144e36e50_0 *a1, void *a2)
+{
+    uint64_t v1;
+    void *v2;
+    uint64_t local_20;
+
+    v1 = *(uint128_t *)a2;
+    v2 = (void *)sub_144e36e50(a1);
+    if (v2 != NULL) {
+        local_20 = v1;
+        VCALL(v2, 4)(v2, &local_20);
+    }
+    return;
+}

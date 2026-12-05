@@ -1,0 +1,44 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144dc9b90.h"
+#include "unsorted/140006c10.h"
+#include "unsorted/14000eac0.h"
+#include "unsorted/14000ec50.h"
+#include "unsorted/140014c60.h"
+#include "unsorted/14008e7c0.h"
+#include "unsorted/14016cf40.h"
+#include "unsorted/14019a000.h"
+#include "unsorted/144dc9ca0.h"
+#include "unsorted/144dc9fb0.h"
+#include "unsorted/1451e6a10.h"
+
+int8_t class_14668bf60::vf2(struct s_140006c10_32 *a2)
+{
+    uint64_t v1;
+    struct s_144dc9b90_34 *v2;
+    uint128_t v3;
+
+    v1 = *(uint64_u *)(*(uint64_u *)(this->f0x38_64 + 152) + 208);
+    if (this->f0x108_8 == 1) {
+        sub_14000ec50(((struct s_14000eac0_0 *)(((char *)((void *)this)) + 64)), 2, v1);
+        v2 = (struct s_144dc9b90_34 *)sub_144dc9fb0(((struct s_144dc9fb0_0 *)(this->f0x70_64)));
+        if (v2 != NULL) {
+            if ((v2->f0x134_8 & 2) != 0) {
+                sub_1451e6af0(((struct class_14667ab40 *)(v2)));
+                v2->f0x134_8 = v2->f0x134_8 & 0xfd;
+            }
+        }
+        this->f0x108_8 = 0;
+    }
+    ((void (*)(FD_ANYARGS))sub_144dc9c50)(this->f0x28_64,   &v3);
+    sub_14000eac0(((struct s_14000eac0_0 *)(((char *)((void *)this)) + 64)), ((struct s_14000eac0_1 *)(this->f0x38_64)), v3, v1);
+    return 1;
+}
+
+void sub_144dc9c50(struct s_144dc9cb0_0 *a1)
+{
+    uint32_t local_1c;
+
+    (void)((uint8_t)sub_144dc9ca0(a1, 0xeaf2b177, 0, &local_1c) != 0);
+    return;
+}

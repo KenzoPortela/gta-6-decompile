@@ -1,0 +1,27 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142ba5d40.h"
+#include "unsorted/1400095e0.h"
+#include "unsorted/14000ae60.h"
+#include "unsorted/14013e190.h"
+
+void sub_142ba5d40(uint64_t a1, struct s_142ba5d40_1 *a2)
+{
+    struct s_142ba5d40_32 *v1;
+    int32_t v2;
+    void *v3;
+    uint64_t v4, v5;
+
+    v1 = (struct s_142ba5d40_32 *)sub_14013e190(a2->f0x40_64);
+    v2 = v1->f0x4_32;
+    if (v2 != 0) {
+        v3 = (void *)v1->f0x8_64;
+        v4 = 0;
+        do {
+            v5 = (uint64_t)v3 + v4 + 192;
+            *(uint8_t *)v5 = *(uint8_t *)v5 | 0x40;
+            v4 = v4 + 208;
+        } while ((uint64_t)((int64_t)v2 * 208) != v4);
+    }
+    return;
+}

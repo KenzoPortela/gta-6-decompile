@@ -1,0 +1,64 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140b423b0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1404246d0.h"
+#include "unsorted/140b42520.h"
+#include "unsorted/145265fd0.h"
+#include "unsorted/1455db8cc.h"
+
+int8_t sub_140b423b0(struct s_140b423b0_0 *a1, void *a2, struct s_140b423b0_2 *a3)
+{
+    uint16_t v1, v4;
+    uint8_t v2, v3, v5, v6;
+    uint8_t local_1c[9];
+
+    sub_140b42470(local_1c, (void *)a3 + 7, a3->f0x8_8);
+    a1->f0x0_64 = (uint64_t)a2;
+    a1->f0x8_32 = 0xe8a2f54b;
+    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        sub_1455db994();
+        v1 = *(uint16_u *)&local_1c[4];
+        v2 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
+        a1->f0xc_32 = *(uint32_u *)local_1c;
+        v3 = *(uint8_t *)&local_1c[6];
+        a1->f0x10_16 = v1;
+        a1->f0x12_8 = v3;
+        if (v2 == 0) {
+            sub_1455db994();
+        }
+    } else {
+        v4 = *(uint16_u *)&local_1c[4];
+        a1->f0xc_32 = *(uint32_u *)local_1c;
+        a1->f0x10_16 = v4;
+        a1->f0x12_8 = *(uint8_t *)&local_1c[6];
+    }
+    v5 = *(uint8_t *)&local_1c[7];
+    v6 = *(uint8_t *)&local_1c[8];
+    a1->f0x13_8 = v5;
+    a1->f0x14_8 = v6;
+    return v5;
+}
+
+struct s_140b42470_0 *sub_140b42470(struct s_140b42470_0 *a1, void *a2, uint8_t a3)
+{
+    uint64_t v1;
+
+    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        sub_1455db994();
+    }
+    v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
+    if (*(uint64_u *)v1 == 0) {
+        a1->f0x0_32 = 0;
+    }
+    sub_145265fd0((void *)a1 + 4);
+    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        sub_1455db994();
+    }
+    if (*(uint64_u *)v1 == 0) {
+        a1->f0x7_8 = 0;
+    }
+    a1->f0x8_8 = a3;
+    sub_140b42520(a1, *(uint8_t *)a2);
+    return a1;
+}

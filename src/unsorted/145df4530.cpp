@@ -1,0 +1,29 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145df4530.h"
+#include "unsorted/1407fb6a0.h"
+#include "unsorted/141484fb0.h"
+#include "unsorted/144265200.h"
+
+void class_1465baaa0::vf13()
+{
+    struct s_145df4530_32 *v1;
+    void *v2, *v3;
+    uint64_t local_20;
+
+    v1 = (struct s_145df4530_32 *)this->f0x58_64;
+    if (v1 == NULL) {
+        return;
+    }
+    sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_20, 5);
+    v2 = (void *)local_20;
+    if (v2 != NULL) {
+        VCALL(v2, 4)(v2, ((char *)((void *)this)) + 208);
+    }
+    sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_20, 5);
+    v3 = (void *)local_20;
+    if (v3 != NULL) {
+        VCALL(v3, 4)(v3, ((char *)((void *)this)) + 96);
+    }
+    return;
+}

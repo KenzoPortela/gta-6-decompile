@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14144d2d0.h"
+#include "unsorted/140040870.h"
+#include "unsorted/140103740.h"
+#include "unsorted/1408f70f0.h"
+
+void class_146396800::vf3(struct s_140045f20_0 *a2)
+{
+    this->sub_14144d2e0(a2); return;
+}
+
+struct class_146396800 *class_146396800::sub_14144d2e0(struct s_140045f20_0 *a2)
+{
+    uint64_t v1;
+    uint128_t local_28;
+
+    v1 = VCALL(a2, 2)(a2);
+    if ((uint32_t)v1 == (uint32_t)this->vt->vf2(this)) {
+        local_28 = a2->f0x8_64;
+        this->sub_1408fa2d0(&local_28);
+    }
+    return this;
+}

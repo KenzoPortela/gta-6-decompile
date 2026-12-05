@@ -1,0 +1,32 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141711b80.h"
+#include "unsorted/1400095e0.h"
+#include "unsorted/1409cd730.h"
+#include "unsorted/1418d8b20.h"
+
+struct s_141711b80_0 *sub_141711b80(struct s_141711b80_0 *a1, struct s_141711b80_1 *a2)
+{
+    uint32_t v1;
+    void *v2, *v3, *v5;
+    uint64_t v4;
+
+    *(uint128_u *)a1 = 0;
+    v1 = a2->f0x4_32;
+    if (v1 == 0) {
+        return a1;
+    }
+    v2 = (void *)a2->f0x8_64;
+    sub_1418d8b20(a1, v1);
+    v3 = (void *)a1->f0x8_64;
+    v4 = 0;
+    do {
+        v5 = v3 + v4;
+        if (v5 != NULL) {
+            *(uint32_u *)v5 = *(uint32_u *)(v2 + v4);
+        }
+        v4 = v4 + 4;
+    } while ((uint64_t)v1 << 2 != v4);
+    a1->f0x4_32 = v1;
+    return a1;
+}

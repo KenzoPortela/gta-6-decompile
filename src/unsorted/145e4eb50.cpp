@@ -1,0 +1,48 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145e4eb50.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/1400b28f0.h"
+#include "unsorted/141a99690.h"
+#include "unsorted/144420330.h"
+#include "unsorted/144e6d7e0.h"
+#include "unsorted/1451e6790.h"
+
+int8_t class_146607130::vf4(struct s_14004dc20_0 *a2)
+{
+    struct s_145e4eb50_32 *v1;
+    struct s_145e4eb50_33 *v2;
+    struct s_145e4eb50_34 *v3;
+    int32_t v4;
+    uint64_t v5, v6, v7;
+
+    v1 = (struct s_145e4eb50_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    if (v1 == NULL) {
+        return 0;
+    }
+    v2 = (struct s_145e4eb50_33 *)sub_1451e6790(v1->f0x9c_32);
+    if (v2 == NULL) {
+        return 0;
+    }
+    v3 = (struct s_145e4eb50_34 *)v2->f0x10_64;
+    if (v3 == NULL) {
+        return 0;
+    }
+    v4 = v3->f0x370_32;
+    if (v4 < 1) {
+        return 0;
+    }
+    v5 = 0;
+    do {
+        v6 = v2->f0x10_64 + v5;
+        if (*(uint8_t *)(v6 + 80) != 1) goto continue_b10;
+        v7 = sub_141a99690(*(uint64_u *)(v6 + 64));
+        if ((uint32_t)v7 != -1) {
+            return (this->f0x14_32 >> ((uint32_t)v7 & 0x1f)) & 1;
+        }
+    continue_b10:
+        v5 = v5 + 88;
+    } while ((uint64_t)(uint32_t)v4 * 88 != v5);
+    return 0;
+}

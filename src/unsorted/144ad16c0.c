@@ -1,0 +1,27 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144ad16c0.h"
+#include "unsorted/140037fc0.h"
+#include "unsorted/144f8fe50.h"
+
+void sub_144ad16c0(struct s_144ad16c0_0 *a1, void *a2, void *a3)
+{
+    uint128_t v1;
+    uint64_t v2, v3;
+    uint128_t local_48;
+
+    *(uint128_t *)a2 = *(uint128_t *)a3;
+    v1 = *(uint128_t *)a2;
+    if (a1->f0x8_16 != 0) {
+        v2 = 0;
+        v3 = 0;
+        do {
+            sub_144f902f0(a1->f0x0_64 + v2, &local_48);
+            v1 = v_fmin_x86_32x4(v1, local_48);
+            v3 = v3 + 1;
+            v2 = v2 + 48;
+        } while (v3 < a1->f0x8_16);
+    }
+    *(uint128_t *)a2 = v1;
+    return;
+}

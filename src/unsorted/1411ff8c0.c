@@ -1,0 +1,35 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1411ff8c0.h"
+#include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
+#include "unsorted/140d04d10.h"
+#include "unsorted/141a1b690.h"
+#include "unsorted/141d5d5b0.h"
+#include "unsorted/145282af0.h"
+
+void class_146735f40__vf12(uint64_t a1, struct s_1411ff8c0_1 *a2, void *a3, struct s_140d3fc30_0 *a4)
+{
+    uint32_t v1, v2;
+    uint8_t local_15;
+    uint32_t local_14;
+
+    if (*(uint32_u *)a3 == 0) {
+        sub_141d5d5b0(a2, 0); return;
+    }
+    sub_140d3fc30(a4, &local_15, &local_14);
+    if (local_15 != 1) {
+        return;
+    }
+    v1 = a2->f0x0_32;
+    v2 = local_14;
+    if ((v1 & 0x1e) >= 10) {
+        if ((v1 >> 9) & 1) {
+            sub_141a1bbd0(a2);
+        } else {
+            sub_145282af0(a2);
+        }
+    }
+    a2->f0x0_32 = (a2->f0x0_32 & 0xffffffe0) | 2;
+    a2->f0x10_32 = v2;
+    return;
+}

@@ -1,0 +1,33 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1418f1140.h"
+#include "unsorted/140008bd0.h"
+#include "unsorted/14000ae60.h"
+#include "unsorted/141113940.h"
+
+void class_14665a3c0::vf4()
+{
+    ((struct class_14665a330 *)((struct class_14665a330 *)this))->vf4();
+    this->f0xfc_8 = 0;
+    this->f0xf8_32 = 0xffffffff;
+    return;
+}
+
+void class_14665a330::vf4()
+{
+    uint32_t v1, v3;
+    struct s_1418f1170_32 *v2;
+
+    v1 = this->f0xd8_32;
+    if (v1 == 0x1ffff) {
+        return;
+    }
+    v2 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abbe8c8));
+    v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
+    if ((~v3 & v2->f0x30_32) == 0) {
+        if ((v3 & 0x7fe0000) == (v1 & 0xfffe0000) && v2->f0x0_64 != 0) {
+            this->f0xd8_32 = 0x1ffff;
+        }
+    }
+    return;
+}

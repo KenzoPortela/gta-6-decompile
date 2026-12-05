@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ec80c0.h"
+#include "unsorted/140057650.h"
+#include "unsorted/145cfe810.h"
+
+struct class_14659e650 *class_14635bf60__vf4(void)
+{
+    return *(ptr_u *)&g_1469f61f0;
+}

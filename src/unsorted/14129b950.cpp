@@ -1,0 +1,50 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14129b950.h"
+#include "unsorted/1403131c0.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/145509880.h"
+
+void class_1465061e0::vf1()
+{
+    uint64_t v1, v3, v7, v8, v9;
+    uint16_t v2, v4;
+    void *v5, *v10;
+    struct s_14129b950_32 *v6;
+    uint32_t v11;
+
+    this->f0x8_16 = 0xffff;
+    v1 = this->f0x28_64;
+    if (v1 != 0) {
+        sub_144d9c130(v1);
+    }
+    this->f0x28_64 = 0;
+    this->f0x30_32 = 0;
+    v2 = this->f0x20_16;
+    if (v2 == 0) {
+        return;
+    }
+    v3 = sub_144d9c140(8, (uint32_t)v2 << 3);
+    this->f0x32_16 = v2;
+    this->f0x28_64 = v3;
+    v4 = this->f0x20_16;
+    if (v4 == 0) {
+        return;
+    }
+    v5 = (void *)this->f0x18_64;
+    v6 = ((struct s_14129b950_32 *)(*(ptr_u *)&g_14abb6490));
+    v7 = 0;
+    v8 = this->f0x30_16;
+    do {
+        v9 = ((uint64_t)(sub_145509880(((struct s_145509880_0 *)(v6->f0x60_64)), *(uint32_u *)(((char *)(v5)) + v7))));
+        if (v9 != 0) {
+            v10 = (void *)this->f0x28_64;
+            v11 = v8 + 1;
+            this->f0x30_16 = v11;
+            *(uint64_u *)(((char *)(v10)) + ((uint64_t)(uint16_t)v8 << 3)) = v9;
+            v8 = v11;
+        }
+        v7 = v7 + 4;
+    } while ((uint32_t)v4 << 2 != v7);
+    return;
+}

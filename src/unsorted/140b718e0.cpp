@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140b718e0.h"
+#include "unsorted/14000aa70.h"
+#include "unsorted/14031ea70.h"
+#include "unsorted/144fe33d0.h"
+
+void class_1461f7650::vf85()
+{
+    if ((uint8_t)sub_144fe33d0(this->f0x9c_32) == 0) {
+        return;
+    }
+    ((struct class_1462e6510 *)((struct class_1462e6510 *)this))->vf85(); return;
+}

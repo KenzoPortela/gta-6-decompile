@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142237e30.h"
+#include "unsorted/14000aa70.h"
+
+void sub_142237e30(struct s_142237e30_0 *a1)
+{
+    if ((uint8_t)VCALL(a1, 1)(a1, 0xdf1fb4f)   != 0) {
+        VCALL(a1, 10)(a1); return;
+    }
+    return;
+}

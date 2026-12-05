@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145dd6310.h"
+#include "unsorted/143f13c70.h"
+#include "unsorted/1455db8cc.h"
+#include "unsorted/145b0c370.h"
+
+void sub_145dd6310(void)
+{
+    *(ptr_u *)&g_1499521b8 = (void *)&g_1499521c0;
+    *(uint64_u *)&g_1499521b0 = 8;
+    *(ptr_u *)&g_149952248 = (void *)&g_149952250;
+    *(uint64_u *)&g_149952240 = 8;
+    *(ptr_u *)&g_1499522d8 = (void *)&g_1499522e0;
+    *(uint64_u *)&g_1499522d0 = 32;
+    *(uint128_u *)&g_1499524e0 = 0;
+    *(ptr_u *)&g_1499521a8 = (void *)&g_146563fc0;
+    atexit(sub_143f13c70); return;
+}

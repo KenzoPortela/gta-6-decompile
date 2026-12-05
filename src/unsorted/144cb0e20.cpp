@@ -1,0 +1,33 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144cb0e20.h"
+#include "unsorted/144cb0ae0.h"
+#include "unsorted/144cb0b50.h"
+#include "unsorted/144d9a260.h"
+
+void sub_144cb0e20(void)
+{
+    struct class_14671ec68 *v1;
+
+    v1 = (struct class_14671ec68 *)sub_144d9c160(24);
+    if (v1 != NULL) {
+        ((struct class_14671ec68 *)(v1))->ctor();
+    }
+    return;
+}
+
+void sub_144cb0e50(uint64_t a1, struct class_14671ec68 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_14671ec68 *)(a2))->ctor(); return;
+}
+
+struct class_14671ec68 *class_14671ec68::ctor()
+{
+    ((struct class_14671ec28 *)((struct class_14671ec28 *)this))->ctor();
+    this->vt = ((struct class_14671ec68_vtbl *)((void *)&g_14671ec68));
+    this->f0x10_16 = 0;
+    return this;
+}

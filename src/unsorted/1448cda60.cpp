@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1448cda60.h"
+#include "unsorted/1448cd920.h"
+#include "unsorted/1448cd9d0.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/1457a7f40.h"
+
+struct class_146693a08 *class_146693a08::deleting_dtor(uint32_t a2)
+{
+    uint64_t v1;
+
+    this->vt = ((struct class_146693a08_vtbl *)((void *)&g_14668eed8));
+    this->f0x34_32 = 0;
+    v1 = this->f0x38_64;
+    if (v1 != 0) {
+        sub_144d9c130(v1);
+    }
+    this->f0x30_32 = 0;
+    this->f0x38_64 = 0;
+    ((struct class_14668eec8 *)((struct class_14668eec8 *)this))->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(((uint64_t)(this)));
+    }
+    return this;
+}

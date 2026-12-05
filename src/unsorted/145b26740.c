@@ -1,0 +1,29 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145b26740.h"
+#include "unsorted/140107ca0.h"
+#include "unsorted/141285aa0.h"
+#include "unsorted/141621a70.h"
+#include "unsorted/14599ac70.h"
+
+void sub_145b26740(void *a1, void *a2)
+{
+    uint8_t local_b0[9];
+    uint8_t local_98[127];
+
+    sub_145b267a0(local_b0);
+    *(uint8_t *)&local_b0[8] = *(uint8_t *)&local_b0[8] | 1;
+    *(ptr_u *)local_98 = a2;
+    *(uint64_u *)&local_98[8] = 0;
+    *(uint32_u *)&local_98[120] = 0;
+    *(uint32_u *)&local_98[123] = 0;
+    sub_141621a70(local_b0, a1, "zmt", local_98);
+    return;
+}
+
+void sub_145b267a0(struct s_145b267a0_0 *a1)
+{
+    sub_141285aa0(a1);
+    a1->f0x0_64 = *(uint64_u *)&g_146bf4098;
+    return;
+}

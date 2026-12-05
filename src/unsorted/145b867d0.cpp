@@ -1,0 +1,83 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145b867d0.h"
+#include "unsorted/140007de0.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/14041fc70.h"
+#include "unsorted/14044e7b0.h"
+#include "unsorted/1404874f0.h"
+#include "unsorted/140d04cd0.h"
+#include "unsorted/140d04ce0.h"
+#include "unsorted/140d04d10.h"
+#include "unsorted/140d078b0.h"
+#include "unsorted/141a1b690.h"
+#include "unsorted/144d34f80.h"
+#include "unsorted/145282af0.h"
+#include "unsorted/145490090.h"
+
+void class_146732350__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_145b867d0_2 *a3)
+{
+    struct class_1467321f0 *v1;
+    uint64_t v2;
+    uint32_t v3;
+    uint32_t local_38;
+
+    v1 = (struct class_1467321f0 *)sub_140d04ce0(a3->f0x80_32, ((void *)(*(uint64_u *)(a3->f0x98_64 + 72))));
+    if (v1 == NULL) {
+        v2 = (uint64_t)&local_38;
+        v1 = NULL;
+    } else {
+        ((struct class_1467321f0 *)(v1))->ctor(((struct class_14663e220 *)(a3)));
+        v2 = (uint64_t)&local_38;
+    }
+    *(uint32_u *)v2 = 0;
+    *(uint64_u *)(v2 + 8) = 0;
+    sub_140d04cd0(((struct s_1409d5650_0 *)(v2)), v1);
+    sub_145490090(a2, ((struct s_140d5fa90_0 *)(&local_38)));
+    v3 = local_38;
+    if ((v3 & 0x1e) >= 10) {
+        if ((v3 >> 9) & 1) {
+            sub_141a1bbd0(((struct s_14041fc70_0 *)(&local_38)));
+        } else {
+            sub_145282af0(((struct s_14041fc70_0 *)(&local_38)));
+        }
+    }
+    return;
+}
+
+struct class_1467321f0 *class_1467321f0::ctor(struct class_14663e220 *a2)
+{
+    struct s_145b86870_35 *v1;
+    struct s_145b86870_36 *v2, *v4, *v5, *v7;
+    uint32_t v3, v6, v8;
+    uint64_t local_20;
+
+    ((struct class_14663e320 *)((struct class_14663e320 *)this))->ctor(a2);
+    this->vt = ((struct class_1467321f0_vtbl *)((void *)&g_1467321f0));
+    v1 = ((struct s_140007de0_32 *)(*(ptr_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 152) + 16) + 536)));
+    v2 = ((struct s_1402bd670_32 *)(((char *)((void *)v1)) + 72));
+    this->f0x40_64 = (uint64_t)v2;
+    v3 = v1->f0x60_32;
+    this->f0x48_64 = (uint64_t)v2;
+    v1->f0x60_32 = v3 + 2;
+    this->f0x50_32 = 0;
+    VCALL(a2, 4)(a2, &local_20);
+    v4 = (struct s_145b86870_36 *)local_20;
+    v4->f0x18_32 = v4->f0x18_32 + 1;
+    v5 = (struct s_145b86870_36 *)this->f0x48_64;
+    v6 = v5->f0x18_32;
+    v5->f0x18_32 = v6 - 1;
+    if (v6 == 1) {
+        sub_140d0a190(v5, __noarg);
+        v7 = (struct s_145b86870_36 *)local_20;
+    } else {
+        v7 = v4;
+    }
+    this->f0x48_64 = (uint64_t)v4;
+    v8 = v7->f0x18_32;
+    v7->f0x18_32 = v8 - 1;
+    if (v8 == 1) {
+        sub_140d0a190(v7, __noarg);
+    }
+    return this;
+}

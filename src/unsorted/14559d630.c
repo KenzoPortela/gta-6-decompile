@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14559d630.h"
+#include "unsorted/14021e9f0.h"
+#include "unsorted/144f03250.h"
+
+void sub_14559d630(uint64_t a1, struct class_146675ab0 *a2)
+{
+    if (a2 != NULL) {
+        sub_144f03250(a1, a2, 0xffffffff); return;
+    }
+    return;
+}

@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14150d6f0.h"
+#include "unsorted/14000aa70.h"
+#include "unsorted/14150d710.h"
+
+void class_14646ded0::vf0(struct s_14150d710_0 *a2)
+{
+    sub_14150d710(a2, ((struct s_140073030_34 *)(*(uint64_u *)(this->f0x8_64 + 16)))); return;
+}

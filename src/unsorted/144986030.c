@@ -1,0 +1,29 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144986030.h"
+#include "unsorted/144d9a260.h"
+
+void sub_144986030(void)
+{
+    void *v1;
+
+    v1 = (void *)sub_144d9c160(8);
+    if (v1 != NULL) {
+        sub_144986070(v1);
+    }
+    return;
+}
+
+void sub_144986060(uint64_t a1, void *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    sub_144986070(a2); return;
+}
+
+void *sub_144986070(void *a1)
+{
+    *(uint64_u *)a1 = 0xdacb2b3f9b8;
+    return a1;
+}

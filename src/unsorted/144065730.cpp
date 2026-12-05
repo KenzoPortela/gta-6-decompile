@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144065730.h"
+#include "unsorted/144f97130.h"
+#include "unsorted/145ab7060.h"
+
+void sub_144065730(uint64_t a1, void *a2)
+{
+    struct class_1465a0700 *v1;
+
+    v1 = (struct class_1465a0700 *)sub_144f97130(72);
+    if (v1 != NULL) {
+        ((struct class_1465a0700 *)(v1))->ctor(a1, a2);
+    }
+    return;
+}

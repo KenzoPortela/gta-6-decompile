@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14212ff40.h"
+#include "unsorted/1403718a0.h"
+#include "unsorted/141371a30.h"
+
+void sub_14212ff40(struct class_146697800 *a1)
+{
+    uint8_t v1;
+    uint32_t v2;
+
+    if (*(uint8_t *)(a1->f0x20_64 + 1837) != 1) {
+        return;
+    }
+    v1 = a1->f0x60_8;
+    if (v1 < 2) {
+        v2 = v1 == 0;
+    } else {
+        v2 = a1->f0x1060_32;
+    }
+    sub_141372fb0(a1, 25 - v2, 0); return;
+}

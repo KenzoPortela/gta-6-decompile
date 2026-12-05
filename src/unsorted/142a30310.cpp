@@ -1,0 +1,35 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142a30310.h"
+#include "unsorted/140669c40.h"
+#include "unsorted/1411cf130.h"
+#include "unsorted/14148f720.h"
+#include "unsorted/141502b90.h"
+#include "unsorted/1422c58c0.h"
+#include "unsorted/142a302b0.h"
+#include "unsorted/144fb0750.h"
+#include "unsorted/1457988c0.h"
+#include "unsorted/14587b740.h"
+
+void sub_142a30310(uint64_t a1, struct class_1463141d0 *a2)
+{
+    void *v1;
+
+    a2->vt = ((struct class_1463141d0_vtbl *)((void *)&g_1463141d0));
+    a2->f0x8_64 = (uint64_t)&g_14619e6c8;
+    a2->f0x10_64 = (uint64_t)&g_14619e6d8;
+    a2->f0x18_64 = (uint64_t)&g_14619e6e8;
+    a2->f0x20_64 = (uint64_t)&g_14619e6f8;
+    a2->f0x28_64 = (uint64_t)&g_14619e708;
+    v1 = (void *)a2->f0x308_64;
+    if (v1 != NULL) {
+        sub_14587b740(v1, a2->f0x300_16);
+    }
+    a2->f0x308_64 = 0;
+    a2->f0x2e8_64 = (uint64_t)&g_146317150;
+    sub_144fb0750(((void *)(a2->f0x2f8_64)));
+    a2->f0x1c8_64 = (uint64_t)&g_146316cb0;
+    a2->f0x2b8_64 = (uint64_t)&g_146317150;
+    sub_144fb0750(((void *)(a2->f0x2c8_64)));
+    ((struct class_146310470 *)((struct class_146310470 *)a2))->dtor(); return;
+}

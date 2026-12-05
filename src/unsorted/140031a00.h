@@ -1,0 +1,268 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_140031a00_32 s_140001550_32
+#define s_140031a00_33 s_140003a10_33
+#define s_140031a00_36 s_140003a10_33
+
+struct s_140031a00_0 {
+    uint64_t f0x0_64;
+    uint64_t f0x8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140031a00_0) == 16, "");
+struct s_140031a00_34 {
+    uint8_t _pad_0x0[4792];
+    uint64_t f0x12b8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140031a00_34) == 4800, "");
+struct s_140031a00_35 {
+    union {
+        struct __attribute__((packed)) {
+            uint32_t f0x0_32;
+            uint32_t f0x4_32;
+            uint8_t f0x8_8;
+            uint8_t _pad_0x9[3];
+            uint32_t f0xc_32;
+            uint32_t f0x10_32;
+            uint32_t f0x14_32;
+            uint32_t f0x18_32;
+            uint32_t f0x1c_32;
+            uint32_t f0x20_32;
+            uint32_t f0x24_32;
+            uint32_t f0x28_32;
+            uint32_t f0x2c_32;
+            uint32_t f0x30_32;
+            uint32_t f0x34_32;
+            uint32_t f0x38_32;
+            uint32_t f0x3c_32;
+            uint32_t f0x40_32;
+            uint32_t f0x44_32;
+            uint32_t f0x48_32;
+            uint32_t f0x4c_32;
+            uint32_t f0x50_32;
+            uint32_t f0x54_32;
+            uint32_t f0x58_32;
+            uint32_t f0x5c_32;
+            uint32_t f0x60_32;
+            uint32_t f0x64_32;
+            uint32_t f0x68_32;
+            uint32_t f0x6c_32;
+            uint32_t f0x70_32;
+            uint32_t f0x74_32;
+            uint32_t f0x78_32;
+            uint32_t f0x7c_32;
+            uint8_t _pad_0x80[40];
+            uint16_t f0xa8_16;
+            uint8_t _pad_0xaa[70];
+            uint32_t f0xf0_32;
+            union { uint32_t f0xf4_32; float f0xf4_f32; };
+            uint32_t f0xf8_32;
+            uint8_t _pad_0xfc[260];
+            union { uint32_t f0x200_32; float f0x200_f32; };
+            uint8_t _pad_0x204[16];
+            union { uint32_t f0x214_32; float f0x214_f32; };
+            uint8_t _pad_0x218[104];
+            uint32_t f0x280_32;
+            uint32_t f0x284_32;
+            uint32_t f0x288_32;
+            uint32_t f0x28c_32;
+            uint32_t f0x290_32;
+            uint32_t f0x294_32;
+            uint32_t f0x298_32;
+            uint32_t f0x29c_32;
+            uint32_t f0x2a0_32;
+            uint32_t f0x2a4_32;
+            uint32_t f0x2a8_32;
+            uint32_t f0x2ac_32;
+            uint32_t f0x2b0_32;
+            uint32_t f0x2b4_32;
+            uint32_t f0x2b8_32;
+            uint32_t f0x2bc_32;
+            uint8_t _pad_0x2c0[748];
+            uint32_t f0x5ac_32;
+            uint8_t _pad_0x5b0[272];
+            uint32_t f0x6c0_32;
+            uint8_t f0x6c4_8;
+            uint8_t _pad_0x6c5[3];
+            uint32_t f0x6c8_32;
+            uint8_t f0x6cc_8;
+            uint8_t _pad_0x6cd[3];
+            union { uint32_t f0x6d0_32; float f0x6d0_f32; };
+            union { uint32_t f0x6d4_32; float f0x6d4_f32; };
+            union { uint32_t f0x6d8_32; float f0x6d8_f32; };
+            union { uint32_t f0x6dc_32; float f0x6dc_f32; };
+            uint32_t f0x6e0_32;
+            uint32_t f0x6e4_32;
+            union { uint32_t f0x6e8_32; float f0x6e8_f32; };
+            union { uint32_t f0x6ec_32; float f0x6ec_f32; };
+            union { uint32_t f0x6f0_32; float f0x6f0_f32; };
+            union { uint32_t f0x6f4_32; float f0x6f4_f32; };
+            uint32_t f0x6f8_32;
+            uint32_t f0x6fc_32;
+            uint32_t f0x700_32;
+            uint32_t f0x704_32;
+            uint64_t f0x708_64;
+            uint8_t _pad_0x710[4];
+            uint8_t f0x714_8;
+            uint8_t f0x715_8;
+            uint8_t f0x716_8;
+            uint8_t _pad_0x717[1];
+            union { uint32_t f0x718_32; float f0x718_f32; };
+            union { uint32_t f0x71c_32; float f0x71c_f32; };
+            union { uint32_t f0x720_32; float f0x720_f32; };
+            union { uint32_t f0x724_32; float f0x724_f32; };
+            uint32_t f0x728_32;
+            uint8_t _pad_0x72c[4];
+            uint64_t f0x730_64;
+            uint32_t f0x738_32;
+            union { uint32_t f0x73c_32; float f0x73c_f32; };
+            uint8_t _pad_0x740[10];
+            uint64_t f0x74a_64;
+            uint8_t _pad_0x752[2];
+            uint8_t f0x754_8;
+            uint8_t _pad_0x755[3];
+            uint64_t f0x758_64;
+            uint64_t f0x760_64;
+            uint8_t _pad_0x768[8];
+            uint64_t f0x770_64;
+            uint8_t _pad_0x778[8];
+            uint64_t f0x780_64;
+            uint64_t f0x788_64;
+            uint64_t f0x790_64;
+            uint64_t f0x798_64;
+            uint64_t f0x7a0_64;
+            uint64_t f0x7a8_64;
+            uint64_t f0x7b0_64;
+            uint64_t f0x7b8_64;
+            uint8_t _pad_0x7c0[8];
+            uint64_t f0x7c8_64;
+            uint64_t f0x7d0_64;
+            uint16_t f0x7d8_16;
+            uint16_t f0x7da_16;
+            uint8_t _pad_0x7dc[4];
+            uint64_t f0x7e0_64;
+            uint16_t f0x7e8_16;
+            uint16_t f0x7ea_16;
+            uint8_t _pad_0x7ec[4];
+            uint64_t f0x7f0_64;
+            uint32_t f0x7f8_32;
+            uint8_t _pad_0x7fc[14];
+            uint64_t f0x80a_64;
+            uint8_t _pad_0x812[6];
+            uint64_t f0x818_64;
+            uint64_t f0x820_64;
+            uint8_t _pad_0x828[88];
+            uint64_t f0x880_64;
+            uint32_t f0x888_32;
+            uint8_t _pad_0x88c[4];
+            uint32_t f0x890_32;
+            uint32_t f0x894_32;
+            uint64_t f0x898_64;
+            uint8_t _pad_0x8a0[4];
+            uint64_t f0x8a4_64;
+            uint32_t f0x8ac_32;
+            uint8_t _pad_0x8b0[4];
+            uint32_t f0x8b4_32;
+            uint8_t f0x8b8_8;
+            uint8_t f0x8b9_8;
+            uint8_t f0x8ba_8;
+            uint8_t f0x8bb_8;
+            uint32_t f0x8bc_32;
+            uint32_t f0x8c0_32;
+            uint32_t f0x8c4_32;
+            union { uint32_t f0x8c8_32; float f0x8c8_f32; };
+            union { uint32_t f0x8cc_32; float f0x8cc_f32; };
+            uint8_t f0x8d0_8;
+            uint8_t _pad_0x8d1[95];
+            uint32_t f0x930_32;
+            uint8_t _pad_0x934[10448];
+            uint32_t f0x3204_32;
+            uint64_t f0x3208_64;
+            uint8_t _pad_0x3210[8];
+            uint64_t f0x3218_64;
+            uint32_t f0x3220_32;
+            uint32_t f0x3224_32;
+            uint8_t _pad_0x3228[136];
+            uint32_t f0x32b0_32;
+            uint8_t _pad_0x32b4[132];
+            uint32_t f0x3338_32;
+            uint8_t _pad_0x333c[56];
+            uint16_t f0x3374_16;
+            uint8_t _pad_0x3376[18];
+            uint32_t f0x3388_32;
+            uint32_t f0x338c_32;
+            uint64_t f0x3390_64;
+            uint8_t _pad_0x3398[16];
+            uint64_t f0x33a8_64;
+            uint64_t f0x33b0_64;
+            uint32_t f0x33b8_32;
+            uint8_t _pad_0x33bc[4];
+            uint32_t f0x33c0_32;
+            uint8_t _pad_0x33c4[4];
+            uint64_t f0x33c8_64;
+            uint8_t _pad_0x33d0[4];
+            uint64_t f0x33d4_64;
+            uint8_t f0x33dc_8;
+            uint8_t f0x33dd_8;
+            uint8_t _pad_0x33de[2];
+            uint64_t f0x33e0_64;
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad1_0x0[8];
+            uint32_t f0x8_32;
+            uint8_t _pad1_0xc[76];
+            uint64_t f0x58_64;
+            uint8_t _pad1_0x60[1632];
+            uint64_t f0x6c0_64;
+            uint8_t _pad1_0x6c8[8];
+            uint64_t f0x6d0_64;
+            uint8_t _pad1_0x6d8[24];
+            uint64_t f0x6f0_64;
+            uint8_t _pad1_0x6f8[29];
+            uint16_t f0x715_16;
+            uint8_t _pad1_0x717[1];
+            uint64_t f0x718_64;
+            uint64_t f0x720_64;
+            uint64_t f0x728_64;
+            uint8_t _pad1_0x730[28];
+            union { uint32_t f0x74c_32; float f0x74c_f32; };
+            uint8_t _pad1_0x750[364];
+            uint64_t f0x8bc_64;
+            uint64_t f0x8c4_64;
+            uint8_t _pad1_0x8cc[10988];
+            uint64_t f0x33b8_64;
+            uint8_t _pad1_0x33c0[1];
+            uint8_t f0x33c1_8;
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad2_0x0[1732];
+            uint32_t f0x6c4_32;
+        };
+    };
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140031a00_35) == 13288, "");
+struct s_140031a00_37 {
+    uint8_t _pad_0x0[169216];
+    uint8_t f0x29500_8;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140031a00_37) == 169217, "");
+struct s_140031a00_38 {
+    uint8_t _pad_0x0[1];
+    uint8_t f0x1_8;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140031a00_38) == 2, "");
+
+struct s_140031a00_0;
+
+extern uint16_t g_149dd7ffe;
+extern uint16_t g_149dd8002;
+extern uint64_t g_14a943760;
+extern uint64_t g_14a943ab0;
+
+void sub_140031a00(struct s_140031a00_0 *a1);
+
+#ifdef __cplusplus
+}
+#endif

@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140007bf0.h"
+#include "unsorted/144dac8a0.h"
+
+void sub_140007bf0(uint64_t a1, void *a2, void *a3)
+{
+    uint64_t v1;
+    void *v2;
+
+    v1 = sub_144dac8a0(a1, a3);
+    v2 = a2 + ((uint64_t)((uint32_t)v1 >> 5) << 2);
+    *(uint32_u *)v2 = *(uint32_u *)v2 | ((uint32_t)1 << ((uint8_t)v1 & 0x1f));
+    return;
+}

@@ -1,0 +1,37 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1417c5200.h"
+#include "unsorted/1417c51c0.h"
+
+void class_1463d71a0::vf1(uint64_t a2)
+{
+    struct s_1417c5200_32 *v1;
+    uint32_t v2, v3, v4;
+
+    v1 = (struct s_1417c5200_32 *)sub_1417c51c0(this->f0x8_32, ((void *)(a2)));
+    if (v1 == NULL) {
+        return;
+    }
+    v2 = this->f0xc_32;
+    if (v2 != 0) {
+        if (v2 != 1) {
+            if (v2 != 2) {
+                if (v2 != 3) {
+                    return;
+                }
+                v3 = this->f0x10_32;
+                v1->f0xe0_32 = v3;
+                v1->f0xe4_32 = v3;
+                v4 = v3;
+            } else {
+                v4 = this->f0x10_32;
+            }
+            v1->f0xe8_32 = v4;
+        } else {
+            v1->f0xe4_32 = this->f0x10_32;
+        }
+    } else {
+        v1->f0xe0_32 = this->f0x10_32;
+    }
+    return;
+}

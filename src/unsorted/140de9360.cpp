@@ -1,0 +1,168 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140de9360.h"
+#include "unsorted/140007b80.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/140057970.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/14025e3c0.h"
+#include "unsorted/1402bc450.h"
+#include "unsorted/145159190.h"
+#include "unsorted/145159860.h"
+#include "unsorted/14515ba70.h"
+
+int32_t sub_140de9360(struct s_140de9360_0 *a1, uint64_t a2, struct s_140de9360_2 *a3)
+{
+    uint64_t v1;
+
+    v1 = sub_140de9420(((struct s_140007b80_0 *)(((char *)(sub_14515ba70(a1, 256))) + 144)), a2, a3, __noarg);
+    if ((uint8_t)v1 != 0) {
+        a3->f0x30_64 = (uint64_t)a1;
+        a3->f0x18_64 = a3->f0x18_64 + 1;
+        if (a1->f0x38_64 == 0) {
+            sub_1451598a0(a1);
+            v1 = (uint32_t)v1;
+        }
+    }
+    return v1;
+}
+
+uint64_t class_146637080::vf71()
+{
+    uint64_t v1, v2, v3;
+
+    v1 = ((struct class_146636050 *)((struct class_146636050 *)this))->vf71();
+    if (this->f0x120_64 != 0) {
+        v2 = ((uint64_t)(((char *)(sub_145159620(((void *)(v1))))) + 144));
+        v3 = *(uint64_u *)v2;
+        v1 = *(uint64_u *)((((uint8_t)v3 & 1) == 0 ? v2 : (v3 & 0xfffffffffffffffe) + 16) + 8);
+    }
+    return v1;
+}
+
+uint64_t class_146636050::vf71()
+{
+    return ((uint64_t)(sub_145159650(((struct class_14663d2d0 *)(this)))));
+}
+
+int8_t sub_140de9420(struct s_140de9420_0 *a1, uint64_t a2, void *a3, uint128_t a4)
+{
+    uint128_t ymm3h;
+    uint64_t rax;
+    uint64_t v1, v4, v5, v6, v9, v11, v17, v18, v21, v22, v24, v26, v30, v31, v32;
+    void *v2, *v3, *v10, *v19, *v20, *v23, *v25, *v27, *v29;
+    v256_t v7, v8, v12, v14;
+    uint128_t v13, v15, v16;
+    uint32_t v28;
+
+    v1 = a1->f0x0_64;
+    if (v1 != 0) {
+        if (((uint8_t)v1 & 1) != 0) {
+            v2 = (void *)(v1 & 0xfffffffffffffffe);
+            v3 = ((char *)(v2)) + 8;
+            v4 = *(uint64_u *)v3;
+            v5 = v4 + 1;
+            if (v5 <= a1->f0x8_64) {
+                v6 = v4 - a2;
+                if (v4 > a2) {
+                    v7 = concat256_128(ymm3h, a4);
+                    v8 = zext256_64(v6 - 1);
+                    v9 = 0;
+                    v10 = ((char *)(v2)) + (v4 << 3) - 8;
+                    do {
+                        v11 = v9 + 4;
+                        v12 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v9), zext256_64(v9), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), xor256(v_shuffle64x4(v8, v8, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000))), v_eq32x8(v7, v7));
+                        v13 = ((uint128_t)v_truncsats32to16x4(extract128_256(v12, 128)) << 64) | v_truncsats32to16x4(trunc128_256(v12));
+                        v14 = v_sext32to64x4(v_shuffle32x4(v13, v13, 3, 2, 1, 0));
+                        __unknown("unlifted vpmaskmovq mem=read",   v10,   trunc128_256(v14),   extract128_256(v14, 128),   &v15,   &v16);
+                        __unknown("unlifted vpmaskmovq mem=rw",   v10,   trunc128_256(v14),   v16,   extract128_256(v14, 128),   v15);
+                        v9 = v11;
+                        v10 = ((char *)(v10)) - 32;
+                    } while (((v6 + 3) & 0xfffffffffffffffc) != v9);
+                }
+                *(ptr_u *)(((char *)(v2)) + (a2 << 3) + 16) = a3;
+                *(uint64_u *)v3 = v5;
+                a2 = v5;
+                return 1;
+            }
+            v17 = (((v4 >> 1) + v5) & 0xfffffffffffffffc) | 2;
+            v18 = ((uint64_t)(sub_140de9670(a1, v17, v5)));
+            if (v18 == 0) {
+                return 0;
+            }
+            if (a2 != 0) {
+                v19 = (void *)(v18 + 16);
+                v20 = ((char *)(v2)) + 16;
+                v21 = a2 << 3;
+                if (v21 != 16) {
+                    memcpy(v19, v20, v21);
+                } else {
+                    *(uint128_u *)v19 = *(uint128_u *)v20;
+                }
+            }
+            v22 = a2 << 3;
+            v23 = (void *)(v18 + v22);
+            *(ptr_u *)(((char *)(v23)) + 16) = a3;
+            v24 = *(uint64_u *)v3;
+            if (v24 > a2) {
+                v25 = ((char *)(v2)) + v22 + 16;
+                v26 = (v24 - a2) << 3;
+                v27 = ((char *)(v23)) + 24;
+                if (v26 != 16) {
+                    ((void * (*)(FD_ANYARGS))memcpy)(v27, v25, v26,   &a2);
+                } else {
+                    *(uint128_u *)v27 = *(uint128_u *)v25;
+                }
+            }
+            v28 = *(uint32_u *)v2;
+            *(uint32_u *)v2 = v28 - 1;
+            if (v28 == 1) {
+                v29 = *(ptr_u *)&g_14abcc310;
+                VCALL(v29, 12)(v29, v2,   &a2);
+            }
+            a1->f0x0_64 = v18 | 1;
+            a1->f0x8_64 = v17;
+            return 1;
+        }
+        if (a1->f0x8_64 == 0) {
+            if (a2 == 0) {
+                a1->f0x8_64 = v1;
+            }
+            *(ptr_u *)(((char *)((void *)a1)) + (a2 << 3)) = a3;
+            a2 = rax;
+            return 1;
+        }
+        v30 = ((uint64_t)(sub_140de9670(a1, 6, 3)));
+        if (v30 != 0) {
+            if (a2 <= 2) {
+                v31 = a2 << 3;
+                v32 = *(uint64_u *)(g_146634bb8 + v31);
+                *(uint64_u *)(v30 + *(uint64_u *)(g_146634ba0 + v31)) = a1->f0x0_64;
+                *(uint64_u *)(v30 + v32) = a1->f0x8_64;
+            }
+            *(ptr_u *)(v30 + (a2 << 3) + 16) = a3;
+            a2 = v30 | 1;
+            a1->f0x0_64 = a2;
+            a1->f0x8_64 = 6;
+            return 1;
+        }
+        return 0;
+    }
+    a1->f0x0_64 = (uint64_t)a3;
+    a2 = rax;
+    return 1;
+}
+
+struct s_140de9670_16 *sub_140de9670(void *a1, uint64_t a2, uint64_t a3)
+{
+    void *v1;
+    struct s_140de9670_16 *v2;
+
+    v1 = *(ptr_u *)&g_14abcc310;
+    v2 = (struct s_140de9670_16 *)VCALL(v1, 14)(v1, a1, (a2 << 3) + 16, 0);
+    if (v2 != NULL) {
+        v2->f0x0_32 = 1;
+        v2->f0x8_64 = a3;
+    }
+    return v2;
+}

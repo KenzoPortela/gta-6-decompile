@@ -1,0 +1,31 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145445370.h"
+#include "unsorted/143102ac0.h"
+
+void sub_145445370(uint32_t a1)
+{
+    uint32_t v1;
+    uint64_t v2, v4;
+    void *v3, *v5;
+
+    v1 = *(uint32_u *)&g_14a4a0454;
+    if (v1 == 0) {
+        return;
+    }
+    v2 = (uint64_t)v1 << 2;
+    v3 = (void *)&g_14a4a0458;
+    v4 = v2;
+    for (;;) {
+        v5 = v3 + 4;
+        if (*(uint32_u *)v3 == a1) break;
+        if (v4 == 4) {
+            return;
+        }
+        v3 = v5;
+        v4 = v4 - 4;
+    }
+    memmove(v3, v5, (void *)&g_14a4a0458 + v2 - (uint64_t)v5);
+    *(uint32_u *)&g_14a4a0454 = *(uint32_u *)&g_14a4a0454 - 1;
+    return;
+}

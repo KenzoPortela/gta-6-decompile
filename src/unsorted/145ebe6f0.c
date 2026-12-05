@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ebe6f0.h"
+
+void sub_145ebe6f0(void *a1, uint32_t a2)
+{
+    if (*(uint32_u *)a1 != a2) {
+        *(uint32_u *)a1 = a2;
+    }
+    return;
+}

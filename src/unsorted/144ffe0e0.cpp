@@ -1,0 +1,63 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144ffe0e0.h"
+#include "unsorted/140008ce0.h"
+#include "unsorted/14004b940.h"
+#include "unsorted/14013e4d0.h"
+#include "unsorted/141ddebc0.h"
+#include "unsorted/144d9f980.h"
+#include "unsorted/144f01090.h"
+
+uint64_t class_1461884e0::vf9(void *a2)
+{
+    int32_t v1, v3;
+    int64_t v2;
+    uint64_t v4, v7, v8;
+    struct class_146187fe0 *v5;
+    void *v6;
+
+    v1 = this->f0x24_32;
+    if (v1 < 1) {
+        return 0;
+    }
+    v2 = 0;
+    v3 = v1;
+    for (;;) {
+        v4 = (uint64_t)this + (v2 << 3) + 40;
+        v5 = ((struct class_146187fe0 *)(*(ptr_u *)v4));
+        v6 = (void *)(uint64_t)v5->vt;
+        v7 = *(uint64_u *)(((char *)(v6)) + 192);
+        if (v7 != (uint64_t)class_146187fe0__vf24) {
+            if ((uint8_t)((fn_t)v7)(v5, a2)   != 0) {
+                v5 = ((struct class_146187fe0 *)(*(ptr_u *)v4));
+                v6 = (void *)(uint64_t)v5->vt;
+                break;
+            }
+            v3 = this->f0x24_32;
+        } else if ((uint8_t)class_146187fe0__vf24(v5, ((uint64_t)(a2))) != 0) break;
+        v2 = v2 + 1;
+        if (v2 >= v3) {
+            return 0;
+        }
+    }
+    v8 = *(uint64_u *)(((char *)(v6)) + 72);
+    if (v8 != (uint64_t)class_1462fc060__vf9) {
+        return ((fn_t)v8)(v5, a2);
+    }
+    return class_1462fc060__vf9((struct class_1462fc060 *)v5, a2);
+}
+
+uint64_t class_1462fc060__vf9(struct class_1462fc060 *self, void *a2)
+{
+    uint64_t v1;
+
+    if ((uint8_t)class_146187fe0__vf24((struct class_146187fe0 *)self, ((uint64_t)(a2))) == 0) {
+        v1 = 0;
+    } else {
+        v1 = sub_144f01090(self->f0x1290_64, ((void *)(self->f0x1298_64)), a2);
+        if (v1 == 0) {
+            return ((struct class_146187fe0 *)((struct class_146187fe0 *)self))->vf9(a2);
+        }
+    }
+    return v1;
+}

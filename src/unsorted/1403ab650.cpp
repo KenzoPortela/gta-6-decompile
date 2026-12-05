@@ -1,0 +1,23 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1403ab650.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1401ea900.h"
+#include "unsorted/1403ab6a0.h"
+#include "unsorted/144e23700.h"
+#include "unsorted/144edd090.h"
+
+void class_146342a00::sub_1403ab650(uint64_t a2)
+{
+    struct s_1403ab650_32 *v1;
+    uint8_t v2, v3;
+
+    v1 = (struct s_1403ab650_32 *)this->f0x10_64;
+    v2 = (uint8_t)sub_144e238f0(v1->f0x9c_32) ^ 1;
+    if ((uint8_t)sub_144edd090(v1, (a2 & 0xffffffffffffff00) | 1, v2) != 0) {
+        v3 = 1;
+    } else {
+        v3 = (uint8_t)this->vt->vf159(this);
+    }
+    sub_1403ab6a0(v1->f0x9c_32, v3); return;
+}

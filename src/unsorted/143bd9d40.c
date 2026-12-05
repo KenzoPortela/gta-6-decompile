@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143bd9d40.h"
+#include "unsorted/144eae470.h"
+
+int8_t sub_143bd9d40(void *a1)
+{
+    uint64_t v1;
+    void *v2;
+
+    v1 = sub_144eae720(a1 + 336);
+    if (v1 != 0) {
+        v2 = *(ptr_u *)v1;
+        if ((*(uint8_t *)(v2 + 147) & 2) != 0) {
+            return (*(uint8_t *)(v2 + 129) & 2) >> 1;
+        }
+    }
+    return 0;
+}

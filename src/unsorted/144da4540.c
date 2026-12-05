@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144da4540.h"
+#include "unsorted/14000ee10.h"
+
+int8_t sub_144da4540(uint32_t a1, uint32_t a2)
+{
+    if ((~a2 & 0x7fff) == 0) {
+        return 0;
+    }
+    return *(uint32_u *)(*(uint64_u *)&g_14a924088 + 5448) >= a1;
+}

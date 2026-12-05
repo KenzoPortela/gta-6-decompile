@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1412d17d0.h"
+#include "unsorted/14038b6c0.h"
+#include "unsorted/144e4f330.h"
+
+void sub_1412d17d0(struct s_1412d17d0_0 *a1)
+{
+    uint128_t v1;
+    uint32_t local_14;
+
+    sub_144e4f330(a1->f0x8_64 & 0xfffffffffffffff0, &local_14);
+    v1 = local_14;
+    *(uint128_t *)((void *)a1 + 0x2fd0) = v_shuffle32x4(v1, v1, 0, 0, 0, 0);
+    return;
+}

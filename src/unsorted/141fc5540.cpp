@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fc5540.h"
+#include "unsorted/140049600.h"
+#include "unsorted/14086fec0.h"
+#include "unsorted/1453ffbd0.h"
+
+void sub_141fc5540(void *a1)
+{
+    struct class_146329cf0 *v1;
+
+    v1 = (struct class_146329cf0 *)sub_140871a00();
+    if (v1 != NULL) {
+        ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
+        v1->vt = ((struct class_146329cf0_vtbl *)((void *)&g_146329cf0));
+        *(uint128_u *)(((char *)((void *)v1)) + 160) = *(uint128_u *)(((char *)(a1)) + 160);
+        v1->f0x10_32 = 287;
+    }
+    return;
+}

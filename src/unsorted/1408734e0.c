@@ -1,0 +1,23 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1408734e0.h"
+
+void *sub_1408734e0(void *a1)
+{
+    void *v1;
+    uint64_t v2;
+
+    if (a1 == NULL) {
+        v1 = NULL;
+    } else {
+        v2 = VCALL(a1, 0)(a1);
+        if (((v2 == (uint64_t)&g_146ba7cd8) | (v2 == 0)) == 0) {
+            for (;;) {
+                v2 = *(uint64_u *)v2;
+                if (((v2 != 0) & (v2 != (uint64_t)&g_146ba7cd8)) == 0) break;
+            }
+        }
+        v1 = v2 == (uint64_t)&g_146ba7cd8 ? a1 : NULL;
+    }
+    return v1;
+}

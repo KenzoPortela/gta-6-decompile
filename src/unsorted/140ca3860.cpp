@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140ca3860.h"
+#include "unsorted/14006ae00.h"
+
+float class_1465369b0::vf11()
+{
+    uint128_t v1, v2, v3;
+    float v4, v5, v6;
+
+    v1 = v_fsub32x4(*(uint128_t *)(((char *)((void *)this)) + 16), *(uint128_u *)(((char *)((void *)this)) + 32));
+    v2 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
+    v3 = v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7));
+    v4 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7)));
+    v5 = as_f32(rsqrtss(as_u32(v4)));
+    v6 = this->f0x30_f32;
+    return v6 * v6 * f32_fma(as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v4) & as_u32(f32_fma(f32_fma(v5 * v5 * v4, -0.5f, 0.5f), v5, v5) * v4)), 3.1415927f, v6 * 4.1887903f);
+}

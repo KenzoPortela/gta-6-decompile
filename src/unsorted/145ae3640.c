@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ae3640.h"
+#include "unsorted/1404f8590.h"
+#include "unsorted/141d33bd0.h"
+
+void sub_145ae3640(struct s_145ae3640_0 *a1, uint16_t a2, uint8_t a3)
+{
+    *(uint8_t *)(a1->f0x90_64 + ((uint32_t)(a2 + (uint64_t)a1->f0xce_16 * 10) - a1->f0xcc_16)) = a3;
+    return;
+}

@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14389e070.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14598b650.h"
+
+uint64_t sub_14389e070(struct s_14598b650_0 *a1)
+{
+    uint64_t local_8;
+
+    local_8 = 0x3f80000000010000;
+    return sub_14598b650(a1, &local_8);
+}

@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1414a5a00.h"
+#include "unsorted/14004c170.h"
+#include "unsorted/1405e5710.h"
+#include "unsorted/140a080f0.h"
+
+void class_1466d1a20::vf11(struct s_1405e5710_1 *a2, struct s_140a082c0_2 *a3)
+{
+    sub_1414a5a10(this, a2, a3); return;
+}
+
+void sub_1414a5a10(struct class_1466d1a20 *a1, struct s_1414a5a10_1 *a2, struct s_140a082c0_2 *a3)
+{
+    struct s_1414a5a10_32 *v1;
+    struct s_1414a5a10_34 *v2;
+    uint8_t local_88[104];
+
+    v1 = (struct s_1414a5a10_32 *)a2->f0x8_64;
+    if (v1->f0xb0_64 != 0) {
+        v2 = ((struct class_1466d1380 *)(*(ptr_u *)(v1->f0x88_64 + 64)));
+        if (v2 != NULL && v2->f0x18c_32 == 3) {
+            sub_140a08190(((void *)(a2->f0x0_64)), v1, local_88);
+            sub_140a082c0(a1, a2, a3, local_88);
+        }
+    }
+    return;
+}

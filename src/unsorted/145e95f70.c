@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145e95f70.h"
+#include "unsorted/1400f0e10.h"
+#include "unsorted/140c92be0.h"
+
+void sub_145e95f70(struct s_145e95f70_0 *a1)
+{
+    a1->f0x80_8 = a1->f0x80_8 | 8;
+    sub_140c92be0(a1, 1); return;
+}

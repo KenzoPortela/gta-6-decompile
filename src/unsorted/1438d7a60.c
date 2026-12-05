@@ -1,0 +1,69 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1438d7a60.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/1410f2700.h"
+#include "unsorted/1438d19d0.h"
+#include "unsorted/1438d4ad0.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/144d9dab0.h"
+#include "unsorted/1450cb0e0.h"
+
+void sub_1438d7a60(struct s_1438d7a60_0 *a1)
+{
+    uint32_t v1, v5, v8;
+    void *v2, *v3, *v6, *v7, *v10, *v11;
+    uint64_t v4, v9, v12;
+    struct s_1450cb0e0_0 *v13;
+
+    sub_140004b40(&g_149090178);
+    v1 = *(uint32_u *)&g_1492ab4b4;
+    if (v1 != 0) {
+        v2 = *(ptr_u *)&g_1492ab4b8;
+        v3 = v2;
+        v4 = (uint64_t)v1 << 3;
+        while (*(uint64_u *)v3 != (uint64_t)a1) {
+            if (v4 == 8) goto L_b8;
+            v3 = v3 + 8;
+            v4 = v4 - 8;
+        }
+        v5 = v1 - 1;
+        v6 = v2 + ((uint64_t)v5 << 3);
+        if (v6 != v3) {
+            *(uint64_u *)v3 = *(uint64_u *)v6;
+        }
+        *(uint32_u *)&g_1492ab4b4 = v5;
+    }
+L_b8:
+    v7 = (void *)a1->f0x20_64;
+    v8 = a1->f0x1c_32;
+    if (v8 != 0) {
+        v9 = 0;
+        do {
+            v10 = v7 + v9;
+            *(uint32_u *)(v10 + 20) = 0;
+            v11 = v10 + 24;
+            v12 = *(uint64_u *)v11;
+            if (v12 != 0) {
+                sub_144d9c130(v12);
+            }
+            *(uint32_u *)(v10 + 16) = 0;
+            *(uint64_u *)v11 = 0;
+            v9 = v9 + 48;
+        } while (((uint64_t)v8 << 4) + ((uint64_t)v8 << 5) != v9);
+        v7 = (void *)a1->f0x20_64;
+    }
+    a1->f0x1c_32 = 0;
+    if (v7 != NULL) {
+        sub_144d9c130(v7);
+    }
+    a1->f0x18_32 = 0;
+    a1->f0x20_64 = 0;
+    v13 = (struct s_1450cb0e0_0 *)a1->f0x10_64;
+    if (v13 != NULL) {
+        sub_1450cb0e0(v13, (void *)a1 + 16);
+    }
+    sub_144d9c130(a1);
+    sub_144d9dab0(&g_149090178); return;
+}

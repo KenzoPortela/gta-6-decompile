@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145822b30.h"
+#include "unsorted/141aaba20.h"
+#include "unsorted/1421bac40.h"
+
+void sub_145822b30(uint32_t a1)
+{
+    if (a1 == 8) {
+        sub_141aaba20(); return;
+    }
+    if (a1 == 1) {
+        sub_1421c1220(); return;
+    }
+    if (a1 == 4) {
+        sub_1421c11a0(); return;
+    }
+    return;
+}

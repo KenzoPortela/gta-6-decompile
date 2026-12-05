@@ -1,0 +1,84 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1442d6d20.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1400095e0.h"
+#include "unsorted/14000aa70.h"
+#include "unsorted/140066af0.h"
+#include "unsorted/140d61170.h"
+#include "unsorted/141235fd0.h"
+#include "unsorted/1434ae710.h"
+#include "unsorted/1442d6e90.h"
+#include "unsorted/144db7a60.h"
+#include "unsorted/144e634f0.h"
+#include "unsorted/1450ed6c0.h"
+#include "unsorted/145274e70.h"
+
+void sub_1442d6d20(uint64_t a1, struct s_1442d6d20_1 *a2)
+{
+    void *v1;
+
+    if (a2->f0x4_32 != 0) {
+        v1 = (void *)a2->f0x8_64;
+        do {
+            sub_1442d6d60(*(uint64_u *)v1);
+            v1 = v1 + 8;
+        } while ((uint64_t)v1 != ((uint64_t)a2->f0x4_32 << 3) + a2->f0x8_64);
+    }
+    return;
+}
+
+void sub_1442d6d60(struct s_1442d6d60_0 *a1)
+{
+    struct s_1442d6d60_32 *v1;
+    struct s_1442d6d60_33 *v2;
+    struct s_1442d6d60_34 *v3;
+    uint32_t v4, v8;
+    void *v5;
+    uint64_t v6, v11;
+    struct s_1442d6d60_35 *v7;
+    struct s_1442d6d60_36 *v9;
+    struct s_1442d6d60_37 *v10;
+    uint8_t local_b8[16];
+    uint128_t local_a8;
+    uint8_t local_98[104];
+
+    sub_1442d6e90(a1);
+    v1 = (struct s_1442d6d60_32 *)a1->f0x10_64;
+    v2 = (struct s_1442d6d60_33 *)sub_144db7a60(v1);
+    if (v1 == NULL) {
+        return;
+    }
+    v3 = (struct s_1442d6d60_34 *)v1->f0x20_64;
+    do {
+        v4 = v3->f0xc_32;
+        if (v4 == 0) goto continue_b7;
+        v5 = (void *)v3->f0x10_64;
+        v6 = 0;
+        do {
+            v7 = *(ptr_u *)(v5 + v6);
+            if (v7 == NULL) goto continue_b6;
+            if ((uint8_t)VCALL(v7, 0)(v7, 0x8d3c5cab)   == 0) goto continue_b6;
+            if (v2 == NULL || v7->f0x34_32 == 0x8451f94f) {
+                return;
+            }
+            v8 = v2->f0x9c_32;
+            v9 = (struct s_1442d6d60_36 *)sub_1450ed6c0(v8);
+            v10 = (struct s_1442d6d60_37 *)sub_144e63d10(v8);
+            if (((v9 == NULL) | (v10 == NULL)) != 0 || v9->f0x14c_8 == 0) {
+                return;
+            }
+            v11 = v10->f0x680_64;
+            local_a8 = u128(0x3f800000, 0x0);
+            sub_140d61370(local_b8, v2);
+            sub_1452790b0(local_98, v10, v10->f0x688_64, local_b8, &local_a8, v11, 0, 0);
+            sub_1412367c0(v10, 0, local_98);
+            return;
+        continue_b6:
+            v6 = v6 + 8;
+        } while ((uint64_t)v4 << 3 != v6);
+    continue_b7:
+        v3 = (struct s_1442d6d60_34 *)v3->f0x28_64;
+    } while (v3 != NULL);
+    return;
+}

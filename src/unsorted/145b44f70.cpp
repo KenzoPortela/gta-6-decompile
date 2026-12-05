@@ -1,0 +1,31 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145b44f70.h"
+#include "unsorted/1404184a0.h"
+#include "unsorted/1413ec8b0.h"
+#include "unsorted/141549b40.h"
+#include "unsorted/141b8e670.h"
+#include "unsorted/141c86590.h"
+#include "unsorted/1421b68d0.h"
+#include "unsorted/145953540.h"
+#include "unsorted/145b43780.h"
+#include "unsorted/145bbac70.h"
+#include "unsorted/140063cd0.h"
+
+void sub_145b44f70(void)
+{
+    struct s_141b8e670_1 *v1;
+    struct s_145b44f70_32 *v2;
+    uint8_t local_29[1];
+    uint8_t local_28[32];
+
+    *(ptr_u *)local_28 = local_29;
+    *(ptr_u *)&local_28[8] = (void *)sub_145bbac70;
+    *(ptr_u *)&local_28[16] = (void *)sub_145955790;
+    *(ptr_u *)&local_28[24] = (void *)sub_145955790;
+    v1 = (struct s_141b8e670_1 *)sub_141c86590(local_28, 0xd0674100, 0);
+    v2 = ((struct s_145b43780_32 *)(*(ptr_u *)&g_149844898));
+    sub_1413ec8b0(sub_141549b40(v2->f0x628_32, ((void *)(v2->f0x630_64)), 0xa599b5cb), 1);
+    ((struct class_146186300 *)(*(uint64_u *)&g_149844898))->sub_141b8e670(v1);
+    return;
+}

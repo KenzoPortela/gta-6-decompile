@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1451621c0.h"
+
+void sub_1451621c0(struct s_1451621c0_0 *a1, uint32_t a2)
+{
+    a1->f0x5d_8 = a2 + (a2 == 0);
+    return;
+}

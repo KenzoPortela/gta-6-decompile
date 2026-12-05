@@ -1,0 +1,46 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141f84970.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140b268c0.h"
+#include "unsorted/140fdf4b0.h"
+#include "unsorted/144dd7160.h"
+#include "unsorted/144eb14c0.h"
+#include "unsorted/1450e1d80.h"
+#include "unsorted/14518c6d0.h"
+
+uint64_t sub_141f84970(int32_t a1, struct s_141f84970_1 *a2)
+{
+    struct s_141f84970_32 *v1;
+    uint32_t v2;
+    uint64_t v3, v4;
+    int32_t v5;
+    void *v6;
+    uint8_t local_88[32];
+    uint8_t local_68[60];
+
+    if (a1 < 0) {
+        return 0;
+    }
+    v1 = (struct s_141f84970_32 *)sub_144dd7510(a2->f0x9c_32);
+    if (v1 == NULL) {
+        return 0;
+    }
+    v2 = v1->f0x9c_32;
+    v3 = sub_14518cf10(v2);
+    if (v3 == 0) {
+        v3 = sub_140fe0260(v2, a2);
+        if (v3 == 0) {
+            return 0;
+        }
+    }
+    *(uint32_u *)&local_68[56] = 0;
+    v4 = sub_1450e1d80(sub_144eb3780(v2) + 64, a2);
+    sub_140b26b50(v3 + 24, (uint32_t)v4, local_68);
+    v5 = *(uint32_u *)&local_68[56];
+    if (v5 >= 1 && v5 > a1) {
+        v6 = *(ptr_u *)(local_88 + ((uint64_t)(uint32_t)a1 << 3) + 32);
+        return VCALL(v6, 26)(v6, (uint32_t)v4, local_68);
+    }
+    return 0;
+}

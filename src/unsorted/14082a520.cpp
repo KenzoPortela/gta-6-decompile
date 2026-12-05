@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14082a520.h"
+#include "unsorted/140066af0.h"
+#include "unsorted/1402d6a30.h"
+#include "unsorted/14099ada0.h"
+
+void class_14647fdc0::ctor_2()
+{
+    void *v1;
+
+    this->vt = ((struct class_14647fdc0_vtbl *)((void *)&g_14647fdc0));
+    v1 = (void *)this->f0x108_64;
+    if (v1 != NULL) {
+        VCALL(v1, 3)(v1, 1);
+    }
+    this->f0x108_64 = 0;
+    ((struct class_14647f7a0 *)((struct class_14647f7a0 *)this))->ctor_2(); return;
+}

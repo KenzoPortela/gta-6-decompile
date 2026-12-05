@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142f7c580.h"
+#include "unsorted/1409934b0.h"
+#include "unsorted/145227760.h"
+
+uint64_t sub_142f7c580(void *a1)
+{
+    void *v1;
+    uint64_t v2;
+
+    v1 = a1 + 32;
+    v2 = sub_145227d70(v1);
+    if ((uint8_t)v2 == 0) {
+        return v2;
+    }
+    sub_140993770(v1);
+    return sub_140993800(v1);
+}

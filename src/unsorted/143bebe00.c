@@ -1,0 +1,37 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143bebe00.h"
+#include "unsorted/14099ada0.h"
+#include "unsorted/140a0a0c0.h"
+
+void sub_143bebe00(struct s_143bebe00_0 *a1)
+{
+    struct s_143bebe00_33 *v1;
+    uint32_t v2, v3, v4, v5, v6;
+
+    v1 = (struct s_143bebe00_33 *)sub_140a0aa60(*(uint32_u *)(a1->f0x8_64 + 156));
+    if (v1 == NULL) {
+        return;
+    }
+    v2 = 0;
+    do {
+        v3 = (uint32_t)1 << ((uint8_t)v2 & 0x1f);
+        if ((a1->f0x0_32 >> (v2 & 0x1f)) & 1) {
+            v4 = v1->f0x180_32;
+            if ((v4 & v3) != 0) goto continue_b10;
+            v1->f0x180_32 = v4 | v3;
+        } else {
+            if ((a1->f0x4_32 & v3) == 0) goto continue_b10;
+            v5 = v1->f0x180_32;
+            v6 = v3 & v5;
+            if (v6 == 0) goto continue_b10;
+            v1->f0x180_32 = v6 ^ v5;
+        }
+        if ((v1->f0x198_64 | v1->f0x188_64) != 0) {
+            ((fn_t)v1->f0x1a0_64)((void *)v1 + 392, v2);
+        }
+    continue_b10:
+        v2 = v2 + 1;
+    } while (v2 != 24);
+    return;
+}

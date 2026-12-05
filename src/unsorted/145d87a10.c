@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145d87a10.h"
+#include "unsorted/144734c00.h"
+#include "unsorted/1452dd4c0.h"
+
+int32_t class_1464fe450__vf11(uint64_t a1, uint64_t a2, struct s_145d87a10_2 *a3)
+{
+    if (a3->f0x2b58_32 != 1) {
+        return 0;
+    }
+    return sub_1452dd4c0(a3->f0xb1b4_32, a3->f0xb1b8_32);
+}

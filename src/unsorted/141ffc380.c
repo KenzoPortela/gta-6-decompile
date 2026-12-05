@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141ffc380.h"
+#include "unsorted/144dc06e0.h"
+
+void *sub_141ffc380(uint8_t a1, void *a2, void *a3)
+{
+    uint128_t local_18;
+
+    if (a1 == 2) {
+        local_18 = *(uint128_t *)(a3 + 112);
+        sub_144dc3790(&local_18, a2);
+        return a3;
+    }
+    return VCALL(a3, 138)(a3, a2, a1 == 1);
+}

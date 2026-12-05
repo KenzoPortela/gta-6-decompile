@@ -1,0 +1,27 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141d04c70.h"
+#include "unsorted/140003fc0.h"
+
+struct s_141d04c70_0 *sub_141d04c70(struct s_141d04c70_0 *a1, void *a2)
+{
+    struct s_141d04c70_32 *v1;
+    uint32_t v2, v3;
+
+    v1 = (struct s_141d04c70_32 *)a1->f0x8_64;
+    if (v1 != NULL) {
+        v2 = v1->f0x8_32;
+        v1->f0x8_32 = v2 - 1;
+        if (v2 == 1) {
+            VCALL(v1, 1)(v1, a2);
+            v3 = v1->f0xc_32;
+            v1->f0xc_32 = v3 - 1;
+            if (v3 == 1) {
+                VCALL(v1, 2)(v1, a2);
+            }
+        }
+    }
+    *(uint128_u *)a1 = *(uint128_u *)a2;
+    *(uint128_u *)a2 = 0;
+    return a1;
+}

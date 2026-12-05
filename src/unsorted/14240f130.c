@@ -1,0 +1,44 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14240f130.h"
+
+void *sub_14240f130(void *a1, int32_t a2, void *a3)
+{
+    uint64_t v1;
+    uint32_t v2;
+
+    if (a2 < 855425620) {
+        if (a2 == -2143710028) {
+            v1 = 8;
+            v2 = 12;
+            *(uint32_u *)a3 = v2;
+            return a1 + v1;
+        }
+        if (a2 == -1602715391) {
+            v1 = 12;
+            v2 = 12;
+            *(uint32_u *)a3 = v2;
+            return a1 + v1;
+        }
+    } else {
+        if (a2 == 855425620) {
+            v1 = 16;
+            v2 = 12;
+            *(uint32_u *)a3 = v2;
+            return a1 + v1;
+        }
+        if (a2 == 1039906433) {
+            v1 = 20;
+            v2 = 17;
+            *(uint32_u *)a3 = v2;
+            return a1 + v1;
+        }
+        if (a2 == 1360144291) {
+            v1 = 4;
+            v2 = 12;
+            *(uint32_u *)a3 = v2;
+            return a1 + v1;
+        }
+    }
+    return NULL;
+}

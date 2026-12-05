@@ -1,0 +1,33 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143df6dc0.h"
+#include "unsorted/140d3aaf0.h"
+
+int32_t sub_143df6dc0(uint64_t a1, struct s_143df6dc0_1 *a2)
+{
+    uint32_t v1, v3;
+    uint64_t v2, v4, v5, v6;
+
+    v1 = a2->f0x30_32;
+    v2 = sub_140d3ac00(a2);
+    if (v1 == 0) {
+        v3 = 0;
+    } else {
+        if (*(uint64_u *)v2 == a1) {
+            return (__clobbered_rcx & 0xffffffffffffff00) | 1;
+        }
+        v4 = (uint64_t)v1 - 1;
+        v5 = 0;
+        for (;;) {
+            if (v4 == v5) {
+                v6 = v1;
+                break;
+            }
+            v6 = v5 + 1;
+            if (*(uint64_u *)(v2 + (v5 << 3) + 8) == a1) break;
+            v5 = v6;
+        }
+        v3 = (v4 & 0xffffffffffffff00) | (uint8_t)(v6 < v1);
+    }
+    return v3;
+}

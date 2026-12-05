@@ -1,0 +1,35 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_145071950_2 s_1404e9720_34
+#define s_145071950_38 s_140506590_33
+#define s_145071950_32 s_140001550_32
+#define s_145071950_33 s_140003fc0_36
+#define s_145071950_34 s_140003a10_33
+#define s_145071950_35 s_140001440_34
+#define s_145071950_36 s_14003d350_38
+#define s_145071950_37 s_1400019e0_34
+#define s_145071950_39 s_140003a10_33
+#define s_145071950_40 s_140001440_34
+#define s_145071950_41 s_14003d350_38
+#define s_145071950_42 s_1400019e0_34
+#define s_145071950_43 s_140003fc0_36
+#define s_145071950_44 s_140001440_34
+#define s_145071950_45 s_140001440_34
+#define s_145071950_46 s_140003a10_33
+#define s_145071950_47 s_140003a10_33
+#define s_145071950_48 s_140014c20_0
+
+#define s_145071950_1 class_1464de9c0
+
+#define s_145071950_1 class_1464de9c0
+struct class_1464de9c0;
+struct s_1404e9720_34;
+
+uint64_t sub_145071950(void *a1, struct s_145071950_1 *a2, struct s_145071950_2 *a3, uint8_t a4);
+
+#ifdef __cplusplus
+}
+#endif

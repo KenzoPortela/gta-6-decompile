@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142f6f8c0.h"
+
+int8_t sub_142f6f8c0(void *a1)
+{
+    uint8_t v1;
+
+    if ((*(uint8_t *)(a1 + 260) & 0x10) == 0 || (*(uint8_t *)(a1 + 324) & 0x10) == 0 || (*(uint8_t *)(a1 + 388) & 0x10) == 0) {
+        v1 = 0;
+    } else {
+        v1 = (*(uint8_t *)(a1 + 452) & 0x10) >> 4;
+    }
+    return v1;
+}

@@ -1,0 +1,135 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1405009f0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140004b40.h"
+#include "unsorted/140018d40.h"
+#include "unsorted/140066ae0.h"
+#include "unsorted/1401774e0.h"
+#include "unsorted/14041e3d0.h"
+#include "unsorted/14044bd70.h"
+#include "unsorted/14044be00.h"
+#include "unsorted/14047ed60.h"
+#include "unsorted/14047ee80.h"
+#include "unsorted/144d9dab0.h"
+#include "unsorted/144d9f7c0.h"
+#include "unsorted/144da10f0.h"
+#include "unsorted/144e23700.h"
+#include "unsorted/144f9fd70.h"
+#include "unsorted/1452dfc40.h"
+#include "unsorted/1452dfd90.h"
+
+void class_1461fcc80::sub_1405009f0(struct s_1401774e0_36 *a2, struct s_140481920_32 *a3, uint32_t a4)
+{
+    sub_140500b20(a2, ((struct s_1401774e0_36 *)(a3)), a4);
+    a3->f0x10_64 = this->f0x8_64;
+    VCALL(a3, 41)(a3);
+    VCALL(a3, 39)(a3);
+    this->vt->vf13(this, a3); return;
+}
+
+void class_1465f5c80::vf13(struct s_140481a60_1 *a2)
+{
+    struct s_140500a40_32 *v1;
+    struct s_140500a40_33 *v2;
+
+    ((struct class_1465f5ad0 *)((struct class_1465f5ad0 *)this))->vf13(a2);
+    v1 = (struct s_140500a40_32 *)this->f0x8_64;
+    if (v1 != NULL) {
+        v2 = (struct s_140500a40_33 *)sub_144e23bb0(v1->f0x9c_32);
+        if (v2 != NULL && v2->f0x24_16 != 0) {
+            v2->f0x20_8 = 1;
+        }
+    }
+    return;
+}
+
+void class_1465f5b60::vf13(struct s_140481a60_1 *a2)
+{
+    struct s_140500a80_32 *v1;
+
+    v1 = (struct s_140500a80_32 *)this->f0x8_64;
+    if (v1 != NULL) {
+        sub_140500ac0(((struct s_140500ac0_0 *)(sub_144da10f0(v1->f0x9c_32))));
+    }
+    ((struct class_1465f5ad0 *)((struct class_1465f5ad0 *)this))->vf13(a2); return;
+}
+
+void sub_140500ac0(struct s_140500ac0_0 *a1)
+{
+    struct s_140500ac0_32 *v1;
+    struct s_140500ac0_33 *v2;
+    struct s_140500ac0_34 *v3;
+
+    v1 = (struct s_140500ac0_32 *)(a1->f0x8_64 & 0xfffffffffffffff0);
+    v2 = (struct s_140500ac0_33 *)sub_144fa1860(v1->f0x9c_32);
+    if (v2 != NULL) {
+        v2->f0xfec_8 = v2->f0xfec_8 | 1;
+        v1 = (struct s_140500ac0_32 *)(a1->f0x8_64 & 0xfffffffffffffff0);
+    }
+    a1->f0x58c_8 = a1->f0x58c_8 | 1;
+    v3 = (struct s_140500ac0_34 *)sub_144d9f7c0(v1->f0x9c_32);
+    if (v3 != NULL) {
+        v3->f0x148c_16 = 257;
+    }
+    return;
+}
+
+void sub_140500b20(struct s_140500b20_0 *a1, struct s_1452dfc40_1 *a2, int32_t a3)
+{
+    int32_t v1, v8, v11;
+    void *v2, *v5, *v9, *v12;
+    uint64_t v3, v4;
+    uint32_t v6, v7;
+    struct s_1452dfd90_0 *v10;
+    struct s_140500b20_32 *v13;
+
+    v1 = a1->f0x68_32;
+    v2 = ((char *)((void *)a1)) + 32;
+    if (v1 >= 1) {
+        v3 = 0;
+        do {
+            if (*(uint64_u *)(((char *)(v2)) + (v3 << 3)) == (uint64_t)a2) {
+                return;
+            }
+            v3 = v3 + 1;
+        } while ((uint32_t)v1 != v3);
+    }
+    if (v1 > a3) {
+        v4 = (uint32_t)a3;
+        v5 = *(ptr_u *)(((char *)(v2)) + (v4 << 3));
+        if (v5 != NULL) {
+            VCALL(v5, 0)(v5, 1);
+        }
+    } else {
+        v6 = a3 + 1;
+        a1->f0x68_32 = v6;
+        v7 = v1;
+        v8 = v6;
+        do {
+            v9 = ((char *)(v2)) + ((uint64_t)v7 << 3);
+            if (*(uint64_u *)v9 == 0) goto continue_b10;
+            sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
+            v10 = ((struct s_1400016d0_33 *)(*(ptr_u *)v9));
+            if (v10 != NULL) {
+                sub_1452dfd90(v10, v9);
+            }
+            *(uint64_u *)v9 = 0;
+            sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abbf350)));
+            v8 = a1->f0x68_32;
+        continue_b10:
+            v11 = v7 + 1;
+            v7 = v11;
+        } while ((int32_t)v7 < v8);
+        v4 = (uint32_t)a3;
+    }
+    v12 = ((char *)(v2)) + (v4 << 3);
+    sub_1452dfc40(v12, a2);
+    v13 = ((struct s_140500b20_32 *)(*(ptr_u *)v12));
+    if (v13 == NULL) {
+        return;
+    }
+    v13->f0x18_64 = (uint64_t)a1;
+    v13->f0xd0_32 = (v13->f0xd0_32 & 0xfffc3fff) | (a1->f0xd0_32 & 0x3c000);
+    return;
+}

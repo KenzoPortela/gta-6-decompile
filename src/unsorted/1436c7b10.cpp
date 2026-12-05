@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1436c7b10.h"
+#include "unsorted/14000aa70.h"
+#include "unsorted/140956e10.h"
+#include "unsorted/1411d2f50.h"
+
+void class_146497de0::vf71(struct s_1401af510_1 *a2, struct s_1411d2f50_2 *a3)
+{
+    ((struct class_146495c20 *)((struct class_146495c20 *)this))->vf71(a2, a3);
+    a2->f0x1b6_8 = a2->f0x1b6_8 | 4;
+    return;
+}

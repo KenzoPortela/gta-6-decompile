@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1455bf9f0.h"
+
+int8_t sub_1455bf9f0(void *a1, uint32_t a2)
+{
+    uint64_t v1;
+    uint8_t v2;
+
+    if (a1 != NULL) {
+        v1 = a2;
+        v2 = *(uint8_t *)(a1 + v1);
+    } else {
+        v2 = 255;
+    }
+    return v2;
+}

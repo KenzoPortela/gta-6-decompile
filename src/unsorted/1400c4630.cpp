@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1400c4630.h"
+#include "unsorted/140062f20.h"
+#include "unsorted/144ea3070.h"
+#include "unsorted/144f5d9a0.h"
+
+struct class_14668b200 *sub_1400c4630(struct class_14668b200 *a1, uint32_t a2)
+{
+    ((struct class_14668b200 *)(a1))->dtor();
+    if (a2 != 0) {
+        sub_144f5d9a0(a1);
+    }
+    return a1;
+}

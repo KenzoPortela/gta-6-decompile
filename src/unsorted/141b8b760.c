@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141b8b760.h"
+
+int8_t class_1463241e0__vf3(uint64_t a1, uint32_t a2)
+{
+    return (a2 == -1) | (a2 == 148);
+}

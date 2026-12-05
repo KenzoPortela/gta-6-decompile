@@ -1,0 +1,60 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141c14f90.h"
+#include "unsorted/140007980.h"
+#include "unsorted/140188d30.h"
+#include "unsorted/1409b30d0.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/144fefc30.h"
+
+void sub_141c14f90(struct s_141c14f90_0 *a1)
+{
+    void *v1;
+    uint32_t v2, v5, v7, v8;
+    uint64_t v3, v6, v9, v10;
+    struct s_141c14f90_32 *v4;
+    bool v11;
+
+    if (a1 == NULL) {
+        return;
+    }
+    v1 = (void *)a1->f0x8_64;
+    v2 = a1->f0x4_32;
+    if (v2 != 0) {
+        v3 = (uint64_t)v2 << 3;
+        do {
+            sub_144fefc30(v1);
+            v1 = v1 + 8;
+            v3 = v3 - 8;
+        } while (v3 != 0);
+        v1 = (void *)a1->f0x8_64;
+    }
+    a1->f0x4_32 = 0;
+    if ((uint64_t)a1 + 16 != (uint64_t)v1 && v1 != NULL) {
+        sub_144d9c130(v1);
+    }
+    a1->f0x0_32 = 2;
+    a1->f0x8_64 = 0;
+    v4 = *(ptr_u *)&g_148fdcd78;
+    v5 = ((uint64_t)a1 - v4->f0x0_64) / v4->f0x8_32;
+    v6 = v4->f0x20_64;
+    v7 = ((*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0x7f000000) | v5) + 0x1000000;
+    v8 = (v7 & 0x7f000000) != 0 ? v7 : (v5 & 0xffffff) | 0x1000000;
+    v4->f0x10_32 = v4->f0x10_32 - 1;
+    v9 = v8 & 0xffffff;
+    for (;;) {
+        *(uint32_u *)(v4->f0x28_64 + (v9 << 2)) = ((uint32_t)v6 & 0xffffff) | (v8 & 0x7f000000);
+        v10 = v4->f0x20_64;
+        v11 = v6 == v10;
+        v4->f0x20_64 = v11 ? ((v6 & 0xffffffff00000000) | v9) + 0x100000000 : v10;
+        if (v6 != v10) {
+            v6 = v11 ? v6 : v10;
+        } else {
+            break;
+        }
+    }
+    if (v4->f0x18_64 != 0) {
+        sub_140189080(v4, a1); return;
+    }
+    return;
+}

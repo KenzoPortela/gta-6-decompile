@@ -1,0 +1,46 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145c9ba40.h"
+#include "unsorted/140494cd0.h"
+#include "unsorted/14076bde0.h"
+
+void sub_145c9ba40(struct s_145c9ba40_0 *a1, struct s_145c9ba40_1 *a2)
+{
+    uint64_t rax;
+    uint32_t v1, v5;
+    uint8_t v2, v3, v4, v6;
+
+    if (a2 == NULL) {
+        if (a1->f0x8_32 == 4) {
+            a1->f0x8_32 = 5;
+        } else {
+            a1->f0x8_32 = 0;
+        }
+    } else {
+        v1 = a2->f0x4_32;
+        a1->f0x8_32 = v1;
+        if (v1 != 6) {
+            v2 = a1->f0x35_8;
+            if (v1 != 4) {
+                v3 = v2;
+                v4 = v3 | 1;
+                a1->f0x35_8 = v4;
+                sub_14076c100((void *)a1 - 344, 512); return;
+            }
+            v4 = v2 | 5;
+            a1->f0x35_8 = v4;
+            sub_14076c100((void *)a1 - 344, 512); return;
+        }
+        v5 = a2->f0x8_32;
+        a1->f0x2c_32 = v5;
+        a1->f0x30_32 = a2->f0xc_32;
+        v6 = a2->f0x10_8;
+        a1->f0x34_8 = v6;
+        a1->f0x35_8 = a1->f0x35_8 | 2;
+        rax = ((uint64_t)v5 & 0xffffffffffffff00) | v6;
+    }
+    v3 = a1->f0x35_8;
+    v4 = v3 | 1;
+    a1->f0x35_8 = v4;
+    sub_14076c100((void *)a1 - 344, 512); return;
+}

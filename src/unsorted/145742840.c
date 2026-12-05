@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145742840.h"
+#include "unsorted/1401d5fa0.h"
+
+int8_t sub_145742840(struct s_145742840_0 *a1, uint128_t a2)
+{
+    uint8_t v1, v2;
+    void *v3;
+    uint128_t v4, v7, v9, v10;
+    float v5, v6, v8;
+
+    v1 = a1->f0x965_8;
+    if (v1 < 2) {
+        v2 = 0;
+    } else {
+        v3 = (void *)a1 + ((uint64_t)((v1 < 3 ? (uint32_t)v1 : 3) - 1) << 4);
+        v4 = atan2f(a1->f0x10_f32 - *(float_u *)v3, *(float_u *)(v3 + 4) - a1->f0x14_f32);
+        v5 = as_f32((uint32_t)a2) - as_f32((uint32_t)v_select32x4(insert128(v4, (uint32_t)-(int32_t)(as_f32((uint32_t)v4) <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v4) + 3.1415927f), v4, insert128(v4, as_u32(as_f32((uint32_t)v4) + 6.2831855f), 0, 32)), insert128(v4, as_u32(as_f32((uint32_t)v4) + -6.2831855f), 0, 32)));
+        v6 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v5), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
+        v7 = fmodf(v6 + v5, 6.2831855f);
+        v8 = as_f32((uint32_t)v7) - v6;
+        v9 = v_select32x4(insert128(v7, (uint32_t)-(int32_t)(v8 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v7, as_u32(v8), 0, 32));
+        v10 = v_select32x4(insert128(a2, (uint32_t)-(int32_t)(v5 <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v5 + 3.1415927f), insert128(a2, as_u32(v5), 0, 32), v9), v9);
+        v2 = f32_max_x86(as_f32((uint32_t)(v10 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v10)) > 1.9198622f;
+    }
+    return v2;
+}

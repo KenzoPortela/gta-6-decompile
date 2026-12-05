@@ -1,0 +1,34 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_1402396c0_1 s_14002cd70_0
+#define s_1402396c0_38 s_14002eb40_47
+#define s_1402396c0_32 s_140001550_32
+#define s_1402396c0_33 s_140003a10_33
+#define s_1402396c0_34 s_140064630_40
+#define s_1402396c0_35 s_140003a10_33
+#define s_1402396c0_36 s_140003a10_33
+#define s_1402396c0_37 s_140003a10_33
+#define s_1402396c0_39 s_140003a10_33
+#define s_1402396c0_40 s_140038110_0
+#define s_1402396c0_41 s_140003a10_33
+#define s_1402396c0_42 s_140003a10_33
+#define s_1402396c0_43 s_140003a10_33
+#define s_1402396c0_44 s_140003a10_33
+#define s_1402396c0_45 s_1400095e0_35
+#define s_1402396c0_46 s_140003a10_33
+#define s_1402396c0_47 s_140003a10_33
+#define s_1402396c0_48 s_140003a10_33
+#define s_1402396c0_49 s_140003a10_33
+#define s_1402396c0_50 s_140096f50_165
+
+
+struct s_14002cd70_0;
+
+void sub_1402396c0(void *a1, struct s_1402396c0_1 *a2, uint64_t a3, void *a4, uint32_t a5);
+
+#ifdef __cplusplus
+}
+#endif

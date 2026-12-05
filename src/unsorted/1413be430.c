@@ -1,0 +1,46 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1413be430.h"
+#include "unsorted/14001cc30.h"
+
+void *sub_1413be430(uint32_t a1)
+{
+    uint64_t rbx;
+    uint32_t v1, v5, v6, v9, v10;
+    void *v2, *v3;
+    struct s_1413be430_32 *v4;
+    uint64_t v7, v8;
+
+    if (a1 == 0) {
+        return NULL;
+    }
+    v1 = *(uint32_u *)&g_147bd458c;
+    if (v1 == 0) {
+        return NULL;
+    }
+    v2 = *(ptr_u *)&g_147bd4590;
+    v3 = v2;
+    do {
+        v4 = *(ptr_u *)v3;
+        v5 = v4->f0x0_32;
+        if (v5 == 0) goto continue_b9;
+        v6 = v5 - 1;
+        v7 = v4->f0x8_64;
+        v8 = v6 & a1;
+        v9 = *(uint32_u *)(v7 + (v8 << 5));
+        rbx = (rbx & 0xffffffffffffff00) | (uint8_t)(v9 != 0);
+        if (((v9 == a1) | (v9 == 0)) == 0) {
+            do {
+                v8 = (uint32_t)(((v8 << 5) + (v7 + 32) - v7) >> 5) & v6;
+                v10 = *(uint32_u *)(v7 + (v8 << 5));
+                rbx = (rbx & 0xffffffffffffff00) | (uint8_t)(v10 != 0);
+            } while (v10 != 0 && v10 != a1);
+        }
+        if ((uint8_t)rbx != 0) {
+            return (void *)(v7 + (v8 << 5) + 8);
+        }
+    continue_b9:
+        v3 = v3 + 8;
+    } while ((uint64_t)v3 != (uint64_t)v2 + ((uint64_t)v1 << 3));
+    return NULL;
+}

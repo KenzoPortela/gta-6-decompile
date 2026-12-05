@@ -1,0 +1,65 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141b143f0.h"
+#include "unsorted/141b14530.h"
+#include "unsorted/144e4baa0.h"
+
+void sub_141b143f0(void)
+{
+    uint32_t v1, v3, v4, v5, v7, v11, v12;
+    void *v2, *v10;
+    uint64_t v6, v8, v9;
+
+    if (*(uint32_u *)&g_14ab76cf0 == 0) {
+        *(uint32_u *)&g_14ab76cf0 = (uint32_t)sub_144e4baa0();
+    }
+    v1 = *(uint32_u *)&g_14ab76a78;
+    v2 = *(ptr_u *)&g_14ab76a80;
+    v3 = v1 << 4;
+    if (v3 == 0) {
+        v4 = 0;
+    } else {
+        v4 = 0;
+        for (;;) {
+            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 2192 + (v4 & 0xf)))) break;
+            v5 = v4 + 1;
+            if (v3 == v5) {
+                v4 = v3;
+                break;
+            }
+            v4 = v5;
+        }
+    }
+    v6 = (uint64_t)(v1 & 0xfffffff) * 2192;
+    v7 = v4 & 0xf;
+    v8 = (uint64_t)(v4 >> 4) * 2192 + ((v7 << 7) + ((uint64_t)v7 << 3));
+    if (v8 == v6) {
+        return;
+    }
+    v9 = v8 + 16;
+    do {
+        v10 = v2 + v9;
+        if (*(uint8_t *)(v10 + 129) == 1) {
+            sub_141b14530(v10 + 8, *(uint32_u *)&g_14ab76cf0, *(uint32_u *)v10);
+        }
+        if (v4 == v3) {
+            v11 = v3;
+            goto continue_b14;
+        }
+        v11 = v4 + 1;
+        for (;;) {
+            if (v11 >= v3) {
+                if (v11 == v3) {
+                    v11 = v3;
+                    break;
+                }
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v11 >> 4) * 2192 + (v11 & 0xf)))) break;
+            v11 = v11 + 1;
+        }
+    continue_b14:
+        v12 = v11 & 0xf;
+        v9 = (uint64_t)(v11 >> 4) * 2192 + ((v12 << 7) + ((uint64_t)v12 << 3)) + 16;
+        v4 = v11;
+    } while (v9 != v6 + 16);
+    return;
+}

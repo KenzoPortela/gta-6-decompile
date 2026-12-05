@@ -1,0 +1,44 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_1412bb7c0_1 s_140242850_1
+
+#define FD_SLOTS_class_14671a7b0 \
+    fn_t vf0; \
+    fn_t vf1; \
+    fn_t vf2; \
+    fn_t vf3; \
+    fn_t vf4;
+struct class_14671a7b0_vtbl { FD_SLOTS_class_14671a7b0 } __attribute__((packed));
+_Static_assert(sizeof(struct class_14671a7b0_vtbl) == 40, "");
+#define FD_FIELDS_class_14671a7b0 \
+    uint8_t _pad_0x8[8]; \
+    uint32_t f0x10_32; \
+    uint8_t _pad_0x14[4]; \
+    uint32_t f0x18_32; \
+    uint8_t f0x1c_8; \
+    uint8_t _pad_0x1d[3];
+struct class_14671a7b0 { union { struct class_14671a7b0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14671a7b0 
+#ifdef __cplusplus
+int32_t vf3(struct s_140242850_1 *a2, void *a3); struct class_14671a7b0 * ctor();
+#endif
+} __attribute__((packed));
+_Static_assert(sizeof(struct class_14671a7b0) == 32, "");
+struct s_1412bb7c0_32 {
+    uint64_t f0x0_64;
+    uint8_t _pad_0x8[256];
+    uint8_t f0x108_8;
+    uint8_t _pad_0x109[1];
+    uint8_t f0x10a_8;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1412bb7c0_32) == 267, "");
+
+struct class_14671a7b0;
+struct s_140242850_1;
+
+
+#ifdef __cplusplus
+}
+#endif

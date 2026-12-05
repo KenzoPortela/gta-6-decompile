@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fe6150.h"
+#include "unsorted/1400b28f0.h"
+#include "unsorted/1404e2f40.h"
+
+int8_t sub_141fe6150(struct s_141fe6150_0 *a1)
+{
+    if ((uint8_t)VCALL(a1, 0)(a1, 0xc5cafb2c)   != 0) {
+        return 1;
+    }
+    return sub_1404e2f40(a1->f0x38_64, 0xf6a3f708);
+}

@@ -1,0 +1,129 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_140155f70_32 s_140001440_32
+
+
+extern uint8_t g_149974abc;
+extern uint8_t g_14abbf3b0[];
+extern uint8_t g_14abbf3b4[];
+extern uint8_t g_14abbf3e9[];
+extern uint8_t g_14abbf3eb[];
+extern uint8_t g_14abbf3ed[];
+extern uint8_t g_14abbf3ee[];
+extern uint8_t g_14abbf3ef[];
+extern uint8_t g_14abbf3f1[];
+extern uint8_t g_14abbf3f2[];
+extern uint8_t g_14abbf3f4[];
+extern uint8_t g_14abbf3f5[];
+extern uint8_t g_14abbf3f6[];
+extern uint8_t g_14abbf3f8[];
+extern uint8_t g_14abbf3f9[];
+extern uint8_t g_14abbf3fa[];
+extern uint8_t g_14abbf3fb[];
+extern uint8_t g_14abbf3fc[];
+extern uint8_t g_14abbf3fd[];
+extern uint8_t g_14abbf3fe[];
+extern uint8_t g_14abbf3ff[];
+extern uint8_t g_14abbf400[];
+extern uint8_t g_14abbf401[];
+extern uint8_t g_14abbf402[];
+extern uint8_t g_14abbf403[];
+extern uint8_t g_14abbf404[];
+extern uint8_t g_14abbf405[];
+extern uint8_t g_14abbf406[];
+extern uint8_t g_14abbf407[];
+extern uint8_t g_14abbf408[];
+extern uint8_t g_14abbf40b[];
+extern uint8_t g_14abbf40c[];
+extern uint8_t g_14abbf40d[];
+extern uint8_t g_14abbf40e[];
+extern uint8_t g_14abbf411[];
+extern uint8_t g_14abbf412[];
+extern uint8_t g_14abbf414[];
+extern uint8_t g_14abbf415[];
+extern uint8_t g_14abbf417[];
+extern uint8_t g_14abbf418[];
+extern uint8_t g_14abbf419[];
+extern uint8_t g_14abbf41a[];
+extern uint8_t g_14abbf41b[];
+extern uint8_t g_14abbf41c[];
+extern uint8_t g_14abbf41d[];
+extern uint8_t g_14abbf41e[];
+extern uint8_t g_14abbf420[];
+extern uint8_t g_14abbf421[];
+extern uint8_t g_14abbf422[];
+extern uint8_t g_14abbf423[];
+extern uint8_t g_14abbf426[];
+extern uint8_t g_14abbf428[];
+extern uint8_t g_14abbf42a[];
+extern uint8_t g_14abbf42b[];
+extern const uint8_t g_14abdf3af[];
+
+void sub_140155f70(void *a1);
+uint64_t sub_1401562d0(uint32_t a1);
+uint64_t sub_140156380(uint32_t a1);
+uint64_t sub_140156410(uint32_t a1);
+uint64_t sub_1401564a0(uint32_t a1);
+uint64_t sub_140156530(uint32_t a1);
+uint64_t sub_1401565c0(uint32_t a1);
+uint64_t sub_140156650(uint32_t a1);
+uint64_t sub_1401566e0(uint32_t a1);
+uint64_t sub_140156770(uint32_t a1);
+uint64_t sub_140156800(uint32_t a1);
+uint64_t sub_140156890(uint32_t a1);
+uint64_t sub_140156920(uint32_t a1);
+uint64_t sub_1401569b0(uint32_t a1);
+uint64_t sub_140156a40(uint32_t a1);
+uint64_t sub_140156ad0(uint32_t a1);
+uint64_t sub_140156b60(uint32_t a1);
+uint64_t sub_140156bf0(uint32_t a1);
+uint64_t sub_140156c80(uint32_t a1);
+uint64_t sub_140156d10(uint32_t a1);
+uint64_t sub_140156da0(uint32_t a1);
+uint64_t sub_140156e30(uint32_t a1);
+uint64_t sub_140156ec0(uint32_t a1);
+uint64_t sub_140156f50(uint32_t a1);
+uint64_t sub_140156fe0(uint32_t a1);
+uint64_t sub_140157070(uint32_t a1);
+uint64_t sub_140157100(uint32_t a1);
+uint64_t sub_140157190(uint32_t a1);
+uint64_t sub_140157220(uint32_t a1);
+uint64_t sub_1401572b0(uint32_t a1);
+uint64_t sub_140157340(uint32_t a1);
+uint64_t sub_1401573d0(uint32_t a1);
+uint64_t sub_140157460(uint32_t a1);
+uint64_t sub_1401574f0(uint32_t a1);
+uint64_t sub_140157580(uint32_t a1);
+uint64_t sub_140157610(uint32_t a1);
+uint64_t sub_1401576a0(uint32_t a1);
+uint64_t sub_140157730(uint32_t a1);
+uint64_t sub_1401577c0(uint32_t a1);
+uint64_t sub_140157850(uint32_t a1);
+uint64_t sub_1401578e0(uint32_t a1);
+uint64_t sub_140157970(uint32_t a1);
+uint64_t sub_140157a00(uint32_t a1);
+uint64_t sub_140157a90(uint32_t a1);
+uint64_t sub_140157b20(uint32_t a1);
+uint64_t sub_140157bb0(uint32_t a1);
+uint64_t sub_140157c40(uint32_t a1);
+uint64_t sub_140157cd0(uint32_t a1);
+uint64_t sub_140157d60(uint32_t a1);
+uint64_t sub_140157df0(uint32_t a1);
+uint64_t sub_140157e80(uint32_t a1);
+uint64_t sub_140157f10(uint32_t a1);
+uint64_t sub_140157fa0(uint32_t a1);
+uint64_t sub_140158030(uint32_t a1);
+uint64_t sub_1401580c0(uint32_t a1);
+uint64_t sub_140158150(uint32_t a1);
+uint64_t sub_1401581e0(uint32_t a1);
+uint64_t sub_140158270(uint32_t a1);
+uint64_t sub_140158300(uint32_t a1);
+uint64_t sub_140158390(uint32_t a1);
+uint64_t sub_140158420(uint32_t a1);
+
+#ifdef __cplusplus
+}
+#endif

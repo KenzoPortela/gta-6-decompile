@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141cc16c0.h"
+
+struct class_14647be90 *class_14647be90::ctor()
+{
+    this->f0x8_32 = 0;
+    this->vt = ((struct class_14647be90_vtbl *)((void *)&g_14647be90));
+    this->f0x18_64 = 0;
+    this->f0x20_32 = 0;
+    this->f0x10_32 = 0xcd67d489;
+    return this;
+}

@@ -1,0 +1,121 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145999cc0.h"
+#include "unsorted/140007210.h"
+#include "unsorted/140040870.h"
+#include "unsorted/140151c40.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/140d07710.h"
+#include "unsorted/14189e2c0.h"
+#include "unsorted/1419938e0.h"
+#include "unsorted/14503d800.h"
+#include "unsorted/1453896f0.h"
+
+struct class_146635ac0 *class_146635ac0::deleting_dtor(uint32_t a2)
+{
+    void *v1;
+
+    this->dtor();
+    if (a2 != 0) {
+        v1 = *(ptr_u *)&g_14abcc310;
+        VCALL(v1, 12)(v1, this);
+    }
+    return this;
+}
+
+void class_146635ac0::dtor()
+{
+    void *v1, *v2, *v4, *v5, *v6, *v8, *v9, *v10, *v12, *v13, *v14, *v16, *v21, *v23;
+    uint32_t v3, v7, v11, v15;
+    struct s_14503e5c0_0 *v17;
+    struct s_145999cf0_32 *v18;
+    uint64_t v19, v20, v22;
+
+    this->vt = ((struct class_146635ac0_vtbl *)((void *)&g_146635ac0));
+    v1 = (void *)(this->f0x68_64 & 0xfffffffffffffffc);
+    v2 = ((char *)(v1)) + 8;
+    v3 = *(uint32_u *)v2;
+    *(uint32_u *)v2 = v3 - 1;
+    if (v3 == 1) {
+        v4 = *(ptr_u *)&g_14abcc310;
+        VCALL(v4, 12)(v4, v1);
+    }
+    v5 = (void *)(this->f0x60_64 & 0xfffffffffffffffc);
+    v6 = ((char *)(v5)) + 8;
+    v7 = *(uint32_u *)v6;
+    *(uint32_u *)v6 = v7 - 1;
+    if (v7 == 1) {
+        v8 = *(ptr_u *)&g_14abcc310;
+        VCALL(v8, 12)(v8, v5);
+    }
+    v9 = (void *)(this->f0x58_64 & 0xfffffffffffffffc);
+    v10 = ((char *)(v9)) + 8;
+    v11 = *(uint32_u *)v10;
+    *(uint32_u *)v10 = v11 - 1;
+    if (v11 == 1) {
+        v12 = *(ptr_u *)&g_14abcc310;
+        VCALL(v12, 12)(v12, v9);
+    }
+    v13 = (void *)(this->f0x50_64 & 0xfffffffffffffffc);
+    v14 = ((char *)(v13)) + 8;
+    v15 = *(uint32_u *)v14;
+    *(uint32_u *)v14 = v15 - 1;
+    if (v15 == 1) {
+        v16 = *(ptr_u *)&g_14abcc310;
+        VCALL(v16, 12)(v16, v13);
+    }
+    v17 = (struct s_14503e5c0_0 *)this->f0x48_64;
+    if (v17 != NULL) {
+        sub_14503e5c0(v17);
+    }
+    sub_145999df0(((struct s_140045f20_0 *)(((char *)((void *)this)) + 24)));
+    v18 = (struct s_145999cf0_32 *)this->f0x10_64;
+    if (v18 == NULL) {
+        ((struct class_146639ac0 *)((struct class_146639ac0 *)this))->dtor(); return;
+    }
+    v19 = v18->f0x8_64;
+    v20 = v19 + 1;
+    v21 = ((char *)((void *)v18)) + 16;
+    v22 = v20 + (v19 == -1);
+    do {
+        if (*(uint64_u *)v21 != -2) {
+            *(uint64_u *)v21 = 0xfffffffffffffffe;
+        }
+        v21 = ((char *)(v21)) + 32;
+        v22 = v22 - 1;
+    } while (v22 != 0);
+    v23 = *(ptr_u *)&g_14abcc310;
+    VCALL(v23, 12)(v23, v18, v20);
+    this->f0x10_64 = 0;
+    ((struct class_146639ac0 *)((struct class_146639ac0 *)this))->dtor(); return;
+}
+
+void sub_145999df0(struct s_145999df0_0 *a1)
+{
+    void *v1, *v3;
+    uint64_t v2;
+    struct s_140d07710_0 *v4;
+
+    v1 = (void *)a1->f0x0_64;
+    v2 = a1->f0x8_64;
+    if (v2 == 0) {
+        if (v1 != NULL) {
+            v3 = *(ptr_u *)&g_14abcc310;
+            VCALL(v3, 12)(v3, v1); return;
+        }
+        return;
+    }
+    do {
+        v4 = ((struct class_146568df0 *)(*(ptr_u *)(((char *)(v1)) + (v2 << 3) - 8)));
+        if (v4 != NULL) {
+            sub_140d07710(v4);
+        }
+        v2 = v2 - 1;
+    } while (v2 != 0);
+    v1 = (void *)a1->f0x0_64;
+    if (v1 != NULL) {
+        v3 = *(ptr_u *)&g_14abcc310;
+        VCALL(v3, 12)(v3, v1); return;
+    }
+    return;
+}

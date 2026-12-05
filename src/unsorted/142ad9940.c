@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142ad9940.h"
+#include "unsorted/140057970.h"
+#include "unsorted/14578fc40.h"
+
+void sub_142ad9940(uint64_t a1, struct s_14578fc40_0 *a2)
+{
+    if (a2 != NULL) {
+        sub_14578fc40(a2); return;
+    }
+    return;
+}

@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14182a9e0.h"
+#include "unsorted/140001000.h"
+#include "unsorted/144de6230.h"
+
+int32_t sub_14182a9e0(struct s_14182a9e0_0 *a1)
+{
+    uint64_t rsi;
+    uint32_t v1, v3;
+    uint64_t v2, v5;
+    void *v4;
+    struct s_14182a9e0_33 *v6;
+
+    if (a1->f0x34_32 != 0) {
+        return 0;
+    }
+    v1 = (rsi & 0xffffffffffffff00) | 1;
+    v2 = a1->f0x8_64 & 0xfffffffffffffff0;
+    if (v2 == 0) {
+        return v1;
+    }
+    v3 = a1->f0xc4_32;
+    if (v3 == 0) {
+        return v1;
+    }
+    v4 = (void *)a1->f0xc8_64;
+    v5 = 0;
+    do {
+        v6 = *(ptr_u *)(*(uint64_u *)(v4 + v5) + 248);
+        if (v6 != NULL) {
+            if (sub_144de6230(v6->f0x9c_32) == v2) {
+                return 0;
+            }
+        }
+        v5 = v5 + 8;
+    } while ((uint64_t)v3 << 3 != v5);
+    return v1;
+}

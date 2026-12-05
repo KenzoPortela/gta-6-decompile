@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1416287d0.h"
+#include "unsorted/1407a6350.h"
+#include "unsorted/1409edec0.h"
+#include "unsorted/140a51a00.h"
+
+uint64_t sub_1416287d0(struct s_1416287d0_0 *a1)
+{
+    ((struct class_146506700 *)((struct class_146506700 *)a1))->vf1();
+    a1->f0x28_64 = 0x1ffff00000000;
+    return VCALL(a1, 7)(a1);
+}

@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141f93ff0.h"
+#include "unsorted/1405780c0.h"
+#include "unsorted/140a42a50.h"
+#include "unsorted/140c12e30.h"
+#include "unsorted/145309ff0.h"
+
+struct class_1462053e0 *class_1462053e0::deleting_dtor()
+{
+    ((struct class_1465f6400 *)((struct class_1465f6400 *)this))->ctor();
+    this->vt = ((struct class_1462053e0_vtbl *)((void *)&g_1462053e0));
+    this->f0x20_32 = 0x1ffff;
+    this->f0x2c_8 = 0;
+    sub_145309ff0(((struct s_14012eab0_0 *)(this)), 0);
+    return this;
+}

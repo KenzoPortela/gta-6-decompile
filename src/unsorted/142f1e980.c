@@ -1,0 +1,30 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142f1e980.h"
+#include "unsorted/140164010.h"
+#include "unsorted/142cbc530.h"
+#include "unsorted/142f1e1a0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_142f1e980(uint64_t a1, struct s_142f1e980_1 *a2)
+{
+    uint16_t v1;
+    uint64_t v2, v3;
+
+    sub_140164010(a2->f0x30_64);
+    sub_142cbc530(a2->f0x20_64, a2->f0x2a_16);
+    v1 = a2->f0x1a_16;
+    if (v1 == 0) {
+        return;
+    }
+    v2 = a2->f0x10_64;
+    v3 = 0;
+    do {
+        sub_142f1e780(v2 + v3);
+        v3 = v3 + 120;
+    } while ((uint64_t)v1 * 120 != v3);
+    if (v2 != 0) {
+        sub_144d9c130(v2); return;
+    }
+    return;
+}

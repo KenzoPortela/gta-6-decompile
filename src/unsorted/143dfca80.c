@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143dfca80.h"
+#include "unsorted/140007b80.h"
+#include "unsorted/143df6e70.h"
+
+void sub_143dfca80(struct s_143dfca80_0 *a1)
+{
+    struct s_143dfca80_32 *v1;
+    uint64_t v2;
+
+    v1 = (struct s_143dfca80_32 *)a1->f0x0_64;
+    v2 = sub_143df6e70(v1->f0x0_64, v1->f0x8_64);
+    *(uint64_u *)a1->f0x8_64 = (int32_t)v2;
+    return;
+}

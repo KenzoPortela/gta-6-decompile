@@ -1,0 +1,43 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141cbd500.h"
+#include "unsorted/1405ca2f0.h"
+#include "unsorted/14129fec0.h"
+
+void sub_141cbd500(struct s_141cbd500_0 *a1)
+{
+    uint32_t v1;
+    v256_t v2, v3, v4, v5, v6;
+    uint8_t local_518[40];
+    uint8_t local_4f0[1240];
+
+    sub_1405ca410(local_518);
+    if (*(uint8_t *)(*(uint64_u *)local_518 + 30) != 3) {
+        memcpy(a1, local_518, 1280);
+    } else {
+        *(v256_u *)a1 = *(v256_u *)local_518;
+        a1->f0x20_64 = 256;
+        v1 = *(uint32_u *)&local_518[36];
+        if (v1 != 0) {
+            if (v1 >= 257) {
+                a1->f0x20_32 = v1;
+            }
+            memcpy((void *)a1 + 40, local_4f0, (uint64_t)v1 << 2);
+            a1->f0x24_32 = v1;
+        }
+        v2 = *(v256_u *)&local_4f0[1024];
+        v3 = *(v256_u *)&local_4f0[1056];
+        v4 = *(v256_u *)&local_4f0[1088];
+        *(v256_u *)((void *)a1 + 1141) = *(v256_u *)&local_4f0[1101];
+        *(v256_u *)((void *)a1 + 1128) = v4;
+        *(v256_u *)((void *)a1 + 1096) = v3;
+        *(v256_u *)((void *)a1 + 1064) = v2;
+        v5 = *(v256_u *)&local_4f0[1176];
+        v6 = *(v256_u *)&local_4f0[1208];
+        *(v256_u *)((void *)a1 + 1184) = *(v256_u *)&local_4f0[1144];
+        *(v256_u *)((void *)a1 + 1216) = v5;
+        *(v256_u *)((void *)a1 + 1248) = v6;
+    }
+    a1->f0x0_64 = (uint64_t)a1 + 1184;
+    return;
+}

@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14047ed40.h"
+#include "unsorted/144dc06c0.h"
+
+int32_t sub_14047ed40(uint32_t a1, uint32_t a2)
+{
+    uint32_t v1;
+
+    if (a2 == 0) {
+        v1 = 0;
+    } else {
+        v1 = a2 - (uint32_t)sub_144dc06c0(a1);
+    }
+    return v1;
+}

@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142885b80.h"
+#include "unsorted/144d9a260.h"
+
+void sub_142885b80(void)
+{
+    struct class_1462fbd30 *v1;
+
+    v1 = (struct class_1462fbd30 *)sub_144d9c160(1040);
+    if (v1 != NULL) {
+        v1->vt = (void *)&g_1462fbd30;
+        memset((void *)v1 + 8, 0, 1028);
+    }
+    return;
+}

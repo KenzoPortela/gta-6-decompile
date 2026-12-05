@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1406fcc10.h"
+#include "unsorted/14000aa70.h"
+
+int32_t sub_1406fcc10(struct s_1406fcc10_0 *a1, uint32_t a2)
+{
+    uint32_t v1;
+
+    v1 = a1->f0xbd8_32;
+    if (v1 == 0 || (a2 != 34 && v1 != 36)) {
+        a1->f0xbd8_32 = a2;
+    }
+    return v1;
+}

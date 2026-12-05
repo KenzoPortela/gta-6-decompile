@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144dd2120.h"
+
+float sub_144dd2120(float a1, float a2, float a3)
+{
+    float v1;
+
+    v1 = a3 * a1;
+    if (1.0f > a2 && !(v1 > 1.0f)) {
+        return f32_min_x86(v1, a2);
+    }
+    return v1 * a2;
+}

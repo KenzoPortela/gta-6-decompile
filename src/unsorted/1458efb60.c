@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1458efb60.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/144fc9930.h"
+#include "unsorted/144fd8e70.h"
+
+void *sub_1458efb60(uint32_t a1)
+{
+    uint64_t v1;
+    void *v2;
+    uint64_t local_18;
+
+    v1 = a1;
+    sub_144fc9930(&local_18, 0);
+    v2 = (void *)sub_144d9c140(8, (v1 << 4) + (v1 << 5));
+    sub_144fd9d80(local_18);
+    return v2;
+}

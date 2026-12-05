@@ -1,0 +1,21 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+
+struct s_140209c20_0 {
+    uint8_t _pad_0x0[152];
+    union { uint32_t f0x98_32; float f0x98_f32; };
+    union { uint32_t f0x9c_32; float f0x9c_f32; };
+    union { uint32_t f0xa0_32; float f0xa0_f32; };
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140209c20_0) == 164, "");
+
+struct s_140209c20_0;
+
+float sub_140209c20(struct s_140209c20_0 *a1);
+
+#ifdef __cplusplus
+}
+#endif

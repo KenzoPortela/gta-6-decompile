@@ -1,0 +1,42 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145bd3200.h"
+#include "unsorted/1401bd1f0.h"
+#include "unsorted/140358c00.h"
+#include "unsorted/144d9a260.h"
+
+void sub_145bd3200(void)
+{
+    struct s_145bd3240_0 *v1;
+
+    v1 = (struct s_145bd3240_0 *)sub_144d9c160(1824);
+    if (v1 != NULL) {
+        sub_145bd3240(v1);
+    }
+    *(ptr_u *)&g_149e24dc8 = v1;
+    return;
+}
+
+struct s_145bd3240_0 *sub_145bd3240(struct s_145bd3240_0 *a1)
+{
+    a1->f0x0_8 = 0;
+    a1->f0x4_32 = 0;
+    sub_1401bd1f0((void *)a1 + 32, 0, 0);
+    sub_1401bd1f0((void *)a1 + 48, 0, 0);
+    sub_1401bd1f0((void *)a1 + 64, 0, 0);
+    sub_1401bd1f0((void *)a1 + 80, 0, 0);
+    sub_1401bd1f0((void *)a1 + 96, 0, 0);
+    sub_1401bd1f0((void *)a1 + 112, 0, 0);
+    sub_1401bd1f0((void *)a1 + 128, 0, 0);
+    sub_1401bd1f0((void *)a1 + 144, 0, 0);
+    a1->f0xa8_32 = 0;
+    a1->f0xa0_64 = 0;
+    a1->f0xb8_64 = 127;
+    a1->f0xb0_64 = 0xffffffff00000000;
+    a1->f0xc0_32 = 0;
+    a1->f0xcc_32 = 1000;
+    a1->f0x18_64 = 0;
+    *(uint128_u *)((void *)a1 + 8) = 0;
+    memset((void *)a1 + 208, 0, 1612);
+    return a1;
+}

@@ -1,0 +1,87 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145d25570.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140014c20.h"
+#include "unsorted/14015dbd0.h"
+#include "unsorted/1410bee90.h"
+#include "unsorted/1416a4a50.h"
+#include "unsorted/1417773b0.h"
+#include "unsorted/14263a480.h"
+#include "unsorted/14263a510.h"
+#include "unsorted/14263a560.h"
+#include "unsorted/144da28f0.h"
+
+void sub_145d25570(struct class_1463b0070 *a1, uint8_t a2)
+{
+    struct s_145d25570_32 *v1;
+    uint64_t v2;
+    uint32_t v3, v7, v9, v10, v11;
+    struct s_145d25570_33 *v4;
+    uint8_t v5, v12;
+    struct s_145d25570_34 *v6;
+    struct s_145d25570_35 *v8;
+    void *v13, *v15;
+    struct s_14263a480_0 *v14;
+    struct s_14263a480_1 *v16;
+
+    v1 = (struct s_145d25570_32 *)a1->f0x10_64;
+    if (v1 == NULL) {
+        return;
+    }
+    if (v1->f0x30_8 != 3) {
+        return;
+    }
+    if ((uint8_t)sub_144da28f0(v1->f0x9c_32) == 0) {
+        return;
+    }
+    v2 = a1->f0x158_64;
+    v3 = a1->f0x3a4_32;
+    v4 = (struct s_145d25570_33 *)sub_141778ed0(v2, v3);
+    if (v4 == NULL) {
+        v5 = 0;
+    } else {
+        v6 = (struct s_145d25570_34 *)v4->f0x2238_64;
+        if (v6 == NULL) {
+            v5 = 0;
+        } else {
+            v5 = v6->f0x8_32 == 0x7e81a37f;
+        }
+    }
+    v7 = a1->f0x718_32;
+    if (v7 != 0x1ffff) {
+        v8 = *(ptr_u *)&g_14a9b3f48;
+        v9 = v7 & 0x1ffff;
+        v10 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2));
+        if ((v7 ^ v10) > 0x1ffff || (v11 = v8->f0x30_32, (v10 & v11) != v11)) {
+            v12 = 0;
+        } else {
+            v13 = (void *)v8->f0x0_64;
+            if (v13 == NULL) {
+                v12 = 0;
+            } else {
+                v12 = *(uint32_u *)(v13 + v9 * v8->f0x8_32 + 588) != 0;
+            }
+        }
+    } else {
+        v12 = 0;
+    }
+    v14 = (struct s_14263a480_0 *)sub_1416a4a50(a1);
+    if (v5 == 0) {
+        v15 = (void *)sub_141778ed0(v2, v3);
+        if (v15 == NULL) {
+            v16 = NULL;
+        } else {
+            v16 = (struct s_14263a480_1 *)VCALL(v15, 10)(v15);
+        }
+        if (v12 != 0) {
+            sub_14263a560(a2, v14, v16); return;
+        }
+        if (a2 == 0) {
+            sub_14263a480(v14, v16); return;
+        }
+    } else if (((v12 ^ 1) | (v14 == NULL)) == 0) {
+        sub_14263a510(a2, v14); return;
+    }
+    return;
+}

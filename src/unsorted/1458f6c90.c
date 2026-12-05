@@ -1,0 +1,64 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1458f6c90.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140066af0.h"
+#include "unsorted/140674c70.h"
+#include "unsorted/141169ae0.h"
+#include "unsorted/14116a9e0.h"
+#include "unsorted/142dca270.h"
+
+void class_146362c30__vf19(uint64_t a1, struct s_1458f6c90_1 *a2)
+{
+    uint32_t v1, v3, v4;
+    struct s_1458f6c90_32 *v2;
+    void *v5;
+    struct s_1458f6d10_0 *v6;
+
+    v1 = *(uint32_u *)a2->f0x108_64;
+    if (v1 == 0x1ffff) {
+        return;
+    }
+    v2 = *(ptr_u *)&g_14abb6918;
+    v3 = v1 & 0x1ffff;
+    v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
+    if ((~v4 & v2->f0x30_32) != 0) {
+        return;
+    }
+    if ((v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
+        v5 = (void *)v2->f0x0_64;
+        if (v5 != NULL) {
+            v6 = (struct s_1458f6d10_0 *)sub_141169b70(*(uint32_u *)(v5 + v3 * v2->f0x8_32 + 156));
+            if (v6 != NULL) {
+                sub_1458f6d10(v6); return;
+            }
+        }
+    }
+    return;
+}
+
+void sub_1458f6d10(struct s_1458f6d10_0 *a1)
+{
+    uint32_t v1, v3;
+    uint8_t v2;
+
+    v1 = a1->f0x18_32;
+    if (((uint8_t)v1 & 0x20) != 0) {
+        sub_142dca310(a1);
+        v2 = a1->f0x18_32;
+    } else {
+        v2 = v1;
+    }
+    if ((v2 & 0x10) != 0) {
+        sub_14116a9e0(a1, 0);
+    }
+    sub_141169bc0(a1, 0, 0);
+    v3 = a1->f0x18_32;
+    if ((v3 >> 8) & 1) {
+        a1->f0x18_32 = v3 & 0xfffffeff;
+        if ((a1->f0x30_64 | a1->f0x20_64) != 0) {
+            ((fn_t)a1->f0x38_64)((void *)a1 + 32, 8); return;
+        }
+    }
+    return;
+}

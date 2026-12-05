@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ebd9a0.h"
+#include "unsorted/140006410.h"
+
+void sub_145ebd9a0(struct s_145ebd9a0_0 *a1)
+{
+    if (a1->f0x24_32 == 0 && a1->f0x20_32 != 0) {
+        sub_140006410(a1);
+    }
+    a1->f0x8_64 = 0xffffffffffffffff;
+    a1->f0x0_64 = 0;
+    return;
+}

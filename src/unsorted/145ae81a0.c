@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ae81a0.h"
+#include "unsorted/14004c9c0.h"
+#include "unsorted/1406c3c20.h"
+
+void class_146563c80__vf3(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
+{
+    struct s_145ae81a0_32 *v1;
+
+    v1 = *(ptr_u *)&g_14abbeee8;
+    v1->f0x350_64 = a3;
+    v1->f0x358_64 = a4;
+    return;
+}

@@ -1,0 +1,35 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1420bae30.h"
+#include "unsorted/141484d20.h"
+#include "unsorted/141d554d0.h"
+#include "unsorted/144264300.h"
+#include "unsorted/1451cd980.h"
+
+void class_1465bf3e0::vf8()
+{
+    uint64_t v1, v2, v3;
+
+    if (this->f0x45_8 != 0) {
+        this->f0x45_8 = 0;
+    } else if ((uint32_t)this->vt->vf2(this)   == 0) {
+        if ((uint8_t)sub_1451cd980() != 0) {
+            this->vt->vf9(this);
+            this->vt->vf5(this);
+        }
+    }
+    v1 = this->vt->vf12(this);
+    v2 = this->f0x58_64;
+    v3 = this->vt->vf2(this);
+    if ((uint8_t)v1 == 0 || v2 != 0) {
+        if ((uint32_t)v3 != 2) {
+            sub_1442644e0(this);
+            if ((uint32_t)this->vt->vf2(this)   == 2) {
+                sub_141484dd0(((struct s_140007f80_0 *)(this))); return;
+            }
+        }
+    } else if ((uint32_t)v3 != 2) {
+        this->vt->vf9(this); return;
+    }
+    return;
+}

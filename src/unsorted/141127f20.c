@@ -1,0 +1,33 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141127f20.h"
+#include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
+#include "unsorted/1400065c0.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/14052fa30.h"
+#include "unsorted/140d078b0.h"
+#include "unsorted/141645130.h"
+
+void sub_141127f20(struct s_141127f20_0 *a1, struct s_141127f20_1 *a2)
+{
+    void *v1;
+    struct s_140d3da50_0 *v2;
+    struct s_141127f20_35 *v3;
+    uint32_t v4;
+    uint8_t local_40[24];
+
+    *(uint32_u *)local_40 = 5;
+    *(uint64_u *)&local_40[8] = 0;
+    *(ptr_u *)&local_40[16] = a2;
+    v1 = (void *)a2->f0x10_64;
+    v2 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 152) + 16) + 536);
+    v3 = (struct s_141127f20_35 *)sub_140d3da50(v2, v1, strlen(v1), 0);
+    v3->f0x18_32 = v3->f0x18_32 + 1;
+    sub_141645130(a1, v3, local_40, 4);
+    v4 = v3->f0x18_32;
+    v3->f0x18_32 = v4 - 1;
+    if (v4 == 1) {
+        sub_140d0a190(v3, __noarg); return;
+    }
+    return;
+}

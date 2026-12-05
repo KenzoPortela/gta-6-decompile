@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ebd520.h"
+#include "unsorted/1406f68f0.h"
+#include "unsorted/141598280.h"
+
+uint64_t sub_145ebd520(uint32_t a1)
+{
+    struct s_145ebd520_32 *v1;
+
+    v1 = *(ptr_u *)&g_14a4b9c50;
+    if (v1->f0x344_32 <= a1) {
+        return 0;
+    }
+    return *(uint64_u *)(v1->f0x348_64 + ((uint64_t)a1 << 3));
+}

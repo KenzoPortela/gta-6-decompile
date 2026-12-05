@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14571b630.h"
+#include "unsorted/1407b2b00.h"
+#include "unsorted/140e52d10.h"
+
+int8_t class_14647a810::vf10(void *a2, void *a3, struct s_140e561a0_3 *a4)
+{
+    uint64_t v1;
+    uint8_t local_48[64];
+
+    v1 = this->sub_140e561a0(local_48, a3, a4);
+    if ((uint8_t)v1 != 0) {
+        *(uint128_t *)a2 = *(uint128_t *)&local_48[48];
+    }
+    return v1;
+}

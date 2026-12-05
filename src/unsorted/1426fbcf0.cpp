@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1426fbcf0.h"
+#include "unsorted/140049600.h"
+#include "unsorted/14086fec0.h"
+#include "unsorted/1453ffbd0.h"
+
+struct class_1462c2d50 *class_1462c2d50::vf1()
+{
+    struct class_1462c2d50 *v1;
+    v256_t v2, v3;
+
+    v1 = (struct class_1462c2d50 *)sub_140871a00();
+    if (v1 != NULL) {
+        ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
+        v1->vt = ((struct class_1462c2d50_vtbl *)((void *)&g_1462c2d50));
+        v2 = *(v256_u *)(((char *)((void *)this)) + 160);
+        v3 = *(v256_u *)(((char *)((void *)this)) + 208);
+        *(v256_u *)(((char *)((void *)v1)) + 192) = *(v256_u *)(((char *)((void *)this)) + 192);
+        *(v256_u *)(((char *)((void *)v1)) + 160) = v2;
+        *(v256_u *)(((char *)((void *)v1)) + 208) = v3;
+        v1->f0x10_32 = 544;
+    }
+    return v1;
+}

@@ -1,0 +1,90 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1420819e0.h"
+#include "unsorted/1400c71d0.h"
+#include "unsorted/14015dbd0.h"
+#include "unsorted/14018aa50.h"
+#include "unsorted/140f5ec40.h"
+#include "unsorted/141ceebe0.h"
+#include "unsorted/143bf2420.h"
+
+void sub_1420819e0(struct s_1420819e0_0 *a1, struct s_1420819e0_1 *a2)
+{
+    uint8_t v1, v3, v7, v8, v15;
+    uint32_t v2, v4, v9;
+    struct s_140f5f830_1 *v5;
+    uint64_t v6, v11, v12;
+    void *v10, *v13, *v14;
+
+    v1 = a1->f0x2c0_8;
+    if ((v1 & 0x40) == 0) {
+        return;
+    }
+    if ((uint8_t)sub_1400c71d0(a2->f0x30_8) != 0) {
+        if (a1->f0x118_8 == 0) {
+            v2 = a1->f0x280_32;
+            if (v2 == 0) {
+                v3 = 0;
+            } else {
+                v4 = (uint32_t)sub_141ceed20(v2);
+                if (v4 == -1) {
+                    v3 = 0;
+                } else {
+                    v5 = *(ptr_u *)(((v4 & 0xf) << 4) + ((uint64_t)(v4 >> 4) * 272 + *(uint64_u *)&g_1492ab2e8) + 24);
+                    if (v5 == NULL) {
+                        v3 = 0;
+                    } else {
+                        sub_140f5f830(a1, v5, 1);
+                        v3 = a1->f0x118_8;
+                    }
+                }
+            }
+        } else {
+            v3 = 0;
+        }
+        v6 = VCALL(a2, 81)(a2);
+        v7 = 64;
+        if ((uint8_t)v6 == 0) {
+            v8 = (a1->f0x2c0_8 & 0xbf) | v7;
+            a1->f0x2c0_8 = v8;
+            return;
+        }
+        v9 = a1->f0x10c_32;
+        if (v9 == 0) {
+            v7 = 0;
+            v8 = (a1->f0x2c0_8 & 0xbf) | v7;
+            a1->f0x2c0_8 = v8;
+            return;
+        }
+        v10 = (void *)a1->f0x110_64;
+        v11 = 0;
+        v12 = 0;
+        for (;;) {
+            v13 = v10 + v11;
+            v14 = v13 + 4;
+            v15 = *(uint8_t *)v14;
+            if (((v15 | v3) & 1) == 0) {
+                if ((uint8_t)sub_143bf2420(a2, *(uint32_u *)v13) == 0) {
+                    v12 = (__clobbered_rcx & 0xffffffffffffff00) | 1;
+                } else {
+                    *(uint8_t *)v14 = 1;
+                    v12 = (uint32_t)v12;
+                }
+            } else {
+                if (v15 == 0) break;
+                v12 = (uint32_t)v12;
+            }
+            v11 = v11 + 8;
+            if ((uint64_t)v9 << 3 == v11) {
+                v7 = (uint8_t)v12 << 6;
+                break;
+            }
+        }
+        v8 = (a1->f0x2c0_8 & 0xbf) | v7;
+        a1->f0x2c0_8 = v8;
+        return;
+    }
+    v8 = v1 & 0xbf;
+    a1->f0x2c0_8 = v8;
+    return;
+}

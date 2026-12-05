@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142d32f50.h"
+#include "unsorted/140c29a10.h"
+#include "unsorted/140cb5b20.h"
+#include "unsorted/142d32f10.h"
+
+void sub_142d32f50(void *a1)
+{
+    struct s_140cb6c30_0 *v1;
+    struct s_142d32f50_32 *v2;
+
+    v1 = *(ptr_u *)(*(uint64_u *)a1 + 1320);
+    if (v1 != NULL) {
+        sub_140cb6c30(v1, 0xffffffff);
+        v2 = *(ptr_u *)a1;
+        v2->f0x528_64 = 0;
+        v2->f0x530_32 = 0;
+    }
+    return;
+}

@@ -1,0 +1,29 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142be4470.h"
+#include "unsorted/14010a790.h"
+
+int32_t class_1463d19d0::vf37(uint64_t a2, uint64_t a3)
+{
+    uint64_t v1, v2;
+    uint32_t v3;
+
+    if ((uint8_t)this->vt->vf12(this, a2, a3)   != 0) {
+        return 2;
+    }
+    v1 = (uint32_t)a2;
+    v2 = (uint32_t)a3;
+    if ((uint8_t)this->vt->vf16(this, v1, v2)   != 0) {
+        return 3;
+    }
+    if ((uint8_t)this->vt->vf14(this, v1, v2)   != 0) {
+        v3 = 4;
+    } else if ((uint8_t)this->vt->vf18(this, v1, v2)   != 0) {
+        v3 = 5;
+    } else if ((uint8_t)this->vt->vf20(this, v1, v2)   != 0) {
+        v3 = 1;
+    } else {
+        v3 = (uint32_t)(uint8_t)this->vt->vf19(this, v1, v2)   - 1;
+    }
+    return v3;
+}

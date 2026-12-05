@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1455aae20.h"
+#include "unsorted/1404be590.h"
+
+int8_t sub_1455aae20(struct s_1455aae20_0 *a1, uint32_t a2)
+{
+    uint32_t v1, v2, v4;
+    uint16_t v3;
+
+    v1 = a2 & 0x3fffff;
+    if (v1 == 0x3fffff) {
+        v2 = 0xffffffff;
+    } else {
+        v2 = v1;
+    }
+    v3 = *(uint16_u *)(a1->f0xc8_64 + ((uint64_t)v2 << 1));
+    if ((int8_t)v3 < 0) {
+        v4 = 256;
+    } else {
+        v4 = 121;
+    }
+    return (v4 & ((uint32_t)v3 & 0x1ff)) != 0;
+}

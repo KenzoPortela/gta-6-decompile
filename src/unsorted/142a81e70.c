@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142a81e70.h"
+#include "unsorted/14076bde0.h"
+#include "unsorted/142a81de0.h"
+#include "unsorted/1457cd550.h"
+
+void sub_142a81e70(struct s_142a81e70_0 *a1, uint32_t a2)
+{
+    uint64_t v1;
+
+    v1 = sub_142a81de0(a1->f0xb8c_32, a1->f0xb90_64, a2);
+    if ((uint32_t)v1 == -1) {
+        return;
+    }
+    sub_1457cdf90(a1, (uint32_t)v1);
+    sub_1457cdb60((void *)a1 + 2952, (uint32_t)v1); return;
+}

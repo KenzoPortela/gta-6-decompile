@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140748620.h"
+
+void class_1463cb880::vf1()
+{
+    struct class_1463cb880 *self = this;
+    VCALL(&self->f0x10_64, 0)(((char *)((void *)self)) + 16, 0); return;
+}

@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144365b80.h"
+#include "unsorted/1443657e0.h"
+
+void sub_144365b80(uint32_t a1, void *a2)
+{
+    uint128_t v1;
+    uint64_t v2;
+
+    v1 = *(uint128_t *)a2;
+    v2 = sub_1443657e0(a1);
+    if (v2 != 0) {
+        *(uint128_t *)(v2 + 96) = v1;
+    }
+    return;
+}

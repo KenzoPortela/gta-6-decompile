@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143d20840.h"
+#include "unsorted/1409ea7e0.h"
+#include "unsorted/144db5e10.h"
+
+void sub_143d20840(uint32_t a1)
+{
+    struct s_143d20840_32 *v1;
+
+    v1 = (struct s_143d20840_32 *)sub_144db6340(a1);
+    if (v1 != NULL) {
+        v1->f0x6a4_32 = v1->f0x6a4_32 & 0xfffffffe;
+    }
+    return;
+}

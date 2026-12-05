@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1432e5cb0.h"
+#include "unsorted/1400042c0.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/144fb0750.h"
+
+void sub_1432e5cb0(uint64_t a1, struct s_1432e5cb0_1 *a2)
+{
+    uint16_t v1;
+    void *v2;
+    uint64_t v3;
+
+    v1 = a2->f0xa_16;
+    if (v1 == 0) {
+        return;
+    }
+    v2 = (void *)a2->f0x0_64;
+    v3 = 0;
+    do {
+        sub_144fb0750(*(uint64_u *)(v2 + v3));
+        v3 = v3 + 24;
+    } while ((uint64_t)v1 * 24 != v3);
+    if (v2 != NULL) {
+        sub_144d9c130(v2); return;
+    }
+    return;
+}

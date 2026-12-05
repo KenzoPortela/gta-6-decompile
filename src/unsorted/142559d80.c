@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142559d80.h"
+#include "unsorted/1403b4de0.h"
+
+float sub_142559d80(struct s_142559d80_0 *a1)
+{
+    uint32_t v1;
+
+    if (a1 == NULL) {
+        return 1.0f;
+    }
+    v1 = *(uint32_u *)(a1->f0x10_64 + 1048);
+    if (v1 == 2) {
+        return 5.0f;
+    }
+    return *(float_u *)(g_14615dee0 + ((uint64_t)(v1 == 1) << 2));
+}

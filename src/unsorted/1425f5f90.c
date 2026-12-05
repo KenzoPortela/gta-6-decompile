@@ -1,0 +1,33 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1425f5f90.h"
+#include "unsorted/140550ba0.h"
+#include "unsorted/1425c92a0.h"
+#include "unsorted/144ed3dd0.h"
+
+void sub_1425f5f90(int32_t a1, int32_t a2)
+{
+    int32_t v1, v2, v3;
+    uint64_t v4, v5;
+    uint32_t v6;
+    uint8_t local_30[12];
+    uint8_t local_20[12];
+    uint8_t local_10[12];
+
+    v1 = *(uint32_u *)&g_14957f1ac;
+    if (v1 != 0) {
+        v2 = v1 / a1;
+        v3 = v1 % a1;
+        v4 = *(uint64_u *)&g_14957f190;
+        *(uint64_u *)local_20 = *(uint64_u *)&g_14957f1a0;
+        v5 = ((int64_t)((v3 < a2 ? v3 : a2) + v2 * a2) << 2) + *(uint64_u *)&g_14957f1b0;
+        *(uint32_u *)&local_20[8] = *(uint32_u *)&g_14957f19c;
+        *(uint64_u *)local_30 = v4;
+        *(uint64_u *)local_10 = v5;
+        *(uint32_u *)&local_10[8] = (v3 > a2) + (uint32_t)v2;
+        v6 = *(uint32_u *)&g_14957f18c;
+        *(uint32_u *)&local_30[8] = v6;
+        sub_144ed3dd0(local_30, local_20, local_10, v6);
+    }
+    return;
+}

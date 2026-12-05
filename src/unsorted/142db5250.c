@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142db5250.h"
+#include "unsorted/140080df0.h"
+#include "unsorted/141282a20.h"
+#include "unsorted/141a6da50.h"
+
+void sub_142db5250(struct s_142db5250_0 *a1, void *a2)
+{
+    uint64_t v1;
+    uint32_t v2;
+
+    v1 = sub_141a6da50(a1, a2);
+    if ((uint32_t)v1 < (uint32_t)(int16_t)a1->f0x2d8_16) {
+        v2 = (int16_t)a1->f0x2d4_16;
+        if ((uint32_t)v1 != v2) {
+            sub_141282a20(a1, (uint32_t)v1, v2); return;
+        }
+    }
+    return;
+}

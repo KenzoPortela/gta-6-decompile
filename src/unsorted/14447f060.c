@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14447f060.h"
+#include "unsorted/142b21d30.h"
+
+void sub_14447f060(uint32_t a1, void *a2)
+{
+    uint128_t local_18;
+
+    local_18 = *(uint128_u *)a2;
+    sub_142b22d90(a1, &local_18);
+    return;
+}

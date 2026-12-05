@@ -1,0 +1,40 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145a6af90.h"
+#include "unsorted/140adf130.h"
+
+void sub_145a6af90(struct s_145a6af90_0 *a1)
+{
+    uint32_t v1, v2, v3, v4;
+
+    v1 = a1->f0x10_32;
+    if (((uint8_t)v1 & 1) != 0) {
+        v2 = v1;
+    } else {
+        v3 = v1 | 1;
+        a1->f0x10_32 = v3;
+        if ((a1->f0x28_64 | a1->f0x18_64) != 0) {
+            ((fn_t)a1->f0x30_64)((void *)a1 + 24, 0);
+            v2 = a1->f0x10_32;
+        } else {
+            v2 = v3;
+        }
+    }
+    if (((uint8_t)v2 & 0x10) == 0) {
+        v4 = v2 | 0x10;
+        a1->f0x10_32 = v4;
+        if ((a1->f0x28_64 | a1->f0x18_64) != 0) {
+            ((fn_t)a1->f0x30_64)((void *)a1 + 24, 4);
+            v2 = a1->f0x10_32;
+        } else {
+            v2 = v4;
+        }
+    }
+    if (((uint8_t)v2 & 0x40) == 0) {
+        a1->f0x10_32 = v2 | 0x40;
+        if ((a1->f0x28_64 | a1->f0x18_64) != 0) {
+            ((fn_t)a1->f0x30_64)((void *)a1 + 24, 6); return;
+        }
+    }
+    return;
+}

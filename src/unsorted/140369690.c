@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140369690.h"
+
+int8_t sub_140369690(void *a1, uint8_t a2)
+{
+    if (a2 > 30) {
+        return 255;
+    }
+    return *(uint8_t *)(a1 + a2 + 1664);
+}

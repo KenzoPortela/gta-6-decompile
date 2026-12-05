@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1448daf50.h"
+#include "unsorted/1412cc170.h"
+
+int8_t sub_1448daf50(struct s_1448daf50_0 *a1)
+{
+    uint8_t v1;
+
+    if (a1->f0x8_8 != 1 || (a1->f0x0_8 & 2) == 0) {
+        v1 = 0;
+    } else {
+        v1 = a1->f0x4_32 == 0;
+    }
+    return v1;
+}

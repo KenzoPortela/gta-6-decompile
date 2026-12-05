@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1402e0ac0.h"
+#include "unsorted/140014c20.h"
+#include "unsorted/1402e0b00.h"
+#include "unsorted/144d9edb0.h"
+#include "unsorted/1451a2a70.h"
+
+void sub_1402e0ac0(struct s_1402e0ac0_0 *a1, uint32_t a2)
+{
+    uint32_t local_1c;
+
+    sub_144d9edb0(a1->f0x8_32, &local_1c, a2);
+    sub_1451a2a70(local_1c);
+    sub_1402e0b00(a1, a2); return;
+}

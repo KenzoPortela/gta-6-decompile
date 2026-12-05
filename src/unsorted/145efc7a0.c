@@ -1,0 +1,42 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145efc7a0.h"
+#include "unsorted/141502e00.h"
+
+void sub_145efc7a0(struct s_145efc7a0_0 *a1, uint32_t a2)
+{
+    uint32_t v1;
+
+    a1->f0x1710_32 = 0;
+    if (a1->f0x10e8_32 != 0) {
+        if (a2 == 0 || a1->f0x15a0_32 == 0) {
+            v1 = 3;
+            a1->f0x1710_32 = v1;
+            return;
+        }
+        if (a1->f0xb78_32 != 0 && a1->f0x1030_32 == 0) {
+            v1 = 2;
+            a1->f0x1710_32 = v1;
+            return;
+        }
+    } else if (a1->f0xb78_32 != 0) {
+        if (a2 == 0) {
+            v1 = 2;
+            a1->f0x1710_32 = v1;
+            return;
+        }
+        if (a1->f0x1030_32 == 0) {
+            v1 = 2;
+            a1->f0x1710_32 = v1;
+            return;
+        }
+    }
+    if (a1->f0x608_32 == 0) {
+        return;
+    }
+    if (a2 == 0 || a1->f0xac0_32 == 0) {
+        v1 = 1;
+        a1->f0x1710_32 = v1;
+    }
+    return;
+}

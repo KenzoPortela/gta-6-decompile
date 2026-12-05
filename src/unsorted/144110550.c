@@ -1,0 +1,40 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144110550.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1400738c0.h"
+#include "unsorted/140155f70.h"
+
+void sub_144110550(struct s_144110570_0 *a1)
+{
+    sub_144110570(a1); return;
+}
+
+void sub_144110560(struct s_144110560_0 *a1)
+{
+    sub_140157fa0(a1->f0x9c_32); return;
+}
+
+uint64_t sub_144110570(struct s_144110570_0 *a1)
+{
+    uint32_t v1, v3;
+    uint64_t v2, v4;
+    uint8_t v5;
+    void *v6;
+
+    v1 = a1->f0x9c_32;
+    v2 = (uint64_t)((v1 >> 17) & 0x1f) * 568;
+    v3 = *(uint32_u *)(g_14abbf3c4 + v2);
+    if (v3 == 0) {
+        return (uint64_t)g_14abbf3b0;
+    }
+    v4 = v2 + (uint64_t)g_14abbf3b0;
+    v5 = *(uint8_t *)(g_14abbf421 + v2);
+    if (v5 != 255) {
+        if (*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v2) + ((uint64_t)(v3 * (v1 & 0x1ffff) + v5) << 1)) == 0xffff || *(uint64_u *)(*(uint64_u *)(g_14abbf3e0 + v2) + ((uint32_t)v5 << 4)) == 0) {
+            v6 = *(ptr_u *)(*(uint64_u *)(g_14abbf3b8 + v2) + ((uint64_t)v5 << 3));
+            return VCALL(v6, 1)(v6, a1, v1, 0);
+        }
+    }
+    return v4;
+}

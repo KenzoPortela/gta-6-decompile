@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145ad5350.h"
+#include "unsorted/140004380.h"
+#include "unsorted/140086830.h"
+#include "unsorted/141d2e500.h"
+#include "unsorted/143dd6d30.h"
+
+void class_1462041e0__vf1(uint64_t a1, struct s_145ad5350_1 *a2)
+{
+    if ((uint32_t)VCALL(a2, 1)(a2)   == 4 && a2->f0x8_8 == 1) {
+        sub_145ad5380(); return;
+    }
+    return;
+}
+
+void sub_145ad5380(void)
+{
+    uint8_t local_21[1];
+    uint8_t local_20[32];
+
+    *(ptr_u *)local_20 = local_21;
+    *(ptr_u *)&local_20[8] = (void *)sub_143dd77a0;
+    *(ptr_u *)&local_20[16] = (void *)sub_140004380;
+    *(ptr_u *)&local_20[24] = (void *)sub_140004380;
+    sub_141d2e500(0, local_20);
+    return;
+}

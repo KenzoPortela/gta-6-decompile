@@ -1,0 +1,35 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14270be00.h"
+#include "unsorted/14000aa70.h"
+#include "unsorted/1401175d0.h"
+#include "unsorted/140358c00.h"
+#include "unsorted/141feb900.h"
+
+int32_t sub_14270be00(struct s_14270be00_0 *a1, void *a2, uint32_t a3)
+{
+    uint64_t v1, v2, v3, v4;
+    uint32_t v5;
+    uint64_t local_28;
+
+    sub_141feb900(*(uint64_u *)&g_149e24dc8, &local_28);
+    v1 = local_28;
+    a1->f0xa0_64 = v1;
+    v2 = *(uint64_u *)&g_14abce178;
+    if (((v2 + 0x1fffff >= v1) & (v2 <= v1)) == 1) {
+        v3 = *(uint64_u *)&g_14abce1e8;
+        v4 = (uint64_t)&a1->f0xa0_64 - v3;
+        if (((v4 > 0xffffff) | ((uint64_t)&a1->f0xa0_64 < v3)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
+        }
+    }
+    if (a2 == NULL) {
+        v5 = 1;
+    } else if (a3 != 16) {
+        v5 = 2;
+    } else {
+        *(uint128_u *)a2 = *(uint128_u *)&a1->f0xa0_64;
+        v5 = 0;
+    }
+    return v5;
+}

@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144690740.h"
+#include "unsorted/14205cde0.h"
+
+void sub_144690740(void *a1)
+{
+    sub_14205cde0(*(uint64_u *)a1, 1); return;
+}

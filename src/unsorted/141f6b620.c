@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141f6b620.h"
+#include "unsorted/14076bde0.h"
+#include "unsorted/14530d380.h"
+
+void sub_141f6b620(struct s_141f6b620_0 *a1, float a2)
+{
+    a1->f0x40_32 = as_u32(a2);
+    sub_14076be40(sub_14530dc70(a1->f0x30_64)); return;
+}

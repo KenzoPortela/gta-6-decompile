@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145e6f390.h"
+#include "unsorted/1413b79e0.h"
+#include "unsorted/141b5ccc0.h"
+#include "unsorted/141bcf780.h"
+#include "unsorted/145104ea0.h"
+
+void sub_145e6f390(struct s_141b5ccc0_0 *a1)
+{
+    uint64_t local_20;
+    uint32_t local_14;
+
+    local_14 = 0;
+    sub_141b5ccc0(a1, &local_20, 0xe58b62b6, 1, &local_14);
+    *(uint64_u *)&g_149e48560 = local_20;
+    sub_141bcf780(a1, &local_20, 0xe35d9c18, 1, 0, 0);
+    *(uint64_u *)&g_149e48568 = local_20;
+    return;
+}

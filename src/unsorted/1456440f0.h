@@ -1,0 +1,262 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_145644530_0 s_1455dbf40_0
+#define s_145644600_32 s_1455dbf40_0
+#define s_1456447d0_0 s_1455dbf40_0
+#define s_145644bd0_32 s_1455dbf40_0
+#define s_145644da0_0 s_1455dbf40_0
+#define s_1456453b0_2 s_14007c4d0_32
+#define s_145645890_2 s_14007c4d0_32
+#define s_145645d70_2 s_14007c4d0_32
+#define s_145646250_2 s_14007c4d0_32
+#define s_145646730_2 s_14007c4d0_32
+#define s_145646c20_2 s_14007c4d0_32
+
+struct s_145644340_0 {
+    uint8_t _pad_0x0[4336];
+    uint8_t f0x10f0_8;
+    uint8_t f0x10f1_8;
+    uint8_t f0x10f2_8;
+    uint8_t f0x10f3_8;
+    uint8_t f0x10f4_8;
+    uint8_t f0x10f5_8;
+    uint8_t f0x10f6_8;
+    uint8_t f0x10f7_8;
+    uint8_t f0x10f8_8;
+    uint8_t f0x10f9_8;
+    uint8_t f0x10fa_8;
+    uint8_t f0x10fb_8;
+    uint8_t f0x10fc_8;
+    uint8_t f0x10fd_8;
+    uint8_t f0x10fe_8;
+    uint8_t f0x10ff_8;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_145644340_0) == 4352, "");
+
+struct s_145644340_0;
+struct s_1455dbf40_0;
+struct s_1455dbf40_0;
+struct s_1455dbf40_0;
+struct s_14007c4d0_32;
+struct s_14007c4d0_32;
+struct s_14007c4d0_32;
+struct s_14007c4d0_32;
+struct s_14007c4d0_32;
+struct s_14007c4d0_32;
+
+extern const uint8_t g_1460b6be0[];
+extern const uint8_t g_1460b6ce0[];
+extern const uint8_t g_1460b6de0[];
+extern const uint8_t g_1460b6ee0[];
+extern const uint8_t g_1460b6fe0[];
+extern const uint8_t g_1460b70e0[];
+extern const uint8_t g_1460b71e0[];
+extern const uint8_t g_1460b72e0[];
+extern const uint8_t g_1460b73e0[];
+extern const uint8_t g_1460b74e0[];
+extern const uint8_t g_1460b75e0[];
+extern const uint8_t g_1460b76e0[];
+extern const uint8_t g_1460b77e0[];
+extern const uint8_t g_1460b78e0[];
+extern const uint8_t g_1460b79e0[];
+extern const uint8_t g_1460b7ae0[];
+extern const uint8_t g_1460b7be0[];
+extern const uint8_t g_1460b7fe0[];
+extern const uint8_t g_1460b83e0[];
+extern const uint8_t g_1460b87e0[];
+extern const uint8_t g_1460b8be0[];
+extern const uint8_t g_1460b8fe0[];
+extern const uint8_t g_1460b93e0[];
+extern const uint8_t g_1460b97e0[];
+extern const uint8_t g_1460b9be0[];
+extern const uint8_t g_1460b9fe0[];
+extern const uint8_t g_1460ba3e0[];
+extern const uint8_t g_1460ba7e0[];
+extern const uint8_t g_1460babe0[];
+extern const uint8_t g_1460bafe0[];
+extern const uint8_t g_1460bb3e0[];
+extern const uint8_t g_1460bb7e0[];
+extern const uint8_t g_1460bbbe0[];
+extern const uint8_t g_1460bbce0[];
+extern const uint8_t g_1460bbde0[];
+extern const uint8_t g_1460bbee0[];
+extern const uint8_t g_1460bbfe0[];
+extern const uint8_t g_1460bc0e0[];
+extern const uint8_t g_1460bc1e0[];
+extern const uint8_t g_1460bc2e0[];
+extern const uint8_t g_1460bc3e0[];
+extern const uint8_t g_1460bc4e0[];
+extern const uint8_t g_1460bc5e0[];
+extern const uint8_t g_1460bc6e0[];
+extern const uint8_t g_1460bc7e0[];
+extern const uint8_t g_1460bc8e0[];
+extern const uint8_t g_1460bc9e0[];
+extern const uint8_t g_1460bcae0[];
+extern const uint8_t g_1460bcbe0[];
+extern const uint8_t g_1460bcfe0[];
+extern const uint8_t g_1460bd3e0[];
+extern const uint8_t g_1460bd7e0[];
+extern const uint8_t g_1460bdbe0[];
+extern const uint8_t g_1460bdfe0[];
+extern const uint8_t g_1460be3e0[];
+extern const uint8_t g_1460be7e0[];
+extern const uint8_t g_1460bebe0[];
+extern const uint8_t g_1460befe0[];
+extern const uint8_t g_1460bf3e0[];
+extern const uint8_t g_1460bf7e0[];
+extern const uint8_t g_1460bfbe0[];
+extern const uint8_t g_1460bffe0[];
+extern const uint8_t g_1460c03e0[];
+extern const uint8_t g_1460c07e0[];
+extern const uint8_t g_1460c0be0[];
+extern const uint8_t g_1460c0ce0[];
+extern const uint8_t g_1460c0de0[];
+extern const uint8_t g_1460c0ee0[];
+extern const uint8_t g_1460c0fe0[];
+extern const uint8_t g_1460c10e0[];
+extern const uint8_t g_1460c11e0[];
+extern const uint8_t g_1460c12e0[];
+extern const uint8_t g_1460c13e0[];
+extern const uint8_t g_1460c14e0[];
+extern const uint8_t g_1460c15e0[];
+extern const uint8_t g_1460c16e0[];
+extern const uint8_t g_1460c17e0[];
+extern const uint8_t g_1460c18e0[];
+extern const uint8_t g_1460c19e0[];
+extern const uint8_t g_1460c1ae0[];
+extern const uint8_t g_1460c1be0[];
+extern const uint8_t g_1460c1fe0[];
+extern const uint8_t g_1460c23e0[];
+extern const uint8_t g_1460c27e0[];
+extern const uint8_t g_1460c2be0[];
+extern const uint8_t g_1460c2fe0[];
+extern const uint8_t g_1460c33e0[];
+extern const uint8_t g_1460c37e0[];
+extern const uint8_t g_1460c3be0[];
+extern const uint8_t g_1460c3fe0[];
+extern const uint8_t g_1460c43e0[];
+extern const uint8_t g_1460c47e0[];
+extern const uint8_t g_1460c4be0[];
+extern const uint8_t g_1460c4fe0[];
+extern const uint8_t g_1460c53e0[];
+extern const uint8_t g_1460c57e0[];
+extern const uint8_t g_1460c5be0[];
+extern const uint8_t g_1460c5ce0[];
+extern const uint8_t g_1460c5de0[];
+extern const uint8_t g_1460c5ee0[];
+extern const uint8_t g_1460c5fe0[];
+extern const uint8_t g_1460c60e0[];
+extern const uint8_t g_1460c61e0[];
+extern const uint8_t g_1460c62e0[];
+extern const uint8_t g_1460c63e0[];
+extern const uint8_t g_1460c64e0[];
+extern const uint8_t g_1460c65e0[];
+extern const uint8_t g_1460c66e0[];
+extern const uint8_t g_1460c67e0[];
+extern const uint8_t g_1460c68e0[];
+extern const uint8_t g_1460c69e0[];
+extern const uint8_t g_1460c6ae0[];
+extern const uint8_t g_1460c6be0[];
+extern const uint8_t g_1460c6fe0[];
+extern const uint8_t g_1460c73e0[];
+extern const uint8_t g_1460c77e0[];
+extern const uint8_t g_1460c7be0[];
+extern const uint8_t g_1460c7fe0[];
+extern const uint8_t g_1460c83e0[];
+extern const uint8_t g_1460c87e0[];
+extern const uint8_t g_1460c8be0[];
+extern const uint8_t g_1460c8fe0[];
+extern const uint8_t g_1460c93e0[];
+extern const uint8_t g_1460c97e0[];
+extern const uint8_t g_1460c9be0[];
+extern const uint8_t g_1460c9fe0[];
+extern const uint8_t g_1460ca3e0[];
+extern const uint8_t g_1460ca7e0[];
+extern const uint8_t g_1460cabe0[];
+extern const uint8_t g_1460cace0[];
+extern const uint8_t g_1460cade0[];
+extern const uint8_t g_1460caee0[];
+extern const uint8_t g_1460cafe0[];
+extern const uint8_t g_1460cb0e0[];
+extern const uint8_t g_1460cb1e0[];
+extern const uint8_t g_1460cb2e0[];
+extern const uint8_t g_1460cb3e0[];
+extern const uint8_t g_1460cb4e0[];
+extern const uint8_t g_1460cb5e0[];
+extern const uint8_t g_1460cb6e0[];
+extern const uint8_t g_1460cb7e0[];
+extern const uint8_t g_1460cb8e0[];
+extern const uint8_t g_1460cb9e0[];
+extern const uint8_t g_1460cbae0[];
+extern const uint8_t g_1460cbbe0[];
+extern const uint8_t g_1460cbfe0[];
+extern const uint8_t g_1460cc3e0[];
+extern const uint8_t g_1460cc7e0[];
+extern const uint8_t g_1460ccbe0[];
+extern const uint8_t g_1460ccfe0[];
+extern const uint8_t g_1460cd3e0[];
+extern const uint8_t g_1460cd7e0[];
+extern const uint8_t g_1460cdbe0[];
+extern const uint8_t g_1460cdfe0[];
+extern const uint8_t g_1460ce3e0[];
+extern const uint8_t g_1460ce7e0[];
+extern const uint8_t g_1460cebe0[];
+extern const uint8_t g_1460cefe0[];
+extern const uint8_t g_1460cf3e0[];
+extern const uint8_t g_1460cf7e0[];
+extern const uint8_t g_1460cfbe0[];
+extern const uint8_t g_1460cfce0[];
+extern const uint8_t g_1460cfde0[];
+extern const uint8_t g_1460cfee0[];
+extern const uint8_t g_1460cffe0[];
+extern const uint8_t g_1460d00e0[];
+extern const uint8_t g_1460d01e0[];
+extern const uint8_t g_1460d02e0[];
+extern const uint8_t g_1460d03e0[];
+extern const uint8_t g_1460d04e0[];
+extern const uint8_t g_1460d05e0[];
+extern const uint8_t g_1460d06e0[];
+extern const uint8_t g_1460d07e0[];
+extern const uint8_t g_1460d08e0[];
+extern const uint8_t g_1460d09e0[];
+extern const uint8_t g_1460d0ae0[];
+extern const uint8_t g_1460d0be0[];
+extern const uint8_t g_1460d0fe0[];
+extern const uint8_t g_1460d13e0[];
+extern const uint8_t g_1460d17e0[];
+extern const uint8_t g_1460d1be0[];
+extern const uint8_t g_1460d1fe0[];
+extern const uint8_t g_1460d23e0[];
+extern const uint8_t g_1460d27e0[];
+extern const uint8_t g_1460d2be0[];
+extern const uint8_t g_1460d2fe0[];
+extern const uint8_t g_1460d33e0[];
+extern const uint8_t g_1460d37e0[];
+extern const uint8_t g_1460d3be0[];
+extern const uint8_t g_1460d3fe0[];
+extern const uint8_t g_1460d43e0[];
+extern const uint8_t g_1460d47e0[];
+
+uint64_t sub_1456440f0(struct s_1456453b0_2 *a1, void *a2, uint64_t a3, uint64_t a4);
+uint64_t sub_1456441a0(void *a1, void *a2, void *a3);
+uint64_t sub_145644340(struct s_145644340_0 *a1, uint64_t a2, uint64_t a3, void *a4);
+uint64_t sub_145644530(struct s_145644530_0 *a1, void *a2, uint64_t a3);
+uint64_t sub_145644600(void *a1, void *a2, uint64_t a3, void *a4);
+uint64_t sub_1456447d0(struct s_1456447d0_0 *a1, void *a2, uint64_t a3, void *a4);
+uint64_t sub_145644bd0(void *a1, void *a2, uint64_t a3, void *a4);
+uint64_t sub_145644da0(struct s_145644da0_0 *a1, void *a2, uint64_t a3, void *a4);
+uint64_t sub_1456451a0(void *a1, void *a2);
+uint64_t sub_145645300(struct s_145646c20_2 *a1, void *a2, uint64_t a3, uint64_t a4);
+void sub_1456453b0(void *a1, void *a2, struct s_1456453b0_2 *a3);
+void sub_145645890(void *a1, void *a2, struct s_145645890_2 *a3);
+void sub_145645d70(void *a1, void *a2, struct s_145645d70_2 *a3);
+void sub_145646250(void *a1, void *a2, struct s_145646250_2 *a3);
+void sub_145646730(void *a1, void *a2, struct s_145646730_2 *a3);
+void sub_145646c20(void *a1, void *a2, struct s_145646c20_2 *a3);
+
+#ifdef __cplusplus
+}
+#endif

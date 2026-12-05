@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1455cfca0.h"
+
+void *sub_1455cfca0(uint64_t a1)
+{
+    void *v1;
+
+    v1 = (void *)(a1 & 0xfffffffffffffff0);
+    if (v1 == NULL || *(uint8_t *)(v1 + 48) != 2) {
+        v1 = NULL;
+    }
+    return v1;
+}

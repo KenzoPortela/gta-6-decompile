@@ -1,0 +1,49 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145520090.h"
+#include "unsorted/140448540.h"
+#include "unsorted/140448570.h"
+#include "unsorted/14166b220.h"
+#include "unsorted/1420277f0.h"
+#include "unsorted/142027830.h"
+#include "unsorted/142027a70.h"
+#include "unsorted/145348760.h"
+
+int32_t class_14641aab0__vf1(struct class_14641aab0 *self, struct s_140448540_1 *a2)
+{
+    uint64_t rsi;
+    uint32_t v1, v2, v4;
+    uint64_t v3, v6, v7;
+    struct class_14641abb0 *v5;
+
+    v1 = self->f0x14_32;
+    v2 = (rsi & 0xffffffffffffff00) | 1;
+    if (v1 == 0) {
+        return v2;
+    }
+    v3 = 0;
+    v4 = v1;
+    for (;;) {
+        v5 = *(ptr_u *)(self->f0x18_64 + (v3 << 3));
+        v6 = (uint64_t)v5->vt->vf1;
+        if (v6 == (uint64_t)class_14641ad10__vf1) {
+            v7 = class_14641ad10__vf1((struct class_14641ad10 *)__noarg, a2);
+        } else if (v6 == (uint64_t)class_14641abb0__vf1) {
+            v7 = class_14641abb0__vf1(v5, a2);
+        } else {
+            if (v6 != (uint64_t)class_14641ad30__vf1) {
+                if ((uint8_t)((fn_t)v6)(v5, a2)   == 0) break;
+                v4 = self->f0x14_32;
+                goto continue_b9;
+            }
+            v7 = class_14641ad30__vf1((struct class_14641ad30 *)__noarg, a2);
+        }
+        if ((uint8_t)v7 == 0) break;
+    continue_b9:
+        v3 = v3 + 1;
+        if (v3 >= v4) {
+            return v2;
+        }
+    }
+    return 0;
+}

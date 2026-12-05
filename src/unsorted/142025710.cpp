@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142025710.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1401d5fa0.h"
+#include "unsorted/140a8f3b0.h"
+#include "unsorted/140fc2fc0.h"
+
+void class_14640cc30::vf31()
+{
+    struct s_140fc3070_1 *v1;
+
+    v1 = (struct s_140fc3070_1 *)this->f0x10_64;
+    if (v1 != NULL) {
+        sub_140fc3070(this, v1);
+    }
+    ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31(); return;
+}

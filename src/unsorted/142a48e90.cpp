@@ -1,0 +1,41 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142a48e90.h"
+#include "unsorted/141fbdbc0.h"
+#include "unsorted/142a46ec0.h"
+#include "unsorted/145967410.h"
+
+int8_t class_146319d20__vf0(uint64_t a1, void *a2)
+{
+    uint32_t v1;
+    uint32_t local_14;
+
+    sub_142a48f00(&local_14);
+    v1 = *(uint32_u *)a2;
+    if (local_14 != v1) {
+        return sub_142a46f50(v1);
+    }
+    return 1;
+}
+
+void *class_146319d20__vf1(uint64_t a1, void *a2)
+{
+    sub_142a48f00(a2);
+    return a2;
+}
+
+int32_t class_146319d20__vf4(void)
+{
+    return *(uint32_u *)&g_147bc7dd8;
+}
+
+void class_146319d20::vf8(uint64_t a2)
+{
+    sub_145967430(this->f0xc_8, a2, 255); return;
+}
+
+void sub_142a48f00(void *a1)
+{
+    *(uint32_u *)a1 = *(uint32_u *)&g_146970408;
+    return;
+}

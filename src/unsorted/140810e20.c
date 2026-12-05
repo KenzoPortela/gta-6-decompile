@@ -1,0 +1,30 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140810e20.h"
+#include "unsorted/1400095e0.h"
+#include "unsorted/1400708e0.h"
+#include "unsorted/1453ebe50.h"
+
+void sub_140810e20(void)
+{
+    struct s_140810e20_32 *v1;
+    uint32_t v2;
+    void *v3;
+    uint64_t v4, v5;
+
+    v1 = *(ptr_u *)&g_14ab5d090;
+    v2 = v1->f0x4_32;
+    if (v2 == 0) {
+        return;
+    }
+    v3 = (void *)v1->f0x8_64;
+    v4 = 0;
+    do {
+        v5 = *(uint64_u *)(v3 + v4);
+        if (v5 != 0) {
+            sub_1453ebe50(v5);
+        }
+        v4 = v4 + 8;
+    } while ((uint64_t)v2 << 3 != v4);
+    return;
+}

@@ -1,0 +1,52 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140cfe800.h"
+#include "unsorted/140005420.h"
+#include "unsorted/14037ffb0.h"
+#include "unsorted/140661a20.h"
+#include "unsorted/140cfe780.h"
+#include "unsorted/1450f85a0.h"
+#include "unsorted/145229410.h"
+#include "unsorted/1452e8fa0.h"
+#include "unsorted/1453587f0.h"
+
+float class_1467068d0::sub_140cfe800(uint128_t a2)
+{
+    uint128_t v1, v2, v9, v10;
+    float v3, v11, v12;
+    struct s_140cfe800_32 *v4;
+    uint32_t v5;
+    struct s_1453588a0_0 *v6;
+    double v7, v8;
+    uint8_t local_78[8];
+    uint32_t local_70;
+    uint32_t local_6c;
+
+    v1 = sub_145100b40(((struct class_146707380 *)(this)));
+    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v2);
+    v3 = as_f32((uint32_t)v1) - as_f32((uint32_t)v2);
+    local_6c = as_u32(v3);
+    v4 = (struct s_140cfe800_32 *)this->f0x8_64;
+    v5 = v4->f0x58_32;
+    local_70 = v5;
+    v6 = (struct s_1453588a0_0 *)this->f0x48_64;
+    sub_1453588a0(v6, local_78);
+    if ((uint8_t)sub_1450fe3e0(((struct s_14023cbc0_0 *)(*(uint64_u *)local_78))) != 0) {
+        sub_1453588a0(v6, local_78);
+        v7 = (double)as_f32((uint32_t)sub_1450fe0a0(((struct s_14023cbc0_0 *)(*(uint64_u *)local_78))));
+        sub_1452e8fa0(&local_6c, v7);
+        sub_1453588a0(v6, local_78);
+        v8 = (double)as_f32((uint32_t)sub_1450fe0a0(((struct s_14023cbc0_0 *)(*(uint64_u *)local_78))));
+        sub_1452e8fa0(&local_70, v8);
+        v9 = local_6c;
+        v10 = local_70;
+    } else {
+        v9 = insert128(v1, as_u32(v3), 0, 32);
+        v10 = v5;
+    }
+    v11 = as_f32((uint32_t)v9) + v4->f0x54_f32;
+    v12 = v4->f0x5c_f32;
+    *(float_u *)local_78 = f32_fma(v12, as_f32((uint32_t)(~insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f), 0, 32) & insert128(v9, as_u32(f32_min_x86(v11, as_f32((uint32_t)a2))), 0, 32))), as_f32((uint32_t)v10));
+    sub_140385250(((struct s_140385250_0 *)(sub_145229410(((struct s_140188290_32 *)(this->f0xa0_64)), __noarg, __noarg, ((void *)(__noarg))))), local_78, v10, insert128(v9, as_u32(f32_fma(v12, v11, as_f32((uint32_t)v10))), 0, 32));
+    return f32_max_x86(0.0f, *(float_u *)local_78);
+}

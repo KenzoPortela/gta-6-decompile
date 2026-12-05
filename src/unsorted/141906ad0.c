@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141906ad0.h"
+#include "unsorted/14030c090.h"
+
+int8_t sub_141906ad0(struct s_141906ad0_0 *a1, uint64_t a2)
+{
+    uint64_t v1;
+
+    v1 = a1->f0x0_64;
+    if (v1 == a2) {
+        *(uint8_t *)a1->f0x8_64 = 0;
+    }
+    return v1 != a2;
+}

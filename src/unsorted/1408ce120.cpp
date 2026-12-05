@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1408ce120.h"
+#include "unsorted/14002cb00.h"
+#include "unsorted/140047dc0.h"
+#include "unsorted/1408a9ba0.h"
+
+void class_146676d00::vf2(struct s_14002cb00_35 *a2)
+{
+    uint64_t v1;
+    uint8_t v2, v3;
+
+    v1 = sub_140047dc0(a2, this->f0x1c_32, ((char *)((void *)this)) + 24);
+    v2 = this->f0x12_8;
+    if ((uint8_t)v1 == 0) {
+        v3 = v2 & 0xdf;
+    } else {
+        v3 = v2 | 0x20;
+    }
+    this->f0x12_8 = v3;
+    return;
+}

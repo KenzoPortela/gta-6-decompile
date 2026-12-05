@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141fb8ea0.h"
+#include "unsorted/140031a00.h"
+#include "unsorted/140dc5810.h"
+#include "unsorted/144f8f410.h"
+
+void class_146306b10::vf7(uint64_t a2, void *a3, uint64_t a4, uint64_t a5)
+{
+    void *v1;
+    uint128_t v2;
+    uint128_t local_48;
+    uint8_t local_38[32];
+
+    v1 = (void *)a5;
+    v2 = *(uint32_u *)(*(uint64_u *)&g_14a943760 + 0x29720);
+    local_48 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
+    sub_140dc5840(this, a3, &local_48, local_38);
+    sub_144f8f9e0(v1, 27);
+    *(uint128_u *)(((char *)(v1)) + 576) = v_shuffle32x4(*(uint128_t *)&local_38[16], (uint128_t)*(uint32_u *)local_38, 0, 1, 2, 4);
+    return;
+}

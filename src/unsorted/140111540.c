@@ -1,0 +1,44 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140111540.h"
+#include "unsorted/140014c60.h"
+#include "unsorted/140052c00.h"
+#include "unsorted/14016cf40.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/144e3f350.h"
+#include "unsorted/144ea3070.h"
+
+void sub_140111540(struct s_144ea3f30_0 *a1, struct s_140111540_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5)
+{
+    struct s_140111540_32 *v1;
+    struct s_140111540_33 *v2, *v3;
+    uint32_t v4;
+    uint64_t local_20;
+
+    v1 = (struct s_140111540_32 *)a2->f0x50_64;
+    if (v1 == NULL) {
+        return;
+    }
+    if ((uint8_t)sub_144ea3ed0(a1, a3, a5, &local_20) == 0) {
+        return;
+    }
+    v2 = (struct s_140111540_33 *)local_20;
+    v3 = (struct s_140111540_33 *)v1->f0xf60_64;
+    if (v3 == v2) {
+        return;
+    }
+    if (v2 != NULL) {
+        v2->f0x30_32 = v2->f0x30_32 + 1;
+        v3 = (struct s_140111540_33 *)v1->f0xf60_64;
+    }
+    if (v3 != NULL) {
+        v4 = v3->f0x30_32;
+        v3->f0x30_32 = v4 - 1;
+        if (v4 == 1) {
+            sub_144e3f350(v3);
+            sub_144d9c130(v3);
+        }
+    }
+    v1->f0xf60_64 = (uint64_t)v2;
+    return;
+}

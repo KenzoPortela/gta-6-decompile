@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14483fb30.h"
+#include "unsorted/14483fba0.h"
+#include "unsorted/144d9a260.h"
+
+void sub_14483fb30(void)
+{
+    uint64_t v1, v2;
+
+    v1 = sub_144d9c160(0xc000);
+    if (v1 != 0) {
+        v2 = 0;
+        do {
+            sub_14483fba0(v1 + v2);
+            v2 = v2 + 48;
+        } while (v2 != 0xc000);
+    }
+    return;
+}

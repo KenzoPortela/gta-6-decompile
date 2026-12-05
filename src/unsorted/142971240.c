@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142971240.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14086fec0.h"
+
+void sub_142971240(struct s_142971240_0 *a1, struct s_140872980_1 *a2)
+{
+    int32_t v1;
+
+    v1 = a1->f0x1788_32;
+    if (v1 == 8) {
+        return;
+    }
+    a1->f0x1788_32 = v1 + 1;
+    sub_140872980((void *)a1 + ((int64_t)v1 << 3) + 5960, a2); return;
+}

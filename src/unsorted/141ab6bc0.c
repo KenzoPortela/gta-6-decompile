@@ -1,0 +1,35 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141ab6bc0.h"
+#include "unsorted/140006c10.h"
+#include "unsorted/140094900.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/140343840.h"
+#include "unsorted/141722dd0.h"
+#include "unsorted/1451fa680.h"
+
+void sub_141ab6bc0(struct s_141ab6bc0_0 *a1, uint32_t a2)
+{
+    void *v1, *v5, *v7;
+    uint64_t v2, v3;
+    struct s_140343840_16 *v4;
+    uint32_t v6;
+    uint64_t local_48;
+    uint8_t local_40[8];
+
+    v1 = (void *)(a1->f0x0_64 & 0xfffffffffffffffc);
+    v2 = *(uint64_u *)v1 & 0x7fffffffffffffff;
+    local_48 = 0;
+    sub_141725820(local_40, 8, &local_48, a2);
+    v3 = local_48;
+    v4 = (struct s_140343840_16 *)sub_140343840(sub_1451fa680(a1), v3 + v2, 0, v1 + 12, v2, local_40, v3);
+    a1->f0x0_64 = ((uint32_t)a1->f0x0_64 & 3) | (uint64_t)v4;
+    v5 = v1 + 8;
+    v6 = *(uint32_u *)v5;
+    *(uint32_u *)v5 = v6 - 1;
+    if (v6 == 1) {
+        v7 = *(ptr_u *)&g_14abcc310;
+        VCALL(v7, 12)(v7, v1); return;
+    }
+    return;
+}

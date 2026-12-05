@@ -1,0 +1,56 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14330ebd0.h"
+#include "unsorted/14005c700.h"
+#include "unsorted/1401807d0.h"
+#include "unsorted/140c3e750.h"
+#include "unsorted/145d518d0.h"
+
+void sub_14330ebd0(struct s_14330ebd0_0 *a1, struct s_14330ebd0_1 *a2)
+{
+    uint64_t v1, v3, v4, v6, v8;
+    uint32_t v2, v5, v7, v9;
+    uint8_t local_24[12];
+
+    sub_1401807d0(local_24, 0x6112a557, a1->f0xa0_32, a2->f0x14_32);
+    v1 = sub_140c3e750(local_24);
+    v2 = a2->f0x18_32;
+    if ((uint32_t)v1 == v2) {
+        return;
+    }
+    if ((uint32_t)v1 == 0) {
+        v3 = v2;
+        sub_145d518d0(local_24, v3);
+        return;
+    }
+    sub_1401807d0(local_24, 0x6112a557, a1->f0xa4_32, a2->f0x14_32);
+    v4 = sub_140c3e750(local_24);
+    v5 = a2->f0x18_32;
+    if ((uint32_t)v4 == v5) {
+        return;
+    }
+    if ((uint32_t)v4 == 0) {
+        v3 = v5;
+        sub_145d518d0(local_24, v3);
+        return;
+    }
+    sub_1401807d0(local_24, 0x6112a557, a1->f0xa8_32, a2->f0x14_32);
+    v6 = sub_140c3e750(local_24);
+    v7 = a2->f0x18_32;
+    if ((uint32_t)v6 == v7) {
+        return;
+    }
+    if ((uint32_t)v6 == 0) {
+        v3 = v7;
+    } else {
+        sub_1401807d0(local_24, 0x6112a557, a1->f0xac_32, a2->f0x14_32);
+        v8 = sub_140c3e750(local_24);
+        v9 = a2->f0x18_32;
+        if ((uint32_t)v8 == v9 || (uint32_t)v8 != 0) {
+            return;
+        }
+        v3 = v9;
+    }
+    sub_145d518d0(local_24, v3);
+    return;
+}

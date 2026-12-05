@@ -1,0 +1,47 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1430110a0.h"
+#include "unsorted/141122610.h"
+#include "unsorted/1417b3740.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1430110a0(void)
+{
+    struct class_1463b8d10 *v1;
+
+    v1 = (struct class_1463b8d10 *)sub_144d9c160(120);
+    if (v1 != NULL) {
+        ((struct class_1463b8d10 *)(v1))->ctor();
+    }
+    return;
+}
+
+void sub_1430110d0(uint64_t a1, struct class_1463b8d10 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_1463b8d10 *)(a2))->ctor(); return;
+}
+
+struct class_1463b8d10 *class_1463b8d10::ctor()
+{
+    this->vt = ((struct class_1463b8d10_vtbl *)((void *)&g_1463b8d10));
+    ((struct class_1463b7150 *)((struct class_1463b7150 *)((uint64_t)this + 8)))->ctor();
+    ((struct class_1463b7150 *)((struct class_1463b7150 *)((uint64_t)this + 24)))->ctor();
+    ((struct class_1463b7150 *)((struct class_1463b7150 *)((uint64_t)this + 40)))->ctor();
+    ((struct class_1463b7150 *)((struct class_1463b7150 *)((uint64_t)this + 56)))->ctor();
+    ((struct class_1463b7150 *)((struct class_1463b7150 *)((uint64_t)this + 72)))->ctor();
+    ((struct class_1463b7150 *)((struct class_1463b7150 *)((uint64_t)this + 88)))->ctor();
+    ((struct class_1463b7150 *)((struct class_1463b7150 *)((uint64_t)this + 104)))->ctor();
+    return this;
+}
+
+struct class_1463b8d10 *class_1463b8d10::deleting_dtor(uint32_t a2)
+{
+    this->vt = ((struct class_1463b8d10_vtbl *)((void *)&g_1463b8d10));
+    if (a2 != 0) {
+        sub_144d9c130(((uint64_t)(this)));
+    }
+    return this;
+}

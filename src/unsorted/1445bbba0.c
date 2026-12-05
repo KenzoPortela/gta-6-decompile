@@ -1,0 +1,48 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1445bbba0.h"
+#include "unsorted/14001cc30.h"
+#include "unsorted/140180fe0.h"
+#include "unsorted/140d078b0.h"
+
+void sub_1445bbba0(struct s_1445bbba0_0 *a1)
+{
+    uint64_t v1, v6;
+    void *v2, *v5, *v7;
+    struct s_1445bbba0_32 *v3;
+    uint32_t v4, v9;
+    struct s_1445bbba0_33 *v8;
+
+    v1 = a1->f0x0_64;
+    if (v1 != 0) {
+        v2 = *(ptr_u *)&g_14abcc310;
+        VCALL(v2, 12)(v2, v1);
+        v1 = __clobbered_rdx;
+    }
+    v3 = (struct s_1445bbba0_32 *)a1->f0x28_64;
+    v4 = v3->f0x18_32;
+    v3->f0x18_32 = v4 - 1;
+    if (v4 == 1) {
+        sub_140d0a190(v3, v1);
+        v1 = __clobbered_rdx;
+    }
+    v5 = (void *)a1->f0x10_64;
+    v6 = a1->f0x18_64;
+    if (v6 == 0) {
+        v7 = *(ptr_u *)&g_14abcc310;
+        VCALL(v7, 12)(v7, v5); return;
+    }
+    do {
+        v8 = *(ptr_u *)(v5 + (v6 << 3) - 8);
+        v9 = v8->f0x18_32;
+        v8->f0x18_32 = v9 - 1;
+        if (v9 == 1) {
+            sub_140d0a190(v8, v1);
+            v1 = __clobbered_rdx;
+        }
+        v6 = v6 - 1;
+    } while (v6 != 0);
+    v5 = (void *)a1->f0x10_64;
+    v7 = *(ptr_u *)&g_14abcc310;
+    VCALL(v7, 12)(v7, v5); return;
+}

@@ -1,0 +1,27 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/140576f20.h"
+#include "unsorted/1401a2420.h"
+
+int32_t sub_140576f20(void *a1, uint32_t a2, void *a3)
+{
+    uint64_t v1, v2;
+
+    if (a2 == 0) {
+        v1 = 0;
+    } else {
+        v2 = 0;
+        for (;;) {
+            v1 = sub_1401a2a90(a1, *(uint32_u *)(a3 + v2));
+            if ((uint8_t)v1 != 0) {
+                return v1;
+            }
+            if (((uint64_t)a2 << 2) - 4 != v2) {
+                v2 = v2 + 4;
+            } else {
+                break;
+            }
+        }
+    }
+    return v1;
+}

@@ -1,0 +1,46 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142062d40.h"
+#include "unsorted/140001000.h"
+#include "unsorted/14011c5a0.h"
+#include "unsorted/14050c850.h"
+#include "unsorted/141333460.h"
+#include "unsorted/144ecf830.h"
+#include "unsorted/144f9fd70.h"
+
+void class_146517ad0::vf31()
+{
+    struct s_142062d40_32 *v1;
+    struct s_142062d40_33 *v2;
+    uint32_t v3, v5, v6, v7;
+    struct s_142062d40_34 *v4;
+    void *v8;
+
+    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    v1 = (struct s_142062d40_32 *)this->f0x10_64;
+    if (v1 == NULL) {
+        sub_144ecf9b0(); return;
+    }
+    v2 = (struct s_142062d40_33 *)sub_144fa1860(v1->f0x9c_32);
+    if (v2 == NULL) {
+        sub_144ecf9b0(); return;
+    }
+    v2->f0xe4b_8 = v2->f0xe4b_8 & 0xfe;
+    v3 = this->f0x118_32;
+    if (v3 == 0x1ffff) {
+        sub_144ecf9b0(); return;
+    }
+    v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14a9ec8f0));
+    v5 = v3 & 0x1ffff;
+    v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
+    if ((v3 ^ v6) > 0x1ffff || (v7 = v4->f0x30_32, (v6 & v7) != v7)) {
+        sub_144ecf9b0(); return;
+    }
+    v8 = (void *)v4->f0x0_64;
+    if (v8 != NULL && *(uint8_t *)(*(uint64_u *)(((char *)(v8)) + v5 * v4->f0x8_32 + 80) + 276) == 1) {
+        if (v2->f0x10d0_32 == 2) {
+            v2->f0x10d0_32 = 0;
+        }
+    }
+    sub_144ecf9b0(); return;
+}

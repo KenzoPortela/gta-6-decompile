@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143a93dc0.h"
+#include "unsorted/143a93bd0.h"
+
+uint64_t class_146528510::vf4(void *a2)
+{
+    uint128_t v1;
+    uint32_t v2;
+
+    v1 = *(uint128_t *)a2;
+    v2 = movemask32x4(v_fcmp_ole32x4(v1, *(uint128_u *)(((char *)((void *)this)) + 32)) & v_fcmp_ole32x4(*(uint128_t *)(((char *)((void *)this)) + 16), v1));
+    return ((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)((~(uint8_t)v2 & 3) == 0);
+}

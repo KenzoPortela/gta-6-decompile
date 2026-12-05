@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142cb9c50.h"
+#include "unsorted/14001ae10.h"
+#include "unsorted/141483450.h"
+
+void sub_142cb9c50(uint64_t a1, struct s_142cb9c50_1 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    a2->f0x0_64 = 0;
+    a2->f0x8_32 = 0;
+    sub_141483450((void *)a2 + 16); return;
+}

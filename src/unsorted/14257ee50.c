@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/14257ee50.h"
+#include "unsorted/1400f0a90.h"
+
+int32_t sub_14257ee50(struct s_14257ee50_0 *a1, struct s_14257ee50_1 *a2)
+{
+    double v1, v2;
+
+    v1 = a1->f0x30_f64;
+    v2 = a2->f0x30_f64;
+    if (v2 > v1) {
+        return 1;
+    }
+    if (v1 != v2) {
+        return 0;
+    }
+    return (uint32_t)(a2->f0x38_f64 >= a1->f0x38_f64);
+}

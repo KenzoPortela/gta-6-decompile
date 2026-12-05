@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141f69710.h"
+#include "unsorted/140386b20.h"
+#include "unsorted/140388080.h"
+#include "unsorted/140787a70.h"
+
+int8_t sub_141f69710(void *a1, uint8_t a2, struct s_140787a70_0 *a3, struct s_140389260_3 *a4)
+{
+    uint8_t local_1;
+
+    local_1 = a2;
+    return sub_140389260(a1 + 64, &local_1, a3, a4, 0x4a7f0431);
+}

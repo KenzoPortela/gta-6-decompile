@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1404f7c30.h"
+#include "unsorted/140162d80.h"
+
+int8_t sub_1404f7c30(struct class_1461ddc20 *a1)
+{
+    if ((a1->f0x64_32 | a1->f0x74_32) != 0) {
+        return 1;
+    }
+    return *(uint32_u *)(a1->f0x10_64 + 1044) != 0;
+}

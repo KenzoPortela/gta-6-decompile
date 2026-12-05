@@ -1,0 +1,30 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145b63890.h"
+#include "unsorted/14006b940.h"
+#include "unsorted/140c18a60.h"
+#include "unsorted/140e12db0.h"
+#include "unsorted/1424048c0.h"
+#include "unsorted/142404dc0.h"
+#include "unsorted/144dda430.h"
+#include "unsorted/144e7e0f0.h"
+#include "unsorted/145824370.h"
+
+void class_1461dd890::vf3(uint32_t a2)
+{
+    *(uint64_u *)&g_14758fc18 = ((uint64_u)(sub_144e7e0f0(((struct s_140258b20_0 *)(sub_144ddb100(0))), 0x6c877ab8, 182)));
+    sub_140e12db0(((struct s_1407ab840_0 *)(&g_14758fc20)), 0xa14e9b3a, 500.0f);
+    sub_145824480(((struct class_1461dcdf0 *)(this)), a2);
+    sub_145b63900(((struct s_1404cd4d0_0 *)(((char *)((void *)this)) + 40)), a2);
+    this->f0x55_64 = 0;
+    this->f0x50_64 = 0;
+    return;
+}
+
+void sub_145b63900(struct s_145b63900_0 *a1, uint32_t a2)
+{
+    sub_1458244c0(a1, a2);
+    a1->f0x18_64 = *(uint64_u *)&g_14aab7e60;
+    a1->f0x20_64 = 0x29d6ccfb00000000;
+    return;
+}

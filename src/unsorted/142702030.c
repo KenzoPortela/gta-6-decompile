@@ -1,0 +1,48 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142702030.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140008bd0.h"
+#include "unsorted/1402a6520.h"
+#include "unsorted/1408b9200.h"
+#include "unsorted/1422210c0.h"
+
+int32_t sub_142702030(struct s_142702030_0 *a1, struct s_142702030_1 *a2, uint32_t a3)
+{
+    uint32_t v1, v4, v5, v7;
+    struct s_1408b9200_0 *v2;
+    struct s_142702030_32 *v3;
+    void *v6;
+
+    v1 = a1->f0xb8_32;
+    if (v1 == 0x1ffff) {
+        v2 = NULL;
+    } else {
+        v3 = *(ptr_u *)&g_14abbe8c8;
+        v4 = v1 & 0x1ffff;
+        v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
+        if ((~v5 & v3->f0x30_32) != 0) {
+            v2 = NULL;
+        } else if ((v5 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+            v2 = NULL;
+        } else {
+            v2 = (struct s_1408b9200_0 *)(v4 * v3->f0x8_32 + v3->f0x0_64);
+        }
+    }
+    v6 = (void *)a1 + 160;
+    if ((uint8_t)sub_1408b9200(v2) == 0) {
+        *(uint128_u *)v6 = 0;
+    } else {
+        sub_1402a6520(v2, v6, 2);
+    }
+    if (a2 == NULL) {
+        v7 = 1;
+    } else if (a3 != 24) {
+        v7 = 2;
+    } else {
+        a2->f0x10_64 = a1->f0xb0_64;
+        *(uint128_u *)a2 = *(uint128_u *)v6;
+        v7 = 0;
+    }
+    return v7;
+}

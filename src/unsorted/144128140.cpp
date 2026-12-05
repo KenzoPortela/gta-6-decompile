@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144128140.h"
+#include "unsorted/1410fcbf0.h"
+
+void class_1465aa9e0::vf1()
+{
+    this->f0x68_64 = 0x1ffff0001ffff;
+    this->f0x70_32 = 0x1ffff;
+    *(uint128_u *)(((char *)((void *)this)) + 116) = 0;
+    this->f0x84_64 = 0;
+    return;
+}

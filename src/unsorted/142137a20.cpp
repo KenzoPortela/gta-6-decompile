@@ -1,0 +1,66 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142137a20.h"
+#include "unsorted/140003fc0.h"
+#include "unsorted/1401ea7a0.h"
+#include "unsorted/140269d30.h"
+#include "unsorted/1408ff6b0.h"
+#include "unsorted/141147e20.h"
+
+void class_1466cad90::vf30()
+{
+    struct class_1466cad90 *self = this;
+    struct s_142137a20_32 *v1;
+    struct s_142137a20_33 *v2;
+    uint32_t v3, v4, v6, v7, v9, v10;
+    struct s_142137a20_34 *v5;
+    struct class_14633d7c0 *v8;
+
+    v1 = (struct s_142137a20_32 *)self->f0x1a8_64;
+    if (v1 != NULL) {
+        v1->f0x0_64 = 0;
+        v2 = (struct s_142137a20_33 *)v1->f0x10_64;
+        if (v2 != NULL) {
+            v3 = v2->f0x8_32;
+            v2->f0x8_32 = v3 - 1;
+            if (v3 == 1) {
+                VCALL(v2, 1)(v2);
+                v4 = v2->f0xc_32;
+                v2->f0xc_32 = v4 - 1;
+                if (v4 == 1) {
+                    VCALL(v2, 2)(v2);
+                }
+            }
+        }
+        *(uint128_u *)(((char *)((void *)v1)) + 8) = 0;
+        v5 = (struct s_142137a20_34 *)self->f0x1b0_64;
+        if (v5 != NULL) {
+            v6 = v5->f0x8_32;
+            v5->f0x8_32 = v6 - 1;
+            if (v6 == 1) {
+                VCALL(v5, 1)(v5);
+                v7 = v5->f0xc_32;
+                v5->f0xc_32 = v7 - 1;
+                if (v7 == 1) {
+                    VCALL(v5, 2)(v5);
+                }
+            }
+        }
+        *(uint128_u *)&self->f0x1a8_64 = 0;
+    }
+    v8 = (struct class_14633d7c0 *)self->f0x218_64;
+    if (v8 != NULL) {
+        v9 = v8->f0x8_32;
+        v8->f0x8_32 = v9 - 1;
+        if (v9 == 1) {
+            v8->vt->vf1(v8);
+            v10 = v8->f0xc_32;
+            v8->f0xc_32 = v10 - 1;
+            if (v10 == 1) {
+                v8->vt->vf2(v8);
+            }
+        }
+    }
+    *(uint128_t *)(((char *)((void *)self)) + 528) = 0;
+    sub_1408ff6b0(((struct class_14632f570 *)(self))); return;
+}

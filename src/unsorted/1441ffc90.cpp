@@ -1,0 +1,37 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1441ffc90.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/1403438c0.h"
+
+void *class_1465c2970::vf1(void *a2)
+{
+    void *v1, *v5, *v7;
+    uint128_t v2;
+    uint64_t v3;
+    struct s_1441ffc90_32 *v4, *v6;
+
+    if (this->f0x40_8 != 0) {
+        v1 = ((char *)((void *)this)) + 32;
+    } else {
+        v1 = (void *)this->f0x10_64;
+    }
+    v2 = *(uint128_t *)v1;
+    v3 = ((uint64_t)this->f0x34_32 << 3) + this->f0x38_64;
+    for (;;) {
+        if (v3 == this->f0x38_64) {
+            *(uint128_t *)a2 = v2;
+            break;
+        }
+        v3 = v3 - 8;
+        v4 = ((struct s_14004cb50_0 *)(*(ptr_u *)v3));
+        v5 = *(ptr_u *)(*(uint64_u *)(v4->f0x10_64 + ((uint64_t)(v4->f0xc_32 - 1) << 3)) + 8);
+        if ((uint8_t)VCALL(v5, 12)(v5)   != 0) {
+            v6 = ((struct s_14004cb50_0 *)(*(ptr_u *)v3));
+            v7 = *(ptr_u *)*(uint64_u *)(v6->f0x10_64 + ((uint64_t)(v6->f0xc_32 - 1) << 3));
+            VCALL(v7, 4)(v7, a2);
+            break;
+        }
+    }
+    return a2;
+}

@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1416b5b50.h"
+#include "unsorted/1400c8190.h"
+#include "unsorted/1416b5b90.h"
+#include "unsorted/1416b5c40.h"
+
+void sub_1416b5b50(struct s_1416b5b50_0 *a1, struct s_1416b5b50_1 *a2)
+{
+    struct s_1416b5b90_1 *v1;
+
+    v1 = (struct s_1416b5b90_1 *)a2->f0x10_64;
+    if (v1 != NULL) {
+        if ((uint8_t)sub_1416b5b90(a1->f0x84_32, v1) != 0) {
+            sub_1416b5c40((void *)a1 + 112, a2); return;
+        }
+    }
+    return;
+}

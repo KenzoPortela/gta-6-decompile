@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144f9c050.h"
+#include "unsorted/145073c10.h"
+
+void class_14664ecd0__vf4(void)
+{
+    uint64_t v1;
+
+    v1 = sub_145073c10();
+    sub_144f9c070(*(uint8_t *)(v1 + 776), *(uint8_t *)(v1 + 789)); return;
+}
+
+int8_t sub_144f9c070(uint8_t a1, uint8_t a2)
+{
+    uint64_t rax;
+
+    if (a1 == 0) {
+        rax = (rax & 0xffffffffffffff00) | 1;
+        if ((a2 & 1) == 0) {
+            return rax;
+        }
+    }
+    rax = (rax & 0xffffffffffffff00) | (uint8_t)((uint8_t)(a1 - 1) < 2);
+    return rax;
+}

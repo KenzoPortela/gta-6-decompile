@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1411ccac0.h"
+#include "unsorted/1401774e0.h"
+#include "unsorted/1411ccaf0.h"
+#include "unsorted/14342ce30.h"
+
+int32_t sub_1411ccac0(struct s_1411ccac0_0 *a1)
+{
+    if ((uint8_t)sub_1411ccaf0(a1) != 0) {
+        return sub_14342ece0(a1->f0x328_32);
+    }
+    return 0;
+}

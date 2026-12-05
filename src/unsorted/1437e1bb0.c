@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1437e1bb0.h"
+
+void sub_1437e1bb0(void *a1)
+{
+    void *v1;
+    uint8_t v2;
+
+    if ((*(uint8_t *)(a1 + 321) & 8) == 0) {
+        v1 = a1 + 257;
+        v2 = *(uint8_t *)v1;
+        if (v2 != 0) {
+            *(uint8_t *)v1 = v2 - 1;
+        }
+    }
+    return;
+}

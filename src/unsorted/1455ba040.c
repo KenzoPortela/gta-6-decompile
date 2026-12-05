@@ -1,0 +1,67 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1455ba040.h"
+#include "unsorted/14004ca20.h"
+#include "unsorted/1400f25f0.h"
+
+uint64_t sub_1455ba040(struct s_1455ba040_0 *a1, struct s_1455ba040_1 *a2)
+{
+    int32_t v1;
+    uint64_t v2, v4, v7, v11, v12;
+    int64_t v3;
+    void *v5, *v13, *v14;
+    uint32_t v6, v8, v10;
+    bool v9;
+
+    v1 = a1->f0x4_32 - 1;
+    if (v1 >= 0) {
+        v2 = ((uint64_t)(uint32_t)v1 << 3) + ((uint64_t)(uint32_t)v1 << 4);
+        v3 = (uint64_t)(uint32_t)v1 + 1;
+        for (;;) {
+            v4 = a1->f0x8_64 + v2;
+            if (*(uint32_u *)v4 == a2->f0x0_32 && *(uint64_u *)(v4 + 8) == a2->f0x8_64 && *(uint64_u *)(v4 + 16) == a2->f0x10_64) {
+                a1->f0x13ca_8 = 1;
+                v5 = (void *)(v4 + 4);
+                *(uint8_t *)v5 = *(uint8_t *)v5 | 4;
+            }
+            if (v3 > 1) {
+                v2 = v2 - 24;
+                v3 = v3 - 1;
+            } else {
+                break;
+            }
+        }
+    }
+    v6 = a1->f0xd24_32;
+    if (v6 == 0) {
+        return v6;
+    }
+    for (;;) {
+        v7 = a1->f0x13b8_32;
+        for (;;) {
+            if ((int32_t)v7 > 0) break;
+            v8 = a1->f0x13b8_32;
+            v9 = (uint32_t)v7 == v8;
+            a1->f0x13b8_32 = v9 ? (uint32_t)(v7 - 1) : v8;
+            if ((uint32_t)v7 == v8) {
+                v10 = a1->f0xd24_32;
+                a1->f0x13b8_32 = a1->f0x13b8_32 + 1;
+                if (v10 == 0) {
+                    return v10;
+                }
+                v11 = ((uint64_t)v10 << 3) + ((uint64_t)v10 << 4);
+                v12 = 0;
+                do {
+                    v13 = (void *)a1 + v12;
+                    if (*(uint32_u *)(v13 + 3368) == a2->f0x0_32 && *(uint64_u *)(v13 + 3376) == a2->f0x8_64 && *(uint64_u *)(v13 + 3384) == a2->f0x10_64) {
+                        v14 = v13 + 3372;
+                        *(uint8_t *)v14 = *(uint8_t *)v14 | 4;
+                    }
+                    v12 = v12 + 24;
+                } while (v11 != v12);
+                return v11;
+            }
+            v7 = v9 ? v7 : (uint64_t)v8;
+        }
+    }
+}

@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1455c7830.h"
+
+int8_t sub_1455c7830(uint8_t a1, uint32_t a2)
+{
+    if (a2 != 0) {
+        return 1;
+    }
+    return (a1 & 0x10) >> 4;
+}

@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/143739dc0.h"
+#include "unsorted/143739d70.h"
+
+void class_1464ed310::vf1(void *a2, uint64_t a3)
+{
+    VCALL(a2, 8)(a2, this->f0x8_32, this->f0xc_8); return;
+}

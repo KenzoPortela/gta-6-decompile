@@ -1,0 +1,40 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145f36320.h"
+#include "unsorted/140003340.h"
+#include "unsorted/14000c2b0.h"
+#include "unsorted/140486630.h"
+#include "unsorted/140633340.h"
+#include "unsorted/141029af0.h"
+#include "unsorted/14118f5b0.h"
+#include "unsorted/144f97130.h"
+
+struct class_146716c30 *class_146716c30::ctor(struct s_14118f5b0_0 *a2)
+{
+    struct s_141029af0_1 *v1;
+    struct class_14669ee68 *v2;
+    struct s_145f36320_32 *v3;
+
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->ctor(a2);
+    this->vt = ((struct class_146716c30_vtbl *)((void *)&g_146716c30));
+    v1 = (struct s_141029af0_1 *)a2->f0x40_64;
+    if (v1 != NULL) {
+        v2 = (struct class_14669ee68 *)sub_144f97130(136);
+        if (v2 != NULL) {
+            ((struct class_14669ee68 *)(v2))->ctor(v1);
+            this->f0x98_64 = (uint64_t)v2;
+            v2->f0x10_32 = v2->f0x10_32 + 1;
+            v3 = (struct s_145f36320_32 *)v2->f0x18_64;
+            if (v3 != NULL) {
+                v3->f0x10_32 = v3->f0x10_32 + 1;
+                v2 = (struct class_14669ee68 *)this->f0x98_64;
+            }
+            sub_14118f650(v2);
+            return this;
+        }
+    }
+    this->f0x98_64 = 0;
+    v2 = NULL;
+    sub_14118f650(v2);
+    return this;
+}

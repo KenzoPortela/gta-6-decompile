@@ -1,0 +1,144 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_145db4e80_32 s_140001550_32
+#define s_145db4e80_33 s_140001550_33
+#define s_145db5310_32 s_140001550_32
+#define s_145db5310_33 s_140001550_33
+
+
+extern uint64_t g_1498c80b0;
+extern uint32_t g_1498c80b8;
+extern v128_t g_1498c80bc;
+extern uint8_t g_1498c80c0[];
+extern uint64_t g_1498c80ca;
+extern uint32_t g_1498c80d2;
+extern uint16_t g_1498c80d6;
+extern uint32_t g_1498c80d8;
+extern v128_t g_1498c80dc;
+extern uint8_t g_1498c80e0[];
+extern uint64_t g_1498c80ea;
+extern uint32_t g_1498c80f2;
+extern uint16_t g_1498c80f6;
+extern uint32_t g_1498c80f8;
+extern v128_t g_1498c80fc;
+extern uint8_t g_1498c8100[];
+extern uint64_t g_1498c810a;
+extern uint32_t g_1498c8112;
+extern uint16_t g_1498c8116;
+extern uint32_t g_1498c8118;
+extern v128_t g_1498c811c;
+extern uint8_t g_1498c8120[];
+extern uint64_t g_1498c812a;
+extern uint32_t g_1498c8132;
+extern uint16_t g_1498c8136;
+extern uint32_t g_1498c8138;
+extern v128_t g_1498c813c;
+extern uint8_t g_1498c8140[];
+extern uint64_t g_1498c814a;
+extern uint32_t g_1498c8152;
+extern uint16_t g_1498c8156;
+extern uint32_t g_1498c8158;
+extern v128_t g_1498c815c;
+extern uint8_t g_1498c8160[];
+extern uint64_t g_1498c816a;
+extern uint32_t g_1498c8172;
+extern uint16_t g_1498c8176;
+extern uint32_t g_1498c8178;
+extern v128_t g_1498c817c;
+extern uint8_t g_1498c8180[];
+extern uint64_t g_1498c818a;
+extern uint32_t g_1498c8192;
+extern uint16_t g_1498c8196;
+extern uint32_t g_1498c8198;
+extern v128_t g_1498c819c;
+extern uint8_t g_1498c81a0[];
+extern uint64_t g_1498c81aa;
+extern uint32_t g_1498c81b2;
+extern uint16_t g_1498c81b6;
+extern uint32_t g_1498c81b8;
+extern v128_t g_1498c81bc;
+extern uint8_t g_1498c81c0[];
+extern uint64_t g_1498c81ca;
+extern uint32_t g_1498c81d2;
+extern uint16_t g_1498c81d6;
+extern uint32_t g_1498c81d8;
+extern v128_t g_1498c81dc;
+extern uint8_t g_1498c81e0[];
+extern uint64_t g_1498c81ea;
+extern uint32_t g_1498c81f2;
+extern uint16_t g_1498c81f6;
+extern uint64_t g_1498c81f8;
+extern uint32_t g_1498c8200;
+extern uint64_t g_1498c8220;
+extern uint32_t g_1498c8228;
+extern v128_t g_1498c822c;
+extern uint8_t g_1498c8230[];
+extern uint64_t g_1498c823a;
+extern uint32_t g_1498c8242;
+extern uint16_t g_1498c8246;
+extern uint32_t g_1498c8248;
+extern v128_t g_1498c824c;
+extern uint8_t g_1498c8250[];
+extern uint64_t g_1498c825a;
+extern uint32_t g_1498c8262;
+extern uint16_t g_1498c8266;
+extern uint32_t g_1498c8268;
+extern v128_t g_1498c826c;
+extern uint8_t g_1498c8270[];
+extern uint64_t g_1498c827a;
+extern uint32_t g_1498c8282;
+extern uint16_t g_1498c8286;
+extern uint32_t g_1498c8288;
+extern v128_t g_1498c828c;
+extern uint8_t g_1498c8290[];
+extern uint64_t g_1498c829a;
+extern uint32_t g_1498c82a2;
+extern uint16_t g_1498c82a6;
+extern uint32_t g_1498c82a8;
+extern v128_t g_1498c82ac;
+extern uint8_t g_1498c82b0[];
+extern uint64_t g_1498c82ba;
+extern uint32_t g_1498c82c2;
+extern uint16_t g_1498c82c6;
+extern uint32_t g_1498c82c8;
+extern v128_t g_1498c82cc;
+extern uint8_t g_1498c82d0[];
+extern uint64_t g_1498c82da;
+extern uint32_t g_1498c82e2;
+extern uint16_t g_1498c82e6;
+extern uint32_t g_1498c82e8;
+extern v128_t g_1498c82ec;
+extern uint8_t g_1498c82f0[];
+extern uint64_t g_1498c82fa;
+extern uint32_t g_1498c8302;
+extern uint16_t g_1498c8306;
+extern uint32_t g_1498c8308;
+extern v128_t g_1498c830c;
+extern uint8_t g_1498c8310[];
+extern uint64_t g_1498c831a;
+extern uint32_t g_1498c8322;
+extern uint16_t g_1498c8326;
+extern uint32_t g_1498c8328;
+extern v128_t g_1498c832c;
+extern uint8_t g_1498c8330[];
+extern uint64_t g_1498c833a;
+extern uint32_t g_1498c8342;
+extern uint16_t g_1498c8346;
+extern uint32_t g_1498c8348;
+extern v128_t g_1498c834c;
+extern uint8_t g_1498c8350[];
+extern uint64_t g_1498c835a;
+extern uint32_t g_1498c8362;
+extern uint16_t g_1498c8366;
+extern uint64_t g_1498c8368;
+extern uint32_t g_1498c8370;
+
+void sub_145db4e80(void);
+void sub_145db5310(void);
+
+#ifdef __cplusplus
+}
+#endif

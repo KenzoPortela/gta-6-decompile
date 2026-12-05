@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141b61e50.h"
+#include "unsorted/14006d200.h"
+#include "unsorted/14032f930.h"
+#include "unsorted/141910ed0.h"
+
+void sub_141b61e50(uint32_t a1)
+{
+    uint16_t v1;
+    struct s_141b61e50_32 *v2;
+    uint64_t v3;
+    void *v4;
+
+    v1 = *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 49) << 1));
+    if (v1 != 0xffff) {
+        v2 = *(ptr_u *)&g_14abbe000;
+        v3 = v2->f0x310_64;
+        if (v3 != 0) {
+            v4 = *(ptr_u *)(*(uint64_u *)&g_14abbdfd8 + 392);
+            VCALL(v4, 2)(v4, a1, v3 + v1 * v2->f0x318_64); return;
+        }
+    }
+    return;
+}

@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145eecd20.h"
+#include "unsorted/14371d150.h"
+
+void sub_145eecd20(uint64_t a1, struct class_1464f5c90 *a2)
+{
+    if (a2 != NULL) {
+        a2->f0x8_32 = 0xffff0000;
+        a2->f0xc_8 = 1;
+        a2->vt = (void *)&g_1464f5c90;
+    }
+    return;
+}

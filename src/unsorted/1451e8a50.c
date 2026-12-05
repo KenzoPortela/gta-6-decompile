@@ -1,0 +1,71 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1451e8a50.h"
+#include "unsorted/140001000.h"
+#include "unsorted/140047c00.h"
+#include "unsorted/140052c00.h"
+#include "unsorted/1401d5fa0.h"
+#include "unsorted/14032b2c0.h"
+#include "unsorted/1405e9fd0.h"
+#include "unsorted/140b952b0.h"
+#include "unsorted/144da10f0.h"
+#include "unsorted/144de6230.h"
+#include "unsorted/144f3e760.h"
+#include "unsorted/144f9fd70.h"
+
+void *sub_1451e8a50(uint64_t a1, uint8_t a2)
+{
+    void *v1, *v8;
+    uint32_t v2, v9, v12, v13;
+    struct s_1451e8a50_32 *v3;
+    struct s_1451e8a50_33 *v4;
+    uint8_t v5;
+    struct s_1451e8a50_37 *v6;
+    uint16_t v7;
+    uint64_t v10;
+    struct s_1451e8a50_35 *v11;
+    struct s_1451e8a50_36 *v14;
+
+    v1 = (void *)(a1 & 0xfffffffffffffff0);
+    v2 = *(uint32_u *)(v1 + 156);
+    v3 = (struct s_1451e8a50_32 *)sub_144fa1860(v2);
+    v4 = (struct s_1451e8a50_33 *)sub_144da10f0(v2);
+    if (v3 == NULL || v4 == NULL) {
+        return NULL;
+    }
+    v5 = v3->f0xe40_64;
+    if ((v5 & 0x20) != 0) {
+        v6 = (struct s_1451e8a50_37 *)sub_144de6230(v2);
+        if (v6 != NULL) {
+            if (((uint32_t)28 >> (v6->f0x30_32 & 0x1f)) & 1) {
+                return (void *)v6;
+            }
+        }
+    } else {
+        v7 = v3->f0xe58_64;
+        if (((uint8_t)v7 & 8) != 0 || ((a2 ^ 1) | !((v7 >> 8) & 1)) == 0) {
+            v8 = (void *)sub_144f3ea40(v4->f0x660_64, 63);
+            if (v8 == NULL) {
+                return NULL;
+            }
+            if (*(uint64_u *)VCALL(v8, 152)(v8)   != 0) {
+                v9 = *(uint32_u *)(*(uint64_u *)VCALL(v8, 152)(v8)   + 808);
+                v10 = (uint64_t)v9 & 0x1ffff;
+                if (v10 != 0x1ffff) {
+                    v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v9 >> 17) & 0x1f) << 3));
+                    if (v11 != NULL) {
+                        v12 = v11->f0x30_32;
+                        v13 = *(uint32_u *)(v11->f0x28_64 + (v10 << 2));
+                        return (void *)((((v9 >> 22) ^ ((v13 >> 17) & 0x3ff)) | ((v13 & v12) ^ v12)) == 0 ? v11->f0x8_32 * (uint32_t)v10 + v11->f0x0_64 : 0);
+                    }
+                }
+            }
+        } else if ((v5 & 0x10) != 0) {
+            v14 = (struct s_1451e8a50_36 *)sub_14032b2c0(v1);
+            if (v14 != NULL) {
+                return sub_140b961e0(v14->f0x8c_32);
+            }
+        }
+    }
+    return NULL;
+}

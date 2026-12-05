@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1411628f0.h"
+#include "unsorted/140369600.h"
+#include "unsorted/141162930.h"
+#include "unsorted/141276650.h"
+
+void sub_1411628f0(struct s_1411628f0_0 *a1)
+{
+    uint32_t v1;
+
+    v1 = a1->f0xc8_32;
+    if (v1 != -1) {
+        sub_141276940(v1);
+        a1->f0xc8_32 = 0xffffffff;
+    }
+    sub_141162930(a1); return;
+}

@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145f3f7e0.h"
+#include "code/xbox/breakpad/src/src/common/windows/http_upload.h"
+
+void sub_145f3f7e0(uint64_t a1, void *a2)
+{
+    ((struct std__basic_filebuf_char_struct_std_char_traits_char *)((struct std__basic_filebuf_char_struct_std_char_traits_char *)((uint64_t)a2 + 232)))->dtor(); return;
+}

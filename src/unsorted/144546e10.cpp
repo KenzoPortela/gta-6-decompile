@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144546e10.h"
+#include "unsorted/140001000.h"
+#include "unsorted/1412ab810.h"
+
+int8_t class_14662ae10::vf24()
+{
+    uint8_t v1;
+    uint32_t v2;
+
+    if (this->f0xb2_8 != 0 || this->f0xb3_8 != 0) {
+        v1 = 0;
+    } else {
+        v2 = *(uint32_u *)&g_14abbef40 - this->f0xa8_32;
+        v1 = v2 > 500;
+    }
+    return v1;
+}

@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142003bd0.h"
+#include "unsorted/140428560.h"
+#include "unsorted/140428a80.h"
+
+void class_1463d7eb0::vf5()
+{
+    this->f0x18e_8 = (this->f0x18e_8 & 0x7f) | (this->f0x1b8_8 << 7);
+    ((struct class_1463d5c40 *)((struct class_1463d5c40 *)this))->vf5(); return;
+}

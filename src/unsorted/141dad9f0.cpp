@@ -1,0 +1,41 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141dad9f0.h"
+#include "unsorted/1412790a0.h"
+#include "unsorted/141279100.h"
+#include "unsorted/144fc2180.h"
+
+struct class_1463aeee0 *class_1463aeee0::ctor()
+{
+    uint64_t v1, v3, v4;
+    uint8_t v2;
+    uint8_t local_48[41];
+    uint8_t local_1f[15];
+
+    sub_144fc2180(0, ((void *)("Dancing Tunables")));
+    *(uint64_u *)&local_48[32] = 0xf75d635d56605234;
+    *(uint8_t *)&local_48[40] = 1;
+    v1 = 0;
+    v2 = 16;
+    do {
+        v3 = (uint64_t)local_48 + v1;
+        *(uint8_t *)(v3 + 41) = *(uint8_t *)(v3 + 32) + v2;
+        v1 = v1 + 1;
+        v2 = v2 - 1;
+    } while (v1 != 8);
+    this->vt = ((struct class_1463aeee0_vtbl *)((void *)&g_146727710));
+    this->f0x8_32 = 0x30fa3bd3;
+    sub_141279100(this, local_1f, 1);
+    if (*(uint8_t *)&local_48[40] == 1) {
+        v4 = 0;
+        do {
+            *(uint8_t *)(local_48 + v4 + 41) = 0;
+            v4 = v4 + 1;
+        } while (v4 != 8);
+    }
+    this->vt = ((struct class_1463aeee0_vtbl *)((void *)&g_1463aeee0));
+    this->f0x10_32 = 0;
+    this->f0x18_64 = 0;
+    this->f0x20_32 = 0;
+    return this;
+}

@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1410fc020.h"
+#include "unsorted/1400554e0.h"
+#include "unsorted/140591410.h"
+
+int32_t class_1461c9e10__vf5(uint64_t a1, uint8_t a2, struct s_1410fc020_2 *a3)
+{
+    uint64_t rbx;
+    uint32_t v1;
+    uint32_t local_1c;
+
+    if (a3->f0x4_8 != 2) {
+        v1 = 0;
+    } else {
+        v1 = a3->f0x0_32;
+    }
+    sub_140593f30(&local_1c);
+    return (rbx & 0xffffffffffffff00) | ((a2 == 12) & (v1 == local_1c));
+}

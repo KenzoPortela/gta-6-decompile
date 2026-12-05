@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145802530.h"
+#include "unsorted/145802560.h"
+
+void sub_145802530(uint64_t a1, uint64_t a2)
+{
+    uint64_t r8;
+    void *v1;
+
+    v1 = (void *)sub_145802560();
+    VCALL(v1, 0)(v1, a2, r8); return;
+}

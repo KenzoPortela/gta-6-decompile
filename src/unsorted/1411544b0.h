@@ -1,0 +1,61 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#define s_1411544c0_35 s_140004430_0
+#define s_1411544c0_38 s_140032520_39
+#define s_1411544c0_41 s_140032520_39
+#define s_1411544c0_44 s_140032520_39
+#define s_1411544c0_47 s_140032520_39
+#define s_1411544c0_50 s_140032520_39
+#define s_1411544c0_53 s_140032520_39
+#define s_1411544c0_56 s_140032520_39
+#define s_1411544c0_59 s_140032520_39
+#define s_1411544c0_64 s_140032520_39
+#define s_1411544c0_67 s_140032520_39
+#define s_1411544c0_70 s_140032520_39
+#define s_1411544c0_32 s_140001550_32
+#define s_1411544c0_33 s_140003a10_33
+#define s_1411544c0_34 s_1400313f0_36
+#define s_1411544c0_36 s_140003a10_33
+#define s_1411544c0_37 s_14005a470_37
+#define s_1411544c0_39 s_140003a10_33
+#define s_1411544c0_40 s_1401218b0_32
+#define s_1411544c0_42 s_140003a10_33
+#define s_1411544c0_43 s_1401218b0_32
+#define s_1411544c0_45 s_140003a10_33
+#define s_1411544c0_46 s_1401218b0_32
+#define s_1411544c0_48 s_140003a10_33
+#define s_1411544c0_49 s_1401218b0_32
+#define s_1411544c0_51 s_140003a10_33
+#define s_1411544c0_52 s_1401218b0_32
+#define s_1411544c0_54 s_140003a10_33
+#define s_1411544c0_55 s_1401218b0_32
+#define s_1411544c0_57 s_140003a10_33
+#define s_1411544c0_58 s_14005a470_37
+#define s_1411544c0_60 s_140003a10_33
+#define s_1411544c0_61 s_140003a10_33
+#define s_1411544c0_62 s_140003a10_33
+#define s_1411544c0_63 s_1401218b0_32
+#define s_1411544c0_65 s_140003a10_33
+#define s_1411544c0_66 s_14005a470_37
+#define s_1411544c0_68 s_140003a10_33
+#define s_1411544c0_69 s_1401218b0_32
+
+struct s_1411544c0_0 {
+    uint8_t _pad_0x0[11200];
+    uint8_t f0x2bc0_8;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1411544c0_0) == 11201, "");
+
+struct s_1411544c0_0;
+
+extern uint64_t g_149dd7f30;
+
+void sub_1411544b0(struct s_1411544c0_0 *a1);
+void sub_1411544c0(struct s_1411544c0_0 *a1);
+
+#ifdef __cplusplus
+}
+#endif

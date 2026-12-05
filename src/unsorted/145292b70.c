@@ -1,0 +1,29 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145292b70.h"
+#include "unsorted/145292be0.h"
+#include "unsorted/145292c00.h"
+
+int32_t sub_145292b70(void *a1, uint32_t a2, uint32_t a3)
+{
+    uint64_t v1;
+    int8_t v2;
+
+    if (a2 <= a3) {
+        return 0xffffffff;
+    }
+    v1 = a3;
+    if (*(uint8_t *)(a1 + v1) == 0) {
+        return 0xffffffff;
+    }
+    do {
+        if (a2 - 1 == v1) {
+            return a2;
+        }
+        v2 = *(uint8_t *)(a1 + v1 + 1);
+        v1 = v1 + 1;
+        if (v2 == 0) break;
+        if ((uint8_t)sub_145292c00((uint8_t)v2) != 0) break;
+    } while ((uint8_t)sub_145292be0((uint32_t)v2) == 0);
+    return v1;
+}

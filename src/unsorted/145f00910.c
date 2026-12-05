@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145f00910.h"
+#include "unsorted/1400738c0.h"
+#include "unsorted/140155f70.h"
+
+void class_146560d60__vf3(uint64_t a1, uint32_t a2, uint64_t a3, uint64_t a4)
+{
+    uint64_t v1, v3;
+    uint8_t v2;
+
+    v1 = (uint64_t)a2 * 568;
+    v2 = *(uint8_t *)(g_14abbf40b + v1);
+    if (v2 != 255) {
+        v3 = *(uint64_u *)(g_14abbf3e0 + v1) + ((uint32_t)v2 << 4);
+        *(uint64_u *)v3 = a3;
+        *(uint64_u *)(v3 + 8) = a4;
+    }
+    return;
+}

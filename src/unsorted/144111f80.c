@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/144111f80.h"
+#include "unsorted/14003bf10.h"
+#include "unsorted/140153db0.h"
+
+int32_t sub_144111f80(void)
+{
+    struct s_144111f80_32 *v1;
+
+    v1 = *(ptr_u *)&g_1499aaf90;
+    return v1->f0xc_32 - v1->f0x10_32;
+}

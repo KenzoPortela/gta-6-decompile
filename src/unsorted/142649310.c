@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/142649310.h"
+#include "unsorted/1401013c0.h"
+#include "unsorted/144f9fd70.h"
+#include "unsorted/1451b9ca0.h"
+
+void sub_142649310(void *a1, struct s_144fa06b0_0 *a2)
+{
+    uint8_t local_28[24];
+
+    sub_144fa06a0(a2, local_28);
+    sub_1451b9ca0(a1 + 48, local_28);
+    return;
+}

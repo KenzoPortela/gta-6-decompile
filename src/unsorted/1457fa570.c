@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1457fa570.h"
+#include "unsorted/140300830.h"
+
+int8_t sub_1457fa570(void *a1, uint32_t a2, uint32_t a3)
+{
+    return sub_1457fa590(sub_140300d40(a1, a2), a3);
+}
+
+int8_t sub_1457fa590(void *a1, uint32_t a2)
+{
+    if (a2 > 41) {
+        return 0;
+    }
+    return (*(uint32_u *)(a1 + ((uint64_t)(a2 >> 5) << 2) + 32) >> (a2 & 0x1f)) & 1;
+}

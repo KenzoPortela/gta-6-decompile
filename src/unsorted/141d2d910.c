@@ -1,0 +1,33 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141d2d910.h"
+
+struct class_14655e520 *sub_141d2d910(struct class_14655e520 *a1)
+{
+    uint128_t xmm4;
+    uint128_t ymm4h;
+    uint32_t v1;
+    void *v2;
+    v256_t v3, v4, v6, v9;
+    uint64_t v5;
+    uint128_t v7, v8;
+
+    if (a1->f0x10_32 != 0) {
+        __trap("bp");
+    }
+    v1 = a1->f0x14_32;
+    if (v1 != 0) {
+        v2 = (void *)a1 + 40;
+        v3 = concat256_128(ymm4h, xmm4);
+        v4 = zext256_64((uint64_t)v1 - 1);
+        v5 = 0;
+        do {
+            v6 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v5), zext256_64(v5), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), xor256(v_shuffle64x4(v4, v4, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000))), v_eq32x8(v3, v3));
+            __unknown("unlifted vpmaskmovq mem=read",   v2,   v5,   trunc128_256(v6),   extract128_256(v6, 128),   &v7,   &v8);
+            v9 = v_add64x4(concat256_128(v7, v8), v_shuffle64x4(zext256_64((uint64_t)a1), zext256_64((uint64_t)a1), 0, 0, 0, 0));
+            __unknown("unlifted vpmaskmovq mem=rw",   v2,   v5,   trunc128_256(v6),   trunc128_256(v9),   extract128_256(v6, 128),   extract128_256(v9, 128));
+            v5 = v5 + 4;
+        } while ((((uint64_t)v1 + 3) & 0xfffffffffffffffc) != v5);
+    }
+    return a1;
+}

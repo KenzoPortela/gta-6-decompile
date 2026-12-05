@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1419fe420.h"
+#include "unsorted/14074a3b0.h"
+#include "unsorted/140c16230.h"
+
+struct class_1465f0a70 *class_1465f0a70::ctor_2()
+{
+    this->vt = ((struct class_1465f0a70_vtbl *)((void *)&g_1465f0a70));
+    this->f0x8_32 = 5;
+    return this;
+}

@@ -1,0 +1,45 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1402a6d70.h"
+#include "unsorted/1401083f0.h"
+#include "unsorted/14023cba0.h"
+#include "unsorted/142449060.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/144ec6510.h"
+
+void *sub_1402a6d70(uint64_t a1)
+{
+    uint64_t v1, v2, v3, v6;
+    void *v4, *v8, *v9;
+    uint32_t v5;
+    int64_t v7;
+
+    v1 = a1 << 5;
+    if (*(uint8_t *)&g_149e4ff30 != 1) {
+        return sub_144d9c140(16, v1);
+    }
+    v2 = *(uint64_u *)&g_149e4ff20;
+    v3 = (v2 + 15) & 0xfffffffffffffff0;
+    if (v3 + v1 > *(uint64_u *)&g_149e4ff28) {
+        __trap("bp");
+    }
+    v4 = (void *)(v3 + *(uint64_u *)&g_149e4ff18);
+    sub_144ec6720();
+    v5 = *(uint32_u *)&g_149e4ff10;
+    v6 = v3 - v2 + v1;
+    if (v5 != *(uint32_u *)&g_149e4ff14) {
+        v7 = v5;
+    } else {
+        sub_142449060(v5 + 16, v5);
+        v7 = *(uint32_u *)&g_149e4ff10;
+    }
+    v8 = *(ptr_u *)&g_149e4ff08;
+    *(uint32_u *)&g_149e4ff10 = v7 + 1;
+    v9 = v8 + (uint64_t)(uint32_t)v7 * 24;
+    *(ptr_u *)v9 = v4;
+    *(uint64_u *)(v9 + 8) = v6;
+    *(uint8_t *)(v9 + 16) = 1;
+    sub_144ec6670();
+    *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 + v6;
+    return v4;
+}

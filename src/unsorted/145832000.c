@@ -1,0 +1,59 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/145832000.h"
+#include "unsorted/140003fc0.h"
+#include "unsorted/14014ede0.h"
+#include "unsorted/144d9a260.h"
+#include "unsorted/1456b2d40.h"
+
+void sub_145832000(struct s_145832000_0 *a1, uint32_t a2)
+{
+    uint64_t v1, v2, v5, v8, v9, v12, v13;
+    uint32_t v3;
+    void *v4, *v10, *v11;
+    struct s_145832000_32 *v6;
+    struct s_145832000_33 *v7;
+
+    v1 = a2;
+    v2 = sub_144d9c140(16, (v1 << 4) + (v1 << 5));
+    v3 = a1->f0x4_32;
+    if (v3 != 0) {
+        v4 = (void *)a1->f0x8_64;
+        v5 = ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5);
+        v6 = (struct s_145832000_32 *)(v2 + 16);
+        v7 = v4 + 16;
+        v8 = v5;
+        do {
+            if ((uint64_t)v6 != 16) {
+                *(uint128_t *)((void *)v6 - 16) = *(uint128_t *)((void *)v7 - 16);
+                *(uint128_u *)v6 = 0;
+                sub_1456b2d40(v6, v7);
+                v6->f0x18_32 = v7->f0x18_32;
+                v6->f0x10_64 = v7->f0x10_64;
+            }
+            v6 = (void *)v6 + 48;
+            v7 = (void *)v7 + 48;
+            v8 = v8 - 48;
+        } while (v8 != 0);
+        v9 = 0;
+        do {
+            v10 = v4 + v9;
+            *(uint32_u *)(v10 + 20) = 0;
+            v11 = v10 + 24;
+            v12 = *(uint64_u *)v11;
+            if (v12 != 0) {
+                sub_144d9c130(v12);
+            }
+            *(uint32_u *)(v10 + 16) = 0;
+            *(uint64_u *)v11 = 0;
+            v9 = v9 + 48;
+        } while (v5 != v9);
+    }
+    v13 = a1->f0x8_64;
+    if (v13 != 0) {
+        sub_144d9c130(v13);
+    }
+    a1->f0x8_64 = v2;
+    a1->f0x0_32 = a2;
+    return;
+}

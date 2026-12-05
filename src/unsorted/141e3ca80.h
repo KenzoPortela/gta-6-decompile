@@ -1,0 +1,294 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+
+#define FD_SLOTS_class_1463df640 \
+    fn_t vf0; \
+    fn_t vf1; \
+    fn_t vf2; \
+    fn_t vf3_deleting_dtor; \
+    fn_t vf4; \
+    fn_t vf5; \
+    fn_t vf6; \
+    fn_t vf7; \
+    fn_t vf8;
+struct class_1463df640_vtbl { FD_SLOTS_class_1463df640 } __attribute__((packed));
+_Static_assert(sizeof(struct class_1463df640_vtbl) == 72, "");
+#define FD_FIELDS_class_1463df640 \
+    union { \
+        struct __attribute__((packed)) { \
+            uint64_t f0x8_64;  \
+            uint8_t _pad_0x10[16]; \
+            uint32_t f0x20_32; \
+            uint8_t _pad_0x24[4]; \
+            uint64_t f0x28_64; \
+            uint8_t _pad_0x30[8]; \
+            uint32_t f0x38_32; \
+            uint8_t _pad_0x3c[4]; \
+            uint32_t f0x40_32; \
+            uint32_t f0x44_32; \
+            uint64_t f0x48_64; \
+            uint32_t f0x50_32; \
+            uint32_t f0x54_32; \
+            uint64_t f0x58_64; \
+            uint32_t f0x60_32; \
+            uint32_t f0x64_32; \
+            uint64_t f0x68_64; \
+            uint8_t _pad_0x70[16]; \
+            uint32_t f0x80_32; \
+            uint32_t f0x84_32; \
+            uint64_t f0x88_64; \
+            uint32_t f0x90_32; \
+            uint32_t f0x94_32; \
+            uint64_t f0x98_64; \
+            uint64_t f0xa0_64; \
+            uint8_t f0xa8_8; \
+            uint8_t _pad_0xa9[3]; \
+            uint32_t f0xac_32; \
+            uint32_t f0xb0_32; \
+            uint32_t f0xb4_32; \
+            uint32_t f0xb8_32; \
+            uint8_t f0xbc_8; \
+            uint8_t _pad_0xbd[3]; \
+            uint32_t f0xc0_32; \
+            uint32_t f0xc4_32; \
+            uint32_t f0xc8_32; \
+            uint8_t _pad_0xcc[4]; \
+            uint64_t f0xd0_64;  \
+            uint16_t f0xd8_16; \
+            uint16_t f0xda_16; \
+            uint8_t _pad_0xdc[4]; \
+            uint32_t f0xe0_32; \
+            uint8_t _pad_0xe4[4]; \
+            uint32_t f0xe8_32; \
+            uint8_t _pad_0xec[4]; \
+            uint64_t f0xf0_64; \
+            uint8_t _pad_0xf8[4]; \
+            uint32_t f0xfc_32; \
+            uint32_t f0x100_32; \
+            uint8_t _pad_0x104[12]; \
+            uint64_t f0x110_64;  \
+            uint16_t f0x118_16; \
+            uint16_t f0x11a_16; \
+            uint8_t _pad_0x11c[4]; \
+            uint64_t f0x120_64;  \
+            uint16_t f0x128_16; \
+            uint16_t f0x12a_16; \
+            uint8_t _pad_0x12c[4]; \
+            uint64_t f0x130_64; \
+            uint32_t f0x138_32; \
+            uint8_t _pad_0x13c[4]; \
+            uint32_t f0x140_32; \
+            uint32_t f0x144_32; \
+            uint32_t f0x148_32; \
+            uint32_t f0x14c_32; \
+            uint32_t f0x150_32; \
+            uint32_t f0x154_32; \
+            uint32_t f0x158_32; \
+            uint32_t f0x15c_32; \
+            uint8_t f0x160_8; \
+            uint8_t _pad_0x161[3]; \
+            uint32_t f0x164_32; \
+            uint32_t f0x168_32; \
+            uint32_t f0x16c_32; \
+            uint8_t f0x170_8; \
+            uint8_t f0x171_8; \
+            uint8_t f0x172_8; \
+            uint8_t _pad_0x173[5]; \
+            uint64_t f0x178_64;  \
+            uint16_t f0x180_16; \
+            uint16_t f0x182_16; \
+            uint8_t _pad_0x184[4]; \
+            uint64_t f0x188_64; \
+            uint32_t f0x190_32; \
+            uint8_t _pad_0x194[36]; \
+            uint64_t f0x1b8_64; \
+            uint8_t _pad_0x1c0[16]; \
+            uint64_t f0x1d0_64; \
+            uint8_t f0x1d8_8; \
+            uint8_t f0x1d9_8; \
+            uint8_t _pad_0x1da[2]; \
+            uint32_t f0x1dc_32; \
+            uint32_t f0x1e0_32; \
+            uint8_t f0x1e4_8; \
+            uint8_t f0x1e5_8; \
+            uint8_t _pad_0x1e6[18]; \
+            uint64_t f0x1f8_64; \
+            uint32_t f0x200_32; \
+            uint32_t f0x204_32; \
+            uint16_t f0x208_16; \
+            uint8_t _pad_0x20a[2]; \
+            uint32_t f0x20c_32; \
+            uint8_t f0x210_8; \
+            uint8_t _pad_0x211[1]; \
+            uint16_t f0x212_16; \
+            uint8_t _pad_0x214[28]; \
+            uint64_t f0x230_64; \
+            uint32_t f0x238_32; \
+            uint8_t _pad_0x23c[4]; \
+            uint64_t f0x240_64; \
+            uint32_t f0x248_32; \
+            uint32_t f0x24c_32; \
+            uint64_t f0x250_64; \
+            uint32_t f0x258_32; \
+            uint32_t f0x25c_32; \
+            uint64_t f0x260_64;  \
+            uint8_t _pad_0x268[2]; \
+            uint16_t f0x26a_16; \
+            uint8_t _pad_0x26c[4]; \
+            uint32_t f0x270_32; \
+            uint8_t _pad_0x274[4]; \
+            uint64_t f0x278_64;  \
+            uint16_t f0x280_16; \
+            uint16_t f0x282_16; \
+            uint8_t _pad_0x284[4]; \
+            uint64_t f0x288_64;  \
+            uint16_t f0x290_16; \
+            uint16_t f0x292_16; \
+            uint8_t _pad_0x294[4]; \
+            uint64_t f0x298_64;  \
+            uint16_t f0x2a0_16; \
+            uint16_t f0x2a2_16; \
+            uint8_t _pad_0x2a4[4]; \
+            uint64_t f0x2a8_64;  \
+            uint16_t f0x2b0_16; \
+            uint16_t f0x2b2_16; \
+            uint8_t _pad_0x2b4[4]; \
+            uint8_t f0x2b8_8; \
+            uint8_t f0x2b9_8; \
+            uint8_t _pad_0x2ba[6]; \
+            uint64_t f0x2c0_64;  \
+            uint16_t f0x2c8_16; \
+            uint16_t f0x2ca_16; \
+            uint8_t _pad_0x2cc[4]; \
+            uint32_t f0x2d0_32; \
+            uint32_t f0x2d4_32; \
+            uint8_t _pad_0x2d8[24]; \
+            uint32_t f0x2f0_32; \
+            uint8_t _pad_0x2f4[4]; \
+            uint64_t f0x2f8_64;  \
+            uint16_t f0x300_16; \
+            uint16_t f0x302_16; \
+            uint8_t _pad_0x304[4]; \
+            uint64_t f0x308_64;  \
+            uint32_t f0x310_32; \
+            uint8_t _pad_0x314[28]; \
+            uint32_t f0x330_32; \
+            uint8_t _pad_0x334[4]; \
+            uint64_t f0x338_64;  \
+            uint16_t f0x340_16; \
+            uint16_t f0x342_16; \
+            uint8_t _pad_0x344[60]; \
+            uint64_t f0x380_64; \
+            uint32_t f0x388_32; \
+            uint8_t _pad_0x38c[4]; \
+            uint64_t f0x390_64; \
+            uint8_t _pad_0x398[8]; \
+            uint64_t f0x3a0_64; \
+            uint8_t _pad_0x3a8[2]; \
+            uint16_t f0x3aa_16; \
+            uint8_t _pad_0x3ac[4]; \
+            uint64_t f0x3b0_64; \
+            uint32_t f0x3b8_32; \
+            uint8_t _pad_0x3bc[4]; \
+            uint64_t f0x3c0_64; \
+            uint8_t _pad_0x3c8[8]; \
+            uint64_t f0x3d0_64; \
+            uint32_t f0x3d8_32; \
+            uint8_t _pad_0x3dc[4]; \
+            uint64_t f0x3e0_64;  \
+            uint16_t f0x3e8_16; \
+            uint16_t f0x3ea_16; \
+            uint8_t _pad_0x3ec[4]; \
+            uint8_t f0x3f0_8; \
+            uint8_t _pad_0x3f1[3]; \
+            uint32_t f0x3f4_32; \
+            uint32_t f0x3f8_32; \
+            uint8_t _pad_0x3fc[36]; \
+            uint64_t f0x420_64; \
+            uint32_t f0x428_32; \
+            uint32_t f0x42c_32; \
+            uint64_t f0x430_64; \
+            uint8_t _pad_0x438[40]; \
+            uint32_t f0x460_32; \
+            uint8_t _pad_0x464[12]; \
+            uint32_t f0x470_32; \
+            uint8_t _pad_0x474[12]; \
+        }; \
+        struct __attribute__((packed)) { \
+            uint8_t _pad1_0x8[160]; \
+            uint16_t f0xa8_16; \
+            uint8_t _pad1_0xaa[22]; \
+            uint64_t f0xc0_64; \
+            uint8_t _pad1_0xc8[16]; \
+            uint32_t f0xd8_32; \
+            uint8_t _pad1_0xdc[4]; \
+            uint64_t f0xe0_64; \
+            uint8_t _pad1_0xe8[48]; \
+            uint32_t f0x118_32; \
+            uint8_t _pad1_0x11c[12]; \
+            uint32_t f0x128_32; \
+            uint8_t _pad1_0x12c[14]; \
+            uint16_t f0x13a_16; \
+            uint8_t _pad1_0x13c[4]; \
+            uint64_t f0x140_64; \
+            uint8_t _pad1_0x148[16]; \
+            uint64_t f0x158_64; \
+            uint8_t _pad1_0x160[4]; \
+            uint64_t f0x164_64; \
+            uint8_t _pad1_0x16c[4]; \
+            uint16_t f0x170_16; \
+            uint8_t _pad1_0x172[14]; \
+            uint32_t f0x180_32; \
+            uint8_t _pad1_0x184[84]; \
+            uint16_t f0x1d8_16; \
+            uint8_t _pad1_0x1da[2]; \
+            uint64_t f0x1dc_64; \
+            uint16_t f0x1e4_16; \
+            uint8_t _pad1_0x1e6[26]; \
+            uint64_t f0x200_64; \
+            uint8_t _pad1_0x208[120]; \
+            uint32_t f0x280_32; \
+            uint8_t _pad1_0x284[12]; \
+            uint32_t f0x290_32; \
+            uint8_t _pad1_0x294[12]; \
+            uint32_t f0x2a0_32; \
+            uint8_t _pad1_0x2a4[12]; \
+            uint32_t f0x2b0_32; \
+            uint8_t _pad1_0x2b4[4]; \
+            uint32_t f0x2b8_32; \
+            uint8_t _pad1_0x2bc[12]; \
+            uint32_t f0x2c8_32; \
+            uint8_t _pad1_0x2cc[4]; \
+            uint64_t f0x2d0_64; \
+            uint8_t _pad1_0x2d8[40]; \
+            uint32_t f0x300_32; \
+            uint8_t _pad1_0x304[60]; \
+            uint32_t f0x340_32; \
+            uint8_t _pad1_0x344[70]; \
+            uint16_t f0x38a_16; \
+            uint8_t _pad1_0x38c[46]; \
+            uint16_t f0x3ba_16; \
+            uint8_t _pad1_0x3bc[44]; \
+            uint32_t f0x3e8_32; \
+            uint8_t _pad1_0x3ec[8]; \
+            uint64_t f0x3f4_64; \
+        }; \
+    };
+struct class_1463df640 { union { struct class_1463df640_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463df640 
+#ifdef __cplusplus
+struct class_1463df640 * ctor(); struct class_1463df640 * deleting_dtor(uint32_t a2); uint64_t vf4(); void dtor(); void sub_1420112e0(struct s_1420112e0_1 *a2); void vf6();
+#endif
+} __attribute__((packed));
+_Static_assert(sizeof(struct class_1463df640) == 1152, "");
+
+struct class_1463df640;
+
+extern const uint8_t g_1463df640[];
+
+
+#ifdef __cplusplus
+}
+#endif

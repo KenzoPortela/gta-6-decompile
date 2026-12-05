@@ -1,0 +1,36 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1455af650.h"
+#include "unsorted/140004430.h"
+#include "unsorted/1405780c0.h"
+
+int16_t sub_1455af650(struct s_1455af650_0 *a1, struct s_1455af650_1 *a2)
+{
+    uint16_t v1, v5;
+    uint8_t v2;
+    uint64_t v3, v4;
+
+    v1 = a1->f0x2_16;
+    if (a2->f0x1236e_16 != v1) {
+        a2->f0x1236e_16 = v1;
+        a2->f0x12520_64 = ((uint32_t)(a2->f0x123ee_16 != v1) << 20) | (a2->f0x12520_64 & 0xffffffffffefffff);
+    }
+    v2 = a1->f0x4_8;
+    if (a2->f0x1236c_8 != v2) {
+        a2->f0x1236c_8 = v2;
+        v3 = a2->f0x12520_64;
+        if (a2->f0x123ec_8 == v2) {
+            v4 = v3 & 0xfffffffffff7ffff;
+        } else {
+            v4 = v3 | 0x80000;
+        }
+        a2->f0x12520_64 = v4;
+    }
+    v5 = a1->f0x0_16;
+    if (a2->f0x12378_16 != v5) {
+        a2->f0x12378_16 = v5;
+        a2->f0x12522_8 = a2->f0x12522_8 | 0x20;
+        return v5;
+    }
+    return v5;
+}

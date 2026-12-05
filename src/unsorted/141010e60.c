@@ -1,0 +1,70 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/141010e60.h"
+#include "unsorted/140005570.h"
+
+void sub_141010e60(struct s_141010e60_0 *a1, uint32_t a2)
+{
+    uint32_t v1, v2, v3, v9, v10, v11, v14, v19, v20;
+    uint64_t v4, v6, v13, v15, v16, v21;
+    void *v5, *v7, *v12, *v17;
+    uint128_t v8, v18;
+
+    v1 = a2 >> 4;
+    v2 = v1;
+    v3 = a2 & 0xf;
+    for (;;) {
+        v4 = v1;
+        v5 = (void *)a1->f0x8_64;
+        v6 = v4 * 272;
+        v7 = v5 + v6;
+        v8 = *(uint128_t *)v7;
+        v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
+        v10 = v9 == 0 ? 16 : ctz32(v9);
+        if (v1 != v2) {
+            if (v10 == 0) break;
+            v11 = a1->f0x0_32;
+            v12 = v7 + 16;
+            v13 = 0;
+            while ((v14 = (*(uint32_u *)v12 >> 7) & (v11 + 0x1ffffff), v2 - v14 + (v2 < v14 ? v11 : 0) > v1 - v14 + (v1 < v14 ? v11 : 0))) {
+                v13 = v13 + 1;
+                if (v10 == v13) {
+                    v15 = v10;
+                    goto L_b12;
+                }
+                v12 = v12 + 16;
+            }
+            v16 = v3;
+            v17 = v5 + (uint64_t)v2 * 272;
+            *(uint8_t *)(v17 + v16) = *(uint8_t *)(v7 + v13);
+            *(uint128_u *)(v17 + (v16 << 4) + 16) = *(uint128_u *)v12;
+            v7 = (void *)(a1->f0x8_64 + v6);
+            v18 = *(uint128_t *)v7;
+            v19 = movemask8x16(v_select8x16(v18, v_neg8x16(v18), v18) & v_ne8x16(v18, 0));
+            v15 = v19 == 0 ? 16 : ctz32(v19);
+        } else {
+            v15 = v10;
+            v13 = v3;
+        }
+        v20 = v15 - 1;
+        if (v20 != (uint32_t)v13) {
+            v21 = (uint32_t)v13;
+            *(uint8_t *)(v7 + v21) = *(uint8_t *)(v7 + v20);
+            *(uint128_u *)(v7 + (v21 << 4) + 16) = *(uint128_u *)(v7 + ((uint64_t)v20 << 4) + 16);
+            v2 = v4;
+            v3 = v20;
+        } else {
+            v2 = v4;
+            v3 = v13;
+        }
+    L_b12:
+        if ((uint32_t)v15 != 16) {
+            v5 = (void *)a1->f0x8_64;
+            break;
+        }
+        v1 = (v1 + 1) & (a1->f0x0_32 - 1);
+    }
+    *(uint8_t *)(v5 + (uint64_t)v2 * 272 + v3) = 128;
+    a1->f0x4_32 = a1->f0x4_32 - 1;
+    return;
+}

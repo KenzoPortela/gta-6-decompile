@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "unsorted/1423ce670.h"
+#include "unsorted/144d9a260.h"
+
+void sub_1423ce670(void)
+{
+    struct s_1423ce670_32 *v1;
+    uint128_t v2;
+
+    v1 = (struct s_1423ce670_32 *)sub_144d9c160(64);
+    if (v1 != NULL) {
+        __unknown("unlifted vcvtps2ph",   0.0,   &v2);
+        *(v256_u *)((void *)v1 + 28) = v256(0, 0, 0, 0);
+        *(v256_u *)v1 = v256(0, 0, 0, 0);
+        v1->f0x3c_16 = v2;
+        v1->f0x3e_16 = 0;
+    }
+    return;
+}
