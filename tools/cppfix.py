@@ -50,6 +50,48 @@ def split_args(text, start):
     return None
 
 
+def wrap(text, a, b, to):
+    if text.startswith(f"(({to})(", a):
+        return (a, b, "FD_ANY(", ")")
+    return (a, b, f"(({to})(", "))")
+
+
+def left_operand(text, at):
+    if at >= len(text) or text[at] not in "+-[":
+        return None
+    e = at - 1
+    while e >= 0 and text[e] == " ":
+        e -= 1
+    if e < 0:
+        return None
+    if text[e].isalnum() or text[e] == "_":
+        b = e + 1
+        while e >= 0 and (text[e].isalnum() or text[e] == "_"):
+            e -= 1
+        return e + 1, b
+    if text[e] == ")":
+        depth = 0
+        b = e + 1
+        while e >= 0:
+            if text[e] == ")":
+                depth += 1
+            elif text[e] == "(":
+                depth -= 1
+                if depth == 0:
+                    return e, b
+            e -= 1
+    return None
+
+
+def callee_in(text, a, b):
+    for m in re.finditer(r"([A-Za-z_]\w*)\s*\(", text[a:b]):
+        name = m.group(1)
+        if name in ("sizeof", "__typeof__", "FD_ANY") or text[a + m.start() - 1: a + m.start()] in (">", "."):
+            continue
+        return a + m.start(), a + m.start() + len(name)
+    return None
+
+
 def offsets(lines):
     out = [0]
     for line in lines:
@@ -85,11 +127,32 @@ def repair(path, src_root, rounds=12):
                     break
             if to and ranges:
                 l1, c1, l2, c2 = ranges[-1]
-                edits.append((offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1, f"(({to})(", "))"))
+                a, b = offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1
+                edits.append(wrap(text, a, b, to))
                 continue
-            if msg.startswith("arithmetic on a pointer to void") and ranges:
+            m = re.match(r"(?:C-style cast from '(?:const )?void' to '([^']+)'|cannot cast from type '(?:float|double|long double)' to pointer type '([^']+)')", msg)
+            if m and ranges:
                 l1, c1, l2, c2 = ranges[0]
-                edits.append((offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1, "((char *)(", "))"))
+                a, b = offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1
+                callee = callee_in(text, a, b)
+                if callee:
+                    edits.append((callee[0], callee[1], f"(({m.group(1) or m.group(2)} (*)(FD_ANYARGS))", ")"))
+                continue
+            if msg.startswith("incompatible operand types") and len(ranges) == 2:
+                tm = re.findall(r"'([^']+)'", msg)
+                l1, c1, l2, c2 = ranges[1]
+                a, b = offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1
+                if tm and "*" in tm[0]:
+                    edits.append(wrap(text, a, b, tm[0]))
+                continue
+            if msg.startswith("arithmetic on a pointer to void"):
+                at = offs[int(d.group("line")) - 1] + int(d.group("col")) - 1
+                span = left_operand(text, at)
+                if span is None and ranges:
+                    l1, c1, l2, c2 = ranges[0]
+                    span = (offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1)
+                if span and not text.startswith("((char *)(", span[0]):
+                    edits.append((span[0], span[1], "((char *)(", "))"))
                 continue
             if msg.startswith("comparison between pointer and integer") and len(ranges) == 2:
                 tm = re.findall(r"'([^']+)'", msg)
@@ -130,7 +193,7 @@ def repair(path, src_root, rounds=12):
                         a, b = args[idx]
                         while a < b and text[a] == " ":
                             a += 1
-                        edits.append((a, b, f"(({to})(", "))"))
+                        edits.append(wrap(text, a, b, to))
                     break
                 continue
             m = re.match(r"use of undeclared identifier '([A-Za-z_]\w*)'", msg)

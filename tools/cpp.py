@@ -52,9 +52,20 @@ def split_args(text, start):
     return None, n
 
 
+def param_count(args):
+    if "..." in args:
+        return None
+    if not args.strip() or args.strip() == "void":
+        return 1
+    parts, _ = split_args(args + ")", 0)
+    return 1 + len(parts)
+
+
 def scan(methods):
     refs = collections.Counter()
     calls = collections.Counter()
+    bad = set()
+    want = {n: param_count(v[3]) for n, v in methods.items()}
     for path in walk(".c"):
         with open(path) as f:
             text = f.read()
@@ -69,7 +80,13 @@ def scan(methods):
             prev = text[m.start() - 1] if m.start() else ""
             if j < len(text) and text[j] == "(" and prev not in ".>":
                 calls[n] += 1
-    return refs, calls
+                line_start = text.rfind("\n", 0, m.start()) + 1
+                if want[n] is not None and line_start != m.start():
+                    args, _ = split_args(text, j + 1)
+                    got = len(args) if args and args[0] else 0
+                    if got != want[n]:
+                        bad.add(n)
+    return refs, calls, bad
 
 
 def rewrite_calls(text, eligible, used, top=True):
@@ -98,7 +115,7 @@ def rewrite_calls(text, eligible, used, top=True):
         cls, meth = info
         used.add(cls)
         a0 = args[0]
-        obj = "this" if a0 == "this" else f"((struct {cls} *)({a0}))"
+        obj = f"((struct {cls} *)({a0}))"
         out.append(text[pos: m.start()])
         out.append(f"{obj}->{meth}(" + ", ".join(args[1:]) + ")")
         pos = end + 1
@@ -120,12 +137,165 @@ def to_self(text):
     return "".join(out)
 
 
+ALIAS_RE = re.compile(r"^#define s_\w+ s_\w+$")
+CAST_RE = re.compile(r"\(\(struct (\w+) \*\)\(")
+
+
+def hoist_aliases(text):
+    lines = text.split("\n")
+    aliases = [l for l in lines if ALIAS_RE.match(l)]
+    if not aliases:
+        return text
+    rest = [l for l in lines if not ALIAS_RE.match(l)]
+    last = max((k for k, l in enumerate(rest) if l.startswith("#include")), default=0)
+    seen = []
+    for a in aliases:
+        if a not in seen:
+            seen.append(a)
+    return "\n".join(rest[:last + 1] + seen + rest[last + 1:])
+
+
+def member_names():
+    out = collections.defaultdict(set)
+    for path in walk(".h"):
+        with open(path) as f:
+            lines = f.read().split("\n")
+        cur = None
+        for k, line in enumerate(lines):
+            m = STRUCT_RE.match(line)
+            if m:
+                cur = None if line.rstrip().endswith(";") else m.group(1)
+            elif line.startswith("}"):
+                cur = None
+            elif cur and line == "#ifdef __cplusplus" and k + 1 < len(lines):
+                out[cur].update(re.findall(r"(\w+)\(", lines[k + 1]))
+    return out
+
+
+def calls_members(text, members):
+    for m in CAST_RE.finditer(text):
+        names = members.get(m.group(1))
+        if not names:
+            continue
+        depth = 0
+        i = m.start()
+        while i < len(text):
+            c = text[i]
+            if c == "(":
+                depth += 1
+            elif c == ")":
+                depth -= 1
+                if depth == 0:
+                    break
+            i += 1
+        k = re.match(r"->(\w+)\(", text[i + 1: i + 80])
+        if k and k.group(1) in names:
+            return True
+    return False
+
+
+DEF_RE = re.compile(r"^.*?\b(?P<cls>[A-Za-z_]\w*)::[A-Za-z_]\w*\(.*\)$")
+THIS_SET_RE = re.compile(r"\bthis\s*(?:=(?!=)|\+\+|--|[-+*/|&^]=)|(?:\+\+|--)\s*this\b|&this\b")
+
+
+def body_end(lines, k):
+    j = k + 1
+    while j < len(lines) and lines[j] != "}":
+        j += 1
+    return j
+
+
+def self_in_free_functions(text):
+    lines = text.split("\n")
+    k = 0
+    while k < len(lines):
+        m = PROTO_RE.match(lines[k])
+        if m:
+            lines[k] = to_self(lines[k])
+            if not m.group("end"):
+                j = body_end(lines, k)
+                for i in range(k + 1, j):
+                    lines[i] = to_self(lines[i])
+                k = j
+        else:
+            d = DEF_RE.match(lines[k])
+            if d and k + 1 < len(lines) and lines[k + 1] == "{":
+                j = body_end(lines, k)
+                own = f"((struct {d.group('cls')} *)(this))->"
+                for i in range(k + 2, j):
+                    if own in lines[i]:
+                        lines[i] = lines[i].replace(own, "this->")
+                body = "\n".join(lines[k + 2: j])
+                if THIS_SET_RE.search(STR_RE.sub("", body)):
+                    new = to_self(body).split("\n") if body else []
+                    lines[k + 2: j] = [f"    struct {d.group('cls')} *self = this;"] + new
+                    j = k + 2 + 1 + len(new)
+                k = j
+        k += 1
+    return "\n".join(lines)
+
+
+def fix_tree():
+    members = member_names()
+    hoisted = 0
+    for path in walk(".h"):
+        with open(path) as f:
+            text = f.read()
+        new = hoist_aliases(text)
+        if new != text:
+            hoisted += 1
+            with open(path, "w") as f:
+                f.write(new)
+    renamed = {}
+    selfed = 0
+    for d, _, files in os.walk(SRC):
+        for name in files:
+            path = os.path.join(d, name)
+            if name.endswith(".cpp"):
+                with open(path) as f:
+                    text = f.read()
+                new = self_in_free_functions(text)
+                if new != text:
+                    selfed += 1
+                    with open(path, "w") as f:
+                        f.write(new)
+            elif name.endswith(".c"):
+                with open(path) as f:
+                    text = f.read()
+                if calls_members(text, members):
+                    new = self_in_free_functions(text.replace("(*)())", "(*)(FD_ANYARGS))"))
+                    os.unlink(path)
+                    with open(path[:-2] + ".cpp", "w") as f:
+                        f.write(new)
+                    rel = os.path.relpath(path, SRC)
+                    renamed[rel] = rel[:-2] + ".cpp"
+    rewrite_manifest(renamed)
+    with open(os.path.join(ROOT, "build", "cpp_fixed.txt"), "w") as f:
+        f.write("\n".join(sorted(renamed.values())) + "\n")
+    print(f"headers hoisted {hoisted} cpp files with self {selfed} c files moved to cpp {len(renamed)}", file=sys.stderr)
+
+
+def rewrite_manifest(renamed):
+    rows = []
+    with open(MANIFEST) as f:
+        head = f.readline()
+        for line in f:
+            v = line.rstrip("\n").split("\t")
+            v[0] = renamed.get(v[0], v[0])
+            rows.append("\t".join(v))
+    with open(MANIFEST, "w") as f:
+        f.write(head + "\n".join(rows) + "\n")
+
+
 def main():
     global SRC, MANIFEST
     dry = "--dry" in sys.argv
     if "--src" in sys.argv:
         SRC = os.path.abspath(sys.argv[sys.argv.index("--src") + 1])
         MANIFEST = os.path.join(SRC, "srctree.tsv")
+    if "--fix" in sys.argv:
+        fix_tree()
+        return
     methods = {}
     decls = collections.defaultdict(list)
     for path in walk(".h"):
@@ -134,10 +304,10 @@ def main():
                 m = PROTO_RE.match(line.rstrip("\n"))
                 if m and m.group("end") == ";":
                     methods[m.group("name")] = (m.group("cls"), method_name(m.group("name"), m.group("cls")), m.group("ret").strip(), m.group("args") or "")
-    refs, calls = scan(methods)
+    refs, calls, bad = scan(methods)
     eligible = {}
     for n, (cls, meth, ret, args) in methods.items():
-        if refs[n] == calls[n]:
+        if refs[n] == calls[n] and n not in bad:
             eligible[n] = (cls, meth)
             decls[cls].append(f"{ret} {meth}({args});")
     defined = {}
@@ -153,7 +323,7 @@ def main():
     placed = set()
     for path in walk(".h"):
         with open(path) as f:
-            lines = f.read().split("\n")
+            lines = hoist_aliases(f.read()).split("\n")
         changed = False
         out = []
         i = 0
@@ -220,8 +390,11 @@ def main():
                     lines[k] = f"{m.group('ret')}{cls}::{meth}({m.group('args') or ''})"
                     cpp = True
         new = "\n".join(lines)
+        cpp = cpp or bool(used)
         if not cpp and re.search(r"\bthis\b", new):
             new = to_self(new)
+        elif cpp:
+            new = self_in_free_functions(new)
         if cpp or used:
             incs = sorted({defined[c] for c in used if c in defined} - set(re.findall(r'#include "([^"]+)"', new)))
             extra = [f'#include "{h}"' for h in incs] + (['#include "classes.h"'] if missing else [])
@@ -237,15 +410,7 @@ def main():
         if new != text or cpp:
             with open(path, "w") as f:
                 f.write(new)
-    rows = []
-    with open(MANIFEST) as f:
-        head = f.readline()
-        for line in f:
-            v = line.rstrip("\n").split("\t")
-            v[0] = renamed.get(v[0], v[0])
-            rows.append("\t".join(v))
-    with open(MANIFEST, "w") as f:
-        f.write(head + "\n".join(rows) + "\n")
+    rewrite_manifest(renamed)
     print(f"cpp files {len(renamed)} classes without a definition {len(missing)}", file=sys.stderr)
 
 
