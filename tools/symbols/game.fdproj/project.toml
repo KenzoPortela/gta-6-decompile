@@ -1,0 +1,7 @@
+# A fast-decomp project: what is known about one binary. See AGENTS.md.
+format = 1
+binary = "game_scarlett_master.exe"
+size = 120181760
+sha256 = "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993"
+quick_hash = "c5b366e18f16f7d7"
+created_by = "fast-decomp 0.1.0"
