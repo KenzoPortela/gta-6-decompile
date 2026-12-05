@@ -346,6 +346,16 @@ impl<'f> Builder<'f> {
         self.emit(InstData::binary(Op::Store, Sub::NONE, Ty::VOID, addr, value, 0))
     }
 
+    #[inline]
+    pub fn load_with(&mut self, sub: Sub, ty: Ty, addr: Inst) -> Inst {
+        self.emit(InstData::unary(Op::Load, sub, ty, addr, 0))
+    }
+
+    #[inline]
+    pub fn store_with(&mut self, sub: Sub, addr: Inst, value: Inst) -> Inst {
+        self.emit(InstData::binary(Op::Store, sub, Ty::VOID, addr, value, 0))
+    }
+
     /// A call to `target`. `reads` is the snapshot register list. In register form `snapshot` is
     /// empty; in SSA form it holds one value per register of `reads`.
     pub fn call(&mut self, target: Inst, site: SiteData, reads: &[RegId], snapshot: &[Inst]) -> Inst {

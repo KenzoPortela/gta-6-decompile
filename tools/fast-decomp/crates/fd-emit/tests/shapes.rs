@@ -2159,7 +2159,7 @@ b0:
         r#"// 0x1650 sub_1650
 uint64_t sub_1650(uint64_t r1)
 {
-    *(v256_t *)r1 = v256(0, 0, 0, 0);
+    *(v256_u *)r1 = v256(0, 0, 0, 0);
     return /*r0*/ 0;
 }
 "#,
@@ -2202,3 +2202,33 @@ b0:
     assert!(text.contains("(uint64_t)this->vt"), "{text}");
     assert!(text.contains("this->f0x8_32"), "{text}");
 }
+
+#[test]
+fn aligned_vector_accesses_print_through_aligned_types() {
+    check(
+        r#"func @0x1660 isa=test form=ssa {
+b0:
+  v0:64 = entryreg r1
+  v1:128 = load.aligned v0
+  v2:64 = const 16
+  v3:64 = add v0, v2
+  store v3, v1
+  v4:256 = load v0
+  store.aligned v3, v4
+  v5:64 = const 0
+  return [r0=v5]
+}"#,
+        r#"// 0x1660 sub_1660
+uint64_t sub_1660(uint64_t r1)
+{
+    uint64_t v1;
+
+    v1 = r1 + 16;
+    *(uint128_u *)v1 = *(uint128_t *)r1;
+    *(v256_t *)v1 = *(v256_u *)r1;
+    return /*r0*/ 0;
+}
+"#,
+    );
+}
+

@@ -336,6 +336,7 @@ pub struct Ast {
     pub unreachable_body: StmtId,
     /// Variables that hold a register at entry, in the order they are declared.
     pub inputs: Vec<VarId>,
+    pub aligned: Vec<ExprId>,
 }
 
 impl Default for Ast {
@@ -367,6 +368,7 @@ impl Ast {
             body: StmtId::NONE,
             unreachable_body: StmtId::NONE,
             inputs: Vec::new(),
+            aligned: Vec::new(),
         }
     }
 
@@ -392,6 +394,7 @@ impl Ast {
         self.body = StmtId::NONE;
         self.unreachable_body = StmtId::NONE;
         self.inputs.clear();
+        self.aligned.clear();
     }
 
     #[inline]

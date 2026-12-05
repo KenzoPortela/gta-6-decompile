@@ -965,3 +965,27 @@ fn prefetches_are_intrinsics_on_their_address() {
     }
     assert!(text.contains("= const 0x40"), "{text}");
 }
+
+#[test]
+fn aligned_moves_lift_to_aligned_loads_and_stores() {
+    let bytes = asm(&[
+        (&[0xC5, 0xF8, 0x28, 0x01], "vmovaps xmm0, [rcx]"),
+        (&[0xC5, 0xF8, 0x11, 0x02], "vmovups [rdx], xmm0"),
+        (&[0x0F, 0x28, 0x09], "movaps xmm1, [rcx]"),
+        (&[0x0F, 0x58, 0x0A], "addps xmm1, [rdx]"),
+        (&[0xC5, 0xFC, 0x29, 0x02], "vmovaps [rdx], ymm0"),
+        (&[0xC5, 0xF0, 0x58, 0x0A], "vaddps xmm1, xmm1, [rdx]"),
+        (&[0xC3], "ret"),
+    ]);
+    let mut b = FuncGraphBuilder::new();
+    let mut graph = FuncGraph::new();
+    b.begin(Va(BASE));
+    b.block(Va(BASE), Va(BASE + bytes.len() as u64), BlockEnd::Return);
+    b.finish(&mut graph).unwrap();
+    let lifted = lift_graph_with(&graph, &bytes, &SYSV, &LiftOptions::default());
+    let text = body(&lifted.func);
+    assert_eq!(text.matches("load.aligned ").count(), 3, "{text}");
+    assert_eq!(text.matches("store.aligned ").count(), 1, "{text}");
+    assert_eq!(text.matches(" = load ").count(), 1, "{text}");
+    assert_eq!(text.matches("  store ").count(), 1, "{text}");
+}

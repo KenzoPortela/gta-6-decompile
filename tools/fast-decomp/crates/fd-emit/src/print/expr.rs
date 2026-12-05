@@ -1705,7 +1705,7 @@ impl Printer<'_> {
         let parens = ctx.prec > P_UNARY;
         self.open(parens);
         self.out.push_str("*(");
-        self.out.push_str(memory_type(bits, want));
+        self.out.push_str(memory_type(bits, want, self.ast.aligned.contains(&addr)));
         self.out.push_str(" *)");
         self.pointer(addr);
         self.close(parens);
@@ -2330,8 +2330,11 @@ pub(crate) fn untyped_import(names: &dyn crate::Names, effect: &Effect) -> bool 
 
 /// The pointee type of a memory access of `bits` bits read as `want`: the prelude's types of
 /// alignment 1 (`uint32_u`), since machine code may access any address.
-fn memory_type(bits: u32, want: Want) -> &'static str {
+fn memory_type(bits: u32, want: Want, aligned: bool) -> &'static str {
     match (want, bits) {
+        (_, 128) if aligned => "uint128_t",
+        (_, 256) if aligned => "v256_t",
+        (_, 512) if aligned => "v512_t",
         (Want::F, 32) => "float_u",
         (Want::F, 64) => "double_u",
         (Want::S, 8) => "int8_t",
@@ -2343,7 +2346,7 @@ fn memory_type(bits: u32, want: Want) -> &'static str {
         (_, 32) => "uint32_u",
         (_, 64) => "uint64_u",
         (_, 128) => "uint128_u",
-        (_, 256) => "v256_t",
-        _ => "v512_t",
+        (_, 256) => "v256_u",
+        _ => "v512_u",
     }
 }

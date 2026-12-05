@@ -31,6 +31,7 @@ pub enum SubKind {
     FToI,
     Trap,
     Undef,
+    Align,
 }
 
 const P: u8 = 1; // pure: the result depends on the operands only, no state is read or changed
@@ -149,8 +150,8 @@ ops! {
 
     Shuffle "shuffle" Fixed(2), None, P | L;
 
-    Load "load" Fixed(1), None, 0;
-    Store "store" Fixed(2), None, V;
+    Load "load" Fixed(1), Align, 0;
+    Store "store" Fixed(2), Align, V;
     SetReg "setreg" Fixed(1), None, V;
     Call "call" Variadic, None, S | V;
     CallDef "calldef" Fixed(1), None, 0;

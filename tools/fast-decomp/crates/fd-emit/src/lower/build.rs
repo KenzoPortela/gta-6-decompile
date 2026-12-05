@@ -219,6 +219,9 @@ impl Lower<'_, '_> {
                 }
                 let addr = self.use_expr(func.args(value)[0]);
                 self.note_frame_access(addr, ty);
+                if func.inst(value).sub == Sub::ALIGNED {
+                    self.ast.aligned.push(addr);
+                }
                 self.ast.push_expr(ty, Expr::Load(addr))
             }
             op if op.is_pure() => {
@@ -610,6 +613,9 @@ impl Lower<'_, '_> {
             Op::Store => {
                 let addr = self.use_expr(func.args(inst)[0]);
                 self.note_frame_access(addr, func.ty(func.args(inst)[1]));
+                if data.sub == Sub::ALIGNED {
+                    self.ast.aligned.push(addr);
+                }
                 let value = self.use_expr(func.args(inst)[1]);
                 Stmt::Store { addr, value }
             }

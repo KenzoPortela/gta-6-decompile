@@ -4,7 +4,7 @@
 
 use fd_core::{DiagCode, Diagnostic, Va};
 use fd_ir::{
-    AbiDesc, Block, Builder, FloatCC, Inst, IntCC, MemEffect, RegId, RegSet, SiteData, Ty, UndefReason,
+    AbiDesc, Block, Builder, FloatCC, Inst, IntCC, MemEffect, RegId, RegSet, SiteData, Sub, Ty, UndefReason,
     UnknownReason,
 };
 use iced_x86::{ConditionCode, CpuidFeature, Instruction, Mnemonic, OpAccess, OpKind, Register, RflagsBits};
@@ -394,13 +394,46 @@ impl<'a, 'f> Lifter<'a, 'f> {
 
     pub(crate) fn load_mem(&mut self, ty: Ty) -> R<Inst> {
         let addr = self.ea()?;
-        Ok(self.b.load(ty, addr))
+        let sub = self.mem_alignment(ty);
+        Ok(self.b.load_with(sub, ty, addr))
     }
 
     pub(crate) fn store_mem(&mut self, value: Inst) -> R {
         let addr = self.ea()?;
-        self.b.store(addr, value);
+        let sub = self.mem_alignment(self.b.ty(value));
+        self.b.store_with(sub, addr, value);
         Ok(())
+    }
+
+    fn mem_alignment(&self, ty: Ty) -> Sub {
+        use Mnemonic as M;
+        let aligned = match self.ins.mnemonic() {
+            M::Movaps
+            | M::Movapd
+            | M::Movdqa
+            | M::Movntps
+            | M::Movntpd
+            | M::Movntdq
+            | M::Movntdqa
+            | M::Vmovaps
+            | M::Vmovapd
+            | M::Vmovdqa
+            | M::Vmovntps
+            | M::Vmovntpd
+            | M::Vmovntdq
+            | M::Vmovntdqa => true,
+            M::Movups
+            | M::Movupd
+            | M::Movdqu
+            | M::Lddqu
+            | M::Maskmovdqu
+            | M::Pcmpestri
+            | M::Pcmpestrm
+            | M::Pcmpistri
+            | M::Pcmpistrm => false,
+            _ => self.ins.encoding() == iced_x86::EncodingKind::Legacy && ty == Ty::I128,
+        };
+        if aligned && ty.bits() >= 128 { Sub::ALIGNED } else { Sub::NONE }
     }
 
     // ---- operands ----

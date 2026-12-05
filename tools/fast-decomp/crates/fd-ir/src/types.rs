@@ -134,6 +134,7 @@ pub struct Sub(u8);
 impl Sub {
     /// No sub-kind, scalar.
     pub const NONE: Sub = Sub(0);
+    pub const ALIGNED: Sub = Sub(1);
     const KIND_MASK: u8 = 0x1f;
 
     /// A sub-kind with no lane. `kind` must be below 32.

@@ -162,6 +162,7 @@ impl Printer<'_> {
             SubKind::FToI => Some(FToIMode::from_raw(kind).map_or("?", FToIMode::name)),
             SubKind::Trap => Some(data.trap_kind().name()),
             SubKind::Undef => Some(data.undef_reason().name()),
+            SubKind::Align => (kind == 1).then_some("aligned"),
         };
         match (data.op, kind_name) {
             // Integer comparisons are common enough to go by their predicate alone.
@@ -1162,6 +1163,11 @@ fn parse_mnemonic(mnemonic: &str) -> Result<(Op, Sub), String> {
         SubKind::FToI => FToIMode::from_name(&kind_name).map(FToIMode::raw),
         SubKind::Trap => TrapKind::from_name(&kind_name).map(|k| k as u8),
         SubKind::Undef => UndefReason::from_name(&kind_name).map(|k| k as u8),
+        SubKind::Align => match kind_name.as_str() {
+            "" => Some(0),
+            "aligned" => Some(1),
+            _ => None,
+        },
     };
     let Some(kind) = kind else {
         return Err(if op.sub_kind() == SubKind::None {
