@@ -312,16 +312,60 @@ def compile_unit(src, flags, tmp, tag):
     return data, p.stderr
 
 
+_FUNC_STARTS = []
+
+
+def func_starts():
+    if not _FUNC_STARTS:
+        with open(os.path.join(EXPORT, "index.tsv")) as f:
+            _FUNC_STARTS.append({int(line.split("\t", 1)[0], 16) for line in f if line.startswith("0x")})
+    return _FUNC_STARTS[0]
+
+
+def chunks(img, start, size):
+    starts = func_starts()
+    out = []
+    queue = [start]
+    left = size
+    while queue and left > 0:
+        pos = queue.pop(0)
+        if any(a <= pos < a + n for a, n in out):
+            continue
+        end = pos
+        for ins in diff._insns(img.read(pos, left), pos):
+            if ins.mnemonic == "int3":
+                break
+            end = ins.address + ins.size
+            if ins.mnemonic == "jmp" and re.fullmatch(r"0x[0-9a-f]+", ins.op_str):
+                t = int(ins.op_str, 16)
+                if t not in starts and not pos <= t < end:
+                    queue.append(t)
+            if end - pos >= left:
+                break
+        if end > pos:
+            out.append((pos, end - pos))
+            left -= end - pos
+    return out
+
+
 def compare(res, img, addr, size, obj, name):
     fn = obj.function(name)
     if fn is None:
         return {"score": 0.0, "exact": False, "error": "symbol not found"}
     code_c, relocs = fn
     code_o = img.read(addr, size)
-    to, mo = diff.tokens_original(code_o, addr, res.addr_token)
+    entry_jump = size > 6 and code_o[0] == 0xE9 and code_o[5] == 0xCC
+    if entry_jump:
+        to, mo = ["jmp body"], b""
+        for start, n in chunks(img, addr + 5 + int.from_bytes(code_o[1:5], "little", signed=True), size - 5):
+            t, m = diff.tokens_original(img.read(start, n), start, res.addr_token)
+            to += t
+            mo += bytes(m)
+    else:
+        to, mo = diff.tokens_original(code_o, addr, res.addr_token)
     tc, mc = diff.tokens_compiled(code_c, relocs, compiled_resolver(res, obj))
     s = diff.score(to, tc)
-    return {"score": round(s, 3), "exact": mo == mc and to == tc, "n_orig": len(to), "n_comp": len(tc),
+    return {"score": round(s, 3), "exact": not entry_jump and mo == mc and to == tc, "n_orig": len(to), "n_comp": len(tc),
             "size_comp": len(code_c)}
 
 
