@@ -573,6 +573,7 @@ impl Worker {
 
         let component = callees.and_then(|c| c.schedule.component_of(id));
         let t = fd_core::phase!("lift");
+        self.resolver.trailing_args = session.options().trailing_args;
         self.resolver.prepare(&self.graph, id, session.program(), session.abi(), callees);
         self.lift_function(session, callees, component);
         if let Some(callees) = callees {
@@ -973,6 +974,7 @@ impl Worker {
                 result_demand: demand.result,
                 weak_unread_void: session.keeps_unread_results() && !demand.slot_void,
                 extra_params: demand.extra_params,
+                trailing_args: session.options().trailing_args,
                 virtual_args: &virtual_args,
             },
             types: TypeContext {

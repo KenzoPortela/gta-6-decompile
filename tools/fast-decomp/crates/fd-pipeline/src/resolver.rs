@@ -521,6 +521,9 @@ pub(crate) struct ResolverBuffers {
     /// `pool`), sorted by target.
     opaque: Vec<(Va, Summary, u32, u32)>,
     pool: Vec<RegId>,
+    /// Lift the calls of functions with every integer argument position (`Options::trailing_args`):
+    /// what a call sets after its callee's list stays in the IR for the interface to show.
+    pub(crate) trailing_args: bool,
     /// What each (site, target, tail) calls: the lifter and the analysis ask about every site about a
     /// dozen times, and the answer takes two searches of program-wide tables. Valid for
     /// the function `prepare` ran for (its callees' summaries do not change while it is
@@ -592,7 +595,11 @@ impl ResolverBuffers {
             // The positions of the callee's list it does not read (an unused parameter below a
             // read one) are lifted too: what the caller sets there is shown (INTERFACE.md,
             // "Unread positions"), and nothing sound reads it.
-            ordered_reads(abi, summary.reads.union(summary.params.registers(abi)), &mut this.pool);
+            let mut lift = summary.reads.union(summary.params.registers(abi));
+            if this.trailing_args && abi.args_share_positions && !summary.params.variadic {
+                lift = lift.union(RegSet::from_regs(abi.int_args));
+            }
+            ordered_reads(abi, lift, &mut this.pool);
             this.direct.push((g, start, this.pool.len() as u32 - start));
             true
         };

@@ -56,6 +56,10 @@ pub struct Options {
     /// Frame objects whose address escapes reach up to the next escaping address
     /// (`fd_emit::EmitOptions::escaped_objects`): for text that is compiled again.
     pub escaped_objects: bool,
+    /// Win64 calls also pass the integer positions after the callee's list that the call sets
+    /// for it (`fd_analysis::interface::InterfaceContext::trailing_args`): for text that is
+    /// compiled again, where an identically folded callee has lost a parameter.
+    pub trailing_args: bool,
     /// The project whose names, types and comments the output shows (`docs/reference/PROJECT.md`),
     /// already read; else `project_dir`, read at open.
     pub project: Option<std::sync::Arc<fd_project::Project>>,

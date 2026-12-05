@@ -166,7 +166,7 @@ const COMMANDS: &[Command] = &[
     },
     Command {
         name: "export",
-        usage: "export FILE --out PATH [--single-file] [--name SUBSTR [--exact | --local]] [--verify] [--seeds N] [--addresses] [--no-demand] [--no-unthread] [--thunk-calls] [--escaped-objects] [--jobs N]",
+        usage: "export FILE --out PATH [--single-file] [--name SUBSTR [--exact | --local]] [--verify] [--seeds N] [--addresses] [--no-demand] [--no-unthread] [--thunk-calls] [--escaped-objects] [--trailing-args] [--jobs N]",
         about: "Decompiles every function. PATH is a directory receiving functions/<bucket>/<address>_<name>.c,\n\
                 index.tsv, diagnostics.tsv and fd_prelude.h; with --single-file PATH is one .c file\n\
                 holding every function in address order (fd_prelude.h is written next to it).\n\
@@ -176,7 +176,8 @@ const COMMANDS: &[Command] = &[
                 return demand (the second pass over the functions whose result the callers' use decides;\n\
                 only when every function is exported). --thunk-calls keeps calls of a function that only\n\
                 jumps to another on that function instead of its target, and --escaped-objects makes one\n\
-                object of the frame an escaping address may reach (both for recompiling the text).",
+                object of the frame an escaping address may reach, and --trailing-args passes the registers\n\
+                a call sets after its callee's parameters (all for recompiling the text).",
         flags: &[
             ("--out", true),
             ("--single-file", false),
@@ -190,6 +191,7 @@ const COMMANDS: &[Command] = &[
             NO_UNTHREAD,
             ("--thunk-calls", false),
             ("--escaped-objects", false),
+            ("--trailing-args", false),
             JOBS,
             PDB,
             NO_DEBUG,
@@ -554,6 +556,7 @@ impl Args {
             no_unthread: self.has("--no-unthread"),
             thunk_calls: self.has("--thunk-calls"),
             escaped_objects: self.has("--escaped-objects"),
+            trailing_args: self.has("--trailing-args"),
             pdb: self.value("--pdb").map(std::path::PathBuf::from),
             no_debug: self.has("--no-debug"),
             no_class_metadata: self.has("--no-class-metadata"),

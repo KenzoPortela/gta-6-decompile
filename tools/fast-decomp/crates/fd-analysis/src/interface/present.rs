@@ -825,6 +825,28 @@ fn call_args(
                 }
                 extra_passed = set;
             }
+            if ctx.trailing_args && abi.args_share_positions && extra == 0 && !shape.variadic && shape.stack_slots == 0 {
+                let ints = abi.int_args.len().min(16);
+                let positions = ints.min(abi.vec_args.len()).min(16 - ints);
+                let top = (0..positions)
+                    .rev()
+                    .find(|&p| shape.present & (1u16 << p | 1u16 << (ints + p)) != 0)
+                    .map_or(0, |p| p + 1);
+                for p in top..positions {
+                    let reg = abi.int_args[p];
+                    let Some(v) = snapshot_value(func, inst, reg) else { break };
+                    if is_clobber_of(func, v, reg)
+                        || !caller_sets(func, cfg, inst, v, reg, untouched, &s.use_count, &mut s.walk)
+                    {
+                        break;
+                    }
+                    reg_arg(reg, None, out);
+                    evidence = Evidence::Likely;
+                    if let Some(arg) = out.args.last_mut() {
+                        arg.unread = true;
+                    }
+                }
+            }
             for k in 0..u32::from(shape.stack_slots) {
                 let off = rab + i64::from(abi.shadow_space) + 8 * i64::from(k);
                 stack_arg(off, None, out);
