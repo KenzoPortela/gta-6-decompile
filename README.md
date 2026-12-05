@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.svg" width="160" alt=""></p>
 
-<h1 align="center">gta-6-decompile</h1>
+<h1 align="center">Grand Theft Auto VI: Decompile</h1>
 
 A matching decompilation of `game_scarlett_master.exe`, the Xbox Series build. Every function is turned into C that compiles, then compared instruction by instruction with the original.
 

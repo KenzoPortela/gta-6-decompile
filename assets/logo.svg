@@ -8,21 +8,21 @@
       <stop offset="1" stop-color="#fd8a3c"/>
     </linearGradient>
   </defs>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 30)">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(15.4 30) scale(0.94)">
     <g stroke="#1a0b2e" stroke-width="74">
-      <path d="M152 130 L70 238 L148 346"/>
-      <path d="M290 106 L222 368"/>
-      <path d="M366 130 L446 238 L370 346"/>
+      <path d="M158 124 L40 238 L154 352"/>
+      <path d="M282 128 L230 348"/>
+      <path d="M356 124 L472 238 L360 352"/>
     </g>
     <g stroke="#5b2fa3" stroke-width="56">
-      <path d="M152 130 L70 238 L148 346"/>
-      <path d="M290 106 L222 368"/>
-      <path d="M366 130 L446 238 L370 346"/>
+      <path d="M158 124 L40 238 L154 352"/>
+      <path d="M282 128 L230 348"/>
+      <path d="M356 124 L472 238 L360 352"/>
     </g>
     <g stroke="url(#sun)" stroke-width="36">
-      <path d="M152 130 L70 238 L148 346"/>
-      <path d="M290 106 L222 368"/>
-      <path d="M366 130 L446 238 L370 346"/>
+      <path d="M158 124 L40 238 L154 352"/>
+      <path d="M282 128 L230 348"/>
+      <path d="M356 124 L472 238 L360 352"/>
     </g>
   </g>
 </svg>
