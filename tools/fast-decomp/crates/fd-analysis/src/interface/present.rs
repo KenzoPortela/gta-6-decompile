@@ -2031,7 +2031,11 @@ fn decide_result(
             }
             // Where compilers drop the result nobody reads (`weak_unread_void` off): every caller
             // is known and none can read the register, so what is left there is no result.
-            ResultDemand::Unused if !ctx.weak_unread_void && !void_deletes(walk, dead) => {
+            ResultDemand::Unused
+                if !ctx.weak_unread_void
+                    && !returns_first_arg(func, cfg, abi, shape.reg)
+                    && !void_deletes(walk, dead) =>
+            {
                 by_demand = true;
                 shape =
                     ResultShape { kind: ResultKind::Void, evidence: Evidence::Likely, weak: false, ..shape };
@@ -2114,6 +2118,22 @@ enum SetForCaller {
 /// scratch value left behind), another constant with other uses (MSVC leaves a vtable's address
 /// in `rax` after storing it). Through block parameters (at most 64 values; beyond that the
 /// register counts as set, the rule before this one).
+fn returns_first_arg(func: &Function, cfg: &Cfg, abi: &AbiDesc, reg: Option<RegId>) -> bool {
+    let (Some(reg), Some(&first)) = (reg, abi.int_args.first()) else { return false };
+    let mut any = false;
+    for &block in cfg.rpo() {
+        let Some(term) = func.terminator(block) else { continue };
+        if func.op(term) != Op::Return {
+            continue;
+        }
+        match snapshot_value(func, term, reg) {
+            Some(v) if func.op(v) == Op::EntryReg && func.inst(v).reg() == first => any = true,
+            _ => return false,
+        }
+    }
+    any
+}
+
 fn set_for_the_caller(
     func: &Function,
     cfg: &Cfg,
