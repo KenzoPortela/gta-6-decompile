@@ -8,6 +8,8 @@ import pipeline
 
 ROOT = pipeline.ROOT
 LINE_RE = re.compile(r"^(?P<file>[^:\n]+):(?P<line>\d+):(?P<col>\d+):(?P<ranges>(?:\{\d+:\d+-\d+:\d+\})*):? (?P<kind>error|note): (?P<msg>.*)$", re.M)
+FIELD_TYPES = {"8": "uint8_t", "16": "uint16_u", "32": "uint32_u", "64": "uint64_u", "128": "uint128_u", "f32": "float_u", "f64": "double_u"}
+REGS_CALL = "((__regs_t (*)(FD_ANYARGS))"
 RANGE_RE = re.compile(r"\{(\d+):(\d+)-(\d+):(\d+)\}")
 WRAP = [
     re.compile(r"cannot initialize (?:a variable|return object|a parameter) of type '([^']+)'"),
@@ -180,6 +182,29 @@ def repair(path, src_root, rounds=12, cpp=True):
                 continue
             msg = d.group("msg")
             ranges = [tuple(int(x) for x in r) for r in RANGE_RE.findall(d.group("ranges"))]
+            m = re.match(r"no member named '(f0x([0-9a-f]+)_(8|16|32|64|128|f32|f64))' in ", msg)
+            if m:
+                at = offs[int(d.group("line")) - 1] + int(d.group("col")) - 1
+                if text.startswith(m.group(1), at):
+                    arrow = text[at - 2: at] == "->"
+                    dot = not arrow and text[at - 1: at] == "."
+                    base = operand_start(text, at - (3 if arrow else 2)) if arrow or dot else None
+                    if base is not None:
+                        obj = text[base: at - (2 if arrow else 1)]
+                        ptr = f"({obj})" if arrow else f"&({obj})"
+                        repl.append((base, at + len(m.group(1)), f"(*({FIELD_TYPES[m.group(3)]} *)((char *){ptr} + 0x{m.group(2)}))"))
+                continue
+            if "'__regs_t'" in msg and ranges and not msg.startswith("no viable conversion from returned"):
+                l1, c1, l2, c2 = ranges[-1] if msg.startswith("assigning") else ranges[0]
+                a, b = offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1
+                at = text.find(REGS_CALL, a, b)
+                if at >= 0:
+                    callee_end = matching(text, at)
+                    if callee_end is not None and text[callee_end + 1: callee_end + 2] == "(":
+                        close = matching(text, callee_end + 1)
+                        if close is not None:
+                            edits.append((at, close + 1, "((uint64_t)(", ").reg[0])"))
+                            continue
             to = None
             for w in WRAP:
                 m = w.search(msg)
