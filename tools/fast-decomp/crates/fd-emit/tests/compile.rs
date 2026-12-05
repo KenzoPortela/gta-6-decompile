@@ -1089,3 +1089,24 @@ fn helpers_inline_when_the_build_inlines_nothing_else() {
     let asm = String::from_utf8_lossy(&out.stdout);
     assert!(!asm.contains("call"), "{asm}");
 }
+
+#[test]
+fn float_bits_widen_to_a_vector_register() {
+    let clang = std::env::var("FD_CLANG").unwrap_or_else(|_| "clang".to_string());
+    let probe = Command::new(&clang).args(["--target=x86_64-pc-windows-msvc", "--version"]).output();
+    if !probe.is_ok_and(|o| o.status.success()) {
+        println!("no clang for x86-64: skipping");
+        return;
+    }
+    let dir = scratch_dir("float_bits_128");
+    let source = "#include \"fd_prelude.h\"\n\
+        uint128_t f(float a, double b) {\n    return as_u128(a) ^ as_u128(b) ^ u128(0x8000000080000000, 0x8000000080000000);\n}\n\
+        _Static_assert(sizeof(as_u128(1.0f)) == 16, \"\");\n";
+    std::fs::write(dir.join("bits.c"), source).unwrap();
+    let out = Command::new(&clang)
+        .current_dir(&dir)
+        .args(["--target=x86_64-pc-windows-msvc", "-march=znver2", "-Os", "-std=gnu17", "-c", "-o", "bits.obj", "bits.c"])
+        .output()
+        .unwrap();
+    assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
+}

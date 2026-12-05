@@ -144,6 +144,7 @@ impl Printer<'_> {
                     VarClass::Unsigned => Repr::Z,
                 },
                 Expr::FrameAddr(_) => Repr::P,
+                Expr::Call(effect) if float_import(input.names, &ast.effects[effect]) => Repr::F,
                 Expr::Call(effect) if untyped_import_call(input, &ast.effects[effect]) => Repr::P,
                 // `p + c` where `p`'s structure has a field at `c`: `&p->field`.
                 Expr::Op { op: Op::Add, args, .. } if field_at(ast, input, args).is_some() => Repr::P,
@@ -268,7 +269,11 @@ impl Printer<'_> {
             Sext,
             Func(&'static str, Option<Want>),
         }
-        let float_bits = if bits == 32 { "as_u32" } else { "as_u64" };
+        let float_bits = match bits {
+            32 => "as_u32",
+            64 => "as_u64",
+            _ => "as_u128",
+        };
         let conv = match (want, repr) {
             (Want::F, Repr::F) => Conv::None,
             (Want::F, Repr::Z) => Conv::Func(if bits == 32 { "as_f32" } else { "as_f64" }, None),
@@ -2348,6 +2353,24 @@ pub(crate) fn names_address(names: &dyn crate::Names, func: &fd_ir::Function, im
 /// A call of an import without a fact (see `Printer::untyped_import_call`).
 pub(crate) fn untyped_import_call(input: &crate::EmitInput<'_>, effect: &Effect) -> bool {
     untyped_import(input.names, effect)
+}
+
+/// C runtime math functions whose result is a `float` or a `double` in their C declaration.
+const FLOAT_IMPORTS: &[&str] = &[
+    "acos", "acosf", "asin", "asinf", "atan", "atan2", "atan2f", "atanf", "cbrt", "cbrtf", "ceil", "ceilf", "cos",
+    "cosf", "cosh", "coshf", "exp", "exp2", "exp2f", "expf", "expm1", "expm1f", "fabs", "fabsf", "floor", "floorf",
+    "fmod", "fmodf", "hypot", "hypotf", "ldexp", "ldexpf", "log", "log10", "log10f", "log1p", "log1pf", "log2",
+    "log2f", "logf", "modf", "modff", "nearbyint", "nearbyintf", "pow", "powf", "remainder", "remainderf", "rint",
+    "rintf", "round", "roundf", "sin", "sinf", "sinh", "sinhf", "sqrt", "sqrtf", "tan", "tanf", "tanh", "tanhf",
+    "trunc", "truncf",
+];
+
+/// A call of an import whose C declaration returns a `float` or a `double`.
+pub(crate) fn float_import(names: &dyn crate::Names, effect: &Effect) -> bool {
+    names
+            .import_at(effect.va)
+            .or_else(|| effect.direct.and_then(|va| names.import_name(va)))
+            .is_some_and(|name| FLOAT_IMPORTS.binary_search(&name).is_ok())
 }
 
 /// [`untyped_import_call`] from the resolver.
