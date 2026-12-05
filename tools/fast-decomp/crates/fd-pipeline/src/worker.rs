@@ -1235,7 +1235,11 @@ impl Worker {
             abi: session.abi(),
             facts: &facts,
             names: &names,
-            options: EmitOptions { addr_comments: options.addresses, ..EmitOptions::default() },
+            options: EmitOptions {
+                addr_comments: options.addresses,
+                escaped_objects: session.options().escaped_objects,
+                ..EmitOptions::default()
+            },
         };
         let (emit, checker, seeds, text) =
             (&mut self.emit, &mut self.ast_checker, &self.seeds, &mut self.text);

@@ -99,6 +99,10 @@ pub struct EmitOptions {
     /// Every block parameter keeps a variable of its own and every edge prints its copies
     /// (for debugging the emitter).
     pub no_coalesce: bool,
+    /// A frame address that escapes makes one object (a byte array) of everything from it up to
+    /// the next escaping address, the stack pointer at entry or a private range: the callee may
+    /// reach all of it (premise P8(c)), and a C compiler keeps the stores to it.
+    pub escaped_objects: bool,
 }
 
 /// Everything [`emit`] reads.

@@ -53,6 +53,9 @@ pub struct Options {
     /// Calls of a function that only jumps to another name that function, as the machine code
     /// does, instead of its target: for text that is compiled again and compared with the image.
     pub thunk_calls: bool,
+    /// Frame objects whose address escapes reach up to the next escaping address
+    /// (`fd_emit::EmitOptions::escaped_objects`): for text that is compiled again.
+    pub escaped_objects: bool,
     /// The project whose names, types and comments the output shows (`docs/reference/PROJECT.md`),
     /// already read; else `project_dir`, read at open.
     pub project: Option<std::sync::Arc<fd_project::Project>>,

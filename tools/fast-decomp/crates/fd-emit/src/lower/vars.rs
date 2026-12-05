@@ -640,6 +640,7 @@ impl Lower<'_, '_> {
                 }
             }
         }
+        let merge_escaped = self.opts.escaped_objects;
         let uses = &mut self.t.frame_uses;
         // Accesses and addresses inside a stack parameter print through its name (`a8`,
         // `(uint8_t *)&a8 + 1`): the parameter is its own object, of its declared width.
@@ -718,6 +719,43 @@ impl Lower<'_, '_> {
             }
             frame[index].size = (end - offset).clamp(1, 1 << 20) as u32;
         }
+        if merge_escaped {
+            let mut taken: Vec<i64> = uses.iter().filter(|item| item.size == 0).map(|item| item.offset).collect();
+            taken.dedup();
+            merge_escaped_objects(frame, &taken, private);
+        }
+    }
+}
+
+/// Merges the frame objects an escaping address may reach into the object it points into: from
+/// that object up to the next escaping address, the stack pointer at entry or a private range.
+fn merge_escaped_objects(frame: &mut Vec<FrameObject>, taken: &[i64], private: &[(i64, u32)]) {
+    for (k, &at) in taken.iter().enumerate() {
+        let Some(first) = frame
+            .iter()
+            .position(|o| o.param.is_none() && o.offset <= at && at < o.offset + i64::from(o.size.max(1)))
+        else {
+            continue;
+        };
+        let mut limit = taken.get(k + 1).copied().unwrap_or(i64::MAX);
+        if at < 0 {
+            limit = limit.min(0);
+        }
+        if let Some(&(start, _)) = private.get(private.partition_point(|&(start, _)| start <= at)) {
+            limit = limit.min(start);
+        }
+        let mut last = first;
+        while last + 1 < frame.len() && frame[last + 1].param.is_none() && frame[last + 1].offset < limit {
+            last += 1;
+        }
+        if last == first {
+            continue;
+        }
+        let end = frame[first..=last].iter().map(|o| o.offset + i64::from(o.size)).max().unwrap_or(0);
+        let start = frame[first].offset;
+        frame[first].size = (end - start).clamp(1, 1 << 20) as u32;
+        frame[first].scalar = false;
+        frame.drain(first + 1..=last);
     }
 }
 
