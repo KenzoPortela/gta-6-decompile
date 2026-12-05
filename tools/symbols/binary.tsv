@@ -1,0 +1,51 @@
+key	value	status	evidence
+image_base	0x140000000	confirmed	PE optional header
+machine	0x8664	confirmed	PE file header
+timestamp	0x6af783d4	confirmed	PE file header
+rich_header	absent	confirmed	PE DOS stub
+pdb_path	X:/americas/src/sub_story/game/vs_project/Gaming.Xbox.Scarlett.x64/Build/master/game_scarlett_master.pdb	confirmed	debug directory CodeView RSDS
+pdb_guid_age	2A6912BAEB4F427F4C4C44205044422E1/1	confirmed	debug directory CodeView RSDS
+xbld	_xbld_edition_name=GRDK,April 2025 GRDK Update 2	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_full_productbuild=GRDK,10.0.26100.4061	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_sdktype=GRDK,250402	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_mscver=GRDK,clang.19.1.7_rsg-llvm (RSG-LLVM 0.0.55  38d77e1a105689927299505b962d32afb4119980)	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_build=GRDK,0x65F40FDD	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_name=GXDK,April 2025 GXDK Update 2	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_full_productbuild=GXDK,10.0.26100.4061	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_sdktype=GXDK,250402	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_mscver=GXDK,clang.19.1.7_rsg-llvm (RSG-LLVM 0.0.55  38d77e1a105689927299505b962d32afb4119980)	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_build=GXDK,0x65F40FDD	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_name=GRDK,April 2026 GRDK Update 1	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_full_productbuild=GRDK,10.0.26100.7839	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_sdktype=GRDK,260401	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_mscver=GRDK,clang.19.1.7_rsg-llvm (RSG-LLVM 0.0.105  fe0093d9cc5ad9d4f845af1c49b06dda2fb8ce61)	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_build=GRDK,0x65F41E9F	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_name=GRDK,April 2026 GRDK Update 5	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_full_productbuild=GRDK,10.0.26100.7901	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_sdktype=GRDK,260405	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_mscver=GRDK,clang.19.1.7_rsg-llvm (RSG-LLVM 0.0.105  fe0093d9cc5ad9d4f845af1c49b06dda2fb8ce61)	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_build=GRDK,0x65F41EDD	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_name=GXDK,April 2026 GXDK Update 5	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_full_productbuild=GXDK,10.0.26100.7901	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_sdktype=GXDK,260405	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_mscver=GXDK,clang.19.1.7_rsg-llvm (RSG-LLVM 0.0.105  fe0093d9cc5ad9d4f845af1c49b06dda2fb8ce61)	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_build=GXDK,0x65F41EDD	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_clientbldtype=GXDK,profile	confirmed	.xbld section at 0x14af40000
+xbld	_xbld_edition_name=GRDK,October 2025 GRDK	confirmed	.xbld section at 0x14b06c000
+xbld	_xbld_edition_full_productbuild=GRDK,10.0.26100.6151	confirmed	.xbld section at 0x14b06c000
+xbld	_xbld_edition_sdktype=GRDK,251000	confirmed	.xbld section at 0x14b06c000
+xbld	_xbld_edition_mscver=GRDK,192930159.0	confirmed	.xbld section at 0x14b06c000
+xbld	_xbld_edition_build=GRDK,0x65F41807	confirmed	.xbld section at 0x14b06c000
+linker	unknown	inferred	RSDS/debug records
+compiler	clang 19.1.7 (RSG-LLVM 0.0.105)	confirmed	.xbld build record
+target_cpu	znver2 (AVX2, FMA, BMI1/2, F16C, MOVBE)	inferred	instruction set used in .text
+section	.text 0x140001000 0x5f3f966	confirmed	PE section table
+section	.rdata 0x145f41000 0x8a0c0c	confirmed	PE section table
+section	.data 0x1467e2000 0x43ec398	confirmed	PE section table
+section	.pdata 0x14abcf000 0x36cbac	confirmed	PE section table
+section	.retplne 0x14af3c000 0xe4	confirmed	PE section table
+section	.tls 0x14af3d000 0x1481	confirmed	PE section table
+section	.voltbl 0x14af3f000 0x724	confirmed	PE section table
+section	.xbld 0x14af40000 0x6b9	confirmed	PE section table
+section	.reloc 0x14af41000 0x12a350	confirmed	PE section table
+section	.xbld 0x14b06c000 0xdc	confirmed	PE section table

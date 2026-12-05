@@ -1,0 +1,634 @@
+string	kind	text	functions
+0x145f430d8	assert-or-error	unknown error	std__System_error_category__vf2
+0x1467781ef	format	~HC_0x%08x~	sub_140c3fa80
+0x1467781f2	format	_0x%08x~	sub_144042910
+0x146778204	format	~fo|$font7~%s~fo~	sub_1444ef240
+0x14677821a	format	~strike~%s~strike~	sub_144c1eed0
+0x14677822d	format	~%d~	sub_141561fb0
+0x146778334	format	{%s}	sub_1420a1a30,sub_142439610
+0x146778a88	format	%s\\%llx	sub_1443d2b80
+0x146778a8b	format	%llx	sub_1443d2b80
+0x146778b2a	format	gamepad_icons%s.gfx	class_1462f3380__vf1
+0x146778c5d	format	screenShadow%s.opacitymax	sub_1415eaf50
+0x146778c77	format	screenshadow%s.numsamplesmax	sub_1415eaf50
+0x146778c94	format	screenshadow%s.raylengthmax	sub_1415eaf50
+0x146778d6c	format	%08x%08x%08x	sub_143ecccb0
+0x146778d79	format	%s%s0x%08x	sub_140bb7810
+0x146778d84	format	Pr0x%08x	sub_141ab1ff0
+0x146778d8d	format	HC_0x%08x	sub_141b713d0
+0x146778d97	format	%s 0x%08x	class_146397840__vf10,class_1466220f0__vf10
+0x146778da1	format	, State Machine = 0x%08x	class_1461a9480__vf22
+0x146778db3	format	0x%08x	sub_140715760,sub_1409ea990,sub_1418abf60,sub_1420098c0,sub_1420ac140,sub_14220d160,sub_143df9200,class_146550150__vf5,sub_14405dbf0,sub_14406c9a0,class_1465a0ad0__vf68,sub_145b6d2e0
+0x146778dba	format	memory:$%p,%d,%d:%08x	sub_141ca18e0
+0x146778dd0	format	00000000-0000-0000-0000-0000%08x	sub_145b1c9c0
+0x146778df1	format	ms-xbl-%08x	sub_145c8f8c0
+0x146778df8	format	%08x	sub_143df4810
+0x146778dfd	format	0x%016I64x	sub_1412aa720,sub_1413a77c0,class_1465501c0__vf5,sub_143e07bc0,class_1465a0ad0__vf68,sub_145338020
+0x146778e08	format	%f#0x%I64x	sub_1440607f0
+0x146778e0b	format	0x%I64x	sub_1409ea990,sub_141078010,sub_1441e9300,sub_144da79f0
+0x146778e13	format	--------------------%I64x	sub_143ec4aa0
+0x146778e2d	format	0x%04x	sub_1409ea990
+0x146778e34	format	%08x-%04x-%04x	class_14667b160__vf31
+0x146778eb3	format	0x%02x	sub_1409ea990
+0x146778eba	format	%%%02x	sub_1422192b0
+0x146778ebc	format	%02x	sub_1441e9240
+0x146778ed3	format+error	ALERT_ERROR_SUPPORT_0x%x	sub_142208990
+0x146778ee7	format	0x%x	sub_141d6ff00,sub_145a77f30,sub_145df04d0
+0x1467796d5	format	,\\\"SpStoryId\\\":%I64u	sub_143dd1cd0
+0x1467796e8	format	%I64u.%I64u.%I64u	sub_145c8ece0
+0x1467796fa	format	bytes=%I64u-%I64u	sub_1441df8e0
+0x146779706	format	%I64u	sub_1404e3b90,sub_14059d840,sub_1418410e0,sub_1418af1a0,sub_14195fb00,sub_141d275c0,class_14654cc20__vf6,sub_143dbd550,sub_143dc6270,sub_143dff0a0,sub_143ebe640,sub_143ebe6a0,class_1465a1e20__vf2,sub_144073cc0,sub_144d01db0,sub_145924df0,sub_145db2520
+0x14677970c	format	%02u:%02u.%03u	sub_143d9a1c0
+0x14677971b	format	%u%s%02u	sub_14375cfb0
+0x146779724	format	%X_%02u	sub_1412b7bf0
+0x14677972c	format	RADIO_STATIONS_%02u	sub_141dff060
+0x146779740	format	AMB_SEQUENCED_%02u	sub_145bfd990
+0x14677974d	format	_%02u	sub_141f7f4f0
+0x146779753	format	%02u:%02u:%02u	sub_1428952c0,sub_143d9a240
+0x146779758	format	%02u:%02u	sub_1428952c0
+0x146779762	format	Subrender:%02u	sub_1443c38a0
+0x146779771	format	%02u:%02u.%02u	sub_143d9a1c0
+0x14677977b	format	%02u	sub_1428952c0
+0x146779780	format	%s%.2u	sub_14375cca0
+0x146779787	format	:gen%u	sub_141a42f00,sub_141a75cd0,sub_14580f960,sub_145821ae0
+0x14677978e	format	overlay_%u	sub_145a06080
+0x146779799	format	%llu_%llu_%u_%u_%u	sub_145064d90
+0x1467797ac	format	%u_%u_%u_%u_%u	sub_1401a0850
+0x1467797af	format	%u_%u_%u_%u	sub_1401a0950
+0x1467797b5	format	%u_%u	sub_1425ad370,sub_145e95e30
+0x1467797bb	format	mt_%u	sub_142a60a20
+0x1467797c1	format	%.*s_%u	sub_142449c80
+0x1467797c9	format	%s_%u	sub_142756f00,sub_145b5a5e0,sub_145cdef60
+0x1467797cf	format	bink_%u	sub_14086a0c0
+0x1467797d7	format	particle_%u	class_1461a45f0__vf59
+0x1467797e3	format	AMBIENT_%u	sub_1420371a0
+0x1467797ee	format	DAY_OF_MONTH_%u	sub_14375db40
+0x1467797fe	format	SOUND_%u	sub_140b50f20,sub_140b52f40,sub_140b53aa0
+0x146779807	format	%sS=%u	sub_143dd1cd0
+0x14677980e	format	%08x:%u	sub_1441e9d40
+0x146779816	format	G=%u:%u	sub_143dd1cd0
+0x14677981e	format	0x%I64x:0x%x:%u:%u	sub_141f67b00
+0x146779831	format	%u:%u:%u	sub_143dce020
+0x14677983a	format	@lookup:%u	sub_141352310
+0x146779845	format	@lookup64:%u	sub_141352310
+0x146779852	format	,\\\"GameMode\\\":%u	sub_143dd1cd0
+0x146779861	format	%u.%u.%u.%u	sub_141b0bdc0,sub_145811af0
+0x14677986d	format	%u'%u	sub_142465540
+0x146779873	format	%I64d %u	sub_143dad9a0
+0x14677987c	format	%I64X %u	sub_143dad9a0
+0x146779885	format	%s%s/config/chunklist.txt	sub_1410f2eb0,sub_1423fe0a0
+0x146779d75	assert-or-error	assert	sub_145df3130
+0x146779f53	assert-or-error	invalid hash bucket count	sub_140087d10,sub_140974ca0,sub_142477a90,sub_14248e070,sub_14248f510
+0x14677a23a	assert-or-error	UncaughtErrorEvent	sub_144d62910
+0x14677a24d	assert-or-error	flash.events.IOErrorEvent	class_14673ec20__vf26,sub_144d88490
+0x14677a25a	assert-or-error	IOErrorEvent	sub_144d6df50
+0x14677a25c	assert-or-error	ErrorEvent	sub_144d714a0
+0x14677a3d8	assert-or-error	invalid stof argument	sub_145de0ca0
+0x14677a3ee	assert-or-error	InvalidArgument	class_14654bb60__vf28,sub_143dce5d0
+0x14677a52c	format	platform:/levels/%s/navmeshes/navmeshes_swaps.zmt	sub_14275f870
+0x14677a93d	assert-or-error	invalid literal/lengths set	sub_145532220
+0x14677a959	assert-or-error	invalid code lengths set	sub_145532220
+0x14677a98b	assert-or-error	invalid distances set	sub_145532220
+0x14677acc2	format	%p_StrikethroughObject	sub_1422b88f0
+0x14677aefa	assert-or-error	invalid bit length repeat	sub_145532220
+0x14677af34	format	%s%016I64x.dat	sub_145df26f0
+0x14677af43	format	%s%s/config/%s.dat	sub_1410f2eb0
+0x14677af96	format	%s%saudioconfig.dat	sub_1425a4e10
+0x14677b28a	assert-or-error	flash.events.UncaughtErrorEvents	class_14673a110__ctor,class_146739d90__ctor
+0x14677b56b	format	terrain.detail[%i].roughness	sub_1415eee50
+0x14677b588	format	ped.detail%s[%d].roughness	sub_1457896a0
+0x14677bd95	assert-or-error	InvalidCredentials	sub_143dce5d0
+0x14677bde7	format	ped.light%d.direction.basedaxis	sub_145788ee0
+0x14677be3c	assert-or-error	invalid stored block lengths	sub_145532220
+0x14677bf1b	format	%sSettings	sub_145a924e0
+0x14677c302	format	Compute Shadow Reveal: %s Tiles	sub_141116b90
+0x14677c39c	assert-or-error	tunables	sub_143eca2a0
+0x14677c3a5	assert-or-error	Player Tunables	class_1462f7cc0__ctor
+0x14677c3b5	assert-or-error	Dancing Tunables	class_1463aeee0__ctor
+0x14677c3bd	assert-or-error	Tunables	sub_141b56690
+0x14677c9d3	format	%s%u%s	sub_14259fbc0
+0x14677c9da	format	MONTH_%u%s	sub_14375d230
+0x14677c9e0	format	%u%s	sub_14375cd10
+0x14677c9e5	format	%s%s%s%s%s	sub_1428952c0
+0x14677c9f0	format	%s://%s%s%s%s	sub_141de8eb0,sub_1459bad60
+0x14677c9fe	format	gfxfontlib_%s%s	sub_145a7e7b0
+0x14677ca0e	format	%s://%s%s	sub_142218e50
+0x14677ca1b	format	%s%s	sub_14003ba90,sub_14186d840,sub_141beba30,sub_141dec9c0,sub_1422e2890,sub_14259fbc0,sub_142757320,sub_142757bc0,sub_142758210,sub_1427590a0,sub_142759e60,sub_14275ad20,sub_1428cafc0,sub_1428d25b0,sub_142e7ebd0,sub_14375cd10,sub_143da5720,sub_143dce020,sub_1441db430,class_1465fc0b0__vf2,sub_1458d7840,class_1461ffe40__vf4,sub_145a4ca80
+0x14677ca20	format	FastArrayMip%dOutputTexture%s	sub_140cc01c0
+0x14677ca3e	format	FastMip%dOutputTexture%s	sub_140cc01c0
+0x14677ca57	format	%s %02d%s	sub_14375d090
+0x14677ca61	format	%s%d%s	class_1465210e0__vf5
+0x14677ca68	format	%s.%d%s	sub_1422e2890
+0x14677ca70	format	SfxLoudness_VolOffsetMax_%s	class_14631e2b0__vf2
+0x14677ca8c	format	SfxMusicLoudness_HpfScaleMax_%s	class_14631e2b0__vf2
+0x14677caac	format	SfxLoudness_VolumeCurveScaleMax_%s	class_14631e2b0__vf2
+0x14677cacf	format	ShoreLineList_%s	sub_1402a5270
+0x14677cae0	format	SfxLoudness_To_VolOffset_%s	class_14631e2b0__vf2
+0x14677cafc	format	minimap_%s_%s	sub_14168bd30
+0x14677cb0a	format	%s/%s_%s	sub_143241e80
+0x14677cb0d	format	%s_%s	sub_14245a1a0,sub_142749a90
+0x14677cb13	format	Slider_%s	class_146387380__vf4,class_146387200__vf4
+0x14677cb1d	format	SfxLoudness_VolOffsetMin_%s	class_14631e2b0__vf2
+0x14677cb39	format	SfxMusicLoudness_HpfScaleMin_%s	class_14631e2b0__vf2
+0x14677cb59	format	SfxLoudness_VolumeCurveScaleMin_%s	class_14631e2b0__vf2
+0x14677cb7c	format	%s_lod_%03i_%s	sub_1413fa7b0
+0x14677cb8b	format	Sfx_Loudness_To_Speech_VolumeCurveScale_%s	class_14631e2b0__vf2
+0x14677cbb6	format	SFX_MUSIC_Loudness_To_Speech_HPF_Scale_%s	class_14631e2b0__vf2
+0x14677cbe0	format	EMITTER_INSTANCE_SETTINGS_LIST_%s	sub_1402a5270
+0x14677cc02	format	AMBIENT_ZONE_LIST_%s	sub_1402a5270
+0x14677cc17	format	SFX_LOUDNESS_TO_SPEECH_VOL_OFFSET_%s	class_14631e2b0__vf2
+0x14677cc3c	format	fwuiMapInstanceTXD_%s	sub_142a6f010
+0x14677cc52	format	AMBIENCE_BANK_MAP_AUTOGENERATED_%s	sub_1402a5270
+0x14677cc79	format	multipart/form-data; boundary=%s	sub_143ec4aa0
+0x14677cc9a	format	%u=%s	sub_143dd1cd0
+0x14677cca0	format	&playerTicket=%s	sub_143dd5490
+0x14677ccb1	format	&scAuthLinkToken=%s	sub_143dd5490
+0x14677ccc5	format	https://support.rockstargames.com/ingame-msg?code=0x%x&redirect_lang=%s&platform=%s	sub_1422089d0
+0x14677cd19	format	&lang=%s	sub_143dd5490
+0x14677cd22	format	&mode=%s	sub_143dd5490
+0x14677cd2b	format	?cid=%s	sub_143dd5490
+0x14677cd33	format	&machineId=%s	sub_143dd5490
+0x14677cd41	format	americas://%s/startContent?MODE=%s	sub_142afd3e0
+0x14677cd64	format	B=%s	sub_143dd1cd0
+0x14677cd6d	format	memory:$%p,%d,%d:%s	sub_1414e7eb0
+0x14677cd81	format	%s%s/%s	sub_143da66f0
+0x14677cd89	format	/members/%s/%s	sub_14026a1b0
+0x14677cd98	format	secure/%s/%s	sub_143ebd2a0
+0x14677cd9f	format	%s/%s	sub_142757ec0,sub_142759e60,class_1462fcaa0__vf36,sub_1428d2200,sub_1428d23f0,sub_1428d24b0,sub_143ebf7b0,sub_1441e9160,sub_145a4ca80
+0x14677cda5	format	%sconfig/%s	sub_141df7c00
+0x14677cdb1	format	common:/%s	sub_1422f1bc0
+0x14677cdbc	format	https://%s	sub_143ebde80,sub_143ebe2c0,sub_145bc67b0
+0x14677cdc7	format	%s.relay.%s	sub_1441eec70
+0x14677cdd3	format	peddirt.rate.%s.max.%s	sub_1415efd90
+0x14677cdea	format	skindirt.%s	sub_1415efd90
+0x14677cdf6	format	clothdirt.%s	sub_1415efd90
+0x14677ce03	format	hidedirt.%s	sub_1415efd90
+0x14677ce0f	format	%s%s.%s	sub_143a8d130
+0x14677ce17	format	sc/msg/%s/%s.%s	sub_14323ba20
+0x14677ce27	format	%sdata/tune/%s.%s	sub_1433b6800
+0x14677ce39	format	platform:/%s.%s	sub_1422f1bc0
+0x14677ce49	format	peddirt.rate.%s.%s	sub_1415efd90
+0x14677ce5c	format	peddirt.change.%s.%s	sub_1415efd90
+0x14677ce6b	format	%s.%s	sub_141666130,sub_14168bd30,sub_141957040,sub_141b158c0,sub_141b19640,sub_141d02080,sub_141d02160,sub_141e32920,sub_142237480,sub_1422a3910,sub_14230f100,sub_14231dc70,sub_1427efe60,sub_142a71b00,sub_142a7ee10,sub_142a86710,sub_142a88530,sub_142bc1ef0,sub_142bc8420,sub_142bce5c0,sub_142bf19f0,sub_142c8c530,sub_1431df2c0,sub_143339340,sub_1435551e0,sub_143a6a520,sub_143dcd910,sub_143ebcf90,sub_144034490,sub_144043ed0,sub_145545b50,sub_14554c5c0,(+10)
+0x14677ce71	format	peddirt.mountedModifier.%s	sub_1415efd90
+0x14677ce8c	format	peddirt.rate.%s.min.%s	sub_1415efd90
+0x14677cea3	format	%s-%s	sub_141a75f00,sub_143dd3fa0
+0x14677cea9	format	%s,%s,%s	sub_1441ee140
+0x14677ceb6	format	~HC_0x%08x~%s:~s~ %s	sub_1427f7a70
+0x14677cecb	format	%u %s %u %s	sub_143757420
+0x14677ced1	format	%u %s	sub_143757420,sub_1437578d0
+0x14677ced7	format	%s %s	sub_142895270,sub_14359c170,sub_14375cd10
+0x14677cedd	format	Can't open %s	class_14663e450__vf36,class_14663e450__vf37,class_14663e450__vf38
+0x14677ceeb	format+error	Error reading %s	sub_144d87fe0
+0x14677cefc	format	%.2f %s	sub_14375c810,sub_14375c900,sub_14375cbd0,sub_143db9310
+0x14677cf04	format	%.*f %s	sub_142387be0,sub_143757360
+0x14677cf0c	format	%f %s	sub_145af8c90
+0x14677cf12	format	%02d:%02d %s	sub_145af8c90
+0x14677cf1f	format	%d:%02d %s	sub_14100bf10
+0x14677cf2a	format	%d %s	sub_140b854d0,sub_14375ca10
+0x14677cf30	format	CancellationTokenSource ID: 0x%08x, IsCancellationRequested: %s, Bitset: %s	sub_143df4810
+0x14677cf7c	format	%s: %s	sub_142a90df0
+0x14677cf83	format	Stochastic Reflections Upscale - %s	sub_143596520
+0x14677cfa7	format	\\n%s	sub_14220d160,sub_1427d8370
+0x14677d27b	assert-or-error	/console/complete/error	sub_143d9fcc0
+0x14677d293	assert-or-error	buffer error	sub_140015a90
+0x14677d2a0	assert-or-error	stream error	sub_140015a90
+0x14677d2a7	assert-or-error	error	sub_144d62910,class_14663e7d0__ctor_45
+0x14677d310	assert-or-error	ArgumentError	sub_1445e86e0
+0x14677d31e	assert-or-error	uncaughtError	class_14663e7d0__ctor_25,class_146741b60__ctor
+0x14677d32c	assert-or-error	ioError	class_14663e7d0__ctor_41,sub_144d88080,sub_144d88490,sub_145e57da0
+0x14677d35a	assert-or-error	SystemError	sub_143dce5d0
+0x14677d3c8	assert-or-error	flash.errors.EOFError	sub_144d29990
+0x14677d3de	assert-or-error	Unknown Error	sub_142213f90
+0x14677d3e6	assert-or-error	Error	sub_143da69d0,sub_143dcd490
+0x14677deba	format	RTM[%d]-Spatial Streamer	class_146202da0__vf7
+0x14677e458	format	%s.%ctdup	sub_14582c370
+0x14677e7c2	format	fwuiObjectBase%p	sub_142a2e6d0
+0x14677e7d3	format	navHandler_%p	sub_14232fc40
+0x14677e7e1	format	growbuffer:%p	sub_140c017e0
+0x14677e99d	format	%s_lo	class_1463df690__vf4,sub_1437711b0
+0x14677ed81	format	%sCommon	sub_141bd3030,sub_1425abc60,sub_1425abd90
+0x14677f4cd	format	b_%i_region	sub_14052f920
+0x14677f530	format	screenShadow%s.opacitymin	sub_1415eaf50
+0x14677f54a	format	screenshadow%s.numsamplesmin	sub_1415eaf50
+0x14677f567	format	screenshadow%s.raylengthmin	sub_1415eaf50
+0x14677f88d	format	Stem_%02d_RightPan	sub_1420f6450
+0x14677f8a0	format	Stem_%02d_LeftPan	sub_1420f6450
+0x14677f8f0	format	%I64u%n	sub_143dca020
+0x14677f8f8	format	%u.%u.%u.%u%n	sub_141b0bdc0
+0x14677f906	format	%f%f%f%f%f%f%n	sub_1423130a0
+0x14677f90a	format	%f%f%f%f%n	sub_1423130a0
+0x14677f915	format	%f%f%f%d%d%f%f%n	sub_1423130a0
+0x14677f91f	format	%f%f%n	sub_1423130a0
+0x14677f921	format	%f%n	sub_1423130a0
+0x14677f926	format	 %1[MmLlVvHhCcSsQqTtAaZz]%n	sub_1423130a0
+0x14677fab6	format	%s-%s.ros.rockstargames.com	sub_141a75fa0
+0x14677fab9	format	%s.ros.rockstargames.com	sub_141a75fa0
+0x14677fad2	format	%s.scauth.rockstargames.com	sub_143d9fe20
+0x14677fb06	format	%c%02d_%c%02d_lod_nm	sub_1400b7ed0
+0x14677fb1b	format	%c%02d_%c%02d_nm	sub_1400b7ed0
+0x14677fd58	assert-or-error	tunablePool	sub_143eca4a0
+0x14677fd6c	format	common:/data/levels/%s/dlclist.xml	sub_141e19350
+0x14677fd8f	format	legal/%s/%s_%s.xml	sub_1432414d0
+0x1467804aa	format	%s/%s.msk	class_146202de0__vf7
+0x1467804ec	format	%s_grass_mask	sub_1413fa7b0
+0x146780510	format	%p_mask	class_146311fe0__vf59,class_146311690__vf59
+0x146780523	format	%p_%p_AdornmentMask	class_1461b37c0__vf8
+0x14678061b	format	%d_Network	sub_14205b870,sub_1437ebc10
+0x1467806b7	format	%s.bik	sub_14188eaa0,sub_141946480
+0x146780827	assert-or-error	invalid distance too far back	sub_145532220,sub_1455339f0
+0x1467808a0	format	%I64i	sub_14221c650
+0x1467808a6	format	navmeshes_manifest%i	sub_141c0a4c0
+0x1467808bb	format	spatial_manifest%i	sub_141c0a660
+0x1467808ce	format	%u_%i	sub_14184f100
+0x1467808d4	format	ElevatorManager Dest_%i	sub_1418d9ea0
+0x1467808ec	format	%s_%i	class_14619a940__vf14
+0x1467808f2	format	%i_%i	sub_142240da0,sub_143a16260
+0x1467808f8	format	b_%i	sub_140b1fa40,sub_14230f320,sub_1452f2b30
+0x1467808fd	format	%s:%i	sub_1425785c0,sub_145a29a40
+0x146780903	format	PathBound %i:%i	sub_1419f0ba0
+0x146780997	format	skindirt.%s.booststrength	sub_1415efd90
+0x1467809b1	format	clothdirt.%s.booststrength	sub_1415efd90
+0x1467809cc	format	hidedirt.%s.booststrength	sub_1415efd90
+0x1467809e6	format	skindirt.%s.corpsestrength	sub_1415efd90
+0x146780a01	format	clothdirt.%s.corpsestrength	sub_1415efd90
+0x146780a1d	format	hidedirt.%s.corpsestrength	sub_1415efd90
+0x146780a38	format	skindirt.%s.basestrength	sub_1415efd90
+0x146780a51	format	clothdirt.%s.basestrength	sub_1415efd90
+0x146780a6b	format	hidedirt.%s.basestrength	sub_1415efd90
+0x14678144f	format	%#.9g	sub_14135c0f0,class_1465a1d00__vf2,sub_144da7fb0
+0x146781455	format	%#.17g	sub_141d275c0,class_1465a1e50__vf2,sub_144073ed0,sub_144da7fb0
+0x14678147e	format	%%0%u.%uf	sub_1416e7750
+0x1467814a5	format	%s.rpf	sub_143339340
+0x1467814e3	format	screenShadow%s.translucentcutoff	sub_1415eaf50
+0x146781523	format	screenShadow%s.cutoff	sub_1415eaf50
+0x146781539	format	Stem_%02d_RightNotchCutoff	sub_1420f6450
+0x146781554	format	Stem_%02d_LeftNotchCutoff	sub_1420f6450
+0x14678159b	format	Stem_%02d_RightLPFCutoff	sub_1420f6450
+0x1467815b4	format	Stem_%02d_LeftLPFCutoff	sub_1420f6450
+0x1467815cc	format	Stem_%02d_RightHPFCutoff	sub_1420f6450
+0x1467815e5	format	Stem_%02d_LeftHPFCutoff	sub_1420f6450
+0x1467816d5	format	%.5f	sub_1404e3510,sub_1428d53d0,class_14654cc20__vf6
+0x1467816da	format	%s %.2f	sub_143db9310
+0x1467816dd	format	%.2f	sub_14295d870,sub_14295dbe0,sub_14375cd10,sub_14375cfb0
+0x1467816e2	format	%5.1f	sub_140cabe40
+0x1467816e8	format	%u_%.1f_%.1f	sub_144c3cd10
+0x1467816f5	format	%.0f	sub_14295d870,sub_14295dbe0
+0x1467816ff	format	%f,%f,%f	sub_14221c650
+0x146781708	format	%s %f	class_1463977c0__vf10,class_1466ceab0__vf10
+0x14678170e	format	%f\\t%f	sub_1412d9470
+0x146781727	assert-or-error	invalid window size	sub_145532220
+0x146781d20	assert-or-error	ros.ticket.invalidate	sub_143da0f70,sub_145bae6d0
+0x146781d96	assert-or-error	Invalid Date	sub_144d35470
+0x1467823c5	assert-or-error	invalid block type	sub_145532220
+0x1467823d8	assert-or-error	Invalid Namespace type	sub_1445edaa0
+0x1467828f3	format	Stem_%02d_RightVolume	sub_1420f6450
+0x146782909	format	Stem_%02d_LeftVolume	sub_1420f6450
+0x146782bdb	assert-or-error	Invalid Name	sub_145972b50
+0x146783048	format	%s%u%s.nametable	sub_1425a08f0
+0x146783710	assert-or-error	invalid literal/length code	sub_145532220,sub_1455339f0
+0x14678372c	assert-or-error	invalid distance code	sub_145532220,sub_1455339f0
+0x146784618	assert-or-error	Invalid	sub_143da0fe0
+0x1467848ff	assert-or-error	AuthenticationFailed	sub_143da5aa0,class_14654e580__vf28,class_14654e360__vf28,sub_143dce5d0,class_14654c440__vf28
+0x146784bff	assert-or-error	Crack types failed to load	sub_144ba5130
+0x146784dea	format	%u=%I64d	sub_143dd1cd0
+0x146784df3	format	,\\\"BaseTs\\\":%I64d	sub_143dd1cd0
+0x146784e03	format	\\\"Ts\\\":%I64d	sub_143dd1cd0
+0x146784e0e	format	,\\\"PlSesId\\\":%I64d	sub_143dd1cd0
+0x146784e1f	format	,%s,%I64d	sub_1441ee140
+0x146784e29	format	%s %I64d	sub_143da1060
+0x146784e2c	format	%I64d	sub_1404e5360,sub_140c3fa80,sub_141d275c0,sub_1423114d0,class_14654cc20__vf6,sub_143dad9a0,sub_143dc9690,sub_143dff350,sub_143ebe6a0,sub_143ecd610,sub_143ecd660,class_146598840__vf6,sub_1440682c0,class_1465a1e20__vf2,sub_144073cc0,sub_144d01d60,sub_144da79f0,sub_14592bfd0,sub_145db24e0
+0x146784e32	format	%s%04d	sub_142895850
+0x146784e39	format	%02d:%02d:%02d:%03d	class_1461ae860__vf6
+0x146784e4d	format	%d:%02d:%02d:%03d	class_1461ae860__vf6
+0x146784e5f	format	%02d:%02d.%03d	class_1461ae860__vf6
+0x146784e6e	format	%d:%02d.%03d	class_1461ae860__vf6
+0x146784e75	format	.%03d	sub_143dfce20
+0x146784e7b	format	%.4d-%.2d-%.2d %.2d:%.2d:%.2d.%.3d	sub_1458f3b30
+0x146784e9e	format	_d%02d	sub_1417f6820
+0x146784ea5	format	%c%02d%c%02d	sub_14168c1d0
+0x146784eb2	format	%s_%02d	sub_142858440
+0x146784eba	format	%X_%02d	sub_142a9d2e0
+0x146784ec2	format	DYNAMIC_OUTFIT_%02d	sub_140fb65a0
+0x146784ed6	format	MUSIC_SESSION_%02d	class_146627820__vf2
+0x146784ee9	format	SPEECH_VOCALIZATIONS_BANK_BREATHING_%02d	sub_142aaafa0
+0x146784f12	format	SPEECH_VOCALIZATIONS_BANK_GENERIC_%02d	sub_142aaafa0
+0x146784f39	format	SPEECH_VOCALIZATIONS_BANK_SPECIFIC_%02d	sub_142aaafa0
+0x146784f5b	format	_%02d	sub_140367930,sub_1443d2b80
+0x146784f61	format	%s_%02d:%02d	sub_142858440
+0x146784f6e	format	%d.%02d:%02d:%02d	sub_143dfce20
+0x146784f71	format	%02d:%02d:%02d	class_1461ae860__vf6,sub_143dfce20,sub_145af8c90
+0x146784f80	format	%d:%02d:%02d	class_1461ae860__vf6
+0x146784f8d	format	 %02d:%02d	sub_143b0dfd0,sub_143b0e780
+0x146784f8e	format	%02d:%02d	sub_14100bf10,class_1461ae860__vf6,sub_145af8c90
+0x146784f98	format	%d:%02d	class_1461ae860__vf6
+0x146784fa0	format	%02d:%02d:%02d.%02d	class_1461ae860__vf6
+0x146784fb4	format	%d:%02d:%02d.%02d	class_1461ae860__vf6
+0x146784fb7	format	%02d:%02d.%02d	class_1461ae860__vf6
+0x146784fc6	format	%d:%02d.%02d	class_1461ae860__vf6
+0x146784fd3	format	%s %02d	sub_14375d090
+0x146784fd6	format	%02d	sub_14011ab90
+0x146784fe0	format	INTERACTIVE_MUSIC_%.1d	class_146627820__vf2
+0x146784ff7	format	nodes%d	sub_14165d0b0
+0x146784fff	format	%s%s%d	class_1465210e0__vf9
+0x146785001	format	%s%d	sub_142aab350,sub_143b10050,sub_143c237d0,sub_144391850,sub_145bda1c0
+0x146785006	format	DynStereo%d	sub_141f8bec0
+0x146785012	format	Dyn%d	sub_14180e110
+0x146785018	format	%s_Variation%d_KeyFrame%d_Sim%d	sub_141e49230
+0x146785038	format	Texture_DisplacementXY_Sim%d	sub_141e49230
+0x146785055	format	regionblock%d	sub_145d5e8f0
+0x146785063	format	%u_Kid%d	sub_142a2e6d0
+0x14678506c	format	DynQuad%d	sub_141f8c020
+0x146785076	format	_Proxy_%d	sub_1403a8ec0
+0x146785080	format	_hi@Proxy_%d	sub_141f951a0
+0x14678508d	format	AnimScene_MixQuery_%d	sub_145be7220
+0x1467850a3	format	%s%03x_%d	sub_1428971e0
+0x1467850a5	format	%03x_%d	sub_142896040
+0x1467850ad	format	smh_draw_%d	sub_14570b040
+0x1467850b9	format	StudioShotOutput_%d	sub_141d5a2b0
+0x1467850cd	format	vehicle_instruments_%d	sub_1411407f0
+0x1467850e4	format	SpchDsp_%d	sub_145cb2ce0
+0x1467850ef	format	platform_xbsx.input_icons.Main_Button_%d	sub_142a52d80
+0x146785118	format	smh_gen_%d	sub_140ccde00
+0x146785123	format	smh_sim_%d	sub_14570b0d0
+0x14678512e	format	smh_pose_%d	sub_14570b5f0
+0x14678513a	format	FindIntersectionsForOneFrame_%d	sub_140625e60
+0x14678515a	format	strike_%d	sub_141728020
+0x146785164	format	%s_%d_%d	sub_14168c1d0
+0x14678516d	format	minmaxheight/Tile_%d_%d	sub_1419a7950
+0x146785185	format	moverdeepsurfacetype/Tile_%d_%d	class_146202da0__vf7
+0x1467851a5	format	_%d_%d_%d	sub_145c38400
+0x1467851af	format	CHEAT%d_%d	sub_143011b60
+0x1467851b4	format	%d_%d	sub_141832040,class_1463cdc30__vf7
+0x1467851ba	format	RadioDjSc_%d	sub_1425a8140
+0x1467851c7	format	STREAM_VEHICLE_HIGH_QUALITY_%d	sub_1420f7550
+0x1467851e6	format	LABEL_TYPE_INSPECTTEXT_BODY_%d	sub_143084a70
+0x146785205	format	ExplosionUpdateST_%d	sub_1454d38d0
+0x14678521a	format	AMBIENT_SCRIPT_SLOT_%d	sub_14196d2d0
+0x146785231	format	STREAM_VEHICLE_AIRCRAFT_%d	sub_1420f7550
+0x14678524c	format	Radio_S_%d	sub_1425a8140
+0x146785257	format	PROPS_%d	sub_141bfc550
+0x146785260	format	STREAM_VEHICLE_CLATTER_%d	sub_1420f7550
+0x14678527a	format	LABEL_TYPE_INSPECTTEXT_HEADER_%d	sub_143084a70
+0x14678529b	format	RadioDSP_%d	sub_1425a8140
+0x1467852a7	format	ScoreDSP_%d	sub_145cb2b40
+0x1467852b3	format	GALLERY_APP_%d	sub_1428982b0
+0x1467852c2	format	Radio_M_%d	sub_1425a8140
+0x1467852cd	format	STREAM_%d	sub_141ac8f10
+0x1467852d7	format	AMBIENT_SCRIPT_SLOT_SMALL_%d	sub_14196d2d0
+0x1467852f4	format	STREAM_VIRTUAL_%d	sub_141ac8f10
+0x146785306	format	LABEL_TYPE_INSPECTTEXT_BODY_BACK_%d	sub_143084a70
+0x14678532a	format	LABEL_TYPE_INSPECTTEXT_HEADER_BACK_%d	sub_143084a70
+0x146785350	format	SCRIPT_SPEECH_%d	sub_142aaafa0
+0x146785361	format	RADIO_SPEECH_%d	sub_142aaafa0
+0x146785367	format	SPEECH_%d	sub_142aaafa0
+0x146785371	format	STREAM_VEHICLE_%d	sub_1420f7550
+0x146785383	format	WALLA_%d	sub_145e743a0
+0x14678538c	format	_CONV%02d_PART%d	sub_142cd8400
+0x14678539d	format	CHEAT%d	sub_143011b60
+0x1467853a5	format	INTERACTIVE_MUSIC%d	class_146627820__vf2
+0x1467853b9	format	e=%d,t=%s,p=%s,v=%d	sub_143da5720
+0x1467853cd	format	%u=%d	sub_143dd1cd0
+0x1467853d3	format	|PromptStyle=%d	sub_140b1ea80,sub_140bb75b0
+0x1467853e3	format	e=%d,t=%s,p=%s,v=%d,s=%I64d,a=%d	sub_143da5720
+0x146785404	format	%d %d %d %d:%d:%d	sub_1456c4400
+0x146785416	format	%s/studiocache/%s/%d	sub_140308240
+0x14678542b	format	%s.%d	sub_141dfd0b0
+0x146785431	format	%016I64x.%I64u.%d.%d	sub_145df2860
+0x146785446	format	%d.%d.%d	sub_145c38400
+0x146785449	format	%d.%d	class_1465a0ad0__vf56,class_1465a0ad0__vf58,class_1465a0ad0__vf62
+0x14678544f	format	%s-%04d%02d%02d-%02d%02d%02d-%d	sub_142213e10
+0x14678546f	format	memory:$%p,%d	sub_141621ae0,sub_1459feb00
+0x14678547d	format	growbuffer:$%p,%d	sub_1459feb00
+0x14678548f	format	img://%I64d/%d:%d,%d,%d,%d	sub_144037940
+0x1467854aa	format	Material Preset %d	sub_1409c58b0
+0x1467854bd	format	%s %d	class_146397740__vf10,class_1463974a0__vf10
+0x1467854c3	format+error	Error code %d	sub_144982090
+0x1467854d1	format	%s %s %d %d:%d:%d %d	sub_1456c4400
+0x1467854ea	format	%s%s.awc	sub_140048ba0
+0x1467856b3	assert-or-error	XblStringVerifyStringAsync	class_14654f550__vf18
+0x1467859e2	format	Weather_LUT_T%c_H%c	sub_1415e77f0
+0x1467859f6	format	%%.*I64%c	sub_143e01ad0,sub_143e01ba0
+0x146785a00	format	%%.*%c	sub_1416e7800,sub_1416e78d0,sub_143e01790,sub_143e01860,sub_143e01930,sub_143e01a00
+0x146785a07	format	%d.%d.%d %c	sub_143d9fce0
+0x146785a4f	format	%s_lod_mb	sub_1413fa7b0
+0x146785a59	format	skindirt.%s.rgb	sub_1415efd90
+0x146785a69	format	clothdirt.%s.rgb	sub_1415efd90
+0x146785a7a	format	hidedirt.%s.rgb	sub_1415efd90
+0x146785c89	format	%sdata/tune/%s.meta	sub_1433b6800
+0x146785e54	assert-or-error	InvalidData	class_14654bb60__vf28
+0x146786164	assert-or-error	[invalid address]	sub_1441e9160
+0x146786253	format	%d-%d-%dT%d:%d:%fZ	sub_1441f59c0
+0x14678626d	format	%d-%d-%dT%d:%d:%dZ	sub_1441f59c0
+0x146786299	format	M %f %f L %f %f Z	sub_141728020
+0x14678645c	format	\\x%hhX	sub_1452d8740
+0x146786463	format	\\u%.4hX	sub_1452d8740
+0x1467864df	format	GALLERY_APP_%d_MAX	sub_1428982b0
+0x1467864f2	format	0x%08X	sub_141d275c0,sub_144072f20,sub_144da79f0
+0x1467864f9	format	%s_%08X	sub_140b5b430
+0x146786501	format	%s%d_%08X	sub_140b5b430
+0x14678650b	format	scaleform_shaders_cb_%08X	sub_140b5b430
+0x146786525	format	RTT_%08X	class_1461da120__vf22
+0x14678652e	format	MTS_%08X	sub_14452e3f0
+0x146786537	format	VRSL_%08X	sub_14064d3e0
+0x146786541	format	VFXASL_%08X	sub_141852510,sub_144876d00
+0x14678654d	format	SVCL_%08X	sub_14037e810
+0x146786557	format	SDCL_%08X	sub_141620e80
+0x146786561	format	RTDJ_%08X	class_1461da120__vf22
+0x14678656b	format	RTMCI_%08X	class_1461da120__vf22
+0x146786576	format	RTB_%08X	sub_140a7d320,class_1461da120__vf22
+0x14678657f	format	RTA_%08X	class_1461da120__vf22
+0x146786588	format	0x%016X	sub_141d275c0
+0x146786590	format	0x%016I64X	sub_144073cc0
+0x14678659b	format	%s %I64X	sub_143da1060
+0x14678659e	format	%I64X	sub_143dad9a0
+0x1467865a4	format	0x%04X	sub_144073550,sub_144073760
+0x1467865ab	format	0x%02X	sub_144073130,sub_144073340
+0x14678676d	assert-or-error	INVALID_LAYOUT	sub_144395c20
+0x1467868cb	format	%s %d %s %d %d:%d:%d GMT	sub_1456c4400
+0x1467868e4	format	%a, %d %b %Y %H:%M:%S GMT	sub_145df2a80
+0x146786d40	format	PRESENCE_EVENT_%s_RECEIVE_METHODS	sub_14323aa00
+0x146786dae	format	%.3ff}}; //XR	sub_1425a6560
+0x146786e24	format	%.3ff}, //FR	sub_1425a6560
+0x146786ec4	format	%.3ff}, //CENTER	sub_1425a6560
+0x146786ee2	assert-or-error	ERROR_INVALID_PARAMETER	sub_142213f90
+0x146786f86	format	%.3ff}, //BR	sub_1425a6560
+0x1467874a1	format	%u_%u_VCM	sub_1402e8f00
+0x1467874bf	format	%.3ff}, //XL	sub_1425a6560
+0x1467874ed	format	SCRIPT_%s_%s_VOL	sub_145bfcef0
+0x1467874fe	format	PAIN_%s_%s_VOL	sub_145bfcef0
+0x14678750d	format	AMB_%s_%s_VOL	sub_145bfcef0
+0x14678751b	format	SCRIPT_%s_VOL	sub_145bfcef0
+0x146787529	format	PAIN_%s_VOL	sub_145bfcef0
+0x146787535	format	AMB_%s_VOL	sub_145bfcef0
+0x146787573	format	%.3ff}, //FL	sub_1425a6560
+0x1467875a6	format	%.3ff}, //BL	sub_1425a6560
+0x146787ea4	format	%c%02d_%c%02d_%03d_LOD	sub_1400b82d0
+0x146787f99	assert-or-error	errorID	sub_144d714a0
+0x146787fa1	assert-or-error	ID_INVALID	sub_1431a9e10,sub_1431ab790
+0x146787fa4	assert-or-error	INVALID	sub_1431a9e10,sub_1431ab790
+0x146787fac	format	%c%02d_%c%02d_%03d_HD	sub_1400b82d0
+0x146788050	assert-or-error	FAILED	sub_143ebe8d0
+0x14678834e	format	</%s>	class_1465a0700__vf6
+0x14678836d	format	%s <%f, %f, %f>	class_1463975c0__vf10
+0x1467883b4	format	%s</P></TEXTFORMAT></FONT>	sub_141561fb0
+0x146788419	format	<TEXTFORMAT INDENT = '%d' LEFTMARGIN = '%d' RIGHTMARGIN = '%d' LEADING = '%f'><P ALIGN = '%s'>	sub_1420a90c0
+0x146788478	format	%s<FONT FACE = '%s' SIZE = '%d' COLOR = '#%02X%02X%02X' LETTERSPACING = '%f' KERNING = '0'>	sub_141561fb0
+0x14678847a	format	<FONT FACE = '%s' SIZE = '%d' COLOR = '#%02X%02X%02X' LETTERSPACING = '%f' KERNING = '0'>	sub_141561fb0
+0x1467884e3	format	<?xml version=\\\"1.0\\\" encoding=\\\"ISO-8859-1\\\"?><speak version=\\\"1.0\\\" xmlns=\\\"http://www.w3.org/2001/10/synthesis\\\" xmlns:xsi=\\\"http://www.w3.org/2001/XMLSchema-instance\\\" xsi:schemaLocation=\\\"http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis/synthesis.xsd\\\" xml:lang=\\\"en-US\\\"><prosody rate=\\\"%+d%%\\\">	sub_143e41300
+0x1467886b4	format	%s%s=	sub_141bc18d0,sub_1441d7bc0
+0x1467886ba	format	 %s=	sub_144d42710
+0x1467887fe	format	<%f, %f, %f>;	sub_143ce9920
+0x146788bb3	format	\\\"$0x%08x\\\":	class_1465a0420__vf3
+0x146788bd3	format	\\\"$%s\\\":	sub_14406c3d0
+0x146788bda	format	\\\"%s\\\":	sub_144068b70,class_1465a0420__vf3
+0x146789280	format	%s.bk2	sub_14188eaa0,sub_141946480
+0x146789621	format	k_%u_0	sub_145de0c60
+0x14678971d	format	%ssettings/	sub_1422367a0
+0x14678974e	format	%s%s/	sub_1410f2d90,sub_142758440
+0x146789754	format	%s%%PLATFORM%%/data/cacheLoaderData_DLC%s/	sub_142756f00
+0x14678977f	format	%ssfx/%s/	sub_141df7c00
+0x146789789	format	%s%s/%s/	sub_1410f2d90
+0x146789792	format	%s:/%s/	sub_14003ba90,sub_142757bc0
+0x14678979a	format	%sCRC:/%s/	sub_14003ba90,sub_142757bc0
+0x1467897a0	format	/%s/	sub_143ebe2c0
+0x1467897a5	format	%scommon/	sub_142758440
+0x1467897c3	format	https://%s/console/complete/	sub_143dd4060
+0x1467897e0	format	https://%s/console/	sub_143dd5490
+0x146789809	format	%s_%s:/	sub_14003ba90,sub_142757bc0
+0x14678980c	format	%s:/	sub_142759b40
+0x146789818	format	%s_common:/	sub_142759b40
+0x146789824	format	%s_platform:/	sub_142759b40
+0x14678983e	format	%s_%sCRC:/	sub_14003ba90,sub_142757bc0
+0x146789902	format	%02d %s.	sub_14375d090
+0x14678990b	format	%02d. %s.	sub_14375d090
+0x146789961	assert-or-error	Error #1063: Argument count mismatch.	sub_140d40440
+0x1467899d3	format	Property %s not found on flash.events.Event and there is no default value.	sub_144d42710
+0x146789b60	format	element '%s' exists in both '%s' and '%s'! Please use another name or disable StructReflection for one of the resources if it's enabled.	sub_142476100
+0x146789c49	format	*Bytes@%p*	sub_1445ccb40
+0x146789c54	assert-or-error	**Invalid**	sub_14451d1e0
+0x146789c9f	format	%s 0x%08x (0x%08x)	class_146397840__vf10,class_1466220f0__vf10
+0x146789cb2	format	%s %f (0x%08x)	class_1466ceab0__vf10
+0x146789cc1	format	%s %d (0x%08x)	class_146397740__vf10,class_1463974a0__vf10
+0x146789cd0	format	%s <%f, %f, %f> (0x%08x)	class_1463975c0__vf10
+0x146789ce9	format	%s %f (Range: %f-%f) (0x%08x)	class_1463976c0__vf10
+0x146789d07	format	%s %d (Range: %d-%d) (0x%08x)	class_146397640__vf10
+0x146789d1c	format	(0x%08x)	sub_14369ac70
+0x146789d25	format	%s %f 0x%08x)	class_1463977c0__vf10
+0x146789d45	format	Clear Shadow Mask Screen Bounds (%d lights)	sub_1416c8260
+0x146789d7b	format	%s %f (Range: %f-%f)	class_1463976c0__vf10
+0x146789d90	format	The active camera is positioned outside the (expanded) world limits (%f, %f, %f)	sub_144a248b0
+0x146789e04	format	%s %d (Range: %d-%d)	class_146397640__vf10
+0x146789e19	format	str:%05d(%d)	sub_144033bd0
+0x146789e58	assert-or-error	(Invalid NTO)	sub_140fee420
+0x146789e7a	format	 (%u%%)	sub_142896da0
+0x146789e8c	format	You must register '%s'	sub_141adcc20
+0x146789ed0	format	%.2f%%	class_1461b1bb0__vf6
+0x146789ed7	format	%.1f%%	class_1461b1bb0__vf6
+0x146789ede	format	%.0f%%	class_1461b1bb0__vf6
+0x146789ee5	format	%s%s%s $	sub_143d97f70
+0x146789ef7	format	%.2f USD$	sub_143db9310
+0x14678a00f	format	 key=\\\"%s\\\"	sub_144da7ea0
+0x14678a019	format	,\\\"SharedId\\\":\\\"%s\\\"	sub_143dd1cd0
+0x14678a02d	format	\\\"0x%08X\\\"	class_1465a1d30__vf2
+0x14678a036	format	\\\"0x%016I64X\\\"	class_1465a1e20__vf2
+0x14678a043	format	\\\"0x%04X\\\"	class_1465a1df0__vf2,class_1465a1dc0__vf2
+0x14678a04c	format	\\\"0x%02X\\\"	class_1465a1d90__vf2,class_1465a1d60__vf2
+0x14678a055	format	 %s=\\\"	sub_145ab76b0
+0x14678a056	format	%s=\\\"	sub_145ab76b0
+0x14678a05b	format	<%s value=\\\"	sub_144da79f0
+0x14678a0b1	assert-or-error	Loader failed to open \\\"	sub_141d16b00
+0x14678a0e3	assert-or-error	Failed to bind SWF file \\\"	sub_1418a1b20
+0x14678a0fd	assert-or-error	Failed to load SWF file \\\"	sub_141d16b00,sub_1445ccb40
+0x14678a224	format	%I64u 	class_14668a310__vf32,sub_1440682c0
+0x14678a25a	format	%%%u.8g 	class_14668a310__vf31
+0x14678a263	format	%.8g\\t%.8g\\t%.8g\\t%.8g 	class_14668a310__vf28
+0x14678a268	format	%.8g\\t%.8g\\t%.8g 	class_14668a310__vf29
+0x14678a26d	format	%.8g\\t%.8g 	class_14668a310__vf30
+0x14678a27d	format	%c %f %f 	class_1461a87a0__vf63,class_1461a8550__vf63
+0x14678a287	format	%%%ud 	class_14668a310__vf34
+0x14678a298	format	0x%08X 	sub_144067600
+0x14678a2a0	format	0x%016I64X 	sub_1440682c0
+0x14678a2ac	format	0x%04X 	sub_144067c60,sub_144067e80
+0x14678a2b4	format	0x%02X 	sub_144067820,sub_144067a40
+0x14678a2df	assert-or-error	\\tGeneral error: 	sub_142158c4d
+0x14678a33d	format	%.3ff, 	sub_1425a6560
+0x14678a345	format	(%s) 	sub_142896f70
+0x14678a354	format+error	WER - Failed to save %ls\\n	sub_142213d00
+0x14678a36e	format	WER - Saving %ls - %I64u bytes\\n	sub_142213d00
+0x14678a38e	format	CrashNow: %s\\n	sub_143ce99e0
+0x14678a398	format	%s\\n	sub_143ce9a30,sub_144982050
+0x14678cf32	format	CrashNow: %d\\n	sub_143ce9a00
+0x14678cf7d	format	WER - Attaching %ls file to the crash dump: 0x%08lx (%s)\\n	sub_142213f90
+0x14678d01d	format	%x\\r\\n	sub_1441dd850,sub_1441ded50
+0x14678d053	format	%X\\r\\n	sub_1441dd850
+0x14678d087	format	\\r\\n<!-- %s -->\\r\\n	class_1465a0700__vf2
+0x14678d0ef	format	\\r\\n--%s--\\r\\n	sub_143ebe8d0
+0x14678d0fe	format	Content-Disposition: form-data; name=\\\"fileField\\\"; filename=\\\"%s\\\"\\r\\n	sub_143ec4aa0
+0x14678d166	format	%#.9g\\t	sub_1440684e0
+0x14678d16d	format	%#.17g\\t	sub_144068730
+0x14678d175	format	%f\\t	sub_1440680a0,sub_1440684e0
+0x14678d179	format	Exception in CreateObject(\\\"%s\\\"):\\n\\t	class_14663e450__vf46
+0x14678d1c0	format	%llu	class_14654d200__vf12
+0x14678d202	format	%s%s	sub_1428c85c0
+0x14678d20c	format	%s\\%s	sub_1428c85c0
+0x14678d24c	format	%lc%d%lc%n	sub_1458e1e60
+0x14678d284	format	%ls%hs.crash.log	sub_142213d00,sub_142214540
+0x14678d2d8	format	%s\\*	sub_145bb7530
+0x14678d4a0	assert-or-error	stringsToVerify	sub_1455f0850
+0x14678d550	assert-or-error	XErrorReport	sub_1455e2a70
+0x14678d560	assert-or-error	invalid vector<T> subscript	sub_1455e9900
+0x14678d580	assert-or-error	invalid hash bucket count	sub_1455f82c0
+0x14678d5e0	assert-or-error	Failed to get Gamertag Component	sub_145615f70
+0x14678d788	format	RunAsync::XAsyncOp::%s: IdentityName=%s	sub_145614140
+0x14678d7c0	assert-or-error	unknown error	xbox__services__cppresturi__utility__details__windows_category_impl__vf3
+0x14678d840	assert-or-error	invalid string position	sub_1455f2eb0
+0x14678da40	assert-or-error	You can temporarily disable the assert by calling	sub_1456329c0
+0x14678db58	assert-or-error	UTF-16 string has invalid low surrogate	sub_145629cc0
+0x14678dd70	assert-or-error	utf8_from_char_t failed	sub_1455f4260
+0x14678dd88	assert-or-error	HCCleanupAsync Failed	sub_1455f9200
+0x14678de08	assert-or-error	XblStringVerifyStringsAsync	sub_1455f0370
+0x14678dfa8	format	%3c, %2d %3c %4d %2d:%2d:%2d %3c	sub_1456348b0
+0x14678dfd0	format	%8dT%2d:%2d:%2dZ	sub_1456348b0
+0x14678dfe8	format	%4d-%2d-%2dT%2d:%2d:%2dZ	sub_1456348b0
+0x14678e008	format	%2d:%2d:%2dZ	sub_1456348b0
+0x14678e268	assert-or-error	Copying user failed: User failed to duplicate.	sub_1456150a0,sub_145615600
+0x14678e298	format	%hs (hr=0x%08x)	sub_1455f9200
+0x14678e2a8	assert-or-error	XblDisableAssertsForXboxLiveThrottlingInDevSandboxes()	sub_1456329c0
+0x14678e378	assert-or-error	HttpCall failed due to network error 	xbox__services__HttpCall__vf17
+0x14678e3c0	assert-or-error	Unexpected provider exception in 	sub_145f3de50
+0x14678e3e8	assert-or-error	Unexpected exception in 	sub_145f3df40
+0x14678e408	assert-or-error	Write failed during LocalStorageService::WriteAsync, errno = 	sub_145638ea0
+0x14678e448	assert-or-error	provided uri is invalid: 	sub_145635df0
+0x14678e468	assert-or-error	Failed to get User LocalID with HRESULT: 	sub_145615f70
+0x14678e498	assert-or-error	Failed to get User ID with HRESULT: 	sub_145615f70
+0x14678e4d0	assert-or-error	Getting Gamertag failed with HR: 	sub_145616820
+0x14678e4f8	format	BacktraceBreakpad:%s:%d:Payload size: %llu\\n	sub_1455e4100
+0x14678e528	format+error	BacktraceBreakpad:%s:%d:WinHttpOpenRequest error: %u\\n	sub_1455e4100
+0x14678e560	format+error	BacktraceBreakpad:%s:%d:WinHttpSendRequest error: %u\\n	sub_1455e4100
+0x14678e598	format+error	BacktraceBreakpad:%s:%d:WinHttpOpen error: %u\\n	sub_1455e4100
+0x14678e5c8	format	BacktraceBreakpad:%s:%d:HTTP result: %s\\n	sub_1455e4100
+0x14678e5f8	format	BacktraceBreakpad:%s:%d:WinHttpReadData() data: %s\\n	sub_1455e6000
+0x14678e630	format	BacktraceBreakpad:%s:%d:XSystemGetConsoleId(): %s\\n	sub_1455fde00
+0x14678e668	format	BacktraceBreakpad:%s:%d:result: %d\\n	sub_1455e4100
+0x14678e690	format	BacktraceBreakpad:%s:%d:WinHttpReadData() result: %d\\n	sub_1455e6000
+0x14678e6c8	format	BacktraceBreakpad:%s:%d:WinHttpReadData() read size: %d\\n	sub_1455e6000
+0x14678e708	format	BacktraceBreakpad:%s:%d:HTTP Return code: %d\\n	sub_1455e4100
+0x14678e738	format	BacktraceBreakpad:%s:%d:parameter `%s`, value: `%s`\\n	sub_1455e6b40
+0x14678e770	format	BacktraceBreakpad:%s:%d:URL: %S\\n	sub_1455e4100
+0x14678e798	format	BacktraceBreakpad:%s:%d:Added file '%s' (%s)\\n	sub_1455e6b40
+0x14678e7c8	format+error	BacktraceBreakpad:%s:%d:Failed to add file '%s' (%s)\\n	sub_1455e6b40
+0x14678e8f8	format	%sT%sZ%s	sub_14562aa40
+0x14678e920	format	%s\\%s.dmp	sub_1455e9770
+0x14678eb30	format	.%07ld	sub_14562aa40
+0x14678eb78	format	%d.%d.%d.%d	sub_1455ff480
+0x14678eb90	format	%s%08X%08X	sub_1455e3c00
+0x14678ebb8	format	%s %s GMT	sub_14562aa40
+0x14678ec38	format	%d\\n	sub_1455e4100
+0x14678ee60	assert-or-error	Note that this will only disable this assert.  You will still be throttled in all sandboxes.	sub_1456329c0
+0x14678f050	assert-or-error	Failed to open file during LocalStorageService::WriteAsync, errno = 	sub_145638ea0
+0x14678f0a0	assert-or-error	Failed to delete file in LocalStorageService::DeleteAsync, errno = 	sub_145639a20
+0x14678f0f0	assert-or-error	Failed to read file length during LocalStorageService::ReadAsync, errno = 	sub_145639310
+0x14678f140	assert-or-error	Failed to open file during LocalStorageService::ReadAsync, errno = 	sub_145639310
+0x14678f190	assert-or-error	Failed to read file during LocalStorageService::ReadAsync, errno = 	sub_145639310
+0x14678f1e0	format	%08x-%04x-%04x-%02x%02x-%02x%02x%02x%02x%02x%02x	sub_1456003a0

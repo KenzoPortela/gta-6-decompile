@@ -291,7 +291,8 @@ def compile_unit(src, flags, tmp, tag):
     opath = os.path.join(tmp, f"{tag}.obj")
     with open(cpath, "w") as f:
         f.write(src)
-    p = subprocess.run([CLANG] + BASE_FLAGS + flags + ["-I", EXPORT, "-I", DBDIR, "-I", INCLUDE, cpath, "-o", opath],
+    pre = ["-I", os.environ["FD_PRE_DIR"]] if os.environ.get("FD_PRE_DIR") else []
+    p = subprocess.run([CLANG] + BASE_FLAGS + flags + pre + ["-I", EXPORT, "-I", DBDIR, "-I", INCLUDE, cpath, "-o", opath],
                        capture_output=True, text=True)
     if p.returncode != 0:
         return None, p.stderr
@@ -311,7 +312,7 @@ def compare(res, img, addr, size, obj, name):
     to, mo = diff.tokens_original(code_o, addr, res.addr_token)
     tc, mc = diff.tokens_compiled(code_c, relocs, compiled_resolver(res, obj))
     s = diff.score(to, tc)
-    return {"score": round(s, 3), "exact": mo == mc, "n_orig": len(to), "n_comp": len(tc),
+    return {"score": round(s, 3), "exact": mo == mc and to == tc, "n_orig": len(to), "n_comp": len(tc),
             "size_comp": len(code_c)}
 
 

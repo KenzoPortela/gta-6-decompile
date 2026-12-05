@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+import os
+import sys
+import json
+import argparse
+import collections
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools", "fdc"))
+
+
+def load_index():
+    rows = []
+    with open(os.path.join(ROOT, "build", "export", "index.tsv"), encoding="utf-8") as f:
+        f.readline()
+        for line in f:
+            v = line.rstrip("\n").split("\t")
+            rows.append((int(v[0], 16), int(v[1]), v[5]))
+    return rows
+
+
+def load_results(paths):
+    res = {}
+    for p in paths:
+        with open(p) as f:
+            for line in f:
+                try:
+                    r = json.loads(line)
+                except ValueError:
+                    continue
+                if not r.get("final"):
+                    continue
+                r["exact"] = bool(r.get("exact")) and r.get("score", 0) >= 100.0
+                old = res.get(r["addr"])
+                if old is None or (r.get("ok"), r.get("score", 0)) >= (old.get("ok"), old.get("score", 0)):
+                    res[r["addr"]] = r
+    return res
+
+
+def load_tus():
+    p = os.path.join(ROOT, "tools", "symbols", "tus.tsv")
+    tu = {}
+    if os.path.exists(p):
+        with open(p) as f:
+            f.readline()
+            for line in f:
+                v = line.rstrip("\n").split("\t")
+                tu[int(v[0], 16)] = v[2]
+    return tu
+
+
+def subsystem(name, path):
+    if path.startswith("code/xbox/breakpad"):
+        return "breakpad"
+    if "xbox::services" in name or "xbox__services" in name or name.startswith("Xbl") or "libHttpClient" in name:
+        return "xbox-services"
+    if name.startswith("std") or "@std@@" in name:
+        return "std"
+    if name.startswith("class_"):
+        return "game-virtual"
+    if name.startswith("sub_"):
+        return "game"
+    return "crt"
+
+
+def sections():
+    import pefile
+    pe = pefile.PE(os.path.join(ROOT, "executable", "game_scarlett_master.exe"), fast_load=True)
+    out = []
+    for s in pe.sections:
+        if s.Characteristics & 0x20000000:
+            out.append((pe.OPTIONAL_HEADER.ImageBase + s.VirtualAddress, s.Misc_VirtualSize, s.Name.rstrip(b"\0").decode()))
+    return out
+
+
+def stats(items, res):
+    n = len(items)
+    covered = [a for a, _, _ in items if a in res and res[a].get("ok")]
+    exact = sum(1 for a in covered if res[a].get("exact"))
+    total_score = sum(res[a]["score"] for a, _, _ in items if a in res)
+    size_total = sum(s for _, s, _ in items) or 1
+    weighted = sum(res[a]["score"] * s for a, s, _ in items if a in res) / size_total
+    return {
+        "functions": n,
+        "covered": len(covered),
+        "coverage_pct": 100.0 * len(covered) / max(1, n),
+        "exact": exact,
+        "avg_similarity": total_score / max(1, n),
+        "avg_similarity_covered": sum(res[a]["score"] for a in covered) / max(1, len(covered)),
+        "size_weighted_similarity": weighted,
+    }
+
+
+def main():
+    ap = argparse.ArgumentParser(description="decompilation coverage and similarity report")
+    ap.add_argument("runs", nargs="*", help="result files (default: every build/results/*.jsonl)")
+    ap.add_argument("--per-function", metavar="TSV", help="write address, name, size, ok, exact, score")
+    ap.add_argument("--json", action="store_true")
+    ap.add_argument("--worst", type=int, default=0)
+    args = ap.parse_args()
+    paths = args.runs or sorted(
+        os.path.join(ROOT, "build", "results", p) for p in os.listdir(os.path.join(ROOT, "build", "results")) if p.endswith(".jsonl"))
+    res = load_results(paths)
+    idx = load_index()
+    out = {"overall": stats(idx, res), "sections": {}, "subsystems": {}}
+    for start, size, name in sections():
+        items = [r for r in idx if start <= r[0] < start + size]
+        out["sections"][name] = stats(items, res)
+    tus = load_tus()
+    groups = collections.defaultdict(list)
+    for r in idx:
+        groups[subsystem(r[2], tus.get(r[0], ""))].append(r)
+    for g, items in sorted(groups.items()):
+        out["subsystems"][g] = stats(items, res)
+    buckets = collections.Counter()
+    for a, _, _ in idx:
+        r = res.get(a)
+        if r is None or not r.get("ok"):
+            buckets["not compiling"] += 1
+        elif r.get("exact"):
+            buckets["exact"] += 1
+        else:
+            buckets[f"{int(r['score']) // 10 * 10:3d}-{int(r['score']) // 10 * 10 + 9}%"] += 1
+    out["histogram"] = dict(sorted(buckets.items()))
+    if args.per_function:
+        with open(args.per_function, "w") as f:
+            f.write("address\tname\tsize\tcompiles\texact\tscore\n")
+            for a, s, name in idx:
+                r = res.get(a, {})
+                f.write(f"0x{a:x}\t{name}\t{s}\t{int(bool(r.get('ok')))}\t{int(bool(r.get('exact')))}\t{r.get('score', 0.0):.2f}\n")
+    if args.json:
+        print(json.dumps(out, indent=1))
+        return
+    o = out["overall"]
+    print(f"Covered: {o['covered']}/{o['functions']} functions ({o['coverage_pct']:.2f}%), exact: {o['exact']}, "
+          f"avg similarity: {o['avg_similarity']:.2f}% (compiling: {o['avg_similarity_covered']:.2f}%, size-weighted: {o['size_weighted_similarity']:.2f}%)")
+    for name, s in out["sections"].items():
+        print(f"  section {name}: {s['covered']}/{s['functions']} ({s['coverage_pct']:.2f}%), exact {s['exact']}, avg {s['avg_similarity']:.2f}%")
+    for name, s in out["subsystems"].items():
+        print(f"  subsystem {name}: {s['covered']}/{s['functions']} ({s['coverage_pct']:.2f}%), exact {s['exact']}, avg {s['avg_similarity']:.2f}%")
+    print("  histogram: " + ", ".join(f"{k}: {v}" for k, v in out["histogram"].items()))
+    if args.worst:
+        rows = sorted((res[a]["score"], a, n) for a, _, n in idx if a in res and res[a].get("ok"))
+        for s, a, n in rows[: args.worst]:
+            print(f"  0x{a:x} {n} {s:.2f}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,133 @@
+import os
+import re
+import sys
+import json
+import subprocess
+import collections
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def report():
+    out = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "report"), "--json"], capture_output=True, text=True, check=True)
+    return json.loads(out.stdout)
+
+
+def source_tree():
+    src = os.path.join(ROOT, "src")
+    orig = unsorted = 0
+    if os.path.isdir(src):
+        for d, _, files in os.walk(src):
+            for f in files:
+                if not f.endswith((".c", ".cc", ".cpp")):
+                    continue
+                if os.path.relpath(d, src).split(os.sep)[0] == "unsorted":
+                    unsorted += 1
+                else:
+                    orig += 1
+    confirmed = 0
+    sym = os.path.join(ROOT, "tools", "symbols")
+    for name in ("rtti_classes.tsv", "paths.tsv", "imports.tsv", "exports.tsv"):
+        p = os.path.join(sym, name)
+        if os.path.exists(p):
+            with open(p) as f:
+                confirmed += sum(1 for line in f if "\tconfirmed\t" in line)
+    return orig, unsorted, confirmed
+
+
+def changelog():
+    out = subprocess.run(["git", "log", "--reverse", "--format=%h %ad %s", "--date=short"], cwd=ROOT, capture_output=True, text=True).stdout
+    return [line for line in out.splitlines() if " fast-decomp:" in line]
+
+
+def errors():
+    counts = collections.Counter()
+    worst = []
+    rdir = os.path.join(ROOT, "build", "results")
+    best = {}
+    for p in sorted(os.listdir(rdir)):
+        if not p.endswith(".jsonl"):
+            continue
+        with open(os.path.join(rdir, p)) as f:
+            for line in f:
+                try:
+                    r = json.loads(line)
+                except ValueError:
+                    continue
+                if not r.get("final"):
+                    continue
+                old = best.get(r["addr"])
+                if old is None or (r.get("ok"), r.get("score", 0)) >= (old.get("ok"), old.get("score", 0)):
+                    best[r["addr"]] = r
+    for r in best.values():
+        if not r.get("ok"):
+            m = re.findall(r"error: (.*)", r.get("error", ""))
+            key = re.sub(r"'[^']*'", "'X'", m[0]) if m else (r.get("error", "") or "unknown")[:80]
+            counts[key] += 1
+    return counts
+
+
+def table(rows, head):
+    lines = ["| " + " | ".join(head) + " |", "|" + "|".join("---" for _ in head) + "|"]
+    for r in rows:
+        lines.append("| " + " | ".join(str(x) for x in r) + " |")
+    return "\n".join(lines)
+
+
+def main(since, decompiler, blocked, nxt):
+    rep = report()
+    o = rep["overall"]
+    orig, unsorted, confirmed = source_tree()
+    status = (f"Covered: {o['covered']}/{o['functions']} functions ({o['coverage_pct']:.2f}%), exact: {o['exact']}, "
+              f"avg similarity: {o['avg_similarity']:.2f}%\n"
+              f"Source tree: {orig} files in original paths, {unsorted} in unsorted/, {confirmed} names confirmed\n"
+              f"Since last: {since}\nDecompiler: {decompiler}\nBlocked: {blocked}\nNext: {nxt}")
+    secs = [(k, v["functions"], v["covered"], f"{v['coverage_pct']:.2f}%", v["exact"], f"{v['avg_similarity']:.2f}%",
+             f"{v['avg_similarity_covered']:.2f}%") for k, v in rep["sections"].items()]
+    subs = [(k, v["functions"], v["covered"], f"{v['coverage_pct']:.2f}%", v["exact"], f"{v['avg_similarity']:.2f}%",
+             f"{v['avg_similarity_covered']:.2f}%") for k, v in sorted(rep["subsystems"].items(), key=lambda kv: -kv[1]["functions"])]
+    head = ["", "functions", "compiling", "coverage", "exact", "avg similarity", "avg (compiling)"]
+    hist = table(sorted(rep["histogram"].items()), ["bucket", "functions"])
+    errs = table(errors().most_common(20), ["compile error (normalized)", "functions"])
+    log = "\n".join(f"- {line}" for line in changelog()) or "- none"
+    text = f"""# Progress
+
+```
+{status}
+```
+
+Target: `executable/game_scarlett_master.exe`, built with clang 19.1.7 (RSG-LLVM 0.0.105, GDK April 2026 Update 5) and lld.
+Toolchain here: upstream LLVM 19.1.7, `clang --target=x86_64-pc-windows-msvc -std=gnu17 -Os -march=znver2 -ffunction-sections`.
+Scores: normalized instruction similarity with relocations masked (`tools/fdc/diff.py`); `tools/report` prints them per function.
+
+## Sections
+
+{table(secs, head)}
+
+## Subsystems
+
+{table(subs, head)}
+
+## Score distribution
+
+{hist}
+
+## Not compiling yet
+
+{errs}
+
+## Decompiler changelog
+
+{log}
+
+## Deferred functions
+
+Every function that does not compile or is below 100% is deferred until the tuning pass reaches it. `tools/report --per-function build/per_function.tsv` lists them with scores.
+"""
+    with open(os.path.join(ROOT, "PROGRESS.md"), "w") as f:
+        f.write(text)
+    print(status)
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:5])

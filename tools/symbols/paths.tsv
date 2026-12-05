@@ -1,0 +1,4 @@
+string	path	kind	functions	status	evidence
+0x14678df28	c:\\code\\xbox\\breakpad\\src\\src\\common\\windows\\backtrace.cc	source	sub_1455fde00	confirmed	string literal (__FILE__ or path)
+0x14678df68	c:\\code\\xbox\\breakpad\\src\\src\\common\\windows\\http_upload.cc	source	sub_1455e4100,sub_1455e6000,sub_1455e6b40	confirmed	string literal (__FILE__ or path)
+0x14678f5e0	X:/americas/src/sub_story/game/vs_project/Gaming.Xbox.Scarlett.x64/Build/master/game_scarlett_master.pdb	directory		confirmed	string literal (__FILE__ or path)
