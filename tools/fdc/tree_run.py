@@ -15,7 +15,9 @@ SRC = os.path.join(pipeline.ROOT, "src")
 RESULTS = os.path.join(pipeline.ROOT, "build", "results")
 ERR_RE = re.compile(r"^(.*?):(\d+):\d+: error: (.*)$", re.M)
 NOTE_RE = re.compile(r"note: '(\w+)' declared here")
-VOID_RE = re.compile(r"incompatible type 'void'|returning 'void'|void value not ignored|initializing .* with an expression of incompatible type 'void'")
+VOID_RE = re.compile(r"incompatible type 'void'|returning 'void'|void value not ignored|initializing .* with an expression of incompatible type 'void'|operand of type 'void'")
+RESULT_RE = re.compile(r"returning '([^']+)'(?: \(aka '[^']+'\))? from a function with incompatible result type '([^']+)'|initializing '([^']+)'(?: \(aka '[^']+'\))? with an expression of incompatible type '([^']+)'|assigning to '([^']+)'(?: \(aka '[^']+'\))? from incompatible type '([^']+)'")
+SCALAR_RE = re.compile(r"^(?:u?int(?:8|16|32|64)_t|uint128_t|float|double|v256_t|struct \w+ \*|void \*|u?int(?:8|16|32|64)_t \*)$")
 ARGS_RE = re.compile(r"too (?:many|few) arguments to function call")
 
 _w = {}
@@ -96,7 +98,7 @@ def tu_job(args):
             owner = next((name for name, (s, e) in spans.items() if s <= ln < e), None)
             if owner is None or owner in failed:
                 continue
-            if fix_line(lines, ln, msg, err_snippet(err, m), _w["rets"]):
+            if fix_line(lines, ln, msg, err_snippet(err, m, None), _w["rets"]):
                 changed = True
                 new = True
                 continue
@@ -140,6 +142,11 @@ def fix_line(lines, ln, msg, snippet, rets):
     elif VOID_RE.search(msg):
         names = [n for n in re.findall(r"\b([A-Za-z_]\w*)\s*\(", line) if rets.get(n) == "void"]
         ret = "uint64_t"
+    elif RESULT_RE.search(msg):
+        g = RESULT_RE.search(msg).groups()
+        got, want = (g[0], g[1]) if g[0] else ((g[3], g[2]) if g[2] else (g[5], g[4]))
+        names = [n for n in re.findall(r"\b([A-Za-z_]\w*)\s*\(", line) if n in rets and rets[n].replace(" ", "") == got.replace(" ", "")]
+        ret = want if SCALAR_RE.match(want) else "uint64_t"
     done = False
     for name in names:
         r = ret or rets.get(name) or "uint64_t"
@@ -154,10 +161,11 @@ def fix_line(lines, ln, msg, snippet, rets):
     return done
 
 
-def err_snippet(err, m):
+def err_snippet(err, m, cap=600):
     start = m.start()
     nxt = ERR_RE.search(err, m.end())
-    return err[start: nxt.start() if nxt else start + 600][:600]
+    out = err[start: nxt.start() if nxt else len(err)]
+    return out[:cap] if cap else out
 
 
 def main():
