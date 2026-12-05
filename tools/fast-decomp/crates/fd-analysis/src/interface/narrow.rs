@@ -205,7 +205,6 @@ pub(crate) fn narrow_tail_calls(
             .union(summary.params.registers(abi))
             .difference(summary.reads);
         if ctx.trailing_args && abi.args_share_positions {
-            // What the call sets after the callee's list is shown (`InterfaceContext::trailing_args`).
             gone = gone.difference(RegSet::from_regs(abi.int_args));
         }
         removed += retain_snapshot(func, term, |reg| reg == abi.sp || !gone.contains(reg), s);

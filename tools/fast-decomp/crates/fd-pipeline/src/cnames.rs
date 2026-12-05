@@ -338,7 +338,6 @@ pub(crate) struct EmitNames<'a> {
     pub uses: &'a [fd_data::Use],
     /// The class layouts' vtable types (CLASSES.md part 2).
     pub class_types: &'a crate::classtypes::ClassTypes,
-    /// Calls of a thunk that only jumps print as calls of its target (`Options::thunk_calls` off).
     pub forward: bool,
 }
 

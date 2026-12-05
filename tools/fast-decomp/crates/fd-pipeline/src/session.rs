@@ -50,18 +50,9 @@ pub struct Options {
     /// Structure the IR as the analysis leaves it, without the CFG rewrites that undo jump
     /// threading and tail duplication (`fd_opt::unthread_structured`, OPT.md section 5).
     pub no_unthread: bool,
-    /// Calls of a function that only jumps to another name that function, as the machine code
-    /// does, instead of its target: for text that is compiled again and compared with the image.
     pub thunk_calls: bool,
-    /// Frame objects whose address escapes reach up to the next escaping address
-    /// (`fd_emit::EmitOptions::escaped_objects`): for text that is compiled again.
     pub escaped_objects: bool,
-    /// Win64 calls also pass the integer positions after the callee's list that the call sets
-    /// for it (`fd_analysis::interface::InterfaceContext::trailing_args`): for text that is
-    /// compiled again, where an identically folded callee has lost a parameter.
     pub trailing_args: bool,
-    /// Pure values are computed where the machine code computes them, not past a call
-    /// (`fd_emit::EmitOptions::keep_order`): for text that is compiled again.
     pub keep_order: bool,
     /// The project whose names, types and comments the output shows (`docs/reference/PROJECT.md`),
     /// already read; else `project_dir`, read at open.

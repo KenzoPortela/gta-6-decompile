@@ -2355,7 +2355,6 @@ pub(crate) fn untyped_import_call(input: &crate::EmitInput<'_>, effect: &Effect)
     untyped_import(input.names, effect)
 }
 
-/// C runtime math functions whose result is a `float` or a `double` in their C declaration.
 const FLOAT_IMPORTS: &[&str] = &[
     "acos", "acosf", "asin", "asinf", "atan", "atan2", "atan2f", "atanf", "cbrt", "cbrtf", "ceil", "ceilf", "cos",
     "cosf", "cosh", "coshf", "exp", "exp2", "exp2f", "expf", "expm1", "expm1f", "fabs", "fabsf", "floor", "floorf",
@@ -2365,7 +2364,6 @@ const FLOAT_IMPORTS: &[&str] = &[
     "trunc", "truncf",
 ];
 
-/// A call of an import whose C declaration returns a `float` or a `double`.
 pub(crate) fn float_import(names: &dyn crate::Names, effect: &Effect) -> bool {
     names
             .import_at(effect.va)

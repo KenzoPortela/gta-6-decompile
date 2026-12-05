@@ -60,7 +60,6 @@ intrinsics! {
     30 PREFETCH_T1 "prefetch_t1" (I64) -> () false;
     31 PREFETCH_T2 "prefetch_t2" (I64) -> () false;
     32 PREFETCH_W "prefetch_w" (I64) -> () false;
-    // The sign bit of every lane, lane 0 in bit 0 (`pmovmskb`, `movmskps`, `movmskpd`).
     33 MOVEMASK8X16 "movemask8x16" (I128) -> (I32) true;
     34 MOVEMASK8X32 "movemask8x32" (I256) -> (I32) true;
     35 MOVEMASK32X4 "movemask32x4" (I128) -> (I32) true;

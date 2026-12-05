@@ -521,8 +521,6 @@ pub(crate) struct ResolverBuffers {
     /// `pool`), sorted by target.
     opaque: Vec<(Va, Summary, u32, u32)>,
     pool: Vec<RegId>,
-    /// Lift the calls of functions with every integer argument position (`Options::trailing_args`):
-    /// what a call sets after its callee's list stays in the IR for the interface to show.
     pub(crate) trailing_args: bool,
     /// What each (site, target, tail) calls: the lifter and the analysis ask about every site about a
     /// dozen times, and the answer takes two searches of program-wide tables. Valid for

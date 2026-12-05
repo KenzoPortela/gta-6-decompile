@@ -729,8 +729,6 @@ impl Lower<'_, '_> {
     }
 }
 
-/// Merges the frame objects an escaping address may reach into the object it points into: from
-/// that object up to the next escaping address, the stack pointer at entry or a private range.
 fn merge_escaped_objects(frame: &mut Vec<FrameObject>, taken: &[i64], private: &[(i64, u32)]) {
     for (k, &at) in taken.iter().enumerate() {
         let Some(first) = frame
