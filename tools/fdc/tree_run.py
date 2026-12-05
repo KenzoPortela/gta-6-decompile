@@ -14,14 +14,18 @@ import coff
 SRC = os.path.join(pipeline.ROOT, "src")
 RESULTS = os.path.join(pipeline.ROOT, "build", "results")
 ERR_RE = re.compile(r"^(.*?):(\d+):\d+: error: (.*)$", re.M)
+NOTE_RE = re.compile(r"note: '(\w+)' declared here")
+VOID_RE = re.compile(r"incompatible type 'void'|returning 'void'|void value not ignored|initializing .* with an expression of incompatible type 'void'")
+ARGS_RE = re.compile(r"too (?:many|few) arguments to function call")
 
 _w = {}
 
 
-def init(funcs_meta):
+def init(funcs_meta, rets):
     pipeline._init_worker()
     _w.update(pipeline._worker)
     _w["meta"] = funcs_meta
+    _w["rets"] = rets
 
 
 def def_lines(lines, names):
@@ -68,10 +72,11 @@ def tu_job(args):
     spans = def_lines(lines, names)
     by_name = {meta[a][0]: a for a in addrs}
     failed = {}
+    changed = False
     tag = f"t{addrs[0]:x}"
     t0 = time.time()
     data = None
-    for rnd in range(6):
+    for rnd in range(10):
         cur = list(lines)
         for name in failed:
             if name in spans:
@@ -88,10 +93,15 @@ def tu_job(args):
             if not fpath.endswith(tag + ".c"):
                 header_err = header_err or f"{os.path.relpath(fpath, SRC) if fpath.startswith(SRC) else fpath}: {msg}"
                 continue
-            for name, (s, e) in spans.items():
-                if s <= ln < e and name not in failed:
-                    failed[name] = err_snippet(err, m)
-                    new = True
+            owner = next((name for name, (s, e) in spans.items() if s <= ln < e), None)
+            if owner is None or owner in failed:
+                continue
+            if fix_line(lines, ln, msg, err_snippet(err, m), _w["rets"]):
+                changed = True
+                new = True
+                continue
+            failed[owner] = err_snippet(err, m)
+            new = True
         if header_err or not new:
             out = []
             for a in addrs:
@@ -99,6 +109,9 @@ def tu_job(args):
                 out.append({"addr": a, "ok": False, "score": 0.0, "exact": False, "tu": path,
                             "error": failed.get(n) or header_err or err[-1500:]})
             return out
+    if changed:
+        with open(os.path.join(SRC, path), "w") as f:
+            f.write("\n".join(lines))
     obj = coff.Coff(data)
     out = []
     for a in addrs:
@@ -115,6 +128,29 @@ def tu_job(args):
     return out
 
 
+def fix_line(lines, ln, msg, snippet, rets):
+    line = lines[ln]
+    names = []
+    ret = None
+    if ARGS_RE.search(msg):
+        names = NOTE_RE.findall(snippet)
+    elif VOID_RE.search(msg):
+        names = [n for n in re.findall(r"\b([A-Za-z_]\w*)\s*\(", line) if rets.get(n) == "void"]
+        ret = "uint64_t"
+    done = False
+    for name in names:
+        r = ret or rets.get(name) or "uint64_t"
+        if r == "void" and ret is None:
+            r = "void"
+        new = re.sub(r"(?<![\w.>&])" + re.escape(name) + r"\s*\(", f"(({r} (*)()){name})(", line)
+        if new != line:
+            line = new
+            done = True
+    if done:
+        lines[ln] = line
+    return done
+
+
 def err_snippet(err, m):
     start = m.start()
     nxt = ERR_RE.search(err, m.end())
@@ -124,7 +160,7 @@ def err_snippet(err, m):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("name", nargs="?", default="tree")
-    ap.add_argument("--flags", default=" ".join(pipeline.DEFAULT_OPT))
+    ap.add_argument("--flags", default=" ".join(pipeline.DEFAULT_OPT + ["-fno-inline-functions"]))
     ap.add_argument("--only", default=None)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--jobs", type=int, default=None)
@@ -132,6 +168,11 @@ def main():
     args = ap.parse_args()
     funcs = pickle.load(open(os.path.join(pipeline.DBDIR, "funcs.pkl"), "rb"))
     meta = {a: (f["c_name"], f["size"]) for a, f in funcs.items()}
+    rets = {}
+    for f in funcs.values():
+        head = re.sub(r"/\*.*?\*/", "", f["sig"]).split("(", 1)[0]
+        r = head.rsplit(f["c_name"], 1)[0].strip()
+        rets[f["c_name"]] = re.sub(r"\s+", " ", r) or "uint64_t"
     del funcs
     tus = []
     with open(os.path.join(pipeline.ROOT, "build", "srctree.tsv")) as f:
@@ -169,7 +210,7 @@ def main():
     n = 0
     import multiprocessing as mp
     ctx = mp.get_context("fork")
-    with open(out, "w" if args.fresh else "a") as fo, ctx.Pool(args.jobs or os.cpu_count(), initializer=init, initargs=(meta,)) as p:
+    with open(out, "w" if args.fresh else "a") as fo, ctx.Pool(args.jobs or os.cpu_count(), initializer=init, initargs=(meta, rets)) as p:
         for res in p.imap_unordered(tu_job, jobs, chunksize=4):
             for r in res:
                 r["final"] = True

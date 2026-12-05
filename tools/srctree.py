@@ -146,49 +146,85 @@ def main():
         bodies[a] = body
         refs[a] = set(IDENT_RE.findall(body))
 
+    def chain(n):
+        seen = []
+        cur = n
+        while "m:" + cur in types and not cur.startswith("FD_") and cur not in seen:
+            seen.append(cur)
+            m = types["m:" + cur]
+            nxt = (m["struct_deps"] + m["macro_deps"])
+            if len(nxt) != 1:
+                break
+            cur = nxt[0]
+        return seen, cur
+
     def type_keys(n):
         out = []
+        if "m:" + n in types and not n.startswith("FD_"):
+            macros, n = chain(n)
+            out += ["m:" + x for x in macros]
         if "s:" + n in types:
             out.append("s:" + n)
+            if "s:" + n + "_vtbl" in types:
+                out.append("s:" + n + "_vtbl")
         if "m:" + n in types:
             out.append("m:" + n)
         return out
 
     owner = {}
     gowner = {}
+    first_ref = {}
     for a in order:
         t = tu_of[a]
         for n in refs[a]:
             for k in type_keys(n):
-                if k not in owner or t < owner[k]:
-                    owner[k] = t
+                if k not in first_ref or t < first_ref[k]:
+                    first_ref[k] = t
             if n in globs and (n not in gowner or t < gowner[n]):
                 gowner[n] = t
     for n, t in gowner.items():
         for m in IDENT_RE.findall(globs[n]):
             for k in type_keys(m):
-                if k not in owner or t < owner[k]:
-                    owner[k] = t
+                if k not in first_ref or t < first_ref[k]:
+                    first_ref[k] = t
     deps = {}
     for k, d in types.items():
         deps[k] = ["m:" + m for m in d["macro_deps"]] + ["s:" + s for s in d["struct_deps"]]
-    for k in sorted(types, key=lambda k: -types[k]["order"]):
-        if k not in owner:
+
+    def base_of(k):
+        name = re.sub(r"^(FD_FIELDS_|FD_SLOTS_)", "", k[2:])
+        return re.sub(r"_vtbl$", "", name)
+
+    for k in types:
+        m = re.match(r"s_([0-9a-f]+)_\d+$", base_of(k))
+        if m and int(m.group(1), 16) in tu_of:
+            owner[k] = tu_of[int(m.group(1), 16)]
+    for k, t in first_ref.items():
+        owner.setdefault(k, t)
+    for k in types:
+        if k in owner:
             continue
-        for dk in deps[k]:
-            if dk in types and (dk not in owner or owner[k] < owner[dk]):
-                owner[dk] = owner[k]
+        b = base_of(k)
+        for bk in ("s:" + b, "m:" + b):
+            if bk in owner:
+                owner[k] = owner[bk]
+                break
     changed = True
     while changed:
         changed = False
-        for k in owner:
+        for k in sorted(owner, key=lambda k: -types[k]["order"]):
             for dk in deps[k]:
-                if dk in types and owner.get(dk, 1 << 60) > owner[k]:
+                if dk in types and dk not in owner:
                     owner[dk] = owner[k]
                     changed = True
 
+    def alias(k):
+        return k.startswith("m:") and not k.startswith("m:FD_")
+
     edges = collections.defaultdict(set)
     for k, t in owner.items():
+        if alias(k):
+            continue
         for dk in deps[k]:
             if dk in owner and owner[dk] != t:
                 edges[t].add(owner[dk])
@@ -203,6 +239,8 @@ def main():
             owner[k] = merge.get(owner[k], owner[k])
         edges = collections.defaultdict(set)
         for k, t in owner.items():
+            if alias(k):
+                continue
             for dk in deps[k]:
                 if dk in owner and owner[dk] != t:
                     edges[t].add(owner[dk])
@@ -252,13 +290,11 @@ def main():
             lines.append("")
             lines += tdefs
         fdecl = []
-        for kind, s in sorted(fwd):
-            m = types.get("m:" + s)
-            if m is not None and len(m["struct_deps"]) == 1:
-                fdecl.append(strip_comments(m["text"]).strip())
-                fdecl.append(f"struct {m['struct_deps'][0]};")
-            else:
-                fdecl.append(f"{kind} {s};")
+        for kind, name in sorted(fwd):
+            macros, target = chain(name)
+            for x in macros:
+                fdecl.append(strip_comments(types["m:" + x]["text"]).strip())
+            fdecl.append(f"{kind} {target};")
         if fdecl:
             lines.append("")
             lines += fdecl
