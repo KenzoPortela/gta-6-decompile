@@ -501,6 +501,9 @@ impl Simplifier<'_> {
             };
             *slot = value;
         }
+        if lanes[..count].iter().any(|value| matches!(value, LaneValue::Slice(..))) && !self.only_narrowed(inst) {
+            return Keep;
+        }
         let lane_ty = Ty::bits_of(lane);
         let mut acc = None;
         for (index, &value) in lanes[..count].iter().enumerate() {
@@ -524,6 +527,13 @@ impl Simplifier<'_> {
             });
         }
         Keep
+    }
+
+    fn only_narrowed(&self, value: Inst) -> bool {
+        self.s.uses.users(value).all(|user| {
+            let data = self.func.inst(user);
+            matches!(data.op, Op::Trunc | Op::Extract) && data.lane().is_scalar() && data.ty.bits() <= 64
+        })
     }
 
     /// Bits `lo..lo + w` of `value` (`w` at most 64) as a slice of a scalar or a constant, looked

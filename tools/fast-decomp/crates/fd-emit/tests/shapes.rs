@@ -2232,3 +2232,28 @@ uint64_t sub_1660(uint64_t r1)
     );
 }
 
+#[test]
+fn a_broadcast_of_a_scalar_stays_a_shuffle() {
+    check(
+        r#"func @0x1670 isa=test form=ssa {
+b0:
+  v0:64 = entryreg r1
+  v1:32 = load v0
+  v2:128 = zext v1
+  v3:128 = shuffle.x32 v2, v2, [0, 0, 0, 0]
+  store.aligned v0, v3
+  v4:64 = const 0
+  return [r0=v4]
+}"#,
+        r#"// 0x1670 sub_1670
+uint64_t sub_1670(uint64_t r1)
+{
+    uint128_t v1;
+
+    v1 = *(uint32_u *)r1;
+    *(uint128_t *)r1 = v_shuffle32x4(v1, v1, 0, 0, 0, 0);
+    return /*r0*/ 0;
+}
+"#,
+    );
+}
