@@ -17,7 +17,12 @@ RESULTS = tree_run.RESULTS
 IF_RE = re.compile(r"^(\s*)if \((.*)\) \{$")
 LOCAL_RE = re.compile(r"^(\s+)(u?)int(8|16|32|64)_t (v\d+(?:, v\d+)*);$")
 EXPECT_RE = re.compile(r"^(\s*)if \(__builtin_expect\(!!\((.*)\), [01]\)\) \{$")
+STMT_RE = re.compile(r"^(\s+)(?!return\b|goto\b|break\b|continue\b|case\b|default\b|if\b|while\b|for\b|do\b|switch\b)(\S.*);$")
+DECL_RE = re.compile(r"^\s*(?:const\s+)?(?:u?int\d+_t|struct\s+\w+|union\s+\w+|void|float|double|bool|char|ptr_u|uint128_t|v\d+_u)\b[\s*]")
+CALL_RE = re.compile(r"\b(?!sizeof\b)[A-Za-z_]\w*\s*\(|\)\s*\(")
+IDENT_RE = re.compile(r"\b[A-Za-z_]\w*\b")
 MAX_TRIES = 300
+ORDER = True
 
 _w = {}
 
@@ -35,6 +40,34 @@ def block_end(lines, start, indent):
         if line.startswith(indent + "}") and not line.startswith(indent + " "):
             return i
     return None
+
+
+def simple_stmt(line):
+    m = STMT_RE.match(line)
+    if m is None or DECL_RE.match(line) or line.rstrip().endswith(":;"):
+        return None
+    text = m.group(2)
+    if CALL_RE.search(text):
+        return None
+    k = text.find(" = ")
+    if k < 0:
+        return None
+    lhs = text[:k]
+    written = set(IDENT_RE.findall(lhs)) if re.fullmatch(r"\w+", lhs.strip()) else set()
+    return m.group(1), written, set(IDENT_RE.findall(text))
+
+
+def stmt_swaps(body):
+    out = []
+    info = [simple_stmt(line) for line in body]
+    for i in range(len(body) - 1):
+        a, b = info[i], info[i + 1]
+        if a is None or b is None or a[0] != b[0]:
+            continue
+        if a[1] & b[2] or b[1] & a[2]:
+            continue
+        out.append(("order", i, (body[i], body[i + 1])))
+    return out
 
 
 def moves(body):
@@ -59,12 +92,16 @@ def moves(body):
         if m:
             ind, u, bits, names = m.groups()
             out.append(("sign", i, f"{ind}{'' if u else 'u'}int{bits}_t {names};"))
-    return out
+    return out + stmt_swaps(body) if ORDER else out
 
 
 def apply(body, mv):
     kind, i, arg = mv
     new = list(body)
+    if kind == "order":
+        if i + 1 < len(body) and (body[i], body[i + 1]) == arg:
+            new[i], new[i + 1] = body[i + 1], body[i]
+        return new
     if kind == "swap":
         mid, end = arg
         m = IF_RE.match(body[i])
@@ -117,6 +154,8 @@ def residual(addr, size, name, r):
 
 def touched(mv):
     kind, i, arg = mv
+    if kind == "order":
+        return (i, i + 1)
     return (i,) + tuple(arg) if kind == "swap" else (i,)
 
 
@@ -292,7 +331,10 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--jobs", type=int, default=None)
     ap.add_argument("--flags", default=" ".join(pipeline.DEFAULT_OPT + ["-fno-inline-functions"]))
+    ap.add_argument("--no-order", action="store_true")
     args = ap.parse_args()
+    global ORDER
+    ORDER = not args.no_order
     meta = {}
     with open(os.path.join(pipeline.EXPORT, "index.tsv")) as f:
         head = f.readline().rstrip("\n").split("\t")
