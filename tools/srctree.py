@@ -10,7 +10,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools", "fdc"))
 DB = os.path.join(ROOT, "build", "db")
 EXPORT = os.path.join(ROOT, "build", "export")
-SRC = os.path.join(ROOT, "src")
+SRC = os.environ.get("FD_SRC") or os.path.join(ROOT, "src")
+MANIFEST = os.path.join(SRC, "srctree.tsv") if os.environ.get("FD_SRC") else os.path.join(ROOT, "build", "srctree.tsv")
 SYM = os.path.join(ROOT, "tools", "symbols")
 
 IDENT_RE = re.compile(r"\b[A-Za-z_]\w*\b")
@@ -339,7 +340,7 @@ def main():
         contiguous = pos[hi] - pos[lo] + 1 == len(tu["funcs"])
         manifest.append((tu["path"], tu["status"], len(tu["funcs"]), f"0x{lo:x}", f"0x{hi:x}",
                          "" if contiguous else ",".join(f"{a:x}" for a in tu["funcs"])))
-    with open(os.path.join(ROOT, "build", "srctree.tsv"), "w") as f:
+    with open(MANIFEST, "w") as f:
         f.write("path\tstatus\tfunctions\tfirst\tlast\taddrs\n")
         for m in manifest:
             f.write("\t".join(str(x) for x in m) + "\n")

@@ -92,9 +92,17 @@ def left_operand(text, at):
         return None
     while True:
         m = CAST_TAIL_RE.search(text, max(0, a - 120), a)
-        if not m:
-            return a, b
-        a = m.start()
+        if m:
+            a = m.start()
+            continue
+        if a > 0 and text[a - 1] in "&*":
+            p = a - 2
+            while p >= 0 and text[p] == " ":
+                p -= 1
+            if p < 0 or text[p] in "(,=!?:" or CAST_TAIL_RE.search(text, max(0, a - 121), a - 1):
+                a -= 1
+                continue
+        return a, b
 
 
 def callee_in(text, a, b):
@@ -160,12 +168,10 @@ def repair(path, src_root, rounds=12):
                     edits.append(wrap(text, a, b, tm[0]))
                 continue
             if msg.startswith("arithmetic on a pointer to void"):
-                span = None
-                if ranges:
+                span = left_operand(text, offs[int(d.group("line")) - 1] + int(d.group("col")) - 1)
+                if span is None and ranges:
                     l1, c1, l2, c2 = ranges[0]
                     span = (offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1)
-                if span is None or text.startswith("((char *)(", span[0]):
-                    span = left_operand(text, offs[int(d.group("line")) - 1] + int(d.group("col")) - 1)
                 if span and not text.startswith("((char *)(", span[0]):
                     edits.append((span[0], span[1], "((char *)(", "))"))
                 continue
