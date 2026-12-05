@@ -66,7 +66,7 @@ def scan(methods):
     calls = collections.Counter()
     bad = set()
     want = {n: param_count(v[3]) for n, v in methods.items()}
-    for path in list(walk(".c")) + list(walk(".cpp")):
+    for path in list(walk(".c")) + list(walk(".cpp")) + list(walk(".cc")):
         with open(path) as f:
             text = f.read()
         for m in IDENT_RE.finditer(text):
@@ -261,6 +261,29 @@ def self_in_free_functions(text):
     return "\n".join(lines)
 
 
+FREE_DEF_RE = re.compile(r"^(?!static |extern |typedef |struct \w+ \{|#| )([^\n;()]*?\b([A-Za-z_]\w*)\([^\n;]*\))\n\{", re.M)
+INCLUDE_RE = re.compile(r'^#include "([^"]+)"', re.M)
+
+
+def c_linkage(text):
+    seen = ""
+    for inc in INCLUDE_RE.findall(text):
+        hp = os.path.join(SRC, inc)
+        if os.path.exists(hp):
+            with open(hp) as f:
+                seen += f.read()
+    protos = []
+    for m in FREE_DEF_RE.finditer(text):
+        if "::" in m.group(1) or re.search(rf"\b{m.group(2)}\(", seen) or re.search(rf'^extern "C" [^\n]*\b{m.group(2)}\(', text, re.M):
+            continue
+        protos.append(m.group(1) + ";")
+    if not protos:
+        return text
+    last = text.rfind("#include")
+    cut = text.find("\n", last) + 1 if last >= 0 else 0
+    return text[:cut] + 'extern "C" {\n' + "\n".join(protos) + "\n}\n" + text[cut:]
+
+
 def fix_tree():
     members = member_names()
     hoisted = 0
@@ -401,8 +424,8 @@ def main():
                 f.write(f"struct {c} {{\n#ifdef __cplusplus\n" + " ".join(sorted(set(decls[c]))) + "\n#endif\n};\n")
             f.write(WRAP_CLOSE)
     renamed = {}
-    for path in list(walk(".c")) + list(walk(".cpp")):
-        native = path.endswith(".cpp")
+    for path in list(walk(".c")) + list(walk(".cpp")) + list(walk(".cc")):
+        native = path.endswith((".cpp", ".cc"))
         with open(path) as f:
             text = f.read()
         used = set()
@@ -423,6 +446,8 @@ def main():
             new = to_self(new)
         elif cpp:
             new = self_in_free_functions(new)
+            if native:
+                new = c_linkage(new)
         if cpp or used:
             incs = sorted({defined[c] for c in used if c in defined} - set(re.findall(r'#include "([^"]+)"', new)))
             extra = [f'#include "{h}"' for h in incs] + (['#include "classes.h"'] if missing else [])

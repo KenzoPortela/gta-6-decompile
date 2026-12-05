@@ -160,7 +160,7 @@ def offsets(lines):
     return out
 
 
-def repair(path, src_root, rounds=12, cpp=True):
+def repair(path, src_root, rounds=40, cpp=True):
     with open(path) as f:
         text = f.read()
     inc = ["-I", os.path.join(src_root, "include"), "-I", src_root]
@@ -200,11 +200,26 @@ def repair(path, src_root, rounds=12, cpp=True):
                 at = text.find(REGS_CALL, a, b)
                 if at >= 0:
                     callee_end = matching(text, at)
-                    if callee_end is not None and text[callee_end + 1: callee_end + 2] == "(":
-                        close = matching(text, callee_end + 1)
-                        if close is not None:
-                            edits.append((at, close + 1, "((uint64_t)(", ").reg[0])"))
-                            continue
+                elif "__tailcall" not in text[a:b]:
+                    callee = callee_in(text, a, b)
+                    at, callee_end = (callee[0], callee[1] - 1) if callee else (-1, None)
+                if at >= 0 and callee_end is not None and text[callee_end + 1: callee_end + 2] == "(":
+                    close = matching(text, callee_end + 1)
+                    if close is not None:
+                        edits.append((at, close + 1, "((uint64_t)(", ").reg[0])"))
+                        continue
+            if msg.startswith("operand of type 'void' where") and ranges:
+                l1, c1, l2, c2 = ranges[0]
+                a, b = offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1
+                at = text.find("((void (*)(FD_ANYARGS))", a, b)
+                if at >= 0:
+                    repl.append((at, at + len("((void (*)(FD_ANYARGS))"), "((uint64_t (*)(FD_ANYARGS))"))
+                continue
+            m = re.match(r"invalid operands to binary expression \('(float|double)' and 'uint128_t'|invalid operands to binary expression \('uint128_t'(?: \(aka '[^']+'\))? and '(float|double)'", msg)
+            if m and len(ranges) == 2:
+                l1, c1, l2, c2 = ranges[0 if m.group(1) else 1]
+                edits.append((offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1, "as_u128(", ")"))
+                continue
             to = None
             for w in WRAP:
                 m = w.search(msg)
@@ -214,6 +229,22 @@ def repair(path, src_root, rounds=12, cpp=True):
             if to and ranges:
                 l1, c1, l2, c2 = ranges[-1]
                 a, b = offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1
+                caret = offs[int(d.group("line")) - 1] + int(d.group("col")) - 1
+                if "__tailcall" in text[a:b] and a < caret < b:
+                    e = caret
+                    depth = 0
+                    while e < b:
+                        ch = text[e]
+                        if ch in "([":
+                            depth += 1
+                        elif ch in ")]":
+                            if depth == 0:
+                                break
+                            depth -= 1
+                        elif ch == "," and depth == 0:
+                            break
+                        e += 1
+                    a, b = caret, e
                 edits.append(wrap(text, a, b, to))
                 continue
             m = re.match(r"(?:C-style cast from '(?:const )?void' to '([^']+)'|cannot cast from type '(?:float|double|long double|void)' to pointer type '([^']+)')", msg)
@@ -242,12 +273,31 @@ def repair(path, src_root, rounds=12, cpp=True):
                     edits.append(wrap(text, a, b, tm[0]))
                 continue
             m = re.match(r"invalid operands to binary expression \('([^']+)'(?: \(aka '[^']+'\))? and '([^']+)'", msg)
+            if m and len(ranges) == 2 and "void" in (m.group(1), m.group(2)):
+                l1, c1, l2, c2 = ranges[0 if m.group(1) == "void" else 1]
+                callee = callee_in(text, offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1)
+                if callee:
+                    edits.append((callee[0], callee[1], "((uint64_t (*)(FD_ANYARGS))", ")"))
+                continue
+            if m and len(ranges) == 2 and "*" in m.group(1) and "*" in m.group(2):
+                at = offs[int(d.group("line")) - 1] + int(d.group("col")) - 1
+                if text[at: at + 1] == "+":
+                    l1, c1, l2, c2 = ranges[1]
+                    edits.append((offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1, "((uint64_t)(", "))"))
+                continue
             if m and len(ranges) == 2 and ("*" in m.group(1)) != ("*" in m.group(2)):
                 l1, c1, l2, c2 = ranges[0 if "*" in m.group(1) else 1]
                 edits.append((offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1, "((uint64_t)(", "))"))
                 continue
             if msg.startswith(("arithmetic on a pointer to void", "arithmetic on a pointer to an incomplete type")):
-                span = left_operand(text, offs[int(d.group("line")) - 1] + int(d.group("col")) - 1)
+                caret = offs[int(d.group("line")) - 1] + int(d.group("col")) - 1
+                span = None
+                if ranges:
+                    l1, c1, l2, c2 = ranges[0]
+                    if offs[l1 - 1] + c1 - 1 > caret:
+                        span = (offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1)
+                if span is None:
+                    span = left_operand(text, caret)
                 if span is None and ranges:
                     l1, c1, l2, c2 = ranges[0]
                     span = (offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1)
@@ -275,7 +325,7 @@ def repair(path, src_root, rounds=12, cpp=True):
                         try:
                             with open(note.group("file")) as hf:
                                 decl = hf.read().split("\n")[int(note.group("line")) - 1]
-                            head = decl.split(name + "(", 1)[0].strip()
+                            head = decl.split(name + "(", 1)[0].replace('extern "C"', "").strip()
                             if head:
                                 ret = head
                         except (OSError, IndexError):
@@ -323,7 +373,11 @@ def repair(path, src_root, rounds=12, cpp=True):
         if undeclared:
             last = text.rfind("#include")
             cut = text.find("\n", last) + 1 if last >= 0 else 0
-            text = text[:cut] + "".join(f"uint64_t {n}(FD_ANYARGS);\n" for n in sorted(undeclared)) + text[cut:]
+            protos = []
+            for n in sorted(undeclared):
+                dm = re.search(rf"^(?![ #])([^\n;]*\b{n}\([^\n;]*\))\n\{{", text, re.M) if cpp else None
+                protos.append(f'extern "C" {dm.group(1)};\n' if dm else f"uint64_t {n}(FD_ANYARGS);\n")
+            text = text[:cut] + "".join(protos) + text[cut:]
         with open(path, "w") as f:
             f.write(text)
     return False, rounds
