@@ -27,7 +27,7 @@ int32_t sub_140cdde50(struct s_140cdde50_0 *a1)
     v1 = sub_140cddf10();
     sub_140cddf50(a1, 0);
     v2 = a1->f0x9c_32;
-    if ((uint8_t)sub_144e59120(v2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e59120(v2) == 0), 0)) {
         v3 = (struct s_1406efd30_0 *)sub_144e591d0(v2);
         if (v3 != NULL) {
             sub_1406efd30(v3);

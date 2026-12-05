@@ -173,7 +173,7 @@ int32_t sub_140b02bb0(void *a1, int32_t a2, float a3, struct s_140b02bb0_3 *a4)
     uint64_t v2;
 
     *(float_u *)(a1 + ((int64_t)a2 << 2) + 124) = a3;
-    if (a4 != NULL && a2 == 6) {
+    if (__builtin_expect(!!(a4 != NULL && a2 == 6), 0)) {
         if (a3 > 0.0f) {
             v1 = *(ptr_u *)&g_14ab760a0;
             v2 = sub_144fab120(a4->f0x9c_32);

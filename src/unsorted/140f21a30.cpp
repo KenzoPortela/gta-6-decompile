@@ -26,7 +26,7 @@ uint64_t sub_140f21a30(void *a1, uint64_t a2, uint32_t a3, void *a4)
     void *v7;
     struct s_140f21a30_33 *v8;
 
-    if ((a3 & 0x3e0000) == 0x60000 && *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 12) << 1)) != 0xffff) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x60000 && *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 12) << 1)) != 0xffff), 0)) {
         if (*(uint64_u *)(*(uint64_u *)&g_14abbeee8 + 192) != 0) {
             a4 = NULL;
             return (uint64_t)a4;
@@ -162,7 +162,7 @@ void class_146562f30::vf1()
         } while ((uint64_t)v5 << 2 != v7);
     }
     v9 = (struct s_140f21cf0_35 *)v2->f0x58_64;
-    if (v9 != NULL && v9->f0xcc_8 == 1) {
+    if (__builtin_expect(!!(v9 != NULL && v9->f0xcc_8 == 1), 0)) {
         local_3f = 1;
         sub_140264ac0(((struct s_14004d4a0_0 *)(v3)), 0x8b377db9, &local_3f, 0x8000);
     }

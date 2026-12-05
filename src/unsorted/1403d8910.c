@@ -21,14 +21,14 @@ void sub_1403d8910(struct s_1403d8910_0 *a1, uint32_t a2)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v2) {
+        if (__builtin_expect(!!(v1 != v2), 0)) {
             if (v10 == 0) break;
             v11 = a1->f0x0_32;
             v12 = v7 + 16;
             v13 = 0;
             while ((v14 = *(uint64_u *)v12, v15 = ((v14 >> 33) ^ v14) * 0xff51afd7ed558ccd, v16 = ((v15 >> 33) ^ v15) * 0xc4ceb9fe1a85ec53, v17 = (((uint32_t)(v16 >> 33) ^ (uint32_t)v16) >> 7) & (v11 - 1), v2 - v17 + (v2 < v17 ? v11 : 0) > v1 - v17 + (v1 < v17 ? v11 : 0))) {
                 v13 = v13 + 1;
-                if (v10 == v13) {
+                if (__builtin_expect(!!(v10 == v13), 1)) {
                     v18 = v10;
                     goto L_b5;
                 }

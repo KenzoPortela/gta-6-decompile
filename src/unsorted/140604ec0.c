@@ -21,7 +21,7 @@ void *sub_140604ec0(struct s_140604ec0_0 *a1)
         }
         v2 = v4;
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return NULL;
     }
     v6 = v2;

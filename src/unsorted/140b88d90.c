@@ -13,7 +13,7 @@ void sub_140b88d90(uint32_t a1, void *a2, uint32_t a3, uint32_t a4, uint64_t a5,
     uint8_t local_38[16];
 
     v1 = sub_140b88eb0(a1, a2, a3);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a6;
@@ -78,7 +78,7 @@ void sub_140b88d90(uint32_t a1, void *a2, uint32_t a3, uint32_t a4, uint64_t a5,
 
 void *sub_140b88eb0(uint32_t a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v3, v4, v5, v7, v8, v11, v12, v13, v15;
+    int32_t v1, v3, v4, v5, v7, v8, v11, v12, v13, v15;
     bool v2;
     uint128_t v6, v10;
     void *v9;

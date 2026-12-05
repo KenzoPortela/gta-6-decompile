@@ -19,8 +19,8 @@ int8_t sub_140fea780(uint32_t a1, void *a2, void *a3, uint32_t a4)
     uint128_t local_48;
     uint128_t local_38;
 
-    if (a1 == a4) {
-        if (a1 != 0) {
+    if (__builtin_expect(!!(a1 == a4), 0)) {
+        if (__builtin_expect(!!(a1 != 0), 1)) {
             v1 = a2;
             for (;;) {
                 v2 = *(uint64_u *)(v1 + 8);
@@ -48,7 +48,7 @@ int8_t sub_140fea800(uint64_t a1, void *a2, uint64_t a3, void *a4)
     uint128_t xmm1;
     uint128_t v1;
 
-    if (a1 != a3) {
+    if (__builtin_expect(!!(a1 != a3), 1)) {
         return 0;
     }
     v1 = v_fcmp_oeq32x4(*(uint128_t *)a4, *(uint128_u *)a2);

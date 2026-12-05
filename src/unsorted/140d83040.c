@@ -10,7 +10,7 @@ void sub_140d83040(struct s_140d83040_0 *a1, uint32_t a2)
 {
     struct s_140d83150_0 *v1;
 
-    if ((uint8_t)sub_1454bfbe0(a1->f0xfc_8, a1->f0x588_8) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1454bfbe0(a1->f0xfc_8, a1->f0x588_8) != 0), 0)) {
         v1 = (struct s_140d83150_0 *)sub_1451dc340(a1->f0x8_64);
         if (v1 != NULL) {
             sub_140d83090(v1, a2); return;
@@ -35,7 +35,7 @@ void sub_140d83090(struct s_140d83150_0 *a1, uint32_t a2)
     local_2c = 0x3dcccccd;
     sub_140d83180(a2, &local_30, &local_38, &local_2c, &local_34);
     v2 = as_f32(local_2c);
-    if (((uint8_t)((uint32_t)v_fcmp_olt32x4(0, v1) & (uint32_t)v_fcmp_olt32x4(0, (uint128_t)as_u32(v2))) & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)((uint32_t)v_fcmp_olt32x4(0, v1) & (uint32_t)v_fcmp_olt32x4(0, (uint128_t)as_u32(v2))) & 1) != 0), 0)) {
         v3 = insert128(v1, as_u32(as_f32((uint32_t)v1) / v2), 0, 32);
     } else {
         v3 = 0x3f800000;

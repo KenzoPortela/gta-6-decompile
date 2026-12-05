@@ -14,10 +14,10 @@ int32_t sub_140c7c260(struct s_140c7c260_0 *a1, struct s_140c7c260_1 *a2, int32_
 
     v1 = a2->f0x1d0_32;
     v2 = a3;
-    if (v1 <= a3) {
+    if (__builtin_expect(!!(v1 <= a3), 0)) {
         for (;;) {
             v3 = (uint32_t)sub_144e33d10(a2->f0x198_64, (uint32_t)v1, v2);
-            if (v3 < v1) {
+            if (__builtin_expect(!!(v3 < v1), 1)) {
                 v2 = v3;
                 break;
             }
@@ -56,7 +56,7 @@ int32_t sub_140c7c310(struct s_140c7c310_0 *a1, int32_t a2)
             v1 = 0xffff;
         } else {
             v3 = a1->f0x30_64 + (uint64_t)v2 * 22;
-            if ((*(uint8_t *)v3 & 8) != 0) {
+            if (__builtin_expect(!!((*(uint8_t *)v3 & 8) != 0), 0)) {
                 v1 = *(uint16_u *)(v3 + 20);
             } else {
                 v1 = 0xffff;

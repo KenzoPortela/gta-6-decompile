@@ -7,7 +7,7 @@
 void sub_140e6d890(struct s_140e6d890_0 *a1, uint32_t a2)
 {
     void *v1, *v2, *v3, *v6;
-    uint16_t v4, v5;
+    int16_t v4, v5;
 
     v1 = (void *)a1->f0x10_64;
     v2 = (void *)a1->f0x0_64;

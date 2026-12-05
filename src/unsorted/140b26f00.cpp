@@ -16,7 +16,7 @@ uint64_t sub_140b26f00(void *a1, uint64_t a2, uint32_t a3, struct class_14651e2a
     void *v7;
     struct s_140b26f00_33 *v8;
 
-    if ((a3 & 0x3e0000) == 0x60000 && *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 3) << 1)) != 0xffff) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x60000 && *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 3) << 1)) != 0xffff), 0)) {
         if (*(uint64_u *)(*(uint64_u *)&g_14abbeee8 + 48) != 0) {
             a4 = NULL;
             return (uint64_t)a4;

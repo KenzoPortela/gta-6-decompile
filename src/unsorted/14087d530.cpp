@@ -18,7 +18,7 @@ void class_14633ab30::dtor()
     sub_14087d620(this);
     v1 = (void *)this->f0x68_64;
     v2 = this->f0x64_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = 0;
         do {
             v4 = ((struct s_1400193b0_32 *)(*(ptr_u *)(((char *)(v1)) + v3 + 40)));
@@ -88,7 +88,7 @@ uint64_t sub_14087d620(struct class_14633ab30 *a1)
         }
     }
     v6 = (struct s_14087d620_32 *)a1->f0x40_64;
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         for (;;) {
             v7 = (struct s_14087d620_32 *)v6->f0x0_64;
             *(uint128_u *)v6 = 0;
@@ -118,7 +118,7 @@ uint64_t sub_14087d620(struct class_14633ab30 *a1)
         }
     }
     v13 = (struct s_14087d620_33 *)a1->f0x70_64;
-    if (v13 != NULL) {
+    if (__builtin_expect(!!(v13 != NULL), 0)) {
         for (;;) {
             v14 = (struct s_14087d620_33 *)v13->f0x0_64;
             *(uint128_u *)v13 = 0;

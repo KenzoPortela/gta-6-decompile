@@ -10,7 +10,7 @@ void *sub_1404ab5a0(uint32_t a1)
     uint128_t v8, v12;
 
     v1 = *(uint32_u *)&g_14a02e320;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 0xffffffff;
         v3 = *(ptr_u *)&g_14a02e328;
     } else {
@@ -35,7 +35,7 @@ void *sub_1404ab5a0(uint32_t a1)
                 for (;;) {
                     v15 = ctz32(v14);
                     v16 = *(uint32_u *)(v11 + 16 + (uint64_t)v15 * 76);
-                    if (v16 == a1 && (v16 & 0x7fff) != 0x7fff) {
+                    if (__builtin_expect(!!(v16 == a1 && (v16 & 0x7fff) != 0x7fff), 1)) {
                         v2 = v15 | (v10 << 4);
                         v4 = v2 == -1;
                         return (void *)(v4 ? 0 : (v4 ? 0 : (uint64_t)(v2 & 0xf) * 76 + ((uint64_t)(v2 >> 4) * 1232 + (uint64_t)v3) + 16) + 4);

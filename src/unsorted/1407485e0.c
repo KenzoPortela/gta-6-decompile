@@ -7,7 +7,7 @@ void sub_1407485e0(struct s_1407485e0_0 *a1)
 {
     uint32_t v1, v2;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = a1->f0x8_32;
         a1->f0x8_32 = v1 - 1;
         if (v1 == 1) {

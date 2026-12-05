@@ -85,7 +85,7 @@ float sub_140fc8c60(struct s_140fc8c60_0 *a1)
 void sub_140fc8ca0(struct s_140fc8ca0_0 *a1, struct s_140fc8ca0_1 *a2)
 {
     uint16_t v1, v11;
-    uint32_t v2, v3, v9;
+    int32_t v2, v3, v9;
     uint64_t v4, v6, v7, v10, v20;
     bool v5;
     struct s_140fc8ca0_32 *v8;

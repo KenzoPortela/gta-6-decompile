@@ -8,7 +8,7 @@ void sub_140b21990(void)
     struct s_140b219c0_0 *v1;
 
     v1 = (struct s_140b219c0_0 *)sub_144d9c160(88);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_140b219c0(v1);
     }
     return;

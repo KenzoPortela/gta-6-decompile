@@ -36,7 +36,7 @@ float sub_1408dd160(struct s_1408dd160_0 *a1)
 
 void sub_1408dd1d0(struct s_1408dd1d0_0 *a1)
 {
-    if (a1->f0x89_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x89_8 == 1), 0)) {
         sub_1408dd320(a1);
         a1->f0x88_8 = 1;
         sub_1408dd280(a1); return;
@@ -63,7 +63,7 @@ void sub_1408dd230(struct s_1408dd230_0 *a1, uint128_t a2)
     struct s_1408dd230_32 *v1;
     uint8_t v2;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = (struct s_1408dd230_32 *)sub_144e59150(a1->f0x9c_32);
         if (v1 != NULL) {
             v2 = v1->f0x2b_8;

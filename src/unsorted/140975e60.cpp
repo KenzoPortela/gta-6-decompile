@@ -47,7 +47,7 @@ uint64_t class_1465b8df0::vf3()
     v7 = *(uint128_t *)(((char *)((void *)this)) + 16);
     v8 = movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v6, u128(0xb58637bdb58637bd, 0xb58637bdb58637bd)), v7) & v_fcmp_ole32x4(v7, v_fadd32x4(v6, u128(0x358637bd358637bd, 0x358637bd358637bd))));
     v9 = ~(uint8_t)v8;
-    if ((v9 & 7) == 0) {
+    if (__builtin_expect(!!((v9 & 7) == 0), 1)) {
         return ((uint64_t)v8 & 0xffffffffffffff00) | v9;
     }
     v10 = this->f0x18_f32;
@@ -123,7 +123,7 @@ void class_1465c0f60::vf10(uint32_t a2)
     void *v2;
     uint64_t v3, v4, v6;
     bool v8, v10, v15, v19;
-    int64_t v12, v14, v16, v17, v18;
+    uint64_t v12, v14, v16, v17, v18;
     uint64_t local_48;
 
     v1 = this->f0xc_32;
@@ -132,7 +132,7 @@ void class_1465c0f60::vf10(uint32_t a2)
         v3 = 0;
         do {
             v4 = *(uint64_u *)(((char *)(v2)) + v3);
-            if ((uint8_t)this->vt->vf5(this, v4)   == 0) {
+            if (__builtin_expect(!!((uint8_t)this->vt->vf5(this, v4)   == 0), 0)) {
                 this->vt->vf4(this, v4);
             }
             v3 = v3 + 8;
@@ -141,7 +141,7 @@ void class_1465c0f60::vf10(uint32_t a2)
     v5 = this->f0x20_32;
     for (;;) {
         v6 = v5;
-        if ((v5 & 0x1ff0000) == 0) {
+        if (__builtin_expect(!!((v5 & 0x1ff0000) == 0), 0)) {
             v7 = this->f0x20_32;
             v8 = v5 == v7;
             this->f0x20_32 = v8 ? v5 + 1 : v7;
@@ -198,7 +198,7 @@ void class_1465c0ba0::vf10(uint8_t a2)
     void *v2;
     uint64_t v3, v4, v8;
     bool v7, v10, v15, v19;
-    int64_t v12, v14, v16, v17, v18;
+    uint64_t v12, v14, v16, v17, v18;
     uint64_t local_48;
 
     v1 = this->f0xc_32;
@@ -207,7 +207,7 @@ void class_1465c0ba0::vf10(uint8_t a2)
         v3 = 0;
         do {
             v4 = *(uint64_u *)(((char *)(v2)) + v3);
-            if ((uint8_t)this->vt->vf5(this, v4)   == 0) {
+            if (__builtin_expect(!!((uint8_t)this->vt->vf5(this, v4)   == 0), 0)) {
                 this->vt->vf4(this, v4);
             }
             v3 = v3 + 8;
@@ -215,7 +215,7 @@ void class_1465c0ba0::vf10(uint8_t a2)
     }
     v5 = this->f0x20_32;
     for (;;) {
-        if ((v5 & 0x1ff0000) == 0) {
+        if (__builtin_expect(!!((v5 & 0x1ff0000) == 0), 0)) {
             v6 = this->f0x20_32;
             v7 = v5 == v6;
             this->f0x20_32 = v7 ? v5 + 1 : v6;

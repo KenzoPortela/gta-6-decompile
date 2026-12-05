@@ -12,7 +12,7 @@ struct s_14053f950_0 *sub_14053f950(struct s_14053f950_0 *a1, struct s_14053f950
 
 void sub_14053f980(struct s_14053f980_0 *a1, void *a2)
 {
-    uint8_t v1;
+    int8_t v1;
     uint8_t local_10[16];
 
     v1 = a1->f0x15f0_8;

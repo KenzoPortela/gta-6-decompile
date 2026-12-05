@@ -8,7 +8,7 @@ int32_t class_146187c20::vf37()
     uint32_t v1;
     uint64_t v2;
 
-    if (this->vt->vf16(this)   == 0) {
+    if (__builtin_expect(!!(this->vt->vf16(this)   == 0), 0)) {
         v1 = 0;
     } else {
         v2 = this->vt->vf16(this)   * 100;

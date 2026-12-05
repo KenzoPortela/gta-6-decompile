@@ -9,7 +9,7 @@ uint64_t sub_1400c0ec0(struct s_1400c0ec0_0 *a1, void *a2, void *a3, void *a4)
 
     v1 = a1->f0x110_64;
     v2 = a1->f0x118_64;
-    if (v2 != (uint64_t)a2) {
+    if (__builtin_expect(!!(v2 != (uint64_t)a2), 0)) {
         if (v1 != (uint64_t)a2) {
             return v2;
         }

@@ -28,7 +28,7 @@ void *sub_1409d0fd0(struct class_1466279e0 *a1)
 
     v1 = (void *)a1 + 560;
     v2 = (void *)sub_144da31b0(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return v2;
     }
     v3 = (void *)a1 + 368;
@@ -45,14 +45,14 @@ void *sub_1409d0fd0(struct class_1466279e0 *a1)
     VCALL(v6, 3)(v6, 0x49b5427);
     v7 = (void *)sub_144da31b0(v1);
     v8 = a1->f0x1b4_f32;
-    if (v8 > 0.0f) {
+    if (__builtin_expect(!!(v8 > 0.0f), 0)) {
         exp2f(f32_fma(v8, 11.513367f, -11.513367f));
     }
     v9 = *(ptr_u *)v7;
     VTCALL(v9, 3)(v7, 0x9b7d5696, v9);
     v10 = (void *)sub_144da31b0(v1);
     v11 = a1->f0x1b8_f32;
-    if (v11 > 0.0f) {
+    if (__builtin_expect(!!(v11 > 0.0f), 0)) {
         exp2f(f32_fma(v11, 11.513367f, -11.513367f));
     }
     v12 = *(ptr_u *)v10;
@@ -138,7 +138,7 @@ float sub_1409d1540(void *a1, uint32_t a2)
     v1 = a1 + ((uint64_t)a2 << 3);
     v2 = *(float_u *)(v1 + 4);
     v3 = v2 + *(float_u *)v1;
-    if (v3 != 0.0f) {
+    if (__builtin_expect(!!(v3 != 0.0f), 1)) {
         v4 = v2 / v3;
         v5 = fmodf(v_select32x4((uint128_t)(uint32_t)-(int32_t)(v4 < 0.0f), u128(0x439d8000439d8000, 0x439d8000439d8000), insert128(0x42b40000, as_u32(f32_fma(f32_min_x86(1.0f, v4), 90.0f, 315.0f)), 0, 32)), 360.0f);
     } else {

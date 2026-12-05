@@ -8,7 +8,7 @@ void class_1461ffe40::vf20()
 {
     uint64_t local_18;
 
-    if (this->f0x170_8 != 1) {
+    if (__builtin_expect(!!(this->f0x170_8 != 1), 1)) {
         return;
     }
     if ((this->f0x12c_8 & 2) != 0) {

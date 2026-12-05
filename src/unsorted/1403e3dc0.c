@@ -6,7 +6,7 @@ uint128_t sub_1403e3dc0(void *a1, uint32_t a2)
 {
     uint128_t v1;
 
-    if (a2 > 15) {
+    if (__builtin_expect(!!(a2 > 15), 0)) {
         *(uint128_t *)a1 = 0;
         return 0;
     }

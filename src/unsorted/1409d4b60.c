@@ -9,7 +9,7 @@ int8_t sub_1409d4b60(struct class_1463f1b30 *a1)
     uint64_t v1;
     uint8_t v2;
 
-    if ((uint8_t)sub_140299210() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140299210() != 0), 0)) {
         v1 = sub_1409d4b90((void *)a1 + 5120);
         v2 = (uint8_t)v1 ^ 1;
     } else {

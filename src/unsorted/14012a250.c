@@ -24,7 +24,7 @@ void sub_14012a250(uint32_t a1, struct s_14012a250_1 *a2, uint32_t a3)
         return;
     }
     v3 = a2->f0x4_32;
-    if (v3 == 0 || a2->f0x3c_32 == 0 || v3 == 2 || a2->f0x44_8 == 0) {
+    if (__builtin_expect(!!(v3 == 0 || a2->f0x3c_32 == 0 || v3 == 2 || a2->f0x44_8 == 0), 1)) {
         a2->f0x45_8 = 1;
         return;
     }

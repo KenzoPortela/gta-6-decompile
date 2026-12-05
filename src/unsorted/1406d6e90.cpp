@@ -19,15 +19,15 @@ int32_t sub_1406d6e90(struct s_1406d6e90_0 *a1, void *a2, struct s_1406d6e90_2 *
         v2 = sub_1406d6f20(((void *)(a1->f0x10_64)));
         v3 = v2;
         v4 = (uint8_t)v2 != 0;
-        if (v4) {
+        if (__builtin_expect(!!(v4), 0)) {
             sub_140a21bd0(a1);
             sub_1406d6fd0(((struct s_1406d6fd0_0 *)(a1)), ((struct s_140001440_32 *)(a3->f0x8_64)));
         }
         v5 = (struct s_1406d6e90_0 *)a1->f0x18_64;
         if (v5 == NULL) break;
         v6 = a1->f0x24_32;
-        if (v6 != 1) {
-            if (v6 != 2) {
+        if (__builtin_expect(!!(v6 != 1), 0)) {
+            if (__builtin_expect(!!(v6 != 2), 1)) {
                 if (v6 != 0) break;
             } else if (!v4) {
                 v3 = 0;
@@ -60,7 +60,7 @@ uint64_t class_146533390::vf4()
     uint64_t v3, v5;
 
     v1 = this->f0x10_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)this->f0x8_64;
         v3 = 0;
         for (;;) {
@@ -105,7 +105,7 @@ void sub_1406d6fd0(struct s_1406d6fd0_0 *a1, struct s_1406d6fd0_1 *a2)
     int32_t v2;
     uint64_t v3, v4;
 
-    if (a1->f0x20_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x20_8 != 1), 1)) {
         return;
     }
     v1 = a1->f0x8_32;
@@ -114,7 +114,7 @@ void sub_1406d6fd0(struct s_1406d6fd0_0 *a1, struct s_1406d6fd0_1 *a2)
     }
     v2 = a2->f0x9c_32;
     v3 = (int64_t)v2 << 2;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v4 = 0;
         do {
             if (*(uint32_u *)(((char *)((void *)a2)) + v4 + 124) == v1) {

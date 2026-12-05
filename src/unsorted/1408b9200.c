@@ -17,7 +17,7 @@ int32_t sub_1408b9200(struct s_1408b9200_0 *a1)
         if (v2 == 3) {
             return sub_1408b9240(a1->f0x34_32, a1->f0x9c_32);
         }
-        if (v2 == 2) {
+        if (__builtin_expect(!!(v2 == 2), 1)) {
             return sub_1408b9250(a1->f0x34_32, a1->f0x9c_32);
         }
         v1 = 1;

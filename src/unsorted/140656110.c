@@ -39,7 +39,7 @@ void sub_140656110(struct s_140656110_0 *a1)
     if (a1->f0x40_32 < v10) {
         v11 = (void *)sub_144d9c140(8, (uint64_t)v10 << 3);
         v12 = a1->f0x44_32;
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             memcpy(v11, a1->f0x48_64, (uint64_t)v12 << 3);
         }
         v13 = a1->f0x48_64;

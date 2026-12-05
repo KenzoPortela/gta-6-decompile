@@ -53,7 +53,7 @@ void sub_14055fa30(void *a1, uint32_t a2)
     uint128_t local_108;
     uint128_t local_f8;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return;
     }
     v1 = (uint64_t)*(uint32_u *)&g_148d3bc80 * 48;
@@ -97,7 +97,7 @@ void sub_14055fa30(void *a1, uint32_t a2)
                 v2 = (struct s_14055fa30_32 *)local_118;
             }
             v30 = v2->f0x28_64;
-            if (v30 != 0) {
+            if (__builtin_expect(!!(v30 != 0), 1)) {
                 sub_144d9c130(v30);
             }
             v2 = (struct s_14055fa30_32 *)local_118;

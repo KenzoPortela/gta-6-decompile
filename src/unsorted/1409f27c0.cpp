@@ -36,7 +36,7 @@ void class_1466cb1e0::vf15()
     if (v1 == NULL || v1->f0x30_8 != 3) {
         return;
     }
-    if ((this->f0xc0_8 & 4) == 0 && (this->f0x50a_8 & 0x40) != 0) {
+    if (__builtin_expect(!!((this->f0xc0_8 & 4) == 0 && (this->f0x50a_8 & 0x40) != 0), 0)) {
         v2 = (struct s_143c81520_0 *)this->f0xa48_64;
         if (v2 != NULL) {
             v3 = (struct s_143c81520_2 *)sub_145228df0(this);
@@ -65,7 +65,7 @@ void sub_1409f28a0(struct s_1409f28a0_0 *a1, uint16_t a2)
     struct s_1409f28a0_32 *v1;
     uint8_t local_38[34];
 
-    if ((a2 >> 9) & 1) {
+    if (__builtin_expect(!!((a2 >> 9) & 1), 0)) {
         v1 = (struct s_1409f28a0_32 *)sub_14534ae40(a1->f0x9c_32, 0, 1);
         if (v1 != NULL) {
             *(uint128_t *)local_38 = 0;

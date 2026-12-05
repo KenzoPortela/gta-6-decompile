@@ -14,7 +14,7 @@ void sub_1404876a0(uint32_t a1)
 
 void sub_1404876d0(int32_t a1)
 {
-    int32_t v1, v2, v3;
+    uint32_t v1, v2, v3;
     uint32_t v4;
 
     v1 = *(uint32_u *)&g_1484ce0e4;

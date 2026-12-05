@@ -69,7 +69,7 @@ void sub_140770200(struct s_140770200_0 *a1, struct s_140770200_1 *a2)
         v26 = (struct s_140770200_34 *)sub_140770600(local_7c);
         sub_140770570(a2->f0x38_64, a2->f0x40_64, &local_80, (uint8_t)v2);
         v27 = (struct s_140770200_34 *)sub_140770600(local_80);
-        if (((uint32_t)v24 >> (v2 & 0x1f)) & 1) {
+        if (__builtin_expect(!!(((uint32_t)v24 >> (v2 & 0x1f)) & 1), 0)) {
             if ((uint8_t)sub_140770920(a2->f0x38_64, a2->f0x40_64, (uint8_t)v2) == 1) {
                 v25 = v26;
             } else if ((uint8_t)sub_140770920(a2->f0x38_64, a2->f0x40_64, (uint8_t)v2) == 2) {
@@ -78,11 +78,11 @@ void sub_140770200(struct s_140770200_0 *a1, struct s_140770200_1 *a2)
         }
         v28 = *(ptr_u *)(v25->f0x40_64 + 16);
         v29 = v28->f0x44_f32;
-        if (v29 > v3) {
+        if (__builtin_expect(!!(v29 > v3), 0)) {
             v3 = v29;
         }
         v30 = v28->f0x48_f32;
-        if (v30 > v4) {
+        if (__builtin_expect(!!(v30 > v4), 0)) {
             v4 = v30;
         }
         v31 = v2 + 1;
@@ -111,7 +111,7 @@ uint64_t sub_140770540(struct s_140770540_0 *a1, struct s_140770540_1 *a2, void 
     }
     v2 = (struct s_140770540_32 *)a1->f0x10_64;
     v3 = a4;
-    if (v2->f0x5c_32 <= a4) {
+    if (__builtin_expect(!!(v2->f0x5c_32 <= a4), 0)) {
         v4 = 0x614094ed;
     } else {
         v4 = *(uint32_u *)(v2->f0x60_64 + v3 * 20 + 16);
@@ -134,7 +134,7 @@ uint64_t sub_140770570(struct s_140770570_0 *a1, struct s_140770570_1 *a2, void 
     }
     v2 = (struct s_140770570_32 *)a1->f0x10_64;
     v3 = a4;
-    if (v2->f0x6c_32 <= a4) {
+    if (__builtin_expect(!!(v2->f0x6c_32 <= a4), 0)) {
         v4 = 0x614094ed;
     } else {
         v4 = *(uint32_u *)(v2->f0x70_64 + v3 * 20 + 16);
@@ -172,7 +172,7 @@ void *sub_140770600(uint32_t a1)
 {
     struct s_140770600_32 *v1;
     uint8_t v2;
-    uint32_t v3, v7, v14, v15, v16, v17, v19, v22, v27, v28, v29, v30, v32;
+    int32_t v3, v7, v14, v15, v16, v17, v19, v22, v27, v28, v29, v30, v32;
     void *v4, *v5, *v10, *v11, *v20, *v21, *v23, *v24;
     uint64_t v6, v12, v13, v25, v26, v31;
     struct s_140770600_33 *v8;
@@ -306,7 +306,7 @@ void *sub_140770790(uint32_t a1)
 {
     struct s_140770790_32 *v1;
     uint8_t v2;
-    uint32_t v3, v7, v14, v15, v16, v17, v19, v22, v27, v28, v29, v30, v32;
+    int32_t v3, v7, v14, v15, v16, v17, v19, v22, v27, v28, v29, v30, v32;
     void *v4, *v5, *v10, *v11, *v20, *v21, *v23, *v24;
     uint64_t v6, v12, v13, v25, v26, v31;
     struct s_140770790_33 *v8;

@@ -16,7 +16,7 @@ void sub_140d20b20(struct s_140d20b20_0 *a1)
         sub_140d20ba0(a1); return;
     }
     sub_140d20e50(a1);
-    if (a1->f0xb8_16 != 0) {
+    if (__builtin_expect(!!(a1->f0xb8_16 != 0), 0)) {
         v1 = 0;
         for (;;) {
             sub_140d245e0(a1, sub_140417e80(*(uint64_u *)&g_14a9b3e18, *(uint32_u *)(a1->f0xb0_64 + (v1 << 2)), (void *)a1 + 32));
@@ -43,7 +43,7 @@ void sub_140d20ba0(struct s_140d20ba0_0 *a1)
 
     v1 = a1->f0xfc_32;
     v2 = v1 - 1;
-    if (v2 >= 0) {
+    if (__builtin_expect(!!(v2 >= 0), 0)) {
         v3 = *(ptr_u *)&g_14a9b3f48;
         v4 = (uint64_t)(uint32_t)v2 + 1;
         v5 = v1;
@@ -80,7 +80,7 @@ void sub_140d20ba0(struct s_140d20ba0_0 *a1)
             v17 = (void *)a1->f0x110_64;
             v18 = (uint64_t)v17 + (v15 << 2) - 4;
             v19 = *(uint32_u *)v18;
-            if (v19 != 0x1ffff) {
+            if (__builtin_expect(!!(v19 != 0x1ffff), 0)) {
                 v20 = *(uint32_u *)(v14->f0x28_64 + ((uint64_t)(v19 & 0x1ffff) << 2));
                 if ((v19 ^ v20) <= 0x1ffff && (v21 = v14->f0x30_32, (v20 & v21) == v21) && v14->f0x0_64 != 0) goto L_b19;
             }
@@ -106,7 +106,7 @@ void sub_140d20ba0(struct s_140d20ba0_0 *a1)
             v28 = (void *)a1->f0x120_64;
             v29 = (uint64_t)v28 + (v26 << 2) - 4;
             v30 = *(uint32_u *)v29;
-            if (v30 != 0x1ffff) {
+            if (__builtin_expect(!!(v30 != 0x1ffff), 0)) {
                 v31 = *(uint32_u *)(v25->f0x28_64 + ((uint64_t)(v30 & 0x1ffff) << 2));
                 if ((v30 ^ v31) <= 0x1ffff && (v32 = v25->f0x30_32, (v31 & v32) == v32) && v25->f0x0_64 != 0) goto L_b29;
             }
@@ -132,7 +132,7 @@ void sub_140d20ba0(struct s_140d20ba0_0 *a1)
             v39 = (void *)a1->f0x130_64;
             v40 = (uint64_t)v39 + (v37 << 2) - 4;
             v41 = *(uint32_u *)v40;
-            if (v41 != 0x1ffff) {
+            if (__builtin_expect(!!(v41 != 0x1ffff), 0)) {
                 v42 = *(uint32_u *)(v36->f0x28_64 + ((uint64_t)(v41 & 0x1ffff) << 2));
                 if ((v41 ^ v42) <= 0x1ffff && (v43 = v36->f0x30_32, (v42 & v43) == v43) && v36->f0x0_64 != 0) goto L_b39;
             }

@@ -11,14 +11,14 @@ void sub_140c1d730(struct s_140c1d730_0 *a1, uint64_t a2, uint64_t a3)
     bool v11;
 
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)a1 + 8;
         v3 = 0xffffffff;
         v4 = 0;
         v5 = (void *)a1 + 16;
         v6 = 0xffffffff;
         do {
-            if (v3 == -1) {
+            if (__builtin_expect(!!(v3 == -1), 0)) {
                 v7 = *(uint32_u *)(v2 + ((v4 << 7) + (v4 << 3)) + 4);
                 if (v7 == 0) {
                     v3 = 0xffffffff;
@@ -37,7 +37,7 @@ void sub_140c1d730(struct s_140c1d730_0 *a1, uint64_t a2, uint64_t a3)
         L_b10:
             if (v6 != -1) goto continue_b15;
             v9 = *(uint32_u *)(v2 + ((v4 << 7) + (v4 << 3)) + 4);
-            if (v9 == 0) {
+            if (__builtin_expect(!!(v9 == 0), 0)) {
                 v6 = 0xffffffff;
                 goto continue_b15;
             }
@@ -57,9 +57,9 @@ void sub_140c1d730(struct s_140c1d730_0 *a1, uint64_t a2, uint64_t a3)
             v4 = v4 + 1;
             v5 = v5 + 136;
         } while (v4 != v1);
-        if ((v3 & v6) != -1) {
+        if (__builtin_expect(!!((v3 & v6) != -1), 0)) {
             v11 = v3 == -1;
-            if (!v11 && v6 == -1) {
+            if (__builtin_expect(!!(!v11 && v6 == -1), 0)) {
                 v12 = v3;
                 v13 = v2 + ((v12 << 7) + (v12 << 3));
                 v14 = v13 + 4;

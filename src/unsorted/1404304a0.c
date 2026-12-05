@@ -6,7 +6,7 @@
 
 void sub_1404304a0(struct s_1404304a0_0 *a1, void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3, v4;
     uint32_t v5, v6, v8, v9, v10, v11, v12;
     void *v7;
@@ -33,7 +33,7 @@ void sub_1404304a0(struct s_1404304a0_0 *a1, void *a2)
             v9 = *(uint32_u *)(v7 + 4);
             *(uint32_u *)(v3 + ((uint64_t)(uint16_t)v4 << 3)) = v9;
             *(uint32_u *)((void *)(v3 + ((uint64_t)(uint16_t)v4 << 3)) + 4) = v8;
-            if ((uint8_t)sub_145269670(v9, local_54) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_145269670(v9, local_54) != 0), 0)) {
                 if ((uint8_t)sub_1404305a0(*(uint32_u *)local_54) == 0) {
                     v10 = v5 + v8;
                     a1->f0x14_32 = v10;
@@ -41,7 +41,7 @@ void sub_1404304a0(struct s_1404304a0_0 *a1, void *a2)
                     goto continue_b7;
                 }
             }
-            if ((uint8_t)sub_1404305b0(v9, local_44) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_1404305b0(v9, local_44) != 0), 1)) {
                 v11 = v5 + v8;
                 a1->f0x14_32 = v11;
                 v5 = v11;

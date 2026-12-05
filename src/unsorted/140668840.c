@@ -27,7 +27,7 @@ void sub_140668840(struct s_140668840_0 *a1, uint32_t a2)
     *(uint8_t *)&local_88[92] = 1;
     sub_1406689e0(&local_88[76]);
     sub_1406689a0(local_88);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = *(v256_u *)&g_147659e30;
         v3 = *(v256_u *)&g_147659e10;
         v4 = *(uint64_u *)&g_147659ca0;
@@ -48,7 +48,7 @@ void sub_140668840(struct s_140668840_0 *a1, uint32_t a2)
         v5 = 0;
     }
     sub_1406689f0(a1, (void *)&g_147659ca0 + v5, local_88, a2, *(uint32_u *)&g_14ab46358, (uint8_t)v1);
-    if (*(uint8_t *)&g_147659fe0 == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_147659fe0 == 1), 0)) {
         a1->f0x54_64 = 0;
         a1->f0xa0_64 = 0;
         a1->f0xec_64 = 0;

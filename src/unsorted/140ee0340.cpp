@@ -277,7 +277,7 @@ uint128_t sub_140ee0eb0(struct s_140ee0eb0_0 *a1, float a2)
     v3 = (uint128_t)as_u32(v2 * (v1 + v1) * f32_fma(a2, a1->f0x60_f32, -0.5f));
     v4 = v_shuffle32x4(v3, (uint128_t)as_u32(v2) ^ u128(0x8000000080000000, 0x8000000080000000), 0, -1, 4, -1);
     v5 = v_shuffle32x4(v4, v3, 0, 1, 2, 4);
-    if (a1->f0x70_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x70_8 != 0), 0)) {
         v6 = u128(0x8000000080000000, 0x80000000bf800000);
     } else {
         v7 = v_fmul32x4(v5, 0x3f800000);

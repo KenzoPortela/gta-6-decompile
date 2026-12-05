@@ -18,7 +18,7 @@ void sub_1406259d0(void *a1, void *a2, uint8_t a3)
     v1 = a1 + 32;
     v2 = *(uint128_t *)v1;
     *(uint128_t *)v1 = *(uint128_t *)a2;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         *(uint64_u *)(a1 + 96) = 0x7f8000007f800000;
         *(uint64_u *)(a1 + 104) = 0x7f8000007f800000;
         local_28 = 0;
@@ -57,7 +57,7 @@ void sub_140625a70(void *a1, void *a2, uint8_t a3)
     v1 = a1 + 48;
     v2 = *(uint128_t *)v1;
     *(uint128_t *)v1 = *(uint128_t *)a2;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         *(uint64_u *)(a1 + 112) = 0x7f8000007f800000;
         *(uint64_u *)(a1 + 120) = 0x7f8000007f800000;
         local_28 = 0;
@@ -85,7 +85,7 @@ int8_t sub_140625af0(void *a1, void *a2, void *a3, void *a4)
     v1 = *(uint128_t *)a3;
     v2 = movemask32x4(v_fcmp_olt32x4(v1 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000)));
     v3 = ~(uint8_t)v2;
-    if ((v3 & 3) == 0) {
+    if (__builtin_expect(!!((v3 & 3) == 0), 0)) {
         v4 = *(uint128_t *)a2;
         v5 = movemask32x4(v_fcmp_olt32x4(v_fsub32x4(*(uint128_t *)a1, v4) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x3a83126f3a83126f, 0x3a83126f3a83126f)));
         v6 = ~(uint8_t)v5;

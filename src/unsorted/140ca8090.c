@@ -9,7 +9,7 @@ int8_t sub_140ca8090(void *a1, uint16_t a2, uint32_t a3)
 
     v1 = (uint64_t)a2 << 2;
     v2 = a1 + v1;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return a1 != v2;
     }
     do {

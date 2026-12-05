@@ -12,7 +12,7 @@ void *sub_1403484f0(struct s_1403484f0_0 *a1)
     uint32_t v3, v7, v14, v15;
     void *v4, *v5, *v10, *v11;
     struct s_1403484f0_33 *v8;
-    int32_t v9;
+    uint32_t v9;
 
     if (a1->f0xe8_16 != 0) {
         return (void *)a1 + 272;
@@ -25,12 +25,12 @@ void *sub_1403484f0(struct s_1403484f0_0 *a1)
         return (void *)a1 + 272;
     }
     v2 = a1->f0x40_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return (void *)a1 + 272;
     }
     if (v1->f0x20_8 != 1 || v1->f0x21_8 == 1) {
         v3 = v1->f0x14_32;
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             v4 = (void *)v1->f0x18_64;
             v5 = *(ptr_u *)&g_14ab83ec0;
             v6 = 0;

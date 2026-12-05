@@ -39,7 +39,7 @@ void sub_1401b2b30(uint32_t a1)
     sub_1401b2b80();
     sub_1401b2cd0();
     sub_1401b2bc0(a1);
-    if ((uint8_t)a1 != 0) {
+    if (__builtin_expect(!!((uint8_t)a1 != 0), 0)) {
         sub_144fd22d0(1);
     }
     sub_1401b2b90();
@@ -142,7 +142,7 @@ void sub_1401b2cd0(void)
         } while ((uint64_t)v1 << 3 != v4);
     }
     v6 = *(uint32_u *)&g_1498cc2bc;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 1)) {
         v7 = *(ptr_u *)&g_1498cc2c0;
         sub_143e43fe0(v7, (void *)v7 + ((uint64_t)v6 << 2), v6);
         local_50 = 4;
@@ -163,7 +163,7 @@ void sub_1401b2e10(void)
     *(uint64_u *)&g_1498cc298 = 0;
     *(uint8_t *)&g_146c392e8 = 4;
     v1 = *(uint64_u *)&g_1498cc2c0;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_1498cc2c0 = 0;
@@ -200,12 +200,12 @@ void sub_1401b2e60(void)
                 goto continue_b10;
             }
             v7 = *(uint32_u *)&g_1498cc22c;
-            if (v7 != v4) {
+            if (!(v7 != v4)) {
+                v9 = v4 - 1;
+            } else {
                 v8 = *(ptr_u *)&g_1498cc230;
                 v9 = v7 - 1;
                 *(uint64_u *)(v8 + v5) = *(uint64_u *)(v8 + (v9 << 3));
-            } else {
-                v9 = v4 - 1;
             }
             *(uint32_u *)&g_1498cc22c = v9;
             sub_14558f490(v6);
@@ -246,7 +246,7 @@ void sub_1401b2e60(void)
     }
     for (;;) {
         v17 = *(uint16_u *)&g_1498cc272;
-        if (v17 == 0xffff) {
+        if (__builtin_expect(!!(v17 == 0xffff), 1)) {
             v18 = *(uint16_u *)&g_1498cc270;
             *(uint16_u *)&g_1498cc270 = 0xffff;
             if (v18 == 0xffff) {
@@ -306,7 +306,7 @@ void sub_1401b2e60(void)
         sub_144dab690(v28);
         if (v28->f0xc_8 != 3) {
             v40 = *(uint32_u *)&g_1498cc22c;
-            if (v40 == *(uint32_u *)&g_1498cc228) {
+            if (__builtin_expect(!!(v40 == *(uint32_u *)&g_1498cc228), 0)) {
                 sub_145b13a90((v40 < 2 ? 1 : v40 >> 1) + v40);
                 v41 = *(uint32_u *)&g_1498cc22c;
             } else {

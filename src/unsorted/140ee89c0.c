@@ -5,7 +5,7 @@
 
 uint64_t sub_140ee89c0(struct class_1465f49e0 *a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v2, v4, v5, v8;
+    int32_t v1, v2, v4, v5, v8;
     uint64_t v3;
     bool v6;
     void *v7, *v9;

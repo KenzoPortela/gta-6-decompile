@@ -23,7 +23,7 @@ void sub_14047b1b0(struct s_14047b1b0_0 *a1, float a2, uint64_t a3)
     v5 = v3 + 16;
     *(ptr_u *)v5 = (void *)a1 + 16;
     a1->f0x10_64 = (uint64_t)v3;
-    if (v1 < 2) {
+    if (__builtin_expect(!!(v1 < 2), 1)) {
         v6 = v1;
         v7 = v2 + v6 * 24;
         *(ptr_u *)*(uint64_u *)(v7 + 16) = v7;

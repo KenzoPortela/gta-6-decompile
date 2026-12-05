@@ -37,7 +37,7 @@ void sub_1402293d0(struct s_1402293d0_0 *a1, void *a2)
     }
     a1->f0xac_32 = v3;
     v4 = a1->f0x108_32;
-    if (((uint8_t)(v_fcmp_olt32x4(0, v1) >> 32) & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)(v_fcmp_olt32x4(0, v1) >> 32) & 1) != 0), 0)) {
         v5 = v4 | 1;
     } else {
         v5 = v4 & 0xfffffffe;

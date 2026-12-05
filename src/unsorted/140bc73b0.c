@@ -43,7 +43,7 @@ void sub_140bc73c0(void)
 void sub_140bc73d0(void)
 {
     sub_140bc7420();
-    if (*(uint32_u *)&g_149edb9b4 == 2) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149edb9b4 == 2), 0)) {
         if ((uint8_t)sub_140bc7910() != 0) {
             *(uint32_u *)&g_149edb1a4 = *(uint32_u *)&g_149edb1a0;
             *(uint32_u *)&g_149edb1a0 = 0;
@@ -199,7 +199,7 @@ L_b16:
 
 void sub_140bc76e0(uint8_t a1)
 {
-    if (*(uint8_t *)&g_149edba01 != a1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149edba01 != a1), 0)) {
         *(uint8_t *)&g_149edba01 = a1;
         *(uint8_t *)&g_149edc1d0 = 0;
     }

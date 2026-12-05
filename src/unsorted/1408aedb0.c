@@ -24,7 +24,7 @@ uint128_t sub_1408aedb0(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4)
 uint64_t sub_1408aee00(uint128_t a1, uint128_t a2, uint128_t a3, float a4)
 {
     float v1, v2, v5, v6, v18;
-    uint32_t v3, v4, v7, v8, v9, v10, v11, v12, v14, v16, v22, v23, v25, v26;
+    int32_t v3, v4, v7, v8, v9, v10, v11, v12, v14, v16, v22, v23, v25, v26;
     int64_t v13;
     void *v15;
     uint64_t v17, v19, v20;
@@ -68,7 +68,7 @@ uint64_t sub_1408aee00(uint128_t a1, uint128_t a2, uint128_t a3, float a4)
                     goto continue_b11;
                 }
                 v19 = sub_144da24a0(&g_148002788, v22);
-                if (v19 == 0) {
+                if (__builtin_expect(!!(v19 == 0), 1)) {
                     v21 = 0;
                     goto continue_b11;
                 }
@@ -97,7 +97,7 @@ uint64_t sub_1408aee00(uint128_t a1, uint128_t a2, uint128_t a3, float a4)
         }
         v13 = v19;
     }
-    if (*(uint64_u *)&g_1476d5918 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_1476d5918 == 0), 1)) {
         return v13;
     }
     v19 = sub_14540b590(&g_1476d58d0, a1, a2, a3, a4);

@@ -9,7 +9,7 @@ uint64_t class_1465333d0::vf4()
     uint64_t v3, v5;
 
     v1 = this->f0x10_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)this->f0x8_64;
         v3 = 0;
         for (;;) {

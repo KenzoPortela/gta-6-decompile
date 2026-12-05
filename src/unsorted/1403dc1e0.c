@@ -24,7 +24,7 @@ void sub_1403dc220(uint32_t a1, void *a2)
     uint64_t v1;
     void *v2;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = 0;
         for (;;) {
             v2 = *(ptr_u *)(a2 + v1);

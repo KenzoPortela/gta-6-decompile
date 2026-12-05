@@ -52,8 +52,8 @@ void sub_140adeba0(struct s_140adeba0_0 *a1, void *a2, void *a3, void *a4, uint3
     v11 = a5;
     if ((uint8_t)sub_144dd11b0(v2) == 0) {
         v12 = (struct s_1402897c0_0 *)sub_144faf160(v2);
-        if (v12 != NULL) {
-            if (a4 == NULL) {
+        if (__builtin_expect(!!(v12 != NULL), 0)) {
+            if (__builtin_expect(!!(a4 == NULL), 0)) {
                 v13 = v_fadd32x4(v1, v1);
                 v14 = v_shuffle32x4(v1, v1, 3, 3, 7, 7);
                 v15 = v_shuffle32x4(v1, v1, 1, 2, 4, 7);
@@ -147,7 +147,7 @@ int8_t sub_140adf0e0(uint32_t a1)
     struct s_140adf0e0_32 *v1;
 
     v1 = (struct s_140adf0e0_32 *)sub_144dd7540(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (((uint32_t)v1->f0x10_16 & 0x820) != 0) {
             return 1;
         }

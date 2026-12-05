@@ -13,12 +13,12 @@ uint64_t sub_140158eb0(struct s_140158eb0_0 *a1, uint32_t a2, uint64_t a3)
     uint32_t v1, v8, v9, v10;
     void *v2, *v3, *v4;
     uint64_t v5, v11, v12, v13;
-    uint8_t v6;
+    int8_t v6;
     struct s_140158eb0_32 *v7;
     bool v14;
 
     v1 = a1->f0x12c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x130_64;
         v3 = v2;
         for (;;) {
@@ -61,7 +61,7 @@ uint64_t sub_140158eb0(struct s_140158eb0_0 *a1, uint32_t a2, uint64_t a3)
             break;
         }
     }
-    if (v7->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v7->f0x18_64 != 0), 0)) {
         return sub_140189080(v7, a3);
     }
     return (uint64_t)v4;

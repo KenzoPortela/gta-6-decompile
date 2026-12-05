@@ -45,9 +45,9 @@ int32_t sub_14102d8a0(int32_t a1, uint8_t a2)
 {
     uint32_t v1, v2;
 
-    if (((a1 > -1) | a2) == 0) {
+    if (__builtin_expect(!!(((a1 > -1) | a2) == 0), 0)) {
         v1 = *(uint32_u *)&g_1474f76ac;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             v2 = 0;
         } else {
             v2 = *(uint32_u *)(*(uint64_u *)(*(uint64_u *)&g_1474f76b0 + ((uint64_t)(v1 - 1) << 3)) + 72) + 1;

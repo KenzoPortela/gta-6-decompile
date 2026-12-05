@@ -81,17 +81,17 @@ void sub_140d390a0(struct s_140d390a0_0 *a1, struct s_140d390a0_1 *a2)
 {
     uint32_t v1, v2, v3;
 
-    if ((a2->f0x1b_8 & 0x40) != 0) {
+    if (__builtin_expect(!!((a2->f0x1b_8 & 0x40) != 0), 0)) {
         a1->f0x1_8 = a1->f0x1_8 | 4;
     }
     if ((a2->f0x26_8 & 2) != 0) {
         a1->f0x1_8 = a1->f0x1_8 | 8;
     }
-    if ((int8_t)a2->f0x8_8 < 0) {
+    if (__builtin_expect(!!((int8_t)a2->f0x8_8 < 0), 0)) {
         v1 = a1->f0x0_32;
         a1->f0x0_32 = v1 | 0x200;
         v2 = a2->f0x18_32;
-        if ((((v2 & 0xe0000) > 0x5ffff) & (a2->f0x8_8 >> 7)) != 1) {
+        if (__builtin_expect(!!((((v2 & 0xe0000) > 0x5ffff) & (a2->f0x8_8 >> 7)) != 1), 0)) {
             v3 = v2;
         } else {
             a1->f0x0_32 = v1 | 0x4200;
@@ -100,7 +100,7 @@ void sub_140d390a0(struct s_140d390a0_0 *a1, struct s_140d390a0_1 *a2)
     } else {
         v3 = a2->f0x18_32;
     }
-    if ((v3 >> 9) & 1) {
+    if (__builtin_expect(!!((v3 >> 9) & 1), 0)) {
         a1->f0x1_8 = a1->f0x1_8 | 1;
         v3 = a2->f0x18_32;
     }

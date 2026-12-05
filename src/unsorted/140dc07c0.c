@@ -23,7 +23,7 @@ void sub_140dc07c0(struct s_140dc07c0_0 *a1, struct class_1463c1d50 *a2, uint64_
         if (*(uint8_t *)(v4 + 16) != 0) goto continue_b5;
         v5 = *(uint64_u *)v4;
         v6 = *(uint64_u *)(v4 + 8);
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 1)) {
             ((fn_t)v6)(a2, a3, a4);
         } else {
             ((fn_t)v6)(v5);

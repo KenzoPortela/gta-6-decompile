@@ -14,7 +14,7 @@ int32_t sub_1403dbb70(struct s_1403dbba0_0 *a1, struct s_1403dbb70_1 *a2)
     uint8_t v1;
 
     v1 = a2->f0x30_8;
-    if (v1 == 4) {
+    if (__builtin_expect(!!(v1 == 4), 0)) {
         return sub_1403dbba0(a1, a2);
     }
     if (v1 == 3) {
@@ -31,7 +31,7 @@ int32_t sub_1403dbba0(struct s_1403dbba0_0 *a1, struct s_1403dbba0_1 *a2)
     uint32_t v1, v2, v4, v6, v8, v10;
     bool v3, v7, v12, v16;
     uint64_t v5;
-    int64_t v9, v11, v13, v14, v15;
+    uint64_t v9, v11, v13, v14, v15;
     uint64_t local_48;
 
     v1 = a1->f0x3428_32;

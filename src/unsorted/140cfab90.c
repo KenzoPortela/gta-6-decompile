@@ -11,7 +11,7 @@ void sub_140cfab90(struct s_140cfab90_0 *a1, uint128_t a2)
     int64_t v3;
 
     v1 = a1->f0x4_32;
-    if (!(0.0f >= a1->f0x1c_f32)) {
+    if (__builtin_expect(!!(!(0.0f >= a1->f0x1c_f32)), 0)) {
         if (v1 < 1) {
             return;
         }

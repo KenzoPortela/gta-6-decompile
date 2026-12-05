@@ -7,7 +7,7 @@
 
 void sub_14006cfb0(struct s_14006cfb0_0 *a1, uint32_t a2, uint8_t a3)
 {
-    uint8_t v1;
+    int8_t v1;
     struct s_14006cfb0_32 *v2;
     uint32_t v3;
 

@@ -53,7 +53,7 @@ void sub_140ad4900(struct s_140ad4900_0 *a1)
     void *v1;
 
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
-    if (*(uint8_t *)(((char *)(v1)) + 48) == 2 && (a1->f0x4ea_8 & 0x10) != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(((char *)(v1)) + 48) == 2 && (a1->f0x4ea_8 & 0x10) != 0), 0)) {
         sub_140590a60(v1);
     }
     sub_140ad4980(a1); return;
@@ -67,7 +67,7 @@ void sub_140ad4940(struct s_140ad4940_0 *a1, uint64_t a2)
 
     if ((int32_t)a1->f0x4_32 >= 65) {
         v1 = ((struct s_140151770_33 *)(*(ptr_u *)(a1->f0x8_64 + 512)));
-        if (v1 != NULL && v1->f0x10_64 != 0) {
+        if (__builtin_expect(!!(v1 != NULL && v1->f0x10_64 != 0), 0)) {
             v2 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_149974920));
             v3 = (a2 - v2->f0x0_64) / v2->f0x8_32;
             sub_143cb2580(v1, v3); return;
@@ -82,7 +82,7 @@ void sub_140ad4980(struct s_140ad4980_0 *a1)
     uint64_t v2, v4;
 
     v1 = a1->f0x4a0_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = 8;

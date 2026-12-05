@@ -35,7 +35,7 @@ int8_t sub_140a29660(struct s_140a29660_0 *a1, struct s_140a296e0_1 *a2)
     }
     if (a1->f0x2b6c_32 != 0) {
         local_28 = 0;
-        if ((uint8_t)sub_140bb8a50(a2, 0xc4bedceb, &local_28) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140bb8a50(a2, 0xc4bedceb, &local_28) == 0), 1)) {
             return 0;
         }
         if (local_28 != a1->f0x2b6c_32) {

@@ -18,7 +18,7 @@ void sub_140b80a20(struct s_140b80a20_0 *a1, struct s_140b80a20_1 *a2)
             v3 = v3 + 16;
         } while ((uint64_t)v3 != ((uint64_t)v1 << 4) + (uint64_t)v2);
     }
-    if ((a2->f0x8_8 & 1) == 0) {
+    if (__builtin_expect(!!((a2->f0x8_8 & 1) == 0), 0)) {
         VCALL(a2, 4)(a2);
     }
     a2->f0x8_64 = 0;

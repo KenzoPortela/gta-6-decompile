@@ -31,7 +31,7 @@ void class_14652c020::vf7(struct s_140488ab0_1 *a2)
     uint128_t local_48;
     uint128_t local_38;
 
-    if (this->f0x48_8 == 0) {
+    if (__builtin_expect(!!(this->f0x48_8 == 0), 0)) {
         this->f0x48_8 = 1;
         v1 = ((struct s_140487e50_32 *)(*(ptr_u *)this->f0x8_64));
         v2 = (void *)v1->f0x10_64;
@@ -43,11 +43,11 @@ void class_14652c020::vf7(struct s_140488ab0_1 *a2)
         if (this->f0x28_32 < (uint32_t)v5) {
             v6 = (void *)sub_144d9c140(8, (uint64_t)(uint32_t)v5 << 3);
             v7 = this->f0x2c_32;
-            if (v7 != 0) {
+            if (__builtin_expect(!!(v7 != 0), 0)) {
                 memcpy(v6, ((void *)(this->f0x30_64)), (uint64_t)v7 << 3);
             }
             v8 = this->f0x30_64;
-            if (v8 != 0) {
+            if (__builtin_expect(!!(v8 != 0), 0)) {
                 sub_144d9c130(v8);
             }
             this->f0x30_64 = (uint64_t)v6;
@@ -75,7 +75,7 @@ void class_14652c020::vf7(struct s_140488ab0_1 *a2)
     sub_145317020(&local_58, &local_78, v12);
     v13 = (void *)this->f0x30_64;
     local_68 = local_78;
-    if (sub_140488c50(v11, v13, &local_68) != 0) {
+    if (__builtin_expect(!!(sub_140488c50(v11, v13, &local_68) != 0), 0)) {
         return;
     }
     v14 = (struct s_1452a1f40_0 *)sub_140488420(((struct class_14652bd10 *)(this)), &local_78);

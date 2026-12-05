@@ -14,7 +14,7 @@ int32_t sub_140a51600(struct s_140a51600_0 *a1, struct s_140a51600_1 *a2)
 
     v1 = a1->f0x60_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 != 0x1ffff) {
+    if (__builtin_expect(!!(v2 != 0x1ffff), 0)) {
         v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
         if (v3 == NULL) {
             v4 = 0;

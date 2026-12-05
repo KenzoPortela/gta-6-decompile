@@ -10,7 +10,7 @@ void sub_1407e0b30(struct s_1407e0b30_0 *a1)
     void *v2, *v3, *v4;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0xffff) {
+    if (__builtin_expect(!!(v1 == 0xffff), 1)) {
         return;
     }
     v2 = *(ptr_u *)&g_14ab73aa0;

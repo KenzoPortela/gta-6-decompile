@@ -100,7 +100,7 @@ int32_t sub_140549150(void *a1, int32_t a2, float a3, uint8_t a4, uint64_t a5, u
     v6 = a2 < 32 ? a2 : 32;
     v3->f0x1c_32 = *(uint32_u *)&g_14abbef40;
     v3->f0x5ec_32 = v6;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         if (v4->f0x8_32 != 0) {
             v3->f0x5e8_32 = v4->f0x8_32;
             v3->f0x5e0_64 = v4->f0x0_64;

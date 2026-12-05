@@ -18,7 +18,7 @@ int32_t sub_1402ef3f0(void *a1, struct s_1402ef3f0_1 *a2, struct s_1402ef3f0_2 *
 
     v1 = (void *)a5;
     v2 = a3->f0x1b_8;
-    if (a2->f0x1b_8 <= v2) {
+    if (__builtin_expect(!!(a2->f0x1b_8 <= v2), 0)) {
         return 0;
     }
     v3 = a2->f0x4_32;
@@ -109,7 +109,7 @@ int32_t sub_1402ef3f0(void *a1, struct s_1402ef3f0_1 *a2, struct s_1402ef3f0_2 *
         v41 = a3->f0x1b_8;
     }
     v42 = (v41 * (uint32_t)a3->f0x1a_8 == 0) & (v40 == 0);
-    if (a4 != NULL) {
+    if (__builtin_expect(!!(a4 != NULL), 0)) {
         *(uint8_t *)a4 = v42;
     }
     if (v42 == 0) {

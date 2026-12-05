@@ -75,7 +75,7 @@ L_b10:
         v23 = v19 + (uint64_t)v22 * 272;
         v24 = *(uint128_t *)v23;
         v25 = movemask8x16(v_eq8x16(v24, v_shuffle8x16(v20, v20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v25 != 0) {
+        if (__builtin_expect(!!(v25 != 0), 0)) {
             v26 = (uint16_t)v25;
             do {
                 v27 = ctz32(v26);

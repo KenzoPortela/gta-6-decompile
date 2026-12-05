@@ -10,7 +10,7 @@ void sub_1405eab20(void *a1)
 int8_t sub_1405eab30(void *a1)
 {
     if (*(uint8_t *)(a1 + 48) == 2) {
-        if ((uint8_t)(*(uint8_t *)(a1 + 250) - 12) < 3) {
+        if (__builtin_expect(!!((uint8_t)(*(uint8_t *)(a1 + 250) - 12) < 3), 0)) {
             return 3;
         }
     }

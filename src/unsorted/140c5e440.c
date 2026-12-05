@@ -120,7 +120,7 @@ void sub_140c5e5f0(struct s_140c5e5f0_0 *a1, uint8_t a2)
         }
     }
     v13 = a1->f0x88_32;
-    if (v13 == 0x1ffff) {
+    if (__builtin_expect(!!(v13 == 0x1ffff), 1)) {
         return;
     }
     v14 = *(ptr_u *)&g_14abb6918;

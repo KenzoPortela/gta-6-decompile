@@ -22,7 +22,7 @@ float sub_14093a670(struct s_14093a670_0 *a1, float a2)
                 sub_14093b930(a1, 2, v3 - (a1->f0x54_f32 + a1->f0x68_f32), a1->f0x70_32);
             }
             v4 = a1->f0x60_f32;
-            if (!(0.0f > v4) && a2 >= v4 * a1->f0x20_f32) {
+            if (__builtin_expect(!!(!(0.0f > v4) && a2 >= v4 * a1->f0x20_f32), 0)) {
                 sub_14093b930(a1, 3, v4 - (a1->f0x54_f32 + a1->f0x68_f32), a1->f0x74_32);
             }
         }
@@ -38,7 +38,7 @@ uint128_t sub_14093a750(struct s_14093a750_0 *a1)
     a1->f0x0_32 = 0;
     a1->f0x8_32 = *(uint32_u *)&g_14abce284;
     a1->f0x20_32 = a1->f0x28_32;
-    if (a1->f0x7e_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x7e_8 == 1), 0)) {
         a1->f0x4_32 = 0;
         a1->f0x24_32 = 0x3f800000;
     }

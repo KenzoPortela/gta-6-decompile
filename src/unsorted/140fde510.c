@@ -5,7 +5,7 @@
 
 int8_t sub_140fde510(struct s_140fde510_0 *a1, void *a2, void *a3, struct class_1463d2470 *a4)
 {
-    int32_t v1, v5, v7, v9, v11;
+    uint32_t v1, v5, v7, v9, v11;
     void *v2, *v6, *v8, *v10, *v12;
     uint64_t v3;
     uint32_t v4;
@@ -28,7 +28,7 @@ int8_t sub_140fde510(struct s_140fde510_0 *a1, void *a2, void *a3, struct class_
         v6 = (void *)a1->f0x18_64;
         v3 = 0;
         for (;;) {
-            if (*(uint64_u *)(v6 + (v3 << 3)) == (uint64_t)a4) {
+            if (__builtin_expect(!!(*(uint64_u *)(v6 + (v3 << 3)) == (uint64_t)a4), 1)) {
                 v4 = 1;
                 goto L_b26;
             }
@@ -37,11 +37,11 @@ int8_t sub_140fde510(struct s_140fde510_0 *a1, void *a2, void *a3, struct class_
         }
     }
     v7 = a1->f0x24_32;
-    if (v7 > 0) {
+    if (__builtin_expect(!!(v7 > 0), 1)) {
         v8 = (void *)a1->f0x28_64;
         v3 = 0;
         for (;;) {
-            if (*(uint64_u *)(v8 + (v3 << 3)) == (uint64_t)a4) {
+            if (__builtin_expect(!!(*(uint64_u *)(v8 + (v3 << 3)) == (uint64_t)a4), 1)) {
                 v4 = 2;
                 goto L_b26;
             }
@@ -54,7 +54,7 @@ int8_t sub_140fde510(struct s_140fde510_0 *a1, void *a2, void *a3, struct class_
         v10 = (void *)a1->f0x38_64;
         v3 = 0;
         for (;;) {
-            if (*(uint64_u *)(v10 + (v3 << 3)) == (uint64_t)a4) {
+            if (__builtin_expect(!!(*(uint64_u *)(v10 + (v3 << 3)) == (uint64_t)a4), 1)) {
                 v4 = 3;
                 goto L_b26;
             }

@@ -30,7 +30,7 @@ void class_1461a2120::vf38(void *a2, void *a3)
     v3 = sub_1407be1e0(v2, this->f0x60_32);
     v4 = this->f0x5c_32;
     v5 = sub_1407be1e0(v4, this->f0x64_32);
-    if ((uint8_t)v3 != 0 || (uint8_t)v5 != 0) {
+    if (__builtin_expect(!!((uint8_t)v3 != 0 || (uint8_t)v5 != 0), 0)) {
         v6 = sub_144df8950(v4);
         v7 = sub_144df8950(v2);
         v8 = (uint32_t)v3;
@@ -77,7 +77,7 @@ uint64_t class_14630f3c0::vf38(void *a2, void *a3)
     uint128_t local_38;
 
     v1 = this->f0x158_f32;
-    if (v1 == 0.0f) {
+    if (__builtin_expect(!!(v1 == 0.0f), 0)) {
         v2 = this->f0x15c_f32;
         if (v2 == 0.0f) {
             v3 = this->f0x58_32;

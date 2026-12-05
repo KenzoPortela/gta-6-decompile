@@ -9,7 +9,7 @@ void sub_140a96670(struct s_140a96670_0 *a1, void *a2)
     uint8_t v4;
 
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = v1;
         *(uint32_u *)a2 = v2;
         return;
@@ -25,7 +25,7 @@ void sub_140a96670(struct s_140a96670_0 *a1, void *a2)
             return;
         }
     }
-    if ((v3 >> 24) & 1) {
+    if (__builtin_expect(!!((v3 >> 24) & 1), 1)) {
         v8 = a1->f0xf0_32;
         v9 = a1->f0xec_32;
         v10 = (v4 & 2) == 0 ? v9 : (v8 == 0 ? v9 : v8);

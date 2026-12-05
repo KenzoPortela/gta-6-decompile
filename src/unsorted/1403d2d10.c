@@ -103,7 +103,7 @@ void sub_1403d2ec0(void *a1, struct s_1403d2ec0_1 *a2, struct s_1403d2ec0_2 *a3)
     uint16_t local_4a;
 
     v1 = a3->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = v1;
@@ -118,12 +118,12 @@ void sub_1403d2ec0(void *a1, struct s_1403d2ec0_1 *a2, struct s_1403d2ec0_2 *a3)
         a3->f0x4_32 = v2 - 1;
         sub_1403d3a60(a2, v7);
         v8 = *(float_u *)(v7 + 44);
-        if (v8 != -1.0f) {
+        if (__builtin_expect(!!(v8 != -1.0f), 0)) {
             local_4a = f32_to_i32_trunc(v8);
             sub_1412a8ca0(a3, &local_4a);
         }
         v9 = *(float_u *)(v7 + 60);
-        if (v9 != -1.0f) {
+        if (__builtin_expect(!!(v9 != -1.0f), 0)) {
             local_4c = f32_to_i32_trunc(v9);
             sub_1412a8ca0(a3, &local_4c);
         }
@@ -200,9 +200,9 @@ void sub_1403d30d0(void *a1, void *a2, uint16_t a3, struct s_1403d30d0_3 *a4, ui
         return;
     }
     local_68 = v5;
-    if ((uint8_t)sub_145245ce0(a2, &local_68) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145245ce0(a2, &local_68) != 0), 0)) {
         local_78 = v3;
-        if ((uint8_t)sub_145245ce0(a2, &local_78) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_145245ce0(a2, &local_78) != 0), 0)) {
             a4 = (struct s_1403d30d0_3 *)a5;
         }
     }
@@ -392,10 +392,10 @@ int8_t sub_1403d31c0(void *a1, void *a2, void *a3)
                 v82 = as_f32((uint32_t)local_f8);
                 v83 = f32_fma(as_f32((uint32_t)v34), v82, -(v78 * *(float_u *)local_188));
                 v84 = as_f32((uint32_t)*(uint128_t *)local_1c8);
-                if (!(f32_max_x86(as_f32(as_u32(v83) ^ 0x80000000), v83) >= f32_fma(v81, *(float_u *)local_218, f32_fma(as_f32((uint32_t)v61), v73, f32_fma(v75, v76, v38 * *(float_u *)local_1b8))))) {
+                if (__builtin_expect(!!(!(f32_max_x86(as_f32(as_u32(v83) ^ 0x80000000), v83) >= f32_fma(v81, *(float_u *)local_218, f32_fma(as_f32((uint32_t)v61), v73, f32_fma(v75, v76, v38 * *(float_u *)local_1b8))))), 1)) {
                     v85 = as_f32((uint32_t)local_148);
                     v86 = f32_fma(-v85, as_f32((uint32_t)*(uint128_t *)local_1a8), v78 * *(float_u *)local_138);
-                    if (!(f32_max_x86(as_f32(as_u32(v86) ^ 0x80000000), v86) >= f32_fma(v75, v73, f32_fma(v56, *(float_u *)local_1f8, f32_fma(v84, as_f32((uint32_t)v60), v76 * as_f32((uint32_t)v61)))))) {
+                    if (__builtin_expect(!!(!(f32_max_x86(as_f32(as_u32(v86) ^ 0x80000000), v86) >= f32_fma(v75, v73, f32_fma(v56, *(float_u *)local_1f8, f32_fma(v84, as_f32((uint32_t)v60), v76 * as_f32((uint32_t)v61)))))), 1)) {
                         v87 = f32_fma(v78, as_f32((uint32_t)*(uint128_t *)local_158), -(v85 * *(float_u *)local_178));
                         v88 = as_f32((uint32_t)local_118);
                         v89 = as_f32((uint32_t)local_1e8);
@@ -478,14 +478,14 @@ void sub_1403d3920(void *a1, struct s_145245c60_0 *a2, struct s_1403d3920_2 *a3)
         continue_b5:
             v8 = v8 + 160;
         } while (((uint64_t)v7 << 5) + ((uint64_t)v7 << 7) != v8);
-        if (*(uint16_u *)&local_80[26] != 0) {
+        if (__builtin_expect(!!(*(uint16_u *)&local_80[26] != 0), 0)) {
             v15 = *(uint64_u *)&local_80[16];
             if (v15 != 0) {
                 sub_144d9c130(v15);
             }
         }
     }
-    if (*(uint16_u *)&local_80[10] != 0) {
+    if (__builtin_expect(!!(*(uint16_u *)&local_80[10] != 0), 0)) {
         v16 = *(uint64_u *)local_80;
         if (v16 != 0) {
             sub_144d9c130(v16);
@@ -503,7 +503,7 @@ int8_t sub_1403d3a40(struct s_1403d3a40_0 *a1)
 {
     uint8_t v1;
 
-    if (a1->f0x8_32 != -1) {
+    if (__builtin_expect(!!(a1->f0x8_32 != -1), 0)) {
         if (a1->f0xc_32 != -1) {
             v1 = 1;
         } else {
@@ -520,7 +520,7 @@ void sub_1403d3a60(struct s_1403d3a60_0 *a1, struct s_1403d3a60_1 *a2)
     float v1;
     struct s_1403d3a60_32 *v2, *v9, *v12;
     uint64_t v3, v5, v6, v7, v8, v10, v11;
-    uint16_t v4;
+    int16_t v4;
     uint8_t local_58[40];
 
     v1 = a2->f0xc_f32;

@@ -22,7 +22,7 @@ uint64_t class_14639c3d0::vf53(uint32_t a2)
         v7 = v1 - v6;
         if (v1 < v6) break;
         v2 = v2 + 1;
-        if (v2 >= this->f0x28_16) {
+        if (__builtin_expect(!!(v2 >= this->f0x28_16), 1)) {
             return 0;
         }
         v1 = v7;

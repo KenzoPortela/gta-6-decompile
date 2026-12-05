@@ -15,10 +15,10 @@ int8_t sub_1403491b0(struct s_1403491b0_0 *a1, struct s_1403491b0_1 *a2)
     uint128_t v18, v19;
 
     v1 = a2->f0x3200_32;
-    if (v1 <= 15) {
+    if (__builtin_expect(!!(v1 <= 15), 0)) {
         v2 = a1->f0x680_64;
         v3 = a2->f0x3170_64;
-        if ((v3 & v2) != 0) {
+        if (__builtin_expect(!!((v3 & v2) != 0), 1)) {
             return 0;
         }
         v4 = a2->f0x3178_64;
@@ -67,7 +67,7 @@ int8_t sub_1403491b0(struct s_1403491b0_0 *a1, struct s_1403491b0_1 *a2)
             *(uint128_t *)v21 = v_shuffle32x4(v_shuffle32x4(v18, (uint128_t)as_u32(v6), 0, 1, 4, 3), *(uint128_u *)v21, 0, 1, 2, 7);
             *(uint64_u *)(v20 + 32) = v2;
             *(uint32_u *)(v20 + 28) = v11;
-            if (v15 != v10) {
+            if (__builtin_expect(!!(v15 != v10), 0)) {
                 v14 = v14 + 16;
                 v15 = v15 + 1;
             } else {

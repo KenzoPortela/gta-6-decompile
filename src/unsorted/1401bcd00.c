@@ -9,7 +9,7 @@ void *sub_1401bcd00(uint32_t a1, void *a2, uint32_t a3, uint32_t a4)
     uint64_t v2, v4;
     struct s_1401bcd00_32 *v3;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = NULL;
     } else {
         v2 = 0;

@@ -54,7 +54,7 @@ void class_1462eb110::vf1()
     void *v2;
     struct s_14044b870_32 *v3;
     struct s_14044b9a0_0 *v5;
-    uint32_t v6, v7, v9;
+    int32_t v6, v7, v9;
     bool v12;
 
     ((struct class_1462eae00 *)((struct class_1462eae00 *)this))->vf1();
@@ -87,7 +87,7 @@ void class_1462eb110::vf1()
                 break;
             }
         }
-        if (v3->f0x18_64 != 0) {
+        if (__builtin_expect(!!(v3->f0x18_64 != 0), 0)) {
             sub_140189080(v3, v5);
         }
     continue_b6:
@@ -102,11 +102,11 @@ void sub_14044b9a0(struct s_14044b9a0_0 *a1)
     uint16_t v1, v2;
 
     v1 = a1->f0x162_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_140155dd0(((void *)(a1->f0x158_64)), v1);
     }
     v2 = a1->f0x102_16;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_140155dd0(((void *)(a1->f0xf8_64)), v2); return;
     }
     return;

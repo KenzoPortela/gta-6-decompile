@@ -44,14 +44,14 @@ uint64_t class_1463099f0__vf12(void)
 
 void class_1463cf6a0::sub_1407c9f80()
 {
-    int32_t v1, v5, v6;
+    uint32_t v1, v5, v6;
     void *v2, *v7;
     uint64_t v3;
     struct s_1407c9f80_32 *v4;
     int64_t v8;
 
     v1 = this->f0x10_32;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         return;
     }
     v2 = (void *)this->f0x8_64;

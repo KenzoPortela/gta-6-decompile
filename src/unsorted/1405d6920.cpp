@@ -123,7 +123,7 @@ uint64_t sub_1405d6a20(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint
     *(uint64_u *)&local_c8[8] = v3;
     v4 = __clobbered_r10;
     *(uint32_u *)local_c8 = v4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v5 = v3;
         v6 = 1;
     } else {
@@ -190,11 +190,11 @@ uint64_t sub_1405d6a20(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint
     sub_14531ba80(2, &local_108, &local_118, &local_128, __unset(stack_28), __unset(stack_30));
     v35 = *(uint128_t *)a3;
     v36 = *(uint32_u *)&local_c8[4];
-    if (((v36 == 0) | ((v_fcmp_une32x4(0, v35) & u128(0x8000000080000000, 0x8000000080000000)) == 0)) == 0) {
+    if (__builtin_expect(!!(((v36 == 0) | ((v_fcmp_une32x4(0, v35) & u128(0x8000000080000000, 0x8000000080000000)) == 0)) == 0), 0)) {
         v37 = *(ptr_u *)&local_c8[8];
         v38 = v_fadd32x4(v35, v35);
         v39 = *(uint128_t *)v37;
-        if (v23 != v22) {
+        if (__builtin_expect(!!(v23 != v22), 0)) {
             if (v36 < 2) {
                 v40 = 0;
             } else {
@@ -230,7 +230,7 @@ uint64_t sub_1405d6a20(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint
                     v53 = *(uint32_u *)(((char *)(v50)) + 4);
                     v54 = v_shuffle32x4(v53, v53, 0, 0, 0, 0);
                     v55 = (v_fcmp_uge32x4(v51, v54) & u128(0x8000000080000000, 0x8000000080000000)) == 0;
-                    if (v55) {
+                    if (__builtin_expect(!!(v55), 0)) {
                         v51 = v54;
                     }
                     v49 = v55 ? (uint32_t)v52 : (uint32_t)v49;
@@ -244,7 +244,7 @@ uint64_t sub_1405d6a20(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint
             v48 = v_shuffle32x4(v39, v_fadd32x4(v39, v38), 0, 5, 2, 3);
         }
         v56 = ((uint64_t)(uint32_t)v36 << 4) + (uint64_t)v37;
-        if ((uint32_t)v36 == v47) {
+        if (__builtin_expect(!!((uint32_t)v36 == v47), 0)) {
             *(uint32_u *)&local_c8[4] = v36 + 1;
             *(uint128_t *)v56 = v48;
         } else {

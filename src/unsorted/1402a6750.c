@@ -15,7 +15,7 @@ void class_1465c2cf0__vf6(struct class_1465c2cf0 *self)
     v2 = *(uint32_u *)self->f0x8_64;
     *(uint32_u *)v1 = v2;
     v3 = self->f0x24_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = (void *)self->f0x28_64;
         v5 = 0;
         v6 = as_f32(v2);

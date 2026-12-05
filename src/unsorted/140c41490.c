@@ -73,12 +73,12 @@ void sub_140c415a0(struct s_140c415a0_0 *a1, void *a2)
 
     v1 = *(uint128_t *)a2;
     v2 = a1->f0x90_32;
-    if (as_f32((uint32_t)v1) > 0.0f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v1) > 0.0f), 0)) {
         v3 = v2 | 0x100;
     } else {
         v3 = v2 & 0xfffffeff;
     }
-    if (((uint8_t)(v_fcmp_olt32x4(0, v1) >> 32) & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)(v_fcmp_olt32x4(0, v1) >> 32) & 1) != 0), 0)) {
         v4 = v3 | 0x200;
     } else {
         v4 = v3 & 0xfffffdff;

@@ -37,7 +37,7 @@ int32_t sub_140e9cf90(struct s_140e9cf90_0 *a1, void *a2, struct s_140e9cf90_2 *
         v3 = a2 + v1 * 120;
         for (;;) {
             v4 = v3->f0x18_32;
-            if (v4 != 0) {
+            if (__builtin_expect(!!(v4 != 0), 0)) {
                 v5 = sub_1402a23d0(v4, 0x6f0783f5);
             } else {
                 v5 = 0;
@@ -71,8 +71,8 @@ int32_t sub_140e9cf90(struct s_140e9cf90_0 *a1, void *a2, struct s_140e9cf90_2 *
                 sub_140e9d230(*(uint64_u *)&local_ec[12], (uint8_t)v1, v6, v7, a3->f0x8_32, v10);
             }
             if ((uint8_t)sub_140e9d1d0(a1, local_d0, (uint32_t)v1) != 0) break;
-            if (v1 == 3) {
-                if ((*(uint8_t *)&local_ec[4] & 1) == 0) {
+            if (__builtin_expect(!!(v1 == 3), 0)) {
+                if (__builtin_expect(!!((*(uint8_t *)&local_ec[4] & 1) == 0), 0)) {
                     local_f0 = 0;
                 }
                 return local_f0;

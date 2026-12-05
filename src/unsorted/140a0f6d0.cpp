@@ -57,7 +57,7 @@ void sub_140a0f770(struct s_140a0f770_0 *a1)
 
     a1->f0x124_32 = 0;
     v1 = (void *)a1->f0x128_64;
-    if ((uint64_t)a1 + 304 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 304 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0x120_32 = 4;
@@ -72,14 +72,14 @@ void class_146515190::dtor()
     this->vt = ((struct class_146515190_vtbl *)((void *)&g_146515190));
     this->f0x1fc_32 = 0;
     v1 = (void *)this->f0x200_64;
-    if (((v1 == NULL) | ((uint64_t)this + 520 == (uint64_t)v1)) == 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | ((uint64_t)this + 520 == (uint64_t)v1)) == 0), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x1f8_32 = 4;
     this->f0x200_64 = 0;
     this->f0x18c_32 = 0;
     v2 = (void *)this->f0x190_64;
-    if ((uint64_t)this + 408 != (uint64_t)v2 && v2 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 408 != (uint64_t)v2 && v2 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v2)));
     }
     this->f0x188_32 = 4;
@@ -94,7 +94,7 @@ void class_146514c20::dtor()
     this->vt = ((struct class_146514c20_vtbl *)((void *)&g_146514c20));
     this->f0x124_32 = 0;
     v1 = (void *)this->f0x128_64;
-    if (((v1 == NULL) | ((uint64_t)this + 304 == (uint64_t)v1)) == 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | ((uint64_t)this + 304 == (uint64_t)v1)) == 0), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x120_32 = 4;
@@ -109,14 +109,14 @@ void class_146514a70::dtor()
     this->vt = ((struct class_146514a70_vtbl *)((void *)&g_146514a70));
     this->f0xec_32 = 0;
     v1 = (void *)this->f0xf0_64;
-    if ((uint64_t)this + 248 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 248 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0xe8_32 = 4;
     this->f0xf0_64 = 0;
     this->f0x9c_32 = 0;
     v2 = (void *)this->f0xa0_64;
-    if ((uint64_t)this + 168 != (uint64_t)v2 && v2 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 168 != (uint64_t)v2 && v2 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v2)));
     }
     this->f0x98_32 = 4;

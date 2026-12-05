@@ -24,7 +24,7 @@ uint64_t sub_1406c3960(struct class_1463cddf0 *a1)
     struct s_1406c3960_32 *v2;
 
     v1 = a1->f0xc1_8;
-    if ((v1 & 1) == 0) {
+    if (__builtin_expect(!!((v1 & 1) == 0), 0)) {
         return (rax & 0xffffffffffffff00) | v1;
     }
     v2 = (struct s_1406c3960_32 *)a1->f0x468_64;
@@ -40,8 +40,8 @@ void sub_1406c3990(void)
     uint8_t local_30[40];
 
     sub_140004b40(&g_14ab45e40);
-    if (*(uint8_t *)&g_14ab45df8 == 1) {
-        if (*(uint8_t *)&g_14ab45df9 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14ab45df8 == 1), 0)) {
+        if (__builtin_expect(!!(*(uint8_t *)&g_14ab45df9 != 1), 0)) {
             if (*(uint8_t *)&g_14ab45e04 == 1) {
                 if (*(uint8_t *)&g_14ab45e05 != 0) {
                     v1 = *(uint32_u *)&g_14ab45e00;
@@ -53,8 +53,8 @@ void sub_1406c3990(void)
         } else {
             sub_1435c86e0(0, *(uint32_u *)&g_14ab45dfc);
         }
-        if (*(uint8_t *)&g_14ab45df9 == 0) {
-            if (*(uint8_t *)&g_14ab45e0c == 1) {
+        if (__builtin_expect(!!(*(uint8_t *)&g_14ab45df9 == 0), 0)) {
+            if (__builtin_expect(!!(*(uint8_t *)&g_14ab45e0c == 1), 0)) {
                 if (*(uint8_t *)&g_14ab45e0d != 0) {
                     v2 = *(uint32_u *)&g_14ab45e08;
                 } else {
@@ -65,8 +65,8 @@ void sub_1406c3990(void)
         } else {
             sub_1435c86e0(1, *(uint32_u *)&g_14ab45dfc);
         }
-        if (*(uint8_t *)&g_14ab45df9 == 0) {
-            if (*(uint8_t *)&g_14ab45e14 == 1) {
+        if (__builtin_expect(!!(*(uint8_t *)&g_14ab45df9 == 0), 0)) {
+            if (__builtin_expect(!!(*(uint8_t *)&g_14ab45e14 == 1), 0)) {
                 if (*(uint8_t *)&g_14ab45e15 != 0) {
                     v3 = *(uint32_u *)&g_14ab45e10;
                 } else {
@@ -77,8 +77,8 @@ void sub_1406c3990(void)
         } else {
             sub_1435c86e0(2, *(uint32_u *)&g_14ab45dfc);
         }
-        if (*(uint8_t *)&g_14ab45df9 == 0) {
-            if (*(uint8_t *)&g_14ab45e1c == 1) {
+        if (__builtin_expect(!!(*(uint8_t *)&g_14ab45df9 == 0), 0)) {
+            if (__builtin_expect(!!(*(uint8_t *)&g_14ab45e1c == 1), 0)) {
                 if (*(uint8_t *)&g_14ab45e1d != 0) {
                     v4 = *(uint32_u *)&g_14ab45e18;
                 } else {

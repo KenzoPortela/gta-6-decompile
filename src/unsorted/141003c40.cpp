@@ -35,7 +35,7 @@ uint64_t sub_141003c40(void *a1, uint64_t a2, uint32_t a3, struct class_146543f0
     void *v7;
     struct s_141003c40_33 *v8;
 
-    if ((a3 & 0x3e0000) == 0x40000 && *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 10) << 1)) != 0xffff) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x40000 && *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 10) << 1)) != 0xffff), 0)) {
         if (*(uint64_u *)(*(uint64_u *)&g_14abbe000 + 160) != 0) {
             a4 = NULL;
             return (uint64_t)a4;
@@ -123,7 +123,7 @@ struct class_146543f00 *class_146543f00::ctor()
 {
     this->f0x8_64 = 0;
     this->vt = ((struct class_146543f00_vtbl *)((void *)&g_146543f00));
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
@@ -142,7 +142,7 @@ struct s_141003ee0_0 *sub_141003ee0(struct s_141003ee0_0 *a1)
 {
     *(uint64_u *)a1 = 0x1ffff0001ffff;
     *(uint64_u *)(((char *)((void *)a1)) + 8) = 0x1ffff0001ffff;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
@@ -179,7 +179,7 @@ void sub_141003f50(struct s_141003f50_0 *a1, struct s_141003f50_1 *a2)
     v6 = ((char *)((void *)a1)) + 0x3d18;
     sub_140bca730(v6, 6, 6, 0);
     sub_140bca730(v6, 7, 6, 0);
-    if ((uint8_t)(a2->f0xfa_8 - 13) < 2) {
+    if (__builtin_expect(!!((uint8_t)(a2->f0xfa_8 - 13) < 2), 0)) {
         v7 = (struct class_1463cc6e0 *)sub_144f97130(72);
         ((struct class_1463cc6e0 *)(v7))->ctor(((char *)((void *)a1)) + 4976);
         a1->f0x1360_64 = (uint64_t)v7;

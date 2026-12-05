@@ -14,7 +14,7 @@
 
 void class_1461d7240::vf2()
 {
-    if ((uint8_t)sub_14079f960(this) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14079f960(this) != 0), 0)) {
         sub_140194900(this); return;
     }
     return;
@@ -87,7 +87,7 @@ void sub_14079fa70(struct s_14079fa70_0 *a1, void *a2)
     uint128_t local_48;
     uint128_t local_38;
 
-    if (!(a1->f0x6c_f32 > 0.0f)) {
+    if (__builtin_expect(!!(!(a1->f0x6c_f32 > 0.0f)), 0)) {
         v1 = 0;
     } else {
         sub_144ec37c0(&local_38);

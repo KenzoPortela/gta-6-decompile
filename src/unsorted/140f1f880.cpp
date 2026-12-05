@@ -13,7 +13,7 @@ void class_1463def10::sub_140f1f880()
     int32_t v10, v12;
 
     v1 = self->f0x190_8;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         v3 = 3;
         v4 = 0x3f800000;

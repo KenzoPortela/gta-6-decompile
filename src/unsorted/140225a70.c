@@ -37,7 +37,7 @@ void *sub_140225a70(struct s_140225a70_0 *a1, struct s_140225a70_1 *a2)
         v6 = (*(uint8_t *)(v5 + 2912) >> 3) & 2;
     }
     a1->f0x368_8 = (a1->f0x368_8 & 0xfd) | v6;
-    if ((*(uint8_t *)(v5 + 300) & 0x20) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(v5 + 300) & 0x20) != 0), 1)) {
         a1->f0x3c3_8 = a1->f0x3c3_8 | 1;
     }
     return v5;

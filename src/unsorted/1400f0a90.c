@@ -6,7 +6,7 @@
 void sub_1400f0a90(struct s_1400f0a90_0 *a1, uint64_t a2)
 {
     void *v1, *v2, *v5, *v17;
-    int32_t v3, v4, v6, v7, v14;
+    uint32_t v3, v4, v6, v7, v14;
     struct s_1400f0a90_34 *v8;
     double v9, v11, v16, v19;
     struct s_1400f0a90_35 *v10;

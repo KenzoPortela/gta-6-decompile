@@ -13,12 +13,12 @@ uint64_t sub_1407714f0(struct s_1407714f0_0 *a1)
     bool v20;
 
     v1 = a1->f0x0_64;
-    if ((*(uint8_t *)(v1 + 132) & 0x20) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(v1 + 132) & 0x20) != 0), 0)) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
     v2 = *(ptr_u *)(a1->f0x10_64 + 32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         v1 = (v1 & 0xffffffffffffff00) | 1;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
@@ -29,7 +29,7 @@ uint64_t sub_1407714f0(struct s_1407714f0_0 *a1)
     v3 = v2->f0x0_32;
     v4 = (void *)v2 + 16;
     v5 = v3 << 4;
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         v6 = 0;
     } else {
         v6 = 0;
@@ -45,7 +45,7 @@ uint64_t sub_1407714f0(struct s_1407714f0_0 *a1)
     }
     v8 = (uint64_t)(v3 & 0xfffffff) * 1808;
     v9 = (uint64_t)(v6 >> 4) * 1808 + (v6 & 0xf) * 112;
-    if (v9 == v8) {
+    if (__builtin_expect(!!(v9 == v8), 0)) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
@@ -62,7 +62,7 @@ uint64_t sub_1407714f0(struct s_1407714f0_0 *a1)
         v18 = v_shuffle32x4(v14, 0, 0, 4, 1, 5);
         v19 = v_fmuladd32x4(v_shuffle32x4(v10, v10, 2, 2, 6, 6), v_shuffle32x4(v_shuffle32x4(v15, v16, 2, 6, 3, 7), v_shuffle32x4(v14, 0, 2, 6, 3, 7), 0, 4, 1, 5), v_fmuladd32x4(v_shuffle32x4(v10, v10, 1, 1, 5, 5), v_shuffle32x4(v17, v18, 2, 6, 3, 7), v_fmul32x4(v_shuffle32x4(v17, v18, 0, 4, 1, 5), v_shuffle32x4(v11, v11, 0, 0, 0, 0))));
         v20 = (~(uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)(v13 + 16), v19) & v_fcmp_ole32x4(v19, *(uint128_u *)(v13 + 32))) & 7) == 0;
-        if (v20) {
+        if (__builtin_expect(!!(v20), 0)) {
             v1 = (v1 & 0xffffffffffffff00) | 1;
             return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
         }
@@ -73,7 +73,7 @@ uint64_t sub_1407714f0(struct s_1407714f0_0 *a1)
         v21 = v6 + 1;
         for (;;) {
             if (v21 >= v5) {
-                if (v21 == v5) {
+                if (__builtin_expect(!!(v21 == v5), 1)) {
                     v21 = v5;
                     break;
                 }

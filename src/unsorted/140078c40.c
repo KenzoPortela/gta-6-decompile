@@ -8,11 +8,11 @@ float sub_140078c40(struct s_140078c40_0 *a1, uint64_t a2, float a3, void *a4, u
     void *v1, *v14, *v37;
     uint16_t v2, v4, v40;
     struct s_140078c40_32 *v3;
-    int32_t v5, v6, v8, v11, v16, v24, v26, v33, v35;
+    uint32_t v5, v6, v8, v11, v16, v24, v26, v33, v35;
     struct s_140078c40_33 *v7;
     float v9, v13, v20, v27, v36;
-    int16_t v10, v17, v21, v28, v34;
-    uint32_t v12, v19, v22, v23, v25, v30, v31, v32, v39;
+    uint16_t v10, v17, v21, v28, v34;
+    int32_t v12, v19, v22, v23, v25, v30, v31, v32, v39;
     int64_t v15, v38;
     uint64_t v18, v29;
 
@@ -175,7 +175,7 @@ float sub_140078c40(struct s_140078c40_0 *a1, uint64_t a2, float a3, void *a4, u
             }
         }
     }
-    if (v17 < 0 || (int16_t)a1->f0xd8_16 < 0) {
+    if (__builtin_expect(!!(v17 < 0 || (int16_t)a1->f0xd8_16 < 0), 0)) {
         *(uint16_u *)v1 = (uint16_t)v18 >= v4 ? ((uint16_t)v18 < (uint16_t)v8 ? (uint32_t)v18 : (uint32_t)v8) : (uint32_t)v4;
         v40 = a1->f0x102_16;
         v12 = (uint16_t)v12 < v40 ? (uint32_t)v40 : ((uint16_t)v12 >= (uint16_t)v8 ? (uint32_t)v8 : v12);

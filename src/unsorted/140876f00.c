@@ -9,7 +9,7 @@ void sub_140876f00(void *a1, struct s_140876f00_1 *a2, void *a3)
     uint32_t local_38;
     uint8_t local_28[24];
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         if (a2 == NULL) {
             return;
         }

@@ -11,7 +11,7 @@ void *sub_1408734e0(void *a1)
         v1 = NULL;
     } else {
         v2 = VCALL(a1, 0)(a1);
-        if (((v2 == (uint64_t)&g_146ba7cd8) | (v2 == 0)) == 0) {
+        if (__builtin_expect(!!(((v2 == (uint64_t)&g_146ba7cd8) | (v2 == 0)) == 0), 0)) {
             for (;;) {
                 v2 = *(uint64_u *)v2;
                 if (((v2 != 0) & (v2 != (uint64_t)&g_146ba7cd8)) == 0) break;

@@ -30,7 +30,7 @@ struct class_146677980 *sub_140db7710(struct s_140db7710_0 *a1, uint8_t a2)
         v2->vt = ((struct class_146677980_vtbl *)((void *)&g_146677980));
     }
     sub_144ff2000(((struct class_146676580 *)(v2)), ((void *)(a1->f0x8_64)));
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return v2;
     }
     v3 = (void *)a1->f0x938_64;
@@ -139,7 +139,7 @@ void sub_140db79b0(uint32_t a1, void *a2, struct s_140db79b0_2 *a3)
     void *v1;
     uint64_t v2, v3;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = a2;
         *(uint64_u *)(((char *)(a2)) + (((uint64_t)v1 - (uint64_t)a2) & 0x7fffffff8)) = a3->f0x48_64;
         return;

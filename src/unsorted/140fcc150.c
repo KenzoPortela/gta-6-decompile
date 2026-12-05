@@ -10,7 +10,7 @@ void sub_140fcc150(struct s_140fcc150_0 *a1, void *a2)
     uint32_t v2;
 
     v1 = (struct s_140fcc150_32 *)a1->f0x30_64;
-    if ((uint8_t)VCALL(v1, 0)(v1, 0x62d9bfce)   == 0) {
+    if (__builtin_expect(!!((uint8_t)VCALL(v1, 0)(v1, 0x62d9bfce)   == 0), 1)) {
         v2 = 0;
     } else {
         v2 = *(uint32_u *)(a1->f0x30_64 + 12);

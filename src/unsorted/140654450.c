@@ -12,7 +12,7 @@ void sub_140654450(struct s_140654450_0 *a1, uint16_t a2, uint16_t a3)
 
     v1 = (uint64_t)a3 << 1;
     v2 = *(uint16_u *)(a1->f0x20_64 + v1);
-    if (v2 == a2) {
+    if (__builtin_expect(!!(v2 == a2), 0)) {
         return;
     }
     v3 = (void *)a1->f0x10_64;

@@ -46,15 +46,15 @@ int32_t class_1467071a0::vf15(struct s_140f1fbb0_1 *a2)
     uint64_t local_48;
 
     v1 = (uint8_t)sub_1402130c0(((struct s_1400554e0_0 *)(((char *)((void *)this)) + 2440))) == 0;
-    if (!v1) {
+    if (__builtin_expect(!!(!v1), 0)) {
         if ((uint8_t)sub_1404e3730((__clobbered_rcx & 0xffffffffffffff00) | this->f0x98c_8) == 0) {
             sub_140f1ff90(((struct s_1400554e0_0 *)(((char *)((void *)this)) + 2440)), 0);
             *(uint128_t *)local_78 = 0;
-            if ((uint8_t)sub_140f1ff30(this->f0x988_32, ((struct s_142bc5b70_0 *)(local_78))) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_140f1ff30(this->f0x988_32, ((struct s_142bc5b70_0 *)(local_78))) != 0), 0)) {
                 sub_145227d40(((struct class_1463cda20 *)(this->f0x48_64)), &local_48);
                 v2 = *(uint32_u *)&local_78[4];
                 *(ptr_u *)&local_78[32] = ((char *)((void *)this)) + 2480;
-                if (this->f0x9b0_32 >= v2) {
+                if (__builtin_expect(!!(this->f0x9b0_32 >= v2), 0)) {
                     r15 = *(ptr_u *)&local_78[8];
                     if (v2 == 0) goto L_b15;
                 } else {
@@ -88,7 +88,7 @@ int32_t class_1467071a0::vf15(struct s_140f1fbb0_1 *a2)
     } else {
         v8 = (uint8_t)sub_140f1ff00(this->f0x988_32, v7);
     }
-    if (this->f0x994_32 == 0) {
+    if (__builtin_expect(!!(this->f0x994_32 == 0), 1)) {
         v9 = ((uint64_t)r15 & 0xffffffffffffff00) | 1;
     } else {
         v10 = 0;
@@ -120,7 +120,7 @@ int32_t class_1467071a0::vf15(struct s_140f1fbb0_1 *a2)
             v13 = v13 + 40;
         }
     }
-    if (this->f0x9a4_32 != 0) {
+    if (__builtin_expect(!!(this->f0x9a4_32 != 0), 0)) {
         v17 = 0;
         do {
             *(uint8_t *)local_78 = 0;
@@ -237,7 +237,7 @@ int8_t sub_140f1ffc0(uint32_t a1, uint32_t a2)
 
     local_3c = a1;
     v1 = (struct s_140f1ffc0_32 *)sub_140612810(&local_3c);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1 != NULL;
     }
     v2 = *(uint32_u *)&g_147bdf348;

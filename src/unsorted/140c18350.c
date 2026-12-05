@@ -14,7 +14,7 @@ void *sub_140c18350(uint32_t a1)
     v2 = v1->f0x148_32;
     v3 = (void *)v1->f0x150_64;
     v4 = v2 << 4;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         v5 = 0;
     } else {
         v5 = 0;
@@ -44,7 +44,7 @@ void *sub_140c18350(uint32_t a1)
             v12 = v5 + 1;
             for (;;) {
                 if (v12 >= v4) {
-                    if (v12 == v4) {
+                    if (__builtin_expect(!!(v12 == v4), 1)) {
                         v12 = v4;
                         break;
                     }

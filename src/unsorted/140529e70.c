@@ -13,7 +13,7 @@ void sub_140529e70(struct class_1466d0f60 *a1)
 {
     uint64_t v1, v2, v3, v4, v5;
 
-    if (a1->f0x190_16 == 0) {
+    if (__builtin_expect(!!(a1->f0x190_16 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = 0;
@@ -23,7 +23,7 @@ void sub_140529e70(struct class_1466d0f60 *a1)
             v2 = v2 + 1;
         } while (v2 < v1);
     }
-    if (a1->f0x1c8_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x1c8_16 != 0), 0)) {
         v3 = 0;
         v4 = 0;
         do {
@@ -64,7 +64,7 @@ void sub_140529f60(void *a1, struct s_140529f60_1 *a2)
     uint8_t local_60[32];
 
     local_74 = 0;
-    if (a2->f0x8_16 != 0) {
+    if (__builtin_expect(!!(a2->f0x8_16 != 0), 0)) {
         for (;;) {
             *(ptr_u *)local_70 = a2;
             *(ptr_u *)local_60 = local_70;

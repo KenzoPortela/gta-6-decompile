@@ -10,7 +10,7 @@
 void sub_140882510(struct s_140882510_0 *a1)
 {
     void *v1;
-    uint8_t v2;
+    int8_t v2;
     struct s_140882580_0 *v3;
     struct s_140882510_34 *v4;
 
@@ -60,7 +60,7 @@ void sub_1408825e0(struct s_1408825e0_0 *a1, struct s_1408825e0_1 *a2)
     void *v2;
 
     v1 = (struct s_1408825e0_32 *)a1->f0x68_64;
-    if ((void *)v1 == a2) {
+    if (__builtin_expect(!!((void *)v1 == a2), 0)) {
         a1->f0x68_64 = v1->f0x38_64;
         v2 = (void *)a2 + 56;
     } else {

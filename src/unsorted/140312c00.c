@@ -17,7 +17,7 @@ void sub_140312c00(struct s_140312c00_0 *a1, void *a2, struct s_140312c00_2 *a3,
     uint8_t local_778[128];
     uint8_t local_6f8[64];
 
-    if (a5 != 0) {
+    if (__builtin_expect(!!(a5 != 0), 0)) {
         v1 = *(uint128_t *)a3;
         v2 = *(uint128_t *)a4;
         v3 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);

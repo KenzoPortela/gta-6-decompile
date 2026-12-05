@@ -11,7 +11,7 @@ int8_t sub_140c7caa0(uint32_t a1, void *a2, void *a3, void *a4, uint32_t a5, uin
 
     v1 = a6;
     v2 = a5;
-    if (((a1 == 0) | (v2 == 0)) != 0) {
+    if (__builtin_expect(!!(((a1 == 0) | (v2 == 0)) != 0), 0)) {
         return 0;
     }
     v3 = (uint8_t)v2 & 0x7f;
@@ -26,11 +26,11 @@ int8_t sub_140c7caa0(uint32_t a1, void *a2, void *a3, void *a4, uint32_t a5, uin
             do {
                 v10 = ctz32(v9);
                 if (*(uint32_u *)(v6 + 16 + (uint64_t)v10 * 112) != v2) goto continue_140c7cb12;
-                if ((int32_t)v1 < 0) {
+                if (__builtin_expect(!!((int32_t)v1 < 0), 0)) {
                     return 0;
                 }
                 v11 = (v5 << 4) | v10;
-                if (v11 == -1) {
+                if (__builtin_expect(!!(v11 == -1), 1)) {
                     return 0;
                 }
                 v12 = (uint64_t)(v10 & 0xf) * 112 + ((uint64_t)a2 + (uint64_t)(v11 >> 4) * 1808);

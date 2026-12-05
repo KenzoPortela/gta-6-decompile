@@ -15,7 +15,7 @@
 
 void *sub_140f160e0(struct s_140f160e0_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     void *v2;
 
     v1 = (uint32_t)sub_144dd3460(((void *)(a1->f0x0_64)), ((struct s_144dd3390_0 *)(a1->f0x8_64))) - 59;

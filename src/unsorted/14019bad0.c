@@ -19,7 +19,7 @@ void *sub_14019bad0(uint32_t a1)
     v3 = *(uint64_u *)&g_14ab5d240;
     v4 = v2 & a1;
     v5 = *(uint32_u *)(v3 + (v4 << 4));
-    if (((v5 == a1) | (v5 == 0)) != 0) {
+    if (__builtin_expect(!!(((v5 == a1) | (v5 == 0)) != 0), 0)) {
         v6 = v5 != 0;
     } else {
         do {

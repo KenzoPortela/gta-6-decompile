@@ -19,7 +19,7 @@ int8_t sub_14049be90(struct s_14049be90_0 *a1, uint32_t a2)
 
     v1 = (struct s_14049be90_32 *)sub_144db6340(a2);
     v2 = v1->f0x6b0_8;
-    if ((int8_t)v2 < 0) {
+    if (__builtin_expect(!!((int8_t)v2 < 0), 0)) {
         v3 = 3;
     } else {
         v3 = 1;

@@ -13,7 +13,7 @@ int32_t class_1465b6780::vf32()
     v3 = *(uint32_u *)(((char *)(v1)) + v2 + 52);
     if (this->f0x68_64 != 0) {
         v4 = (void *)this->f0x70_64;
-        if (v4 != NULL && *(uint8_t *)v4 == 0) {
+        if (__builtin_expect(!!(v4 != NULL && *(uint8_t *)v4 == 0), 1)) {
             v3 = *(uint32_u *)(((char *)(v1)) + (v2 + 48));
         }
     }

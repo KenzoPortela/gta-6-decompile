@@ -21,7 +21,7 @@ int8_t sub_14044aa70(uint32_t a1, uint32_t a2)
         return 0;
     }
     v1 = sub_144da28f0(a2);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return 1;
     }
     v2 = (struct s_14044aa70_32 *)sub_144e59150(a2);

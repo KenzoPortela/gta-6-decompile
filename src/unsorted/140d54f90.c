@@ -71,7 +71,7 @@ void sub_140d54f90(struct s_140d54f90_0 *a1, struct s_140d54f90_1 *a2)
         v16 = (void *)a2->f0x0_64;
         *(uint128_u *)local_50 = 0;
         sub_140d553c0(v15, v13, v16, v14, (void *)a1 + 40, *(uint64_u *)local_50, *(uint64_u *)&local_50[8]);
-        if (a1->f0x28_32 == 0) {
+        if (__builtin_expect(!!(a1->f0x28_32 == 0), 0)) {
             v17 = v1->f0x160_16;
             v18 = a2->f0x8_16;
             v19 = (void *)v1->f0x158_64;
@@ -87,14 +87,14 @@ void sub_140d54f90(struct s_140d54f90_0 *a1, struct s_140d54f90_1 *a2)
             v23 = (void *)a2->f0x0_64;
             v24 = v23 + v21;
             v25 = *(uint32_u *)(v24 + 4);
-            if (v25 == 0x864b03ae) {
+            if (__builtin_expect(!!(v25 == 0x864b03ae), 0)) {
                 a1->f0x0_32 = *(uint32_u *)v24;
                 v23 = (void *)a2->f0x0_64;
                 v26 = *(uint32_u *)(v23 + v21 + 4);
             } else {
                 v26 = v25;
             }
-            if (v26 == 0x44d2709f) {
+            if (__builtin_expect(!!(v26 == 0x44d2709f), 0)) {
                 a1->f0x4_32 = *(uint32_u *)(v23 + v21);
             }
             v22 = v22 + 1;

@@ -20,13 +20,13 @@ uint128_t sub_1406f68f0(struct s_1406f68f0_0 *a1)
     uint64_t v8, v10;
     bool v9;
 
-    if ((a1->f0x104_8 & 2) == 0) {
+    if (__builtin_expect(!!((a1->f0x104_8 & 2) == 0), 0)) {
         v1 = *(uint32_u *)sub_1453883a0();
         v2 = (struct s_1406f68f0_34 *)a1->f0x28_64;
         v3 = (struct s_1406f68f0_35 *)sub_145309310(v2->f0x10_32, v2->f0x48_64);
         if (v3 != NULL) {
             v4 = *(float_u *)(v3->f0x8_64 + 80);
-            if (v4 > 0.0f) {
+            if (__builtin_expect(!!(v4 > 0.0f), 0)) {
                 v1 = (uint128_t)as_u32(v4);
             }
         }
@@ -59,7 +59,7 @@ uint64_t sub_1406f69d0(uint64_t a1, uint64_t a2)
     void *v6, *v10;
 
     v1 = *(ptr_u *)&g_14a4b9c50;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     v2 = v1->f0x78_32;

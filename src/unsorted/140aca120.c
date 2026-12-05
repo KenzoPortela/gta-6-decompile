@@ -37,7 +37,7 @@ int32_t sub_140aca1d0(float a1, void *a2, uint16_t a3)
     v1 = (uint64_t)a3 - 1;
     v2 = 0xffffffffffffffff;
     for (;;) {
-        if (v2 - (uint32_t)(~(v1 >> 31) & v1) == -1) {
+        if (__builtin_expect(!!(v2 - (uint32_t)(~(v1 >> 31) & v1) == -1), 0)) {
             v3 = 0xffffffff;
             break;
         }

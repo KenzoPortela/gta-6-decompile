@@ -11,7 +11,7 @@ uint128_t sub_140746f00(struct s_140746f00_0 *a1, struct s_140746f00_0 *a2)
     if (a1->f0x5e_8 != 1 || a2->f0x5e_8 != 1) {
         return 0;
     }
-    if ((uint8_t)sub_144e3f250(a1->f0x58_32, a2->f0x58_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e3f250(a1->f0x58_32, a2->f0x58_32) != 0), 0)) {
         v1 = (uint64_t)a2;
         a2 = a1;
         a1 = (struct s_140746f00_0 *)v1;
@@ -27,12 +27,12 @@ int8_t sub_140746f50(struct s_140746f50_0 *a1, struct s_140746f50_1 *a2)
 
     v1 = a1->f0x31_8;
     v2 = v1;
-    if (v1 == 1 && a1->f0x18_32 != 0) {
+    if (__builtin_expect(!!(v1 == 1 && a1->f0x18_32 != 0), 0)) {
         return v2;
     }
     v3 = a1->f0x8_32;
     v4 = a2->f0x8_32;
-    if ((v3 | v4) == 0 || v3 != v4) {
+    if (__builtin_expect(!!((v3 | v4) == 0 || v3 != v4), 0)) {
         v5 = a2->f0x10_32;
         v6 = v5 != 0;
         if (!v6 || a2->f0x0_32 != a1->f0x0_32 || a2->f0x4_32 != a1->f0x4_32 || a1->f0x10_32 != v5) {
@@ -42,7 +42,7 @@ int8_t sub_140746f50(struct s_140746f50_0 *a1, struct s_140746f50_1 *a2)
                     return v2;
                 }
             }
-            if (v4 != 0 && !v6 && a2->f0x18_32 == 0 && a2->f0x33_8 == 1 && a2->f0x32_8 == 1 && v3 == 0) {
+            if (__builtin_expect(!!(v4 != 0 && !v6 && a2->f0x18_32 == 0 && a2->f0x33_8 == 1 && a2->f0x32_8 == 1 && v3 == 0), 1)) {
                 if (a2->f0x31_8 != 0) {
                     return v2;
                 }

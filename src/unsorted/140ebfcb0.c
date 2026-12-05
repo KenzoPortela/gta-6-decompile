@@ -56,10 +56,10 @@ void sub_140ebfcb0(struct class_146634590 *a1, void *a2, uint64_t a3, uint32_t a
                 v8 = 0;
             }
         }
-        if (a4 != 0 || v7 != 13 || *(uint16_u *)a2 != 10) {
+        if (__builtin_expect(!!(a4 != 0 || v7 != 13 || *(uint16_u *)a2 != 10), 0)) {
             if (a3 == 0) goto L_b19;
         } else {
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 1)) {
                 v7 = 13;
                 break;
             }
@@ -85,7 +85,7 @@ void sub_140ebfcb0(struct class_146634590 *a1, void *a2, uint64_t a3, uint32_t a
             goto L_b21;
         continue_140ebfdb2:
             v9 = v9 + 1;
-            if (a3 == v9) {
+            if (__builtin_expect(!!(a3 == v9), 1)) {
                 v7 = v12;
                 goto L_b19;
             }
@@ -96,7 +96,7 @@ void sub_140ebfcb0(struct class_146634590 *a1, void *a2, uint64_t a3, uint32_t a
         a3 = a3 - v9;
         goto L_b24;
     L_b19:
-        if (v7 == 10) {
+        if (__builtin_expect(!!(v7 == 10), 1)) {
             v13 = a3;
             a3 = a3 + 1;
         } else if (v7 == 13) {
@@ -140,12 +140,12 @@ void sub_140ebfcb0(struct class_146634590 *a1, void *a2, uint64_t a3, uint32_t a
         if (v7 == 0) break;
         v6 = (uint32_t)v6 + 1;
     }
-    if (v7 == (uint32_t)((uint64_t)((a1->f0x40_8 & 2) >> 1) * 3 + 10)) {
+    if (__builtin_expect(!!(v7 == (uint32_t)((uint64_t)((a1->f0x40_8 & 2) >> 1) * 3 + 10)), 0)) {
         v3 = (struct s_140ebfcb0_32 *)sub_140eb2880(a1, v1);
     }
     sub_140eb25b0(v3, a1->f0x10_64, v2);
     if ((v2->f0x4d_8 & 1) != 0) {
-        if (sub_140d41470(v2->f0x20_64) != 0) {
+        if (__builtin_expect(!!(sub_140d41470(v2->f0x20_64) != 0), 0)) {
             a1->f0x40_8 = a1->f0x40_8 | 1;
         }
     }
@@ -170,7 +170,7 @@ void sub_140ec0030(struct s_140ec0030_0 *a1)
     uint64_t v1;
 
     v1 = a1->f0x8_64;
-    if (v1 != 0 && *(uint16_u *)(a1->f0x0_64 + (v1 << 1) - 2) == 0) {
+    if (__builtin_expect(!!(v1 != 0 && *(uint16_u *)(a1->f0x0_64 + (v1 << 1) - 2) == 0), 1)) {
         a1->f0x8_64 = v1 - 1;
     }
     return;

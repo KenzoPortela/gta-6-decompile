@@ -34,10 +34,10 @@ void sub_1403448c0(struct s_1403448c0_0 *a1, struct class_1466759b0 *a2)
     if (v1 == NULL) {
         return;
     }
-    if ((void *)v1 != a2) {
+    if (__builtin_expect(!!((void *)v1 != a2), 0)) {
         for (;;) {
             v2 = (struct s_1403448c0_32 *)v1->f0x28_64;
-            if (v2 == NULL) {
+            if (__builtin_expect(!!(v2 == NULL), 0)) {
                 return;
             }
             if ((void *)v2 != a2) {

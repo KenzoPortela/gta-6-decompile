@@ -51,7 +51,7 @@ int32_t sub_140f6c500(struct s_140f6c500_0 *a1, struct s_140f6c5b0_2 *a2, struct
 int32_t sub_140f6c570(struct s_140f6c570_0 *a1, uint64_t a2, uint8_t a3, uint32_t a4)
 {
     uint64_t rax;
-    uint16_t v1;
+    int16_t v1;
     uint64_t v2, v3;
 
     v1 = a3 + (uint32_t)a2;
@@ -79,7 +79,7 @@ int8_t sub_140f6c5b0(struct s_140f6c5b0_0 *a1, void *a2, struct s_140f6c5b0_2 *a
     bool v7, v11;
     void *v10;
 
-    if (a4->f0x8c_8 == 0) {
+    if (__builtin_expect(!!(a4->f0x8c_8 == 0), 0)) {
         v1 = (struct s_140f6c5b0_32 *)a1->f0x8_64;
         *(uint16_u *)a2 = (uint16_t)(((uint32_t)(uint64_t)a3 - v1->f0x48_32) >> 4);
         return 1;
@@ -94,7 +94,7 @@ int8_t sub_140f6c5b0(struct s_140f6c5b0_0 *a1, void *a2, struct s_140f6c5b0_2 *a
             v6 = v4;
             if (*(uint32_u *)(a1->f0x8_64 + 68) <= v6) break;
             v7 = v3 != 0;
-            if (!v7 && (((uint8_t)v5 ^ 1) & 1) == 0) {
+            if (__builtin_expect(!!(!v7 && (((uint8_t)v5 ^ 1) & 1) == 0), 0)) {
                 v3 = 0;
                 break;
             }

@@ -35,13 +35,13 @@ void sub_14086dbb0(void)
     v1 = (struct s_14086dbb0_32 *)sub_14504fd40(*(uint64_u *)&g_14ab56e38);
     if (v1 != NULL) {
         v2 = (struct s_14086dbb0_33 *)sub_144e737f0(v1->f0x70_64, v1->f0x78_64, 7);
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             v3 = (uint8_t)sub_1406f0340(v2);
             *(uint8_t *)&g_1498f6a29 = v3;
             v4 = (v2->f0xa9_8 >> 1) & 1;
             *(uint8_t *)&g_1498f6a2b = v4;
             *(uint32_u *)&g_1498f6a30 = 0;
-            if (v3 != 0) {
+            if (__builtin_expect(!!(v3 != 0), 0)) {
                 ((uint64_t (*)(FD_ANYARGS))sub_140465f70)(v2,   &v5);
                 *(uint32_u *)&g_1498f6a30 = v5;
                 if ((*(uint8_t *)&g_1498f6a2b & 1) == 0) {

@@ -9,7 +9,7 @@ uint128_t sub_140280cc0(struct s_140280cc0_0 *a1, uint128_t a2, uint32_t a3)
     float v2;
     uint32_t v3, v4;
 
-    if (a3 == 5) {
+    if (__builtin_expect(!!(a3 == 5), 0)) {
         v1 = a2 ^ u128(0x8000000080000000, 0x8000000080000000);
         v2 = f32_max_x86(as_f32((uint32_t)v1), as_f32((uint32_t)a2));
         if (1e-6f >= v2) {

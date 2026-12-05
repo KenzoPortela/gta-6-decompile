@@ -18,7 +18,7 @@ void class_1465ea5a0__vf1(struct class_1465ea5a0 *self, struct s_1400c37e0_1 *a2
             v4 = *(uint64_u *)(v2 + v3);
             v5 = a2->f0x0_64;
             v6 = a2->f0x8_64;
-            if (v5 == 0) {
+            if (__builtin_expect(!!(v5 == 0), 0)) {
                 ((fn_t)v6)(6, v4);
             } else {
                 ((fn_t)v6)(v5, 6, v4);
@@ -36,7 +36,7 @@ void class_1465ea5a0__vf1(struct class_1465ea5a0 *self, struct s_1400c37e0_1 *a2
         v10 = *(uint64_u *)(v8 + v9);
         v11 = a2->f0x0_64;
         v12 = a2->f0x8_64;
-        if (v11 == 0) {
+        if (__builtin_expect(!!(v11 == 0), 0)) {
             ((fn_t)v12)(6, v10);
         } else {
             ((fn_t)v12)(v11, 6, v10);

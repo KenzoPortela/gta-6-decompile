@@ -89,7 +89,7 @@ int32_t sub_1402c0c30(struct s_1402c0c30_0 *a1, uint32_t a2)
     do {
     break_1402c0d55:
         v29 = a1->f0x38_32;
-        if (v29 < a2) {
+        if (__builtin_expect(!!(v29 < a2), 0)) {
             a1->f0x3c_8 = 1;
             return 0xffffffff;
         }

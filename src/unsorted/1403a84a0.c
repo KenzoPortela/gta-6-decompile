@@ -35,7 +35,7 @@ void sub_1403a84b0(struct s_1403a84b0_0 *a1, void *a2, uint32_t a3, void *a4)
     }
     a1->f0x4c_16 = v3;
     v4 = f32_to_i64_trunc(f32_round_ceil((float)v2 * 0.015625f));
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 1)) {
         v5 = (uint64_t)local_99 & 0xfffffffffffffff0;
         if (v5 == 0) {
             for (;;) {

@@ -23,7 +23,7 @@ void sub_140795d20(struct s_140795d20_0 *a1)
         sub_140795d90(a1->f0x38_64);
     }
     v3 = (void *)a1->f0x40_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         VCALL(v3, 1)(v3);
         sub_140795d90(a1->f0x40_64); return;
     }

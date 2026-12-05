@@ -78,7 +78,7 @@ void sub_140c89f40(struct s_140c89f90_0 *a1)
     struct s_140c8a150_0 *v1;
 
     v1 = *(ptr_u *)&g_149e728b8;
-    if ((((void *)v1 == a1) | (v1 == NULL)) == 0) {
+    if (__builtin_expect(!!((((void *)v1 == a1) | (v1 == NULL)) == 0), 0)) {
         sub_140c8a150(v1);
         *(uint64_u *)&g_149e728b8 = 0;
     }
@@ -270,7 +270,7 @@ void sub_140c8a280(void)
 
 void *sub_140c8a320(uint32_t a1)
 {
-    if (a1 > 15) {
+    if (__builtin_expect(!!(a1 > 15), 0)) {
         return (void *)"N/A";
     }
     return *(ptr_u *)(g_1466825b0 + ((uint64_t)a1 << 3));

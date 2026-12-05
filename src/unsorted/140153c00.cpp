@@ -44,7 +44,7 @@ void class_14650f550::class_146528710__vf2_off1()
 {
     void *v1;
 
-    if ((this->f0x8_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x8_8 & 1) == 0), 0)) {
         this->vt->vf4(this);
     }
     v1 = (void *)this->f0x18_64;

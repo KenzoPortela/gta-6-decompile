@@ -10,7 +10,7 @@ int8_t sub_1405427e0(float a1, uint8_t a2, uint8_t a3, float a4)
     if (a3 != a2) {
         return v1;
     }
-    if (!(a4 > 0.35f) || !(0.35f > a1)) {
+    if (__builtin_expect(!!(!(a4 > 0.35f) || !(0.35f > a1)), 1)) {
         if (!(0.35f > a4)) {
             v1 = 0;
         } else {

@@ -40,7 +40,7 @@ void sub_140e7b640(struct s_140e7b640_0 *a1, uint32_t a2, struct s_140e7bad0_0 *
     bool v12;
 
     v1 = a1->f0x12c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x130_64;
         v3 = v2;
         for (;;) {
@@ -76,7 +76,7 @@ void sub_140e7b640(struct s_140e7b640_0 *a1, uint32_t a2, struct s_140e7bad0_0 *
             break;
         }
     }
-    if (v5->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v5->f0x18_64 != 0), 0)) {
         sub_140189080(v5, a3); return;
     }
     return;
@@ -193,7 +193,7 @@ void sub_140e7b930(struct s_140e7b930_0 *a1)
 
 void sub_140e7b980(struct s_140e7b980_0 *a1, uint32_t a2)
 {
-    if (a1->f0x50_32 != a2) {
+    if (__builtin_expect(!!(a1->f0x50_32 != a2), 0)) {
         a1->f0x50_32 = a2;
     }
     return;
@@ -252,7 +252,7 @@ void sub_140e7ba10(struct s_140e7ba10_0 *a1, uint64_t a2)
     }
     v3 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab310));
     v4 = (a2 - v3->f0x0_64) / v3->f0x8_32;
-    if (v1->f0x8_16 != 0) {
+    if (__builtin_expect(!!(v1->f0x8_16 != 0), 0)) {
         v5 = 0;
         do {
             sub_14558bf40(((struct s_1407625d0_1 *)(*(uint64_u *)(v1->f0x0_64 + (v5 << 3)))), v4);
@@ -281,7 +281,7 @@ void sub_140e7bad0(struct s_140e7bad0_0 *a1)
 
     sub_141025070(((struct s_140003fc0_0 *)(((char *)((void *)a1)) + 1280)));
     v1 = a1->f0x508_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x508_64 = 0;
@@ -290,7 +290,7 @@ void sub_140e7bad0(struct s_140e7bad0_0 *a1)
     a1->f0x90_64 = (uint64_t)&g_146546320;
     v2 = (void *)a1->f0xc8_64;
     v3 = a1->f0xc4_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = ((uint64_t)v3 << 5) + ((uint64_t)v3 << 7);
         do {
             VCALL(v2, 0)(v2, 0);
@@ -300,7 +300,7 @@ void sub_140e7bad0(struct s_140e7bad0_0 *a1)
         v2 = (void *)a1->f0xc8_64;
     }
     a1->f0xc4_32 = 0;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v2)));
     }
     a1->f0xc0_32 = 0;

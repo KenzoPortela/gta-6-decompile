@@ -22,7 +22,7 @@ void class_14658db60::vf20()
     v1 = (struct class_14658da80 *)self->f0xc8_64;
     v2 = (struct s_140433590_32 *)self->f0xd8_64;
     v3 = ((char *)((void *)self)) + 192;
-    if ((void *)v1 == &self->f0xb0_64 && v2 == v3) {
+    if (__builtin_expect(!!((void *)v1 == &self->f0xb0_64 && v2 == v3), 1)) {
         return;
     }
     if ((void *)v1 != &self->f0xb0_64) {
@@ -43,7 +43,7 @@ void class_14658db60::vf20()
             v8 = (struct class_14658da80 *)v1->f0x10_64;
             v9 = v1->f0x18_64;
             v10 = (v9 != 0) & (v8 != NULL);
-            if (v10 == 1) {
+            if (__builtin_expect(!!(v10 == 1), 1)) {
                 v8->f0x18_64 = v9;
                 *(uint64_u *)(v1->f0x18_64 + 16) = v1->f0x10_64;
                 *(uint128_u *)&v1->f0x10_64 = 0;

@@ -6,7 +6,7 @@ uint64_t sub_1407e0ca0(uint32_t a1, uint8_t a2, uint32_t a3)
 {
     uint8_t v1;
     void *v2;
-    int32_t v3, v4, v5;
+    uint32_t v3, v4, v5;
 
     v1 = ((uint8_t)a3 ^ 1) | a2;
     v2 = (void *)(((uint64_t)a3 & 0xffffffffffffff00) | v1);

@@ -14,7 +14,7 @@ uint64_t sub_140c943a0(struct s_140c943a0_0 *a1, uint8_t a2)
     uint64_t v7, v9;
 
     v1 = a1->f0xc6_16;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         if (v1 <= -1) {
             v2 = (uint32_t)(uint16_t)v1 & 0x7fff;
             a1->f0xc6_16 = v2;
@@ -41,7 +41,7 @@ uint64_t sub_140c943a0(struct s_140c943a0_0 *a1, uint8_t a2)
         return v4;
     }
     v8 = v4 >> 16;
-    if ((*(uint8_t *)(v7 + 40) & 1) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(v7 + 40) & 1) == 0), 0)) {
         v9 = (v8 < *(uint16_u *)(v7 + 76) ? v8 * 80 + *(uint64_u *)(v7 + 8) : 0) + 76;
     } else {
         v9 = (v8 << 2) + *(uint64_u *)(v7 + 128);

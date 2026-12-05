@@ -15,7 +15,7 @@ int8_t sub_1406ca770(struct s_1406ca770_0 *a1)
     uint8_t local_28[32];
 
     local_39 = 1;
-    if (a1->f0x2c4_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x2c4_8 == 1), 0)) {
         *(ptr_u *)local_38 = a1;
         *(ptr_u *)&local_38[8] = &local_39;
         *(ptr_u *)local_28 = local_38;
@@ -26,7 +26,7 @@ int8_t sub_1406ca770(struct s_1406ca770_0 *a1)
     } else {
         v2 = (void *)a1->f0x228_64;
         v3 = sub_1406ca820(v2, 0);
-        if ((uint8_t)v3 != 0) {
+        if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
             v1 = (v3 & 0xffffffffffffff00) | 1;
         } else {
             v4 = sub_1406ca800(v2, 0);

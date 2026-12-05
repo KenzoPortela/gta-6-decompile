@@ -22,7 +22,7 @@ uint64_t class_1465ea5a0::vf13()
         } while ((uint64_t)v1 << 3 != v3);
     }
     v5 = this->f0x3c_32;
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         return ((uint64_t)v5 & 0xffffffffffffff00) | 1;
     }
     v6 = (void *)this->f0x40_64;

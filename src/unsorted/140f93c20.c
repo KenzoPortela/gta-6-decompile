@@ -13,7 +13,7 @@ int32_t sub_140f93c20(void *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint32_t 
     uint128_t v4, v5, v7, v11, v12, v34, v35, v37, v39, v41, v42, v43, v44, v46, v47, v49, v50, v51, v52,
         v54, v59, v60, v61, v63, v64, v65, v66, v67, v98, v99, v103;
     uint64_t v8, v9, v10, v57, v72, v100, v102, v104, v105;
-    int32_t v21, v23, v55;
+    uint32_t v21, v23, v55;
     uint8_t v29, v58, v75, v80, v90, v96;
     bool v30, v84, v86;
     uint8_t local_1b1;

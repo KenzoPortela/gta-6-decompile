@@ -16,7 +16,7 @@ void sub_140a049b0(struct s_140a049b0_0 *a1, uint32_t a2, struct s_140a04a90_1 *
 
     *(ptr_u *)sub_145220050(a1, (uint64_t)a2 | 0x1300000000) = a3;
     v1 = a1->f0x14_32;
-    if (v1 > 0x3fffffff) {
+    if (__builtin_expect(!!(v1 > 0x3fffffff), 0)) {
         if ((v1 & 0x7ffe) == 0) {
             v2 = v1;
         } else {
@@ -27,7 +27,7 @@ void sub_140a049b0(struct s_140a049b0_0 *a1, uint32_t a2, struct s_140a04a90_1 *
         }
         a1->f0x14_32 = v2 & 0x3fffffff;
     }
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         return;
     }
     sub_140a04a40(*(uint64_u *)sub_1450286b0(), a3); return;

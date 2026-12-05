@@ -17,15 +17,15 @@ void sub_1409cfb70(struct s_1409cfb70_0 *a1, struct s_1409cfb70_0 *a2)
     v256_t v14, v16, v18;
     void *v15, *v19;
 
-    if (a2 == a1) {
+    if (__builtin_expect(!!(a2 == a1), 1)) {
         return;
     }
     v1 = a1->f0x4_32;
     v2 = a1->f0x0_32;
     v3 = a2->f0x4_32;
-    if (((v1 != 0) & (v2 == 0)) == 0) {
+    if (__builtin_expect(!!(((v1 != 0) & (v2 == 0)) == 0), 0)) {
         v4 = a2->f0x0_32;
-        if (((v3 != 0) & (v4 == 0)) == 0) {
+        if (__builtin_expect(!!(((v3 != 0) & (v4 == 0)) == 0), 0)) {
             a1->f0x0_32 = v4;
             a2->f0x0_32 = v2;
             a1->f0x4_32 = v3;

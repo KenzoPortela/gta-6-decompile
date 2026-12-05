@@ -19,7 +19,7 @@ void sub_140fd5510(void)
 
     v1 = *(uint8_t *)&g_1476d57c9;
     *(uint8_t *)&g_1476d57c9 = 0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     if (*(uint32_u *)&g_1476d57d4 == 0) {

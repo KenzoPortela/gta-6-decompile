@@ -25,7 +25,7 @@ void sub_140350470(struct s_140350470_0 *a1, uint8_t a2)
     uint32_t v1, v2;
 
     v1 = a1->f0xac_32;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v2 = v1 | 0x10;
     } else {
         v2 = v1 & 0xffffffef;

@@ -25,7 +25,7 @@ void class_146633f90::ctor()
 {
     struct class_146633f90 *self = this;
     uint128_t xmm0;
-    uint64_t v1, v3;
+    int64_t v1, v3;
     void *v2, *v6, *v8;
     struct s_140fac720_0 *v4;
     struct s_140fac630_33 *v5;
@@ -55,14 +55,14 @@ void class_146633f90::ctor()
         v5->f0x8_64 = self->f0x18_64;
         *(uint128_u *)&self->f0x18_64 = v_eq32x4(xmm0, xmm0);
     }
-    if (self->f0x90_64 > 2) {
+    if (__builtin_expect(!!(self->f0x90_64 > 2), 0)) {
         v6 = *(ptr_u *)&g_14abcc310;
         VCALL(v6, 12)(v6, self->f0x98_64);
     }
     self->vt = ((struct class_146633f90_vtbl *)((void *)&g_146633f90));
     self->f0x10_64 = (uint64_t)&g_146633fa0;
     v7 = (struct s_14503e5c0_0 *)self->f0x58_64;
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         sub_14503e5c0(v7);
     }
     v8 = (void *)self->f0x50_64;

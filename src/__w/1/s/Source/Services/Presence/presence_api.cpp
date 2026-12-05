@@ -33,7 +33,7 @@ void *xbox__services__Function_void_long__Callable_T7909554c::vf2(void *a2)
     uint8_t local_28[32];
 
     v1 = (struct xbox__services__Function_void_long__Callable_T7909554c *)sub_1456136d0(16, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
         _CxxThrowException(local_28, &g_1467e1988, v1);
     }
@@ -47,7 +47,7 @@ uint64_t sub_1455eed80(struct s_1456286f0_0 *a1, void *a2)
 {
     uint64_t v1;
 
-    if (a1 == NULL || a2 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL || a2 == NULL), 0)) {
         v1 = 0x80070057;
     } else {
         *(uint32_u *)a2 = (uint32_t)sub_1456286f0(a1);
@@ -61,7 +61,7 @@ uint64_t sub_1455eedb0(uint64_t a1, void *a2, void *a3)
     uint64_t v1;
     struct s_1455eedb0_32 *v2;
 
-    if (a1 == 0 || a2 == NULL || a3 == NULL) {
+    if (__builtin_expect(!!(a1 == 0 || a2 == NULL || a3 == NULL), 0)) {
         v1 = 0x80070057;
     } else {
         *(uint64_u *)a2 = *(uint64_u *)sub_145628700(((void *)(a1)));
@@ -87,7 +87,7 @@ uint64_t sub_1455eee30(struct s_145614d00_0 *a1)
 
 uint64_t sub_1455eee70(struct s_1455eee70_0 *a1, uint8_t a2, struct s_145626170_2 *a3, uint64_t a4)
 {
-    uint64_t v1, v2, v8, v11, v12, v14, v15, v16, v20;
+    int64_t v1, v2, v8, v11, v12, v14, v15, v16, v20;
     struct std__Ref_count_resource_alloc_Tb9733200 *v3;
     uint32_t v4, v5, v7, v9;
     struct s_1455eee70_33 *v6;
@@ -166,7 +166,7 @@ uint64_t sub_1455eee70(struct s_1455eee70_0 *a1, uint8_t a2, struct s_145626170_
                 *(uint64_u *)&local_1a0[104] = v14;
                 *(uint64_u *)local_1c8 = 0;
                 v17 = (struct xbox__services__Function_T3d9b6d77__Callable_Tcf4757af *)sub_1456136d0(120, 0);
-                if (v17 == NULL) {
+                if (__builtin_expect(!!(v17 == NULL), 0)) {
                     ((struct class_146623640 *)((struct class_146623640 *)local_130))->ctor_4();
                     _CxxThrowException(local_130, &g_1467e1988);
                 }
@@ -218,7 +218,7 @@ uint64_t sub_1455ef190(struct s_1455ef190_0 *a1, uint64_t a2, uint64_t a3)
     uint8_t local_58[40];
     uint64_t shadow_0;
 
-    if (a1 == NULL || a3 == 0) {
+    if (__builtin_expect(!!(a1 == NULL || a3 == 0), 0)) {
         v1 = 0x80070057;
     } else {
         v2 = *(uint64_u *)sub_1455f6830(((struct s_1455dcc30_32 *)(local_68)));
@@ -418,13 +418,20 @@ int32_t sub_1455ef5a0(struct s_1455ef5a0_0 *a1, uint32_t a2, struct s_1455ef5a0_
     uint8_t local_30[16];
     uint8_t shadow_3[8];
 
-    if (a2 == 1) {
+    if (!(a2 == 1)) {
+        if (a2 == 2) {
+            v14 = (void *)a3->f0x10_64;
+            sub_145614c20(((struct xbox__services__GlobalState *)(a1->f0x18_64)));
+            *(uint64_u *)v14 = a1->f0x18_64;
+        }
+        v13 = 0;
+    } else {
         v1 = ((struct s_145626c80_0 *)(*(ptr_u *)sub_1455fab50(((struct s_1455fab50_0 *)(a1->f0x0_64)), ((struct s_1455ef5a0_32 *)(local_30)))));
         v2 = a3->f0x0_64;
         *(ptr_u *)local_58 = ((char *)((void *)a1)) + 24;
         *(uint64_u *)&local_58[8] = v2;
         v3 = (struct xbox__services__Function_T02daaf3e__Callable_T1d1d37cf *)sub_1456136d0(24, 0);
-        if (v3 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL), 0)) {
             ((struct class_146623640 *)((struct class_146623640 *)local_58))->ctor_4();
             _CxxThrowException(local_58, &g_1467e1988);
         }
@@ -467,13 +474,6 @@ int32_t sub_1455ef5a0(struct s_1455ef5a0_0 *a1, uint32_t a2, struct s_1455ef5a0_
             }
         }
         v13 = (int32_t)v9 > -1 ? 0x8000000a : (uint32_t)v9;
-    } else {
-        if (a2 == 2) {
-            v14 = (void *)a3->f0x10_64;
-            sub_145614c20(((struct xbox__services__GlobalState *)(a1->f0x18_64)));
-            *(uint64_u *)v14 = a1->f0x18_64;
-        }
-        v13 = 0;
     }
     return v13;
 }
@@ -615,7 +615,7 @@ int32_t xbox__services__Function_T3d9b6d77__Callable_Tcf4757af::vf1(uint32_t a2,
     sub_145613890(local_48, *(uint64_u *)v2);
     *(uint64_u *)&local_48[8] = 0;
     v3 = (struct xbox__services__Function_void_long__Callable_T7909554c *)sub_1456136d0(16, 0);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
         _CxxThrowException(local_28, &g_1467e1988);
     }
@@ -658,7 +658,7 @@ void *xbox__services__Function_T3d9b6d77__Callable_Tcf4757af::vf2(void *a2)
     uint64_t shadow_2;
 
     v1 = (struct xbox__services__Function_T3d9b6d77__Callable_Tcf4757af *)sub_1456136d0(120, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
         _CxxThrowException(local_28, &g_1467e1988);
     }
@@ -748,7 +748,7 @@ void *xbox__services__Function_T02daaf3e__Callable_T1d1d37cf::vf2(void *a2)
     uint8_t local_28[32];
 
     v1 = (struct xbox__services__Function_T02daaf3e__Callable_T1d1d37cf *)sub_1456136d0(24, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
         _CxxThrowException(local_28, &g_1467e1988);
     }
@@ -806,13 +806,13 @@ void *xbox__services__Function_T3d9b6d77__Callable_T6336cd92::vf2(void *a2)
 {
     struct xbox__services__Function_T3d9b6d77__Callable_T6336cd92 *v1;
     struct s_1455efeb0_32 *v2;
-    uint64_t v3, v5;
+    int64_t v3, v5;
     struct s_1455efeb0_33 *v4;
     uint8_t local_48[24];
     uint8_t local_30[40];
 
     v1 = (struct xbox__services__Function_T3d9b6d77__Callable_T6336cd92 *)sub_1456136d0(48, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_48))->ctor_4();
         _CxxThrowException(local_48, &g_1467e1988, v1);
     }

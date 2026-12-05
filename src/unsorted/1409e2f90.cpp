@@ -20,7 +20,7 @@ uint64_t sub_1409e2fb0(int32_t a1, void *a2)
     v1 = (uint32_t)a1;
     v2 = *(uint64_u *)&g_149e24e00;
     if (a1 > -177632027) {
-        if (a1 != 931016559) {
+        if (__builtin_expect(!!(a1 != 931016559), 0)) {
             if (a1 != -177632026) {
                 return v1;
             }
@@ -29,7 +29,7 @@ uint64_t sub_1409e2fb0(int32_t a1, void *a2)
             v3 = 184;
         }
     } else if (a1 != -2027761943) {
-        if (a1 != -1845858499) {
+        if (__builtin_expect(!!(a1 != -1845858499), 0)) {
             return v1;
         }
         v3 = 8;
@@ -37,7 +37,7 @@ uint64_t sub_1409e2fb0(int32_t a1, void *a2)
         v3 = 288;
     }
     v4 = (void *)(v2 + v3);
-    if (*(uint8_t *)(((char *)(v4)) + 87) != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(((char *)(v4)) + 87) != 0), 0)) {
         v1 = (v1 & 0xffffffffffffff00) | 1;
     } else {
         v1 = VCALL(v4, 2)(v4, v3);

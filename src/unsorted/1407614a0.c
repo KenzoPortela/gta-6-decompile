@@ -11,7 +11,7 @@ uint64_t sub_1407614a0(void *a1, void *a2, void *a3)
         VCALL(a2, 1)(a2);
     }
     v1 = VCALL(a1, 1)(a1);
-    if ((uint32_t)v1 != (uint32_t)VCALL(a2, 1)(a2)) {
+    if (__builtin_expect(!!((uint32_t)v1 != (uint32_t)VCALL(a2, 1)(a2)), 0)) {
         v2 = 0;
     } else {
         local_38 = *(uint128_t *)a3;

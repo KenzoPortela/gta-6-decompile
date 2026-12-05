@@ -22,7 +22,7 @@ void class_1466781c0::ctor()
     this->vt = ((struct class_1466781c0_vtbl *)((void *)&g_1466781c0));
     this->vf1();
     v1 = (void *)this->f0x40_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     ((struct class_14668b560 *)((struct class_14668b560 *)this))->ctor_3(); return;

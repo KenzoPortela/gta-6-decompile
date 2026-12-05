@@ -127,7 +127,7 @@ void sub_14021c640(void *a1, struct s_14021c640_1 *a2, uint32_t a3, struct s_140
         v31 = (void *)a4 + (v21 << 3);
         v32 = *(uint32_u *)(v31 + 8);
         if (v32 == 0) goto continue_b19;
-        if (v32 == v22) {
+        if (__builtin_expect(!!(v32 == v22), 1)) {
             sub_14021ce70(local_134, 1503, *(uint32_u *)(v31 + 12), 0.0, 0x447a0000);
             v23 = local_1d8;
             v24 = local_1dc;

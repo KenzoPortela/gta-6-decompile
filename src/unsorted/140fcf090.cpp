@@ -51,7 +51,7 @@ __regs_t class_1467236a0::sub_140fcf090(void *a2, uint32_t a3)
     sub_140fcf460(((struct s_140003ab0_36 *)(this->f0x410_64)), &local_30, ((struct s_14016e410_3 *)(local_68)));
     sub_140acbf50(a2, &local_30);
     v2 = (struct s_140fcf090_32 *)local_30;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0x10_32;
         v2->f0x10_32 = v3 - 1;
         if (v3 == 1) {
@@ -115,11 +115,11 @@ __regs_t class_1467236a0::sub_140fcf090(void *a2, uint32_t a3)
 L_b16:
     ((uint64_t (*)(FD_ANYARGS))sub_140acbf60)(a2, 1.0f,   &v15);
     v16 = *(ptr_u *)&local_68[32];
-    if (v16 != NULL) {
+    if (__builtin_expect(!!(v16 != NULL), 0)) {
         VCALL(v16, 0)(v16, 1,   &v15);
     }
     v17 = ((struct s_1400189b0_35 *)(*(ptr_u *)&local_68[24]));
-    if (v17 != NULL) {
+    if (__builtin_expect(!!(v17 != NULL), 0)) {
         v18 = v17->f0x10_32;
         v17->f0x10_32 = v18 - 1;
         if (v18 == 1) {
@@ -127,11 +127,11 @@ L_b16:
         }
     }
     v19 = ((struct s_140fcf090_34 *)(*(ptr_u *)&local_68[16]));
-    if (v19 != NULL) {
+    if (__builtin_expect(!!(v19 != NULL), 0)) {
         v20 = (struct s_140fcf090_35 *)v19->f0x18_64;
         v21 = v19->f0x10_32;
         v19->f0x10_32 = v21 - 1;
-        if (v21 == 1) {
+        if (__builtin_expect(!!(v21 == 1), 0)) {
             VCALL(v19, 0)(v19, 1,   &v15);
         }
         if (v20 != NULL) {
@@ -155,7 +155,7 @@ L_b16:
                 *(uint8_t *)v27 = 128;
             }
             v28 = ((char *)(v27)) + 1;
-            if (!sub_overflow_s8(0, *(uint8_t *)v28)) {
+            if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v28)), 0)) {
                 *(uint8_t *)v28 = 128;
             }
             v29 = ((char *)(v27)) + 2;
@@ -302,7 +302,7 @@ void sub_140fcf620(struct s_14016e410_0 *a1, void *a2, struct s_14016e410_2 *a3,
     sub_14016e410(a1, &local_18, a3, a4, a5);
     sub_140fcf670(a2, &local_18);
     v1 = (struct s_140fcf620_32 *)local_18;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x10_32;
         v1->f0x10_32 = v2 - 1;
         if (v2 == 1) {

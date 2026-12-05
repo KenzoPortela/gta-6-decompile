@@ -17,7 +17,7 @@ void sub_140a42a10(struct s_140a42a10_0 *a1)
     void *v1;
 
     v1 = (void *)a1->f0x680_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     ((struct class_1463dbfc0 *)((struct class_1463dbfc0 *)((uint64_t)a1 + 1640)))->vf1(0); return;

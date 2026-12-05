@@ -32,7 +32,7 @@ void class_1466d1340::vf1()
 void class_1466d1480::vf1(struct s_1400eb5c0_0 *a2)
 {
     ((struct class_1466d1340 *)((struct class_1466d1340 *)this))->vf1();
-    if (this->f0x1a8_8 != 0) {
+    if (__builtin_expect(!!(this->f0x1a8_8 != 0), 0)) {
         return;
     }
     sub_1409cab00(((struct s_14002b5a0_0 *)(((char *)((void *)this)) + 432)), ((void *)(a2->f0x58_64)), a2->f0x60_32); return;

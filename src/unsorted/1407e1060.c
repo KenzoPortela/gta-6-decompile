@@ -48,7 +48,7 @@ void sub_1407e1100(struct s_1407e1100_0 *a1, uint8_t a2)
 
 void sub_1407e1120(uint32_t a1)
 {
-    if (*(uint32_u *)&g_14926abf0 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14926abf0 == a1), 0)) {
         *(uint8_t *)&g_14926abee = 0;
         *(uint32_u *)&g_14926abf0 = 0;
         sub_14275ffc0(a1); return;

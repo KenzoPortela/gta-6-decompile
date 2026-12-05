@@ -53,7 +53,7 @@ int8_t sub_140dab850(struct s_140dab850_0 *a1, struct s_140dab850_1 *a2, void *a
     sub_140dab9c0(((struct s_140dab9c0_0 *)(((char *)((void *)a1)) + 4)), a4);
     v3 = (struct s_140dab850_32 *)a2->f0x10_64;
     v4 = sub_144eb7830(v3);
-    if ((uint8_t)v4 != 0) {
+    if (__builtin_expect(!!((uint8_t)v4 != 0), 0)) {
         v5 = *(ptr_u *)(v3->f0x2b0_64 + 24);
         VCALL(v5, 35)(v5, &local_11,   &v6);
         v7 = local_11;
@@ -173,7 +173,7 @@ void sub_140dabaa0(struct s_140dabaa0_0 *a1, struct s_140dabaa0_1 *a2, uint8_t a
 
     v1 = ((struct class_1463d19d0 *)(*(ptr_u *)(*(uint64_u *)&g_14ab7ef10 + 24)));
     v2 = (void *)(uint64_t)v1->vt;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         ((struct class_1463d19d0_vtbl *)v2)->vf69(v1, &local_2c);
         if ((uint32_t)sub_14001bd40(((struct s_1400076c0_35 *)(*(uint64_u *)(a2->f0x10_64 + 128))), local_2c) == -1) {
             v1->vt->vf114(v1, &local_30);
@@ -289,7 +289,7 @@ int32_t sub_140dabff0(struct s_140dabff0_0 *a1, struct s_140dabff0_1 *a2, uint8_
 
     v1 = ((struct class_1463d19d0 *)(*(ptr_u *)(*(uint64_u *)&g_14ab7ef10 + 24)));
     v2 = (void *)(uint64_t)v1->vt;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         ((struct class_1463d19d0_vtbl *)v2)->vf97(v1, &local_2c);
         if ((uint32_t)sub_14001bd40(((struct s_1400076c0_35 *)(*(uint64_u *)(a2->f0x10_64 + 128))), local_2c) == -1) {
             v1->vt->vf117(v1, &local_30);

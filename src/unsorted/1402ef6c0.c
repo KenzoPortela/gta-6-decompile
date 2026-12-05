@@ -55,7 +55,7 @@ __regs_t sub_1402ef760(void *a1, uint32_t a2)
     uint128_t xmm0;
     uint64_t v1, v2;
 
-    if (a2 != 3) {
+    if (__builtin_expect(!!(a2 != 3), 0)) {
         if (a2 != 4) {
             return __regs(  88,   xmm0);
         }

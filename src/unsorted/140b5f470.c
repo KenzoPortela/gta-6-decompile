@@ -34,7 +34,7 @@ void sub_140b5f470(struct class_146627bd0 *a1, struct s_140b5f470_1 *a2)
     v6 = *(v256_u *)&local_1a8[256];
     *(v256_u *)((void *)a2 + 384) = *(v256_u *)&local_1a8[272];
     *(v256_u *)((void *)a2 + 368) = v6;
-    if ((void *)v2 != local_1a8) {
+    if (__builtin_expect(!!((void *)v2 != local_1a8), 0)) {
         a2->f0x1a4_32 = 0;
         v7 = *(uint32_u *)&local_1a8[308];
         if (v7 != 0) {
@@ -64,7 +64,7 @@ void sub_140b5f600(struct class_146627bd0 *a1, struct s_140b5f600_1 *a2, uint64_
 
     v1 = (struct class_146627e80 *)a1->f0x5b8_64;
     v2 = v1->f0x654_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return;
     }
     v3 = 0;
@@ -86,8 +86,8 @@ int8_t sub_140b5f6a0(uint32_t a1, void *a2, uint64_t a3)
     uint8_t v1;
     uint64_t v2, v3, v4;
 
-    if (a1 != 0) {
-        if (*(uint64_u *)a2 == a3) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
+        if (__builtin_expect(!!(*(uint64_u *)a2 == a3), 0)) {
             v1 = 1;
         } else {
             v2 = a1;
@@ -162,7 +162,7 @@ void sub_140b5f800(struct s_140b5f800_0 *a1, uint64_t a2, double a3, double a4, 
     if (v2 - 6 < 0xfffffffc) {
         return;
     }
-    if (a1->f0x1b8_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x1b8_8 == 1), 0)) {
         v3 = a1->f0x128_f64;
         if (a4 >= v3) {
             return;
@@ -194,7 +194,7 @@ void sub_140b5f8b0(struct s_140b5f8b0_0 *a1, uint64_t a2, struct s_144529550_0 *
 
     v1 = a1->f0x10_32;
     if (v1 != 5 && v1 != 0) {
-        if ((uint8_t)sub_140b5f8f0(a1, a2) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140b5f8f0(a1, a2) != 0), 0)) {
             sub_144529550(a3, (void *)a1 + 192); return;
         }
     }
@@ -232,7 +232,7 @@ int8_t sub_140b5f8f0(struct s_140b5f8f0_0 *a1, uint64_t a2)
     }
     v8 = a1->f0x258_32;
     v9 = (uint32_t)(~((uint64_t)v6 - (uint64_t)v5) >> 3) == 0;
-    if (((v8 != 0) | v9) == 1) {
+    if (__builtin_expect(!!(((v8 != 0) | v9) == 1), 0)) {
         v3 = v8;
         v4 = v9;
         return (v3 == 1) & v4;

@@ -14,7 +14,7 @@ int32_t sub_140f6ab30(struct s_140f6ab30_0 *a1)
 
     v1 = a1->f0x270_8;
     v2 = v1 == 0;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v3 = 0;
     } else {
         v3 = 0;

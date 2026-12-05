@@ -18,7 +18,7 @@ struct s_1408b1670_0 *sub_1408b1670(struct s_1408b1670_0 *a1, struct s_1408b1670
     }
     a1->f0xc_32 = 0;
     v1 = a2->f0xc_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return a1;
     }
     if (a1->f0x8_32 < v1) {

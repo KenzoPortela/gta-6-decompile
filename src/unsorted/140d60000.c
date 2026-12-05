@@ -24,7 +24,7 @@ void sub_140d60010(struct s_140d60010_0 *a1, void *a2)
     }
     v2 = (void *)a1->f0x8_64;
     v3 = *(ptr_u *)(v2 + 8);
-    if (v3 != a2) {
+    if (__builtin_expect(!!(v3 != a2), 0)) {
         v4 = 1;
         for (;;) {
             if (2 - (uint64_t)v1 + v4 == 1) {
@@ -56,7 +56,7 @@ void sub_140d600b0(struct s_140d600b0_0 *a1)
 
     a1->f0x30_32 = a1->f0x30_32 - 1;
     v1 = a1->f0x38_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         a1->f0x38_32 = v1 - 1;
     }
     return;

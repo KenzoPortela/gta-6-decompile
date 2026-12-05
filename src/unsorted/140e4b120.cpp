@@ -41,7 +41,7 @@ void class_1463ddd70::vf11()
     sub_140e4b5a0(this, 1, 0);
     v1 = *(uint32_u *)&g_149e6ffc8;
     ((uint32_t (*)(FD_ANYARGS))sub_1450cd320)(  &v2);
-    if (v1 == 0 || as_f32((uint32_t)v2) > 0.0f) {
+    if (__builtin_expect(!!(v1 == 0 || as_f32((uint32_t)v2) > 0.0f), 0)) {
         if (as_f32((uint32_t)v2) > 0.0f) goto L_140e4b2a2;
     } else {
         ((int32_t (*)(FD_ANYARGS))sub_145408670)(  &v3);
@@ -144,7 +144,7 @@ void sub_140e4b5a0(struct class_1463ddd70 *a1, uint8_t a2, uint8_t a3)
 
     a1->f0x12_16 = 6;
     v1 = a2 != 0 ? (uint32_t)0x4074 : 112;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v2 = v1 | 4;
     } else {
         v2 = v1;

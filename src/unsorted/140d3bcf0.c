@@ -12,7 +12,7 @@ uint64_t sub_140d3bd00(int32_t a1)
 {
     uint64_t v1, v2, v3, v4, v5;
 
-    if (a1 > -1) {
+    if (__builtin_expect(!!(a1 > -1), 0)) {
         v1 = *(uint64_u *)&g_14ab7ef38;
         v2 = (uint64_t)(uint32_t)v1 * 0x5cdcfaa7 + (v1 >> 32);
         v3 = f32_to_i64_trunc(f32_fma((float)(int32_t)((uint32_t)v2 & 0x7fffff), 4.768372e-8f, 0.8f) * (float)a1);

@@ -91,7 +91,7 @@ void *sub_14043a8d0(void *a1)
     }
     v8 = *(uint32_u *)&g_1475286e8 + 1;
     *(uint32_u *)&g_1475286e8 = v8;
-    if (v8 == (uint32_t)v2) {
+    if (__builtin_expect(!!(v8 == (uint32_t)v2), 0)) {
         if (*(uint8_t *)&g_1475286ef != 0) {
             v9 = sub_1400f6200(v2);
             sub_14043b290(((struct s_1400f1680_0 *)(&g_1475286d8)), (uint32_t)v9);

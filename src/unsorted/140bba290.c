@@ -4,7 +4,7 @@
 
 int32_t sub_140bba290(uint32_t a1, void *a2, uint8_t a3)
 {
-    if (a3 >= a1) {
+    if (__builtin_expect(!!(a3 >= a1), 0)) {
         return 0;
     }
     return *(uint32_u *)(a2 + (uint64_t)a3 * 36);

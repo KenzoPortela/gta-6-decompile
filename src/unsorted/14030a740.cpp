@@ -58,7 +58,7 @@ uint64_t sub_14030a800(void *a1, uint32_t a2)
         v1 = 0;
     } else {
         v2 = a2 - 75;
-        if (v2 > 13) {
+        if (__builtin_expect(!!(v2 > 13), 0)) {
             v1 = (rax & 0xffffffffffffff00) | 1;
         } else {
             v1 = (uint32_t)3999 >> ((uint8_t)v2 & 0x1f);

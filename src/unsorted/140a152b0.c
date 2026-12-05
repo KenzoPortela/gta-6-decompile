@@ -24,9 +24,9 @@ void sub_140a152b0(struct s_140a152b0_0 *a1)
     v1 = (struct s_140a153a0_1 *)a1->f0x28_64;
     sub_140a153a0(a1->f0x18_64, v1);
     v2 = (void *)a1->f0x348_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = (struct s_140a152b0_33 *)VCALL(v2, 11)(v2, v1);
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             v4 = (struct s_140a152b0_34 *)sub_144dd7540(v3->f0x9c_32);
             if (v4 != NULL) {
                 v5 = v4->f0x10_32;
@@ -56,7 +56,7 @@ void *sub_140a153a0(struct s_140a153a0_0 *a1, struct s_140a153a0_1 *a2)
 
     if (a1 != NULL) {
         v1 = *(ptr_u *)(a1->f0x10_64 + 232);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             return v1;
         }
     }

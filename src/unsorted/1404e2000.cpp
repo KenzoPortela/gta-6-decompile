@@ -16,7 +16,7 @@ int32_t class_146376da0::vf12(struct s_1404e2000_1 *a2, struct class_146661740 *
     void *v2;
     uint64_t v3;
 
-    if ((uint32_t)VCALL(a3, 1)(a3)   == 2) {
+    if (__builtin_expect(!!((uint32_t)VCALL(a3, 1)(a3)   == 2), 0)) {
         if ((a3->f0x50_8 & 4) == 0) {
             if ((uint8_t)sub_1404e21a0(((struct s_140302130_0 *)(a3->f0x108_64)), ((struct s_1400854e0_0 *)(a3->f0x110_64))) == 0) {
                 return 0;
@@ -24,7 +24,7 @@ int32_t class_146376da0::vf12(struct s_1404e2000_1 *a2, struct class_146661740 *
         }
     }
     v1 = (rdi & 0xffffffffffffff00) | 1;
-    if (a2->f0x18_8 != 0) {
+    if (__builtin_expect(!!(a2->f0x18_8 != 0), 0)) {
         return v1;
     }
     v2 = (void *)a2->f0x10_64;

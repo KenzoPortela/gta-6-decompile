@@ -23,7 +23,7 @@ void sub_140a905b0(struct s_140a905b0_0 *a1, uint64_t a2)
     v1 = a1->f0x8_16;
     v2 = *(uint32_u *)&g_147c1cc00;
     v3 = v1 + *(uint32_u *)&g_147c1cc04;
-    if (v2 < v3) {
+    if (__builtin_expect(!!(v2 < v3), 0)) {
         v4 = sub_144d9c140(8, ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5));
         v5 = *(uint32_u *)&g_147c1cc04;
         v6 = *(ptr_u *)&g_147c1cc08;
@@ -54,14 +54,14 @@ void sub_140a905b0(struct s_140a905b0_0 *a1, uint64_t a2)
         v10 = v1;
         v11 = v2;
     }
-    if (v10 == 0) {
+    if (__builtin_expect(!!(v10 == 0), 1)) {
         return;
     }
     v12 = (struct s_140a905b0_32 *)a1->f0x0_64;
     v13 = *(uint32_u *)&g_147c1cc04;
     v14 = v12;
     for (;;) {
-        if (v13 == v11) {
+        if (__builtin_expect(!!(v13 == v11), 0)) {
             sub_145ec4d50((v11 > 1 ? v11 >> 1 : 1) + v11);
             v13 = *(uint32_u *)&g_147c1cc04;
             a2 = (uint32_t)a2;
@@ -102,7 +102,7 @@ void sub_140a905b0(struct s_140a905b0_0 *a1, uint64_t a2)
                 v29 = v25 + (uint64_t)v28 * 1808;
                 v30 = *(uint128_t *)v29;
                 v31 = movemask8x16(v_eq8x16(v30, v_shuffle8x16(v26, v26, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v31 != 0) {
+                if (__builtin_expect(!!(v31 != 0), 0)) {
                     v32 = (uint16_t)v31;
                     for (;;) {
                         v33 = ctz32(v32);

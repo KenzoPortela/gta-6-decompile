@@ -8,7 +8,7 @@ uint64_t sub_140047d00(uint32_t a1, void *a2)
     uint64_t v1, v3;
     void *v2;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         v1 = 0;
         for (;;) {
             v2 = *(ptr_u *)(a2 + v1);

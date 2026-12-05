@@ -9,7 +9,7 @@ void sub_1400bdeb0(uint32_t a1, uint32_t a2)
     uint64_t v3;
 
     v1 = *(uint32_u *)&g_14aaf6bd4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (struct s_1400bdeb0_32 *)&g_14aaf6bd8;

@@ -16,7 +16,7 @@ void *sub_14031ff10(struct s_14031ff10_0 *a1)
     v2 = (void *)v1->vt->vf2(v1, 1, a1->f0x28_64);
     if (v2 != NULL) {
         v3 = (struct class_1461ce260 *)a1->f0x10_64;
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             v3->vt->vf6(v3, v1);
         } else {
             a1->f0x8_64 = (uint64_t)v1;

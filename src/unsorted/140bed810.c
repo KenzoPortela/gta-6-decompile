@@ -5,13 +5,13 @@
 
 int32_t sub_140bed810(uint32_t a1)
 {
-    uint32_t v1;
+    int32_t v1;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return 293;
     }
     v1 = a1 - 1;
-    if (v1 >= 14) {
+    if (__builtin_expect(!!(v1 >= 14), 1)) {
         return 165;
     }
     switch ((uint64_t)v1) {

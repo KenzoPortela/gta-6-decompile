@@ -32,7 +32,7 @@ int32_t sub_140a580f0(struct s_140a580f0_0 *a1)
     v4 = (struct s_140a580f0_32 *)sub_145310cd0(v3);
     v5 = v4->f0x9c_32;
     v6 = (struct s_140a580f0_33 *)sub_1450f21c0(v5);
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         if ((uint8_t)sub_144ead4e0(v6->f0x8_64, v6->f0x28_64) != 0) {
             sub_140a8d6a0(v3, 0x3ec3bb37, local_d8);
             v7 = *(float_u *)&local_d8[56];

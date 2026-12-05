@@ -43,7 +43,7 @@ void sub_1406c3c80(struct s_1406c3c80_0 *a1, uint32_t a2, struct s_1406c4190_0 *
     bool v12;
 
     v1 = a1->f0x12c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x130_64;
         v3 = v2;
         for (;;) {
@@ -79,7 +79,7 @@ void sub_1406c3c80(struct s_1406c3c80_0 *a1, uint32_t a2, struct s_1406c4190_0 *
             break;
         }
     }
-    if (v5->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v5->f0x18_64 != 0), 0)) {
         sub_140189080(v5, a3); return;
     }
     return;
@@ -112,7 +112,7 @@ void sub_1406c3e30(struct s_1406c3e30_0 *a1, uint64_t a2)
 
     if ((int32_t)a1->f0x4_32 >= 153) {
         v1 = ((struct s_140151770_33 *)(*(ptr_u *)(a1->f0x8_64 + 1216)));
-        if (v1 != NULL && v1->f0x10_64 != 0) {
+        if (__builtin_expect(!!(v1 != NULL && v1->f0x10_64 != 0), 0)) {
             v2 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab1a0));
             v3 = (a2 - v2->f0x0_64) / v2->f0x8_32;
             sub_143cb2580(v1, v3); return;
@@ -149,7 +149,7 @@ void *sub_1406c3ec0(uint64_t a1)
     v2 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abc3b18 << 1) * 3;
     v3 = ((char *)(v1)) + v2;
     v4 = *(uint8_t *)(((char *)(v3)) + 24);
-    if (v4 != 30) {
+    if (__builtin_expect(!!(v4 != 30), 1)) {
         v5 = v4;
         v6 = *(ptr_u *)(((char *)(v1)) + ((uint64_t)v5 << 3) + 160);
         if (v6 == NULL) {
@@ -318,7 +318,7 @@ void sub_1406c4190(struct s_1406c4190_0 *a1)
 
     ((struct class_146187b70 *)((struct class_146187b70 *)((uint64_t)a1 + 544)))->dtor_7();
     v1 = (struct s_1406c4190_32 *)a1->f0x218_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x10_32;
         v1->f0x10_32 = v2 - 1;
         if (v2 == 1) {
@@ -326,7 +326,7 @@ void sub_1406c4190(struct s_1406c4190_0 *a1)
         }
     }
     v3 = (struct s_1406c4190_33 *)a1->f0x210_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = v3->f0x10_32;
         v3->f0x10_32 = v4 - 1;
         if (v4 == 1) {

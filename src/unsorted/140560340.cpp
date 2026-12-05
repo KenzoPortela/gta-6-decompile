@@ -36,7 +36,7 @@ uint64_t sub_1405603a0(struct s_1405603a0_0 *a1, void *a2, uint64_t a3)
     *(uint32_u *)local_20 = v1;
     *(ptr_u *)&local_20[8] = v3;
     v4 = (void *)a1->f0x10_64;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         if (v1 != 0) {
             return ((uint64_t)(memset(v3, 0, (uint64_t)v1 << 2)));
         }

@@ -42,17 +42,17 @@ void sub_1407c8d70(void)
     v3 = (struct s_1407c8d70_34 *)v2->f0x70_64;
     v4 = (struct s_1407c8d70_34 *)v2->f0x78_64;
     if (v3 != NULL) {
-        if ((v3->f0xa9_8 & 2) != 0) {
+        if (__builtin_expect(!!((v3->f0xa9_8 & 2) != 0), 0)) {
             *(uint32_u *)&g_1468a94ac = *(uint32_u *)(v3->f0x60_64 + 128);
             return;
         }
         v5 = (void *)sub_144e76200();
-        if ((uint8_t)VCALL(v5, 16)(v5, 1, 0)   != 0) {
+        if (__builtin_expect(!!((uint8_t)VCALL(v5, 16)(v5, 1, 0)   != 0), 0)) {
             *(uint32_u *)&g_1468a94ac = *(uint32_u *)(v3->f0x60_64 + 128);
             return;
         }
     }
-    if (v4 != NULL && (v4->f0xa9_8 & 2) != 0) {
+    if (__builtin_expect(!!(v4 != NULL && (v4->f0xa9_8 & 2) != 0), 0)) {
         v3 = v4;
         *(uint32_u *)&g_1468a94ac = *(uint32_u *)(v3->f0x60_64 + 128);
     }

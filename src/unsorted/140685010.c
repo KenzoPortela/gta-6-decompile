@@ -8,7 +8,7 @@
 int8_t sub_140685010(struct s_140685010_0 *a1)
 {
     struct s_140685010_32 *v1;
-    int32_t v2, v14, v21;
+    uint32_t v2, v14, v21;
     uint8_t v3, v4;
     struct s_140685010_33 *v5;
     uint64_t v6, v10, v11, v17, v20;
@@ -25,7 +25,7 @@ int8_t sub_140685010(struct s_140685010_0 *a1)
         return v4;
     }
     v5 = *(ptr_u *)&g_14a922f30;
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 1)) {
         v2 = 3;
         v3 = 0;
         v4 = (((int32_t)v1->f0x1e0_32 > v2) & v3) << 4;
@@ -40,7 +40,7 @@ int8_t sub_140685010(struct s_140685010_0 *a1)
         a1->f0x63_8 = (a1->f0x63_8 & 0xef) | v4;
         return v4;
     }
-    if (v5->f0x20_8 != 1 || v5->f0x21_8 == 1) {
+    if (__builtin_expect(!!(v5->f0x20_8 != 1 || v5->f0x21_8 == 1), 0)) {
         v7 = v5->f0x14_32;
         if (v7 == 0) {
             v2 = 3;

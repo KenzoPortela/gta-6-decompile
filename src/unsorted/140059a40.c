@@ -19,10 +19,7 @@ void class_1465f4e20__vf7(struct class_1465f4e20 *self)
     self->f0x114_32 = v3;
     v4 = self->f0x38_8;
     self->f0x38_8 = (v4 & 0xfd) | ((uint8_t)(((r9 & 0xffffffffffffff00) | v4) << 1) & 2);
-    if ((v1 & 0xe00000) != 0x400000) {
-        self->f0xf8_32 = 0;
-        v5 = v3;
-    } else {
+    if (!((v1 & 0xe00000) != 0x400000)) {
         v6 = self->f0xf8_32 + 1;
         self->f0xf8_32 = v6;
         if (v6 < 1001) {
@@ -32,6 +29,9 @@ void class_1465f4e20__vf7(struct class_1465f4e20 *self)
             self->f0x114_32 = v7;
             v5 = v7;
         }
+    } else {
+        self->f0xf8_32 = 0;
+        v5 = v3;
     }
     v8 = self->f0x118_8;
     if ((v8 & 1) == 0) {
@@ -41,7 +41,7 @@ void class_1465f4e20__vf7(struct class_1465f4e20 *self)
         v10 = self->f0x100_32 + 1;
         self->f0x100_32 = v10;
         if (!((v5 >> 24) & 1)) {
-            if ((uint32_t)f32_to_i64_trunc((float)(int64_t)(uint64_t)(v10 << 8) * 0.020833334f) >= 0x2711) {
+            if (__builtin_expect(!!((uint32_t)f32_to_i64_trunc((float)(int64_t)(uint64_t)(v10 << 8) * 0.020833334f) >= 0x2711), 1)) {
                 v11 = v5 | 0x1000000;
                 self->f0x114_32 = v11;
                 v5 = v11;
@@ -52,7 +52,7 @@ void class_1465f4e20__vf7(struct class_1465f4e20 *self)
         v9 = v12;
     }
     v13 = self->f0xc0_32;
-    if (((v13 == 1) & (v9 >> 1)) != 1) {
+    if (__builtin_expect(!!(((v13 == 1) & (v9 >> 1)) != 1), 1)) {
         if (v13 == 2) {
             v14 = v5 | 0x1000000;
             self->f0x114_32 = v14;

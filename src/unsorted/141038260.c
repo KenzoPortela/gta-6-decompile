@@ -8,7 +8,7 @@ void sub_141038260(void)
     void *v1;
 
     v1 = (void *)sub_144d9c160(16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_141038290(v1);
     }
     return;

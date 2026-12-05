@@ -37,7 +37,7 @@ uint64_t sub_140a34bb0(struct s_140a34bb0_0 *a1, uint64_t a2, uint32_t a3)
     v1->f0x0_64 = 0;
     v1->f0x8_32 = v8;
     v9 = (struct s_140a34bb0_32 *)a1->f0x8_64;
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         v9->f0x0_64 = (uint64_t)v1;
         v9->f0x8_32 = v9->f0x8_32 - a1->f0x10_16;
     }

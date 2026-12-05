@@ -46,7 +46,7 @@ void sub_1406559a0(struct s_1406559a0_0 *a1, struct s_1450462a0_1 *a2, void *a3)
 
 void sub_1406559e0(struct class_146321c50 *a1, void *a2, uint8_t a3)
 {
-    uint32_t v1, v2, v3, v4, v5, v6, v21;
+    int32_t v1, v2, v3, v4, v5, v6, v21;
     bool v7, v13;
     uint64_t v8, v10, v11, v12, v14, v19, v23, v24, v25;
     struct s_1406559e0_32 *v9;
@@ -169,7 +169,7 @@ uint64_t sub_140655c00(struct s_140655c00_0 *a1, void *a2)
         }
     } else {
         v7 = a1->f0xc_f32;
-        if (v7 != 0.0f) {
+        if (__builtin_expect(!!(v7 != 0.0f), 1)) {
             local_3c = 0;
             if (a2 != NULL) {
                 local_38 = v_fadd32x4(*(uint128_t *)v1, *(uint128_u *)((void *)a1 + 64));

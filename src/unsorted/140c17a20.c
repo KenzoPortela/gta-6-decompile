@@ -100,7 +100,7 @@ int8_t sub_140c17a20(float a1, float a2, uint32_t a3, uint64_t a4)
             v32 = *(ptr_u *)(v30 + 64);
             v33 = v32->f0x4_f32;
             v34 = f32_fma(v22, v31->f0x4_f32 - v33, v33);
-            if ((uint32_t)v29 == 2) {
+            if (__builtin_expect(!!((uint32_t)v29 == 2), 0)) {
                 v15->f0x2c_f32 = v34;
                 v35 = v31->f0x8_f32;
                 v36 = v32->f0x8_f32;

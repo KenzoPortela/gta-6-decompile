@@ -12,7 +12,7 @@ int32_t sub_14000aa20(struct s_14000aa20_0 *a1, int32_t a2)
     float v5;
 
     v1 = a1->f0x15f0_32;
-    if (v1 <= a2) {
+    if (__builtin_expect(!!(v1 <= a2), 1)) {
         return 0xffffffff;
     }
     v2 = (uint32_t)a2;

@@ -7,11 +7,11 @@
 uint128_t sub_140fd60a0(struct s_140fd60a0_0 *a1, void *a2)
 {
     uint128_t xmm0;
-    uint32_t v1;
+    int32_t v1;
     v256_t v2;
 
     v1 = a1->f0x50_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return sub_140fd60c0(a1, a2);
     }
     if (v1 == 2) {

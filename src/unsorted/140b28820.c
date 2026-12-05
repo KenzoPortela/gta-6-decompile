@@ -21,7 +21,7 @@ void sub_140b28820(void)
 {
     struct s_140b28880_0 *v1;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
@@ -140,7 +140,7 @@ void sub_140b28880(struct s_140b28880_0 *a1)
     }
     v35 = *(uint8_t *)&g_148617b72;
     *(uint32_u *)&g_148617cec = v34;
-    if (v35 != 0) {
+    if (__builtin_expect(!!(v35 != 0), 1)) {
         v36 = 0x3f800000;
     } else {
         v36 = 0;

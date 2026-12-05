@@ -4,7 +4,7 @@
 
 float sub_1402a5a60(float a1, uint32_t a2, uint32_t a3)
 {
-    int32_t v1;
+    uint32_t v1;
     uint128_t v2;
 
     v1 = a3 - a2;

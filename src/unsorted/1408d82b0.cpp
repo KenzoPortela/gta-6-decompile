@@ -40,7 +40,7 @@ void sub_1408d8310(struct s_1408d8310_0 *a1, void *a2)
     v2 = a1->f0x4_f32;
     v3 = a1->f0x0_f32;
     v4 = f32_lessgreater(v2, 0.0f);
-    if ((v4 || f32_unordered(v2, 0.0f)) && v3 == 0.0f) {
+    if (__builtin_expect(!!((v4 || f32_unordered(v2, 0.0f)) && v3 == 0.0f), 0)) {
         v5 = 11;
     } else {
         if (v4 || f32_unordered(v2, 0.0f)) {

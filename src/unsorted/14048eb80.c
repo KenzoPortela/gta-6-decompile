@@ -10,7 +10,7 @@ void sub_14048eb80(void)
     uint64_t v2;
 
     v1 = (uint8_t)sub_14048ebc0();
-    if (v1 >> 1 != (uint8_t)sub_14048ebd0()) {
+    if (__builtin_expect(!!(v1 >> 1 != (uint8_t)sub_14048ebd0()), 0)) {
         if (v1 < 2) {
             v2 = 0;
         } else {

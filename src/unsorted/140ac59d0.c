@@ -375,7 +375,7 @@ L_b25:
     ((uint64_t (*)(FD_ANYARGS))sub_144db33a0)(v20, 0x6436c92b,   &v31);
     ((uint64_t (*)(FD_ANYARGS))sub_144f1a840)(1, 0,   &v32);
     v33 = as_f32((uint32_t)v32) * as_f32((uint32_t)v31);
-    if (v33 != 0.0f) {
+    if (__builtin_expect(!!(v33 != 0.0f), 1)) {
         ((uint64_t (*)(FD_ANYARGS))sub_144db33a0)(v21, 0x6436c92b,   &v34);
         ((uint64_t (*)(FD_ANYARGS))sub_144f1a8a0)(1, 0,   &v35);
         v36 = *(float_u *)&g_14abbef4c;
@@ -399,7 +399,7 @@ L_b25:
         ((uint64_t (*)(FD_ANYARGS))sub_144db33a0)(v20, v44,   &v46);
         ((uint64_t (*)(FD_ANYARGS))sub_144f1a840)(v45, 0,   &v47);
         v48 = as_f32((uint32_t)v47) * as_f32((uint32_t)v46);
-        if (v48 != 0.0f) {
+        if (__builtin_expect(!!(v48 != 0.0f), 1)) {
             ((uint64_t (*)(FD_ANYARGS))sub_144db33a0)(v21, v44,   &v49);
             ((uint64_t (*)(FD_ANYARGS))sub_144f1a8a0)(v45, 0,   &v50);
             v51 = as_f32((uint32_t)v50) * as_f32((uint32_t)v49);

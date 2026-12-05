@@ -12,7 +12,7 @@ int8_t class_1463d1380__vf16(uint64_t a1, uint32_t a2)
     v1 = a2 & 0x1ffff;
     if (v1 != 0x1ffff) {
         v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a2 >> 17) & 0x1f) << 3));
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             v3 = v2->f0x30_32;
             v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v1 << 2));
             return (v2->f0x0_64 != 0) & ((((a2 >> 22) ^ ((v4 >> 17) & 0x3ff)) | ((v4 & v3) ^ v3)) == 0);

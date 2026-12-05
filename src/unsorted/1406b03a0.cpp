@@ -13,7 +13,7 @@ int8_t class_14667d780::vf6(uint128_t a2, struct s_1406b03a0_2 *a3)
     void *v29;
     uint8_t v31;
 
-    if ((int32_t)this->vt->vf2(this)   < 1) {
+    if (__builtin_expect(!!((int32_t)this->vt->vf2(this)   < 1), 0)) {
         v1 = 0;
     } else if (a3 == NULL) {
         v2 = 142;
@@ -32,13 +32,13 @@ int8_t class_14667d780::vf6(uint128_t a2, struct s_1406b03a0_2 *a3)
             v10 = v_fmul32x4(*(uint128_t *)(v9 + 16), *(uint128_u *)v9);
             v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));
             v12 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7)));
-            if (v12 != 0.0f && 0.258819f > v12) {
+            if (__builtin_expect(!!(v12 != 0.0f && 0.258819f > v12), 0)) {
                 *(uint32_u *)v7 = 0;
                 v1 = v1 + 1;
             }
         continue_b21:
             v4 = v4 + 1;
-            if (v4 < (int32_t)this->vt->vf2(this)) {
+            if (__builtin_expect(!!(v4 < (int32_t)this->vt->vf2(this)), 1)) {
                 v2 = v2 + 152;
                 v3 = v3 + 64;
             } else {

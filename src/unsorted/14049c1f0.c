@@ -33,7 +33,7 @@ void sub_14049c1f0(struct class_1462e6510 *a1)
     struct s_14049c4e0_0 *v2;
 
     a1->f0xed_8 = a1->f0xed_8 | 0x10;
-    if (a1->f0x30_8 != 3) {
+    if (__builtin_expect(!!(a1->f0x30_8 != 3), 1)) {
         return;
     }
     v1 = (struct s_14049c250_0 *)sub_144d9f7c0(a1->f0x9c_32);
@@ -58,7 +58,7 @@ void sub_14049c250(struct s_14049c250_0 *a1)
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
     if (v1 != NULL) {
         v2 = (struct s_14049c250_32 *)sub_144dd7540(*(uint32_u *)(v1 + 156));
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             if ((v2->f0x3a_8 & 2) != 0) {
                 if ((uint8_t)sub_144ead890(v1) != 0) {
                     return;
@@ -107,7 +107,7 @@ uint64_t sub_14049c360(struct s_14049c360_0 *a1, uint64_t a2)
 
     v1 = a1->f0x24_32;
     v2 = a1->f0x30_32;
-    if (((v1 ^ (uint32_t)a2) | (v2 ^ (uint32_t)a2)) != 0) {
+    if (__builtin_expect(!!(((v1 ^ (uint32_t)a2) | (v2 ^ (uint32_t)a2)) != 0), 0)) {
         if (v2 != (uint32_t)a2) {
             if (v1 != (uint32_t)a2) {
                 return v1;
@@ -233,7 +233,7 @@ void sub_14049c4e0(struct s_14049c4e0_0 *a1)
     }
     v11 = (void *)a1 + 0x4130;
     a1->f0x4124_32 = 0;
-    if (((v7 == NULL) | (v11 == v7)) == 0) {
+    if (__builtin_expect(!!(((v7 == NULL) | (v11 == v7)) == 0), 1)) {
         sub_144d9c130(v7);
     }
     a1->f0x4128_64 = (uint64_t)v11;
@@ -253,7 +253,7 @@ void sub_14049c4e0(struct s_14049c4e0_0 *a1)
     }
     v16 = (void *)a1 + 0x4170;
     a1->f0x4164_32 = 0;
-    if (v16 != v12 && v12 != NULL) {
+    if (__builtin_expect(!!(v16 != v12 && v12 != NULL), 1)) {
         sub_144d9c130(v12);
     }
     a1->f0x4168_64 = (uint64_t)v16;
@@ -292,7 +292,7 @@ void sub_14049c4e0(struct s_14049c4e0_0 *a1)
     }
     v24 = (void *)a1 + 0x4290;
     a1->f0x4284_32 = 0;
-    if (v24 != v21 && v21 != NULL) {
+    if (__builtin_expect(!!(v24 != v21 && v21 != NULL), 1)) {
         sub_144d9c130(v21);
     }
     a1->f0x4288_64 = (uint64_t)v24;
@@ -309,7 +309,7 @@ void sub_14049c4e0(struct s_14049c4e0_0 *a1)
     }
     v28 = (void *)a1 + 0x42d0;
     a1->f0x42c4_32 = 0;
-    if (v28 != v25 && v25 != NULL) {
+    if (__builtin_expect(!!(v28 != v25 && v25 != NULL), 1)) {
         sub_144d9c130(v25);
     }
     a1->f0x42c8_64 = (uint64_t)v28;
@@ -326,7 +326,7 @@ void sub_14049c4e0(struct s_14049c4e0_0 *a1)
     }
     v32 = (void *)a1 + 0x4310;
     a1->f0x4304_32 = 0;
-    if (v32 != v29 && v29 != NULL) {
+    if (__builtin_expect(!!(v32 != v29 && v29 != NULL), 1)) {
         sub_144d9c130(v29);
     }
     a1->f0x4308_64 = (uint64_t)v32;
@@ -365,7 +365,7 @@ void sub_14049c950(struct s_14049c950_0 *a1)
         }
     }
     v6 = (uint64_t)(v4 >> 4) * 208 + (v4 & 0xf) * 12;
-    if (v6 != (uint64_t)(v1 & 0xfffffff) * 208) {
+    if (__builtin_expect(!!(v6 != (uint64_t)(v1 & 0xfffffff) * 208), 1)) {
         v7 = v2 + (v6 + 16);
         v8 = v3;
         v9 = v1;
@@ -446,7 +446,7 @@ void sub_14049c950(struct s_14049c950_0 *a1)
         }
     }
     v21 = (uint64_t)(v19 >> 4) * 272 + (uint8_t)(v19 << 4);
-    if (v21 != (uint64_t)(v16 & 0xfffffff) * 272) {
+    if (__builtin_expect(!!(v21 != (uint64_t)(v16 & 0xfffffff) * 272), 1)) {
         v22 = v17 + (v21 + 16);
         v23 = v18;
         v24 = v16;
@@ -514,7 +514,7 @@ void sub_14049c950(struct s_14049c950_0 *a1)
     v31 = a1->f0x3690_32;
     v32 = (void *)a1->f0x36a0_64;
     v33 = v31 << 4;
-    if (v33 == 0) {
+    if (__builtin_expect(!!(v33 == 0), 1)) {
         v34 = 0;
     } else {
         v34 = 0;
@@ -529,7 +529,7 @@ void sub_14049c950(struct s_14049c950_0 *a1)
         }
     }
     v36 = (uint64_t)(v34 >> 4) * 400 + (v34 & 0xf) * 24;
-    if (v36 != (uint64_t)(v31 & 0xfffffff) * 400) {
+    if (__builtin_expect(!!(v36 != (uint64_t)(v31 & 0xfffffff) * 400), 0)) {
         v37 = v32 + (v36 + 16);
         v38 = v33;
         v39 = v31;
@@ -675,7 +675,7 @@ void sub_14049c950(struct s_14049c950_0 *a1)
     v61 = a1->f0x3e80_32;
     v62 = (void *)a1->f0x3e90_64;
     v63 = v61 << 4;
-    if (v63 == 0) {
+    if (__builtin_expect(!!(v63 == 0), 0)) {
         v64 = 0;
     } else {
         v64 = 0;

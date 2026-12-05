@@ -11,10 +11,10 @@ uint64_t class_14639b880::vf56()
 
     v1 = (void *)this->f0x8_64;
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v2;
     }
-    if ((uint8_t)VCALL(v1, 56)(v1)   == 0) {
+    if (__builtin_expect(!!((uint8_t)VCALL(v1, 56)(v1)   == 0), 1)) {
         v3 = (void *)this->vt->vf66__purecall(this);
         if (v3 != NULL) {
             return VCALL(v3, 56)(v3);

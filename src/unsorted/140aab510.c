@@ -10,7 +10,7 @@ void sub_140aab510(struct s_140aab510_0 *a1)
     void *v2;
 
     v1 = a1->f0x9c_32;
-    if (*(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 24) << 1)) != 0xffff) {
+    if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 24) << 1)) != 0xffff), 0)) {
         if (*(uint64_u *)(*(uint64_u *)&g_14abbeee8 + 384) != 0) {
             return;
         }

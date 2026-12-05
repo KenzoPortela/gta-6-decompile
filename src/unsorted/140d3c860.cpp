@@ -22,7 +22,7 @@ uint64_t sub_140d3c860(void *a1, uint64_t a2, uint32_t a3, struct class_146545c9
     void *v7;
     struct s_140d3c860_33 *v8;
 
-    if ((a3 & 0x3e0000) == 0x40000 && *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 46) << 1)) != 0xffff) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x40000 && *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 46) << 1)) != 0xffff), 0)) {
         if (*(uint64_u *)(*(uint64_u *)&g_14abbe000 + 736) != 0) {
             a4 = NULL;
             return (uint64_t)a4;
@@ -88,7 +88,7 @@ uint64_t class_146545c90::vf1()
 
     v1 = (void *)(this->f0x8_64 & 0xfffffffffffffff0);
     v2 = *(uint8_t *)(((char *)(v1)) + 250) - 9;
-    if (v2 < 3) {
+    if (__builtin_expect(!!(v2 < 3), 0)) {
         return sub_140c943a0(((struct s_1400016d0_33 *)(v1)), 1);
     }
     return (rax & 0xffffffffffffff00) | v2;
@@ -136,7 +136,7 @@ struct class_146545c90 *class_146545c90::ctor()
     *(v256_u *)(((char *)((void *)this)) + 274) = v256(0, 0, 0, 0);
     this->f0x30_64 = 0;
     this->f0x38_8 = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
@@ -144,7 +144,7 @@ struct class_146545c90 *class_146545c90::ctor()
     if (v2 == 0) {
         this->f0x13c_32 = 0;
     }
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         v2 = *(uint64_u *)v1;
     }
@@ -164,10 +164,10 @@ struct class_146545c90 *class_146545c90::ctor()
     *(v256_u *)(((char *)((void *)this)) + 544) = v256(0, 0, 0, 0);
     *(v256_u *)(((char *)((void *)this)) + 560) = v256(0, 0, 0, 0);
     this->f0x250_8 = this->f0x250_8 & 0x80;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
-    if (*(uint64_u *)v1 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)v1 == 0), 0)) {
         this->f0x254_32 = 0;
     }
     this->f0x258_8 = 0;

@@ -9,7 +9,7 @@ uint64_t sub_140bb2ad0(struct s_140bb2ad0_0 *a1)
     uint64_t v1, v2;
 
     v1 = sub_140bb2b10((void *)a1 + 16);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         if (a1->f0x7c_32 != 0) {
             return sub_140bb2b10((void *)a1 + 120);
         }

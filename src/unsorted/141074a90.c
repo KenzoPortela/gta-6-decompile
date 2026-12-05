@@ -116,13 +116,13 @@ void sub_141074ca0(uint32_t a1)
         v9 = *(uint128_t *)v7;
         v10 = movemask8x16(v_select8x16(v9, v_neg8x16(v9), v9) & v_ne8x16(v9, 0));
         v11 = v10 == 0 ? 16 : ctz32(v10);
-        if (v2 != v3) {
+        if (__builtin_expect(!!(v2 != v3), 0)) {
             if (v11 == 0) break;
             v12 = v8;
             v13 = 0;
             while ((v14 = *(uint64_u *)v12, v15 = ((v14 >> 33) ^ v14) * 0xff51afd7ed558ccd, v16 = ((v15 >> 33) ^ v15) * 0xc4ceb9fe1a85ec53, v17 = (((uint32_t)(v16 >> 33) ^ (uint32_t)v16) >> 7) & (v1 - 1), (v3 < v17 ? v1 : 0) + (v3 - v17) > (v2 < v17 ? v1 : 0) + (v2 - v17))) {
                 v13 = v13 + 1;
-                if (v11 == v13) {
+                if (__builtin_expect(!!(v11 == v13), 0)) {
                     v18 = v11;
                     goto L_b5;
                 }

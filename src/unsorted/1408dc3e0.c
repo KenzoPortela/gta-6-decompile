@@ -11,7 +11,7 @@
 
 uint64_t sub_1408dc3e0(struct s_1408dc3e0_0 *a1, uint128_t a2, uint8_t a3)
 {
-    uint32_t v1, v2, v4;
+    int32_t v1, v2, v4;
     uint64_t v3, v5;
 
     v1 = a1->f0x38_32;
@@ -63,7 +63,7 @@ uint128_t sub_1408dc4a0(struct s_1408dc4a0_0 *a1, float a2, float a3, uint64_t a
     v4 = sub_1408dc5f0(v2, v1);
     v5 = as_f32((uint32_t)v3) - a2;
     a1->f0x44_8 = v4;
-    if (v5 != 0.0f) {
+    if (__builtin_expect(!!(v5 != 0.0f), 0)) {
         v6 = a1->f0x18_64;
         if (v6 != 0) {
             v7 = sub_1408dc480(a1);
@@ -76,13 +76,13 @@ uint128_t sub_1408dc4a0(struct s_1408dc4a0_0 *a1, float a2, float a3, uint64_t a
         }
     }
     v9 = a1->f0x38_f32 - a3;
-    if (v9 == 0.0f) {
+    if (__builtin_expect(!!(v9 == 0.0f), 0)) {
         return (uint128_t)as_u32(v9);
     }
     v10 = a1->f0x28_64;
-    if (v10 != 0) {
+    if (__builtin_expect(!!(v10 != 0), 0)) {
         v11 = a1->f0x20_64;
-        if (v11 == 0) {
+        if (__builtin_expect(!!(v11 == 0), 0)) {
             return ((fn_t)v10)(v11);
         }
         return ((fn_t)v10)(v11);
@@ -118,14 +118,14 @@ int32_t sub_1408dc5f0(int32_t a1, void *a2)
 
 float sub_1408dc650(struct s_1408dc650_0 *a1, uint128_t a2, uint8_t a3)
 {
-    uint32_t v1, v6;
+    int32_t v1, v6;
     int32_t v2;
     uint64_t v3, v8, v9;
     uint128_t v4, v10;
     float v5, v7, v11, v12;
 
     v1 = a1->f0x4_32;
-    if (!(as_f32((uint32_t)a2) > 0.0f)) {
+    if (__builtin_expect(!!(!(as_f32((uint32_t)a2) > 0.0f)), 0)) {
         v2 = v1 - 1;
         if (((as_f32((uint32_t)a2) >= 0.0f) | (v2 < 0)) != 0) {
             return 0.0f;
@@ -152,7 +152,7 @@ float sub_1408dc650(struct s_1408dc650_0 *a1, uint128_t a2, uint8_t a3)
             v6 = as_u32(v11);
             v12 = f32_max_x86(0.0f, v11);
             if (0.0f >= v12) break;
-            if (v9 < a1->f0x4_32) {
+            if (__builtin_expect(!!(v9 < a1->f0x4_32), 1)) {
                 a2 = (uint128_t)as_u32(v12);
                 v8 = v8 + 68;
                 v9 = v9 + 1;
@@ -186,7 +186,7 @@ uint64_t sub_1408dc730(struct s_1408dc730_0 *a1, float a2, uint8_t a3)
     v10 = v9 & 0xf;
     v11 = v10 + 2;
     v12 = as_f32(~rol32(ror32(v1 ^ v9, 16), v11));
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v13 = v12 + a2;
         if (v7) {
             v14 = ror32(~as_u32(v13), 16);

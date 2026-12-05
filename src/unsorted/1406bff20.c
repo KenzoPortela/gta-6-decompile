@@ -6,7 +6,7 @@
 int32_t sub_1406bff20(struct class_146186550 *a1, void *a2, int32_t a3, void *a4)
 {
     int32_t v1, v7;
-    uint8_t v2, v3, v5;
+    int8_t v2, v3, v5;
     struct s_1406bff20_32 *v4;
     uint64_t v6, v9, v11, v13;
     struct s_1406bff20_35 *v8;
@@ -120,7 +120,7 @@ int8_t sub_1406c0190(struct s_1406c0190_0 *a1, int32_t a2)
 {
     void *v1;
 
-    if ((int32_t)a1->f0x4_32 <= a2) {
+    if (__builtin_expect(!!((int32_t)a1->f0x4_32 <= a2), 0)) {
         v1 = (void *)a1 + 17;
     } else {
         v1 = (void *)(a1->f0x8_64 + ((uint64_t)(uint32_t)a2 << 1) + 1);

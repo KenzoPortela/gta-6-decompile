@@ -51,7 +51,7 @@ uint64_t sub_140c01b70(struct s_140c01b70_0 *a1, uint32_t a2, void *a3, uint32_t
         return 0;
     }
     v2 = a1->f0x614_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return 0;
     }
     v3 = ((struct s_1400df830_33 *)(((char *)((void *)a1)) + 1568));

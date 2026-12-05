@@ -8,7 +8,7 @@ void sub_140c20f30(void *a1, uint64_t a2, void *a3)
     void *v4, *v5, *v6, *v7;
 
     v1 = a2 - 1;
-    if (a2 > 40) {
+    if (__builtin_expect(!!(a2 > 40), 0)) {
         v2 = a2 >> 3;
         v3 = v2 << 1;
         v4 = a1 + v3;

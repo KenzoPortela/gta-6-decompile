@@ -12,7 +12,7 @@ int8_t sub_140e810a0(struct s_140e810a0_0 *a1)
     struct s_140e810a0_32 *v2;
 
     v1 = a1->f0x2ac_8;
-    if ((v1 & 1) == 0) {
+    if (__builtin_expect(!!((v1 & 1) == 0), 0)) {
         v2 = (struct s_140e810a0_32 *)a1->f0x1c8_64;
         if (v2 != NULL) {
             a1->f0x238_32 = *(uint32_u *)&g_14abbef40;

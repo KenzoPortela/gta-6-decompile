@@ -16,7 +16,7 @@ struct s_140a92bd0_0 *sub_140a92b80(struct s_140a92b80_0 *a1)
         return v1;
     }
     v2 = a1->f0x30_8;
-    if (v2 != 3) {
+    if (__builtin_expect(!!(v2 != 3), 0)) {
         if (v2 != 2) {
             sub_144a78800(v1, a1);
         } else {
@@ -51,7 +51,7 @@ void sub_140a92c40(struct s_140a92c40_0 *a1)
     a1->f0x10_32 = 0x1ffff;
     a1->f0x8_64 = 0;
     v1 = (void *)a1->f0x0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
         a1->f0x0_64 = 0;
     }

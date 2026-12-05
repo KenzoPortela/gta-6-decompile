@@ -59,13 +59,13 @@ void class_1465a9710::vf4()
     uint8_t local_9e[38];
 
     v1 = sub_1409d4a90(this->f0x94_32, this->f0x98_32);
-    if ((uint8_t)sub_1409d4ab0(((struct s_1409d4ab0_0 *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64)))))) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1409d4ab0(((struct s_1409d4ab0_0 *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64)))))) != 0), 0)) {
         v2 = v1;
     } else {
         v3 = *(uint32_u *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
         v2 = (uint8_t)sub_144ed25d0(v3) | (uint8_t)v1;
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return;
     }
     v4 = (struct s_1409d4410_33 *)class_1462e6510__vf36((struct class_1462e6510 *)sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))));

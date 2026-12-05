@@ -24,7 +24,7 @@ uint64_t sub_140b17230(void *a1)
     uint64_t v1, v2, v3, v4;
 
     v1 = strlen(a1);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = v1 + 1;
@@ -46,20 +46,20 @@ int32_t sub_140b17270(int64_t a1, void *a2, int32_t a3, int32_t a4, uint64_t a5,
     void *v1, *v2;
     int32_t v3;
     uint64_t v4, v5, v7;
-    uint8_t v6;
+    int8_t v6;
     uint32_t v8, v9, v10, v11;
 
     v1 = (void *)a5;
     v2 = (void *)a6;
     v3 = *(uint32_u *)v2;
-    if (a3 < 1) {
+    if (__builtin_expect(!!(a3 < 1), 0)) {
         v4 = 0;
     } else {
         v4 = (uint32_t)a3;
         v5 = 0;
         do {
             v6 = *(uint8_t *)(a2 + v5);
-            if (v3 >= a4) {
+            if (__builtin_expect(!!(v3 >= a4), 0)) {
                 if (v6 != 61) {
                     v4 = (uint32_t)v5;
                     *(uint32_u *)v2 = v3;

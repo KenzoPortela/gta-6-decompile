@@ -10,7 +10,7 @@ int8_t sub_140c2ad30(struct s_140c2ad30_0 *a1, float a2)
     void *v3;
 
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         for (;;) {
             v3 = (void *)a1 + v2;

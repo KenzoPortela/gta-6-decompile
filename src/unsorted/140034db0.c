@@ -15,7 +15,7 @@ void sub_140034db0(struct s_140034db0_0 *a1, uint32_t a2, struct s_140034e90_1 *
 
     *(ptr_u *)sub_145220050(a1, (uint64_t)a2 | 0x1400000000) = a3;
     v1 = a1->f0x14_32;
-    if (v1 > 0x3fffffff) {
+    if (__builtin_expect(!!(v1 > 0x3fffffff), 0)) {
         if ((v1 & 0x7ffe) == 0) {
             v2 = v1;
         } else {

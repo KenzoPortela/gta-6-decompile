@@ -5,7 +5,7 @@
 int8_t sub_1407bb8b0(uint64_t a1, int32_t a2)
 {
     uint8_t v1, v27;
-    uint32_t v2, v5, v6, v9, v10, v11, v12, v13, v14, v15, v17, v18, v21, v22, v23, v24, v25;
+    int32_t v2, v5, v6, v9, v10, v11, v12, v13, v14, v15, v17, v18, v21, v22, v23, v24, v25;
     void *v3, *v7, *v19;
     uint128_t v4, v8, v16, v20;
     uint64_t v26;
@@ -13,14 +13,14 @@ int8_t sub_1407bb8b0(uint64_t a1, int32_t a2)
     if (a1 == 0) {
         v1 = 255;
     } else {
-        if (a2 > 3) {
-            if (a2 == 4) goto L_1407bb971;
-            if (a2 != 32) {
+        if (!(a2 > 3)) {
+            if (a2 == 1) goto L_1407bb971;
+            if (a2 != 2) {
                 return 0;
             }
         } else {
-            if (a2 == 1) goto L_1407bb971;
-            if (a2 != 2) {
+            if (a2 == 4) goto L_1407bb971;
+            if (a2 != 32) {
                 return 0;
             }
         }

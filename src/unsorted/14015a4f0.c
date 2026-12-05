@@ -14,7 +14,7 @@ void sub_14015a4f0(struct s_14015a4f0_0 *a1, uint64_t a2)
 
     if ((int32_t)a1->f0x4_32 >= 69) {
         v1 = *(ptr_u *)(a1->f0x8_64 + 544);
-        if (v1 != NULL && v1->f0x10_64 != 0) {
+        if (__builtin_expect(!!(v1 != NULL && v1->f0x10_64 != 0), 0)) {
             v2 = *(ptr_u *)&g_1499aadf8;
             v3 = (a2 - v2->f0x0_64) / v2->f0x8_32;
             sub_143cb2580(v1, v3); return;

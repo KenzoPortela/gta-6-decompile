@@ -25,7 +25,7 @@ int32_t sub_145614140(uint64_t a1, uint32_t a2, struct s_145614140_2 *a3)
     v1 = a2;
     v2 = (struct s_145614140_32 *)a3->f0x18_64;
     v3 = v2->f0x8_64;
-    if (a2 > 30) {
+    if (__builtin_expect(!!(a2 > 30), 0)) {
         *(uint64_u *)local_288 = 0;
         *(uint64_u *)&local_288[16] = 0;
         *(uint64_u *)&local_288[24] = 15;
@@ -42,9 +42,9 @@ int32_t sub_145614140(uint64_t a1, uint32_t a2, struct s_145614140_2 *a3)
     if (*(uint64_u *)&local_288[24] >= 16) {
         sub_145613720();
     }
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v7 = sub_1455dde50(a3->f0x0_64, v2->f0x10_32);
-        if ((int32_t)v7 > -1) {
+        if (__builtin_expect(!!((int32_t)v7 > -1), 0)) {
             v7 = 0;
         }
     } else if (a2 == 1 || a2 == 2 || a2 == 3) {

@@ -12,7 +12,7 @@ int8_t sub_140938340(struct s_140938340_0 *a1)
 
 int8_t sub_140938350(struct s_140938350_0 *a1)
 {
-    if ((uint8_t)VCALL(a1, 21)(a1)   != 0) {
+    if (__builtin_expect(!!((uint8_t)VCALL(a1, 21)(a1)   != 0), 0)) {
         return 1;
     }
     return sub_140938340(((struct s_140275060_33 *)(a1)));
@@ -31,7 +31,7 @@ int8_t class_1465e2b80::vf3(uint8_t a2)
     uint64_t v1;
     uint8_t v2;
 
-    if (a2 == 0 || ((uint32_t)this->f0x90_16 & 1) == 0) {
+    if (__builtin_expect(!!(a2 == 0 || ((uint32_t)this->f0x90_16 & 1) == 0), 0)) {
         v1 = this->vt->vf21(this);
         if ((uint8_t)v1 == 0) {
             return sub_140938340(((struct s_140275060_33 *)(this)));

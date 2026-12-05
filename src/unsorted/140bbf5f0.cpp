@@ -19,7 +19,7 @@ uint64_t sub_140bbf5f0(struct s_140bbf5f0_0 *a1, uint64_t a2, uint64_t a3, uint1
     v1 = a1->f0x3b4_32;
     a1->f0x3b8_8 = v1 == 0;
     a1->f0x3b9_8 = v1 == 2;
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
         if (v1 != 0) {
             v2 = v1;
         } else {
@@ -41,7 +41,7 @@ void class_146520fd0::vf20()
     uint16_t v2;
     uint64_t local_18;
 
-    if ((this->f0x12c_8 & 2) != 0) {
+    if (__builtin_expect(!!((this->f0x12c_8 & 2) != 0), 0)) {
         QueryPerformanceCounter(&local_18);
         if ((float)(int64_t)(local_18 - this->f0x100_64) * *(float_u *)&g_149e4f5c0 >= 1.0f) {
             this->f0x12c_8 = this->f0x12c_8 & 0xfd;

@@ -41,15 +41,15 @@ int32_t sub_140ef9b30(struct s_140ef9b30_0 *a1)
                     return 0;
                 }
                 v17 = v16->f0x60_f32;
-                if (0.0f > v17) {
+                if (__builtin_expect(!!(0.0f > v17), 0)) {
                     v16->f0x64_64 = 0;
                     return 0;
                 }
-                if (0.1f > v17) {
+                if (__builtin_expect(!!(0.1f > v17), 1)) {
                     v16->f0x64_64 = 0x3f80000000000000;
                     return 0;
                 }
-                if (v17 > 0.9f) {
+                if (__builtin_expect(!!(v17 > 0.9f), 0)) {
                     v16->f0x64_64 = 0x3f800000;
                     return 0;
                 }

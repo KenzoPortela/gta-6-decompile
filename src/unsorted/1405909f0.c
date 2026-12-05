@@ -11,7 +11,7 @@ void sub_1405909f0(void *a1)
     uint64_t v5, v8;
     bool v7;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = *(ptr_u *)&g_14abbe8c8;

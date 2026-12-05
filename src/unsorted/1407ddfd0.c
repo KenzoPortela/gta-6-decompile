@@ -17,7 +17,7 @@ uint64_t sub_1407ddfd0(uint32_t a1)
 
 uint64_t sub_1407de000(uint32_t a1)
 {
-    int16_t v1, v2;
+    uint16_t v1, v2;
     uint64_t v3;
 
     v1 = -(uint16_t)a1;

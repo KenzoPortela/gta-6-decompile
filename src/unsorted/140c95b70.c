@@ -20,9 +20,9 @@ void sub_140c95b70(struct s_140c95b70_0 *a1, uint8_t a2, struct s_140c95b70_2 *a
         ((fn_t)v2)(((uint64_t)a1 + 1223) & 0xfffffffffffffff0, v1);
     }
     v3 = a3->f0x0_64;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = a3->f0x8_64;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             *(uint64_u *)(((uint64_t)a1 + 1223) & 0xfffffffffffffff0) = v4;
             a1->f0x508_64 = (uint64_t)sub_14095eb60;
             a1->f0x510_64 = (uint64_t)sub_145220e00;

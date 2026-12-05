@@ -41,7 +41,7 @@ void sub_140018c60(struct class_14633aac0 *a1)
     uint32_t v4;
 
     v1 = (struct s_140018c60_32 *)a1->f0x218_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         a1->f0x218_64 = 0;
         return;
     }

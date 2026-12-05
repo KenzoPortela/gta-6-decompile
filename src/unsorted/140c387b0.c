@@ -7,7 +7,7 @@
 int16_t sub_140c387b0(void)
 {
     struct s_140c387b0_32 *v1;
-    uint16_t v2, v3, v4, v6, v9, v11, v13;
+    int16_t v2, v3, v4, v6, v9, v11, v13;
     uint64_t v5, v7, v8, v10;
     bool v12;
 

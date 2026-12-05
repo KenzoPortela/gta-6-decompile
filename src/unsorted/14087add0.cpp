@@ -20,11 +20,11 @@ void sub_14087ae00(struct class_1462fd480 *a1)
 
     sub_14087ae40(a1);
     v1 = a1->f0x20_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     v2 = a1->f0x10_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2); return;
     }
     return;
@@ -49,7 +49,7 @@ void sub_14087ae40(struct class_1462fd480 *a1)
     sub_14087aec0(((struct s_140038300_0 *)(((char *)((void *)a1)) + 40)), 0, 0, 0);
     a1->f0x18_64 = 0;
     v3 = a1->f0x20_64;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     a1->f0x20_64 = 0;

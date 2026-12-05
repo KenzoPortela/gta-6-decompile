@@ -51,7 +51,7 @@ float sub_140789ad0(struct s_140789ad0_0 *a1, struct s_140789ad0_1 *a2)
     v4 = v2 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
     v5 = as_f32(v1 & 0x7fffffff);
     v6 = v5 > as_f32((uint32_t)v4);
-    if (v6) {
+    if (__builtin_expect(!!(v6), 0)) {
         v7 = v3 ^ 0x80000000;
     } else {
         v7 = 0;

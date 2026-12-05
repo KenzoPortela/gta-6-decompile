@@ -87,7 +87,7 @@ int8_t sub_140ae93b0(struct s_140ae93b0_0 *a1)
 
 void sub_140ae93e0(uint8_t a1, struct s_140ae93e0_1 *a2, float a3)
 {
-    if ((a1 & 8) == 0 && a2 != NULL) {
+    if (__builtin_expect(!!((a1 & 8) == 0 && a2 != NULL), 1)) {
         a2->f0x2d8_32 = as_u32(a3);
         a2->f0x2dc_32 = as_u32(a3);
     }
@@ -177,7 +177,7 @@ void sub_140ae9450(struct s_140ae9450_0 *a1, struct s_140ae9450_1 *a2, uint128_t
     v10 = sub_140fb0b80(a1, a2, 0xffffffff);
     v11 = a1->f0x368_32 + 1;
     a1->f0x368_32 = v11;
-    if (((v11 != a4) | (uint8_t)v10) == 0) {
+    if (__builtin_expect(!!(((v11 != a4) | (uint8_t)v10) == 0), 1)) {
         ((float (*)(FD_ANYARGS))sub_1447fba30)(a1, a2->f0x20_64, (void *)a1 + 1392,   &v12);
         if ((uint8_t)v12 == 0) {
             sub_14551d470(a1, a2);

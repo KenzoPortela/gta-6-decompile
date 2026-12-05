@@ -20,7 +20,7 @@ void sub_140456700(void *a1, struct s_140456700_1 *a2, void *a3, void *a4, uint8
     v3 = *(uint128_t *)a1;
     v4 = *(uint128_t *)(a1 + 16);
     v5 = (void *)a2->f0x30_64;
-    if (v5 != NULL && v1 == 0) {
+    if (__builtin_expect(!!(v5 != NULL && v1 == 0), 1)) {
         v4 = v_fmin_x86_32x4(v_fmax_x86_32x4(v4, *(uint128_u *)(v5 + 32)), *(uint128_u *)(v5 + 48));
         v3 = v_fmin_x86_32x4(v_fmax_x86_32x4(v3, *(uint128_u *)v5), *(uint128_u *)(v5 + 16));
     }

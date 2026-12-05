@@ -22,7 +22,7 @@ void sub_1400c4090(struct s_1400c4090_0 *a1, struct s_1400c4090_1 *a2, uint32_t 
     if (!v5) {
         v4->f0x18_32 = v4->f0x18_32 + 1;
         v1 = (void *)a1->f0x38_64;
-        if (*(uint64_u *)(v1 + v3) == (uint64_t)a2) {
+        if (__builtin_expect(!!(*(uint64_u *)(v1 + v3) == (uint64_t)a2), 0)) {
             *(uint8_t *)(a1->f0x88_64 + v2) = a4;
             goto L_b5;
         }
@@ -30,7 +30,7 @@ void sub_1400c4090(struct s_1400c4090_0 *a1, struct s_1400c4090_1 *a2, uint32_t 
     a2->f0x18_32 = a2->f0x18_32 + 1;
     v6 = v1 + v3;
     v7 = *(ptr_u *)v6;
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         v8 = v7->f0x18_32;
         v7->f0x18_32 = v8 - 1;
         if (v8 == 1) {
@@ -40,7 +40,7 @@ void sub_1400c4090(struct s_1400c4090_0 *a1, struct s_1400c4090_1 *a2, uint32_t 
     }
     *(ptr_u *)v6 = a2;
     *(uint8_t *)(a1->f0x88_64 + v2) = a4;
-    if (v5) {
+    if (__builtin_expect(!!(v5), 1)) {
         return;
     }
 L_b5:

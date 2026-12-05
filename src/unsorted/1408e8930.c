@@ -25,7 +25,7 @@ int32_t sub_1408e8930(uint32_t a1, uint8_t a2)
                     v9 = *(uint32_u *)(v4 + (v8 << 3));
                 } while (((v9 != 0) & (v9 != a1)) != 0);
             }
-            if (v9 != 0) {
+            if (__builtin_expect(!!(v9 != 0), 0)) {
                 v10 = v8;
                 for (;;) {
                     v11 = v3 == v10;
@@ -54,7 +54,7 @@ int32_t sub_1408e8930(uint32_t a1, uint8_t a2)
     v17 = ((v15 >> 16) ^ v15) & v16;
     v18 = *(uint32_u *)(v4 + (v17 << 3));
     v19 = v18 == 0;
-    if (((v18 == a1) | v19) != 0) {
+    if (__builtin_expect(!!(((v18 == a1) | v19) != 0), 1)) {
         if (v19) {
             return 0;
         }

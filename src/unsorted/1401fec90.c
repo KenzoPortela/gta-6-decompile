@@ -25,7 +25,7 @@ uint128_t sub_1401fed40(uint128_t a1, uint128_t a2)
 
 float sub_1401fed50(void *a1, void *a2, float a3, float a4, uint32_t a5, uint32_t a6)
 {
-    uint32_t v1, v2, v3;
+    int32_t v1, v2, v3;
     uint32_t local_28;
     uint32_t local_24;
 

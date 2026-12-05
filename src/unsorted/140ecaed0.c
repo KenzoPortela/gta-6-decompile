@@ -25,7 +25,7 @@ int8_t sub_140ecaf00(struct s_140ecaf00_0 *a1)
     uint8_t v3;
 
     v1 = sub_140ecaf50(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 64), *(uint16_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 194));
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         if ((uint8_t)sub_145122ea0(a1->f0x18_64) == 0) {
             v2 = a1->f0x10_32;
             v3 = v2 == 0;

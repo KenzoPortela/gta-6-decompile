@@ -12,7 +12,7 @@ void sub_1408ec180(void)
     struct class_14668c1e0 *v1;
 
     v1 = (struct class_14668c1e0 *)sub_1452d88f0(48);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14668c1e0 *)(v1))->ctor();
     }
     return;

@@ -23,7 +23,7 @@ void sub_1402038d0(void *a1, void *a2)
             v3 = v3 + 12;
         } while ((uint64_t)((uint32_t)v1 << 2) * 3 != v3);
     }
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v6 = 0;
         for (;;) {
             v7 = v6 << 3;

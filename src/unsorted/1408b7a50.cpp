@@ -31,7 +31,7 @@ int8_t class_14668baa0::vf2(struct s_140004550_0 *a2)
     if (v1 > v8) {
         v10 = v8;
         do {
-            if (0.001f >= *(float_u *)(((char *)((void *)this)) + 64 + (int64_t)(int32_t)v10 * 24)) {
+            if (__builtin_expect(!!(0.001f >= *(float_u *)(((char *)((void *)this)) + 64 + (int64_t)(int32_t)v10 * 24)), 0)) {
                 v11 = this->vt->vf10(this, v10)   + 8;
                 *(uint8_t *)v11 = *(uint8_t *)v11 | 0x20;
             } else {
@@ -42,7 +42,7 @@ int8_t class_14668baa0::vf2(struct s_140004550_0 *a2)
         } while (v1 != v10);
     }
     v13 = this->f0x8_16;
-    if ((v9 & 1) != 0) {
+    if (__builtin_expect(!!((v9 & 1) != 0), 0)) {
         v14 = (uint32_t)v13 | 8;
     } else {
         v14 = (uint32_t)v13 & 0xfff7;

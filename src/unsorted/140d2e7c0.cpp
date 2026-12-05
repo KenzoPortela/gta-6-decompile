@@ -33,7 +33,7 @@ uint64_t class_14633ce90::vf2()
     v7 = v3;
     do {
         v8 = v5->f0x1c_32;
-        if (v8 < 0) {
+        if (__builtin_expect(!!(v8 < 0), 0)) {
             v9 = *(ptr_u *)&g_149fe64f0;
         } else {
             v9 = v6;

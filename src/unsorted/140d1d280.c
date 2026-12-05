@@ -15,11 +15,11 @@ uint128_t sub_140d1d280(uint128_t a1, struct s_140d1d280_1 *a2)
     void *v4;
     uint32_t local_1c;
 
-    if (a2->f0x2c_8 != 2) {
+    if (__builtin_expect(!!(a2->f0x2c_8 != 2), 0)) {
         return a1;
     }
     v1 = (struct s_140d1d280_33 *)((uint64_t (*)(FD_ANYARGS))sub_144f62e80)(*(uint64_u *)(a2->f0x10_64 + 8),   &a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return a1;
     }
     v2 = (struct s_140d1d280_34 *)v1->f0x30_64;
@@ -29,7 +29,7 @@ uint128_t sub_140d1d280(uint128_t a1, struct s_140d1d280_1 *a2)
         return sub_140d1d320(v4);
     }
     local_1c = 0;
-    if (sub_140d1d310(v3, &local_1c) != 0) {
+    if (__builtin_expect(!!(sub_140d1d310(v3, &local_1c) != 0), 0)) {
         ((uint64_t (*)(FD_ANYARGS))sub_141bd9780)(v4, a2,   &a1);
         if ((v2->f0x1b8_8 & 1) != 0) {
             return a1;

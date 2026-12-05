@@ -20,7 +20,7 @@ int8_t class_1463adb90__vf23(struct class_1463adb90 *self, void *a2, struct s_14
     uint32_t local_24;
 
     v1 = sub_14532bc90(a3);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
         return (v1 & 0xffffffffffffff00) | 1;
     }
     v2 = (struct s_140047dc0_0 *)VCALL(a3, 82)(a3);
@@ -178,7 +178,7 @@ int32_t sub_1405e65f0(struct class_1463a25f0 *a1, struct s_1405e6ae0_0 *a2)
 {
     uint64_t rax;
 
-    if (a1->f0x3c_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x3c_32 != 0), 0)) {
         return sub_1405e6ae0(a2, ((char *)((void *)a1)) + 60, 0);
     }
     return (rax & 0xffffffffffffff00) | a1->f0x40_8;
@@ -190,7 +190,7 @@ void sub_1405e6610(struct s_1405e6610_0 *a1, void *a2, void *a3, void *a4)
     bool v3, v14, v19, v23;
     uint64_t v6, v8, v12;
     uint8_t v10;
-    int64_t v16, v18, v20, v21, v22;
+    uint64_t v16, v18, v20, v21, v22;
     uint8_t local_58[24];
 
     if (*(uint32_u *)a3 == 0) {
@@ -201,7 +201,7 @@ void sub_1405e6610(struct s_1405e6610_0 *a1, void *a2, void *a3, void *a4)
     *(ptr_u *)&local_58[8] = a2;
     v1 = a1->f0x28_32;
     for (;;) {
-        if ((v1 & 0x1ff0000) == 0) {
+        if (__builtin_expect(!!((v1 & 0x1ff0000) == 0), 0)) {
             v2 = a1->f0x28_32;
             v3 = v1 == v2;
             a1->f0x28_32 = v3 ? v1 + 1 : v2;
@@ -218,7 +218,7 @@ void sub_1405e6610(struct s_1405e6610_0 *a1, void *a2, void *a3, void *a4)
                     v8 = v5 & v7;
                     v9 = *(uint32_u *)(v6 + (v8 << 3));
                     v10 = v9 != 0;
-                    if (((v9 == v5) | (v9 == 0)) == 0) {
+                    if (__builtin_expect(!!(((v9 == v5) | (v9 == 0)) == 0), 1)) {
                         do {
                             v8 = (uint32_t)((v6 + 8 + (v8 << 3) - v6) >> 3) & v7;
                             v11 = *(uint32_u *)(v6 + (v8 << 3));
@@ -292,7 +292,7 @@ int8_t sub_1405e67b0(struct s_144e25680_0 *a1, int32_t a2)
     *(uint32_u *)&local_28[16] = 0xffffffff;
     *(uint64_u *)&local_28[24] = 0xffffffff00000000;
     *(uint8_t *)&local_28[32] = 0;
-    if ((uint8_t)sub_144e25680(a1, (uint32_t)a2, ((struct s_144e25680_2 *)(local_28))) != 0 && *(uint8_t *)&local_28[32] == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e25680(a1, (uint32_t)a2, ((struct s_144e25680_2 *)(local_28))) != 0 && *(uint8_t *)&local_28[32] == 0), 0)) {
         v1 = (struct s_1405e67b0_32 *)sub_144e26140(((struct s_14076c8d0_32 *)(local_28)));
         v2 = (v1->f0x1ad_8 & 8) >> 3;
     } else {

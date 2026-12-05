@@ -8,7 +8,7 @@ int32_t class_14632ec20::vf6(struct s_1406b9b80_1 *a2)
     uint32_t v1, v2, v3;
 
     v1 = (uint32_t)((struct class_146326da0 *)((struct class_146326da0 *)((uint64_t)this + 48)))->vf6(a2);
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         v2 = 1;
     } else {
         v3 = (uint32_t)class_146326e20__vf6((struct class_146326e20 *)((uint64_t)this + 16), a2);
@@ -23,7 +23,7 @@ int32_t class_146326da0::vf6(struct s_1406b9b80_1 *a2)
     uint128_t v2, v3, v4, v5, v6;
     float v7;
 
-    if (a2->f0x0_64 == 0) {
+    if (__builtin_expect(!!(a2->f0x0_64 == 0), 0)) {
         v1 = 2;
     } else {
         v2 = sub_1406b9bf0(this, a2);
@@ -75,7 +75,7 @@ int8_t sub_1406b9c80(void *a1, uint32_t a2)
     uint8_t v1;
 
     v1 = 1;
-    if (a2 != 2) {
+    if (__builtin_expect(!!(a2 != 2), 0)) {
         if (a2 == 0) {
             return v1;
         }

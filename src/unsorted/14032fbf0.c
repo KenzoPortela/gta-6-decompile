@@ -15,7 +15,7 @@ void sub_14032fbf0(struct s_14032fbf0_0 *a1, uint64_t a2)
 
     if ((int32_t)a1->f0x4_32 >= 65) {
         v1 = *(ptr_u *)(a1->f0x8_64 + 512);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = (struct s_144e98dd0_0 *)v1->f0x10_64;
             if (v2 != NULL) {
                 v3 = *(ptr_u *)&g_149974920;

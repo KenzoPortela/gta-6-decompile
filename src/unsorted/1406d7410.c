@@ -20,7 +20,7 @@ uint64_t sub_1406d7440(struct s_1406d7440_0 *a1, uint8_t a2)
     uint64_t v1;
 
     v1 = a2;
-    if (a1->f0x3c_32 <= a2) {
+    if (__builtin_expect(!!(a1->f0x3c_32 <= a2), 1)) {
         return v1;
     }
     return v1 * 3;

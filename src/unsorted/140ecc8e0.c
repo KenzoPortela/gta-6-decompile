@@ -16,7 +16,7 @@ void sub_140ecc8e0(struct s_140ecc8e0_0 *a1, uint64_t a2)
     v3 = (v2 != 0) << 1;
     v4 = (v1 & 0xfd) | v3;
     a1->f0x50_8 = v4;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v5 = v4;
         v6 = 0;
     } else {
@@ -32,7 +32,7 @@ void sub_140ecc8e0(struct s_140ecc8e0_0 *a1, uint64_t a2)
     a1->f0x4c_32 = 0x3f800000;
     a1->f0x50_8 = a1->f0x50_8 & 0x8e;
     v8 = a1->f0x14_32;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         v9 = (void *)a1->f0x18_64;
         v10 = 0;
         for (;;) {

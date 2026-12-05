@@ -12,7 +12,7 @@ int8_t sub_140234400(int32_t a1, uint64_t a2, void *a3)
     uint8_t v1;
     uint64_t v2;
 
-    if ((int32_t)a2 < 0 || a1 <= (int32_t)a2) {
+    if (__builtin_expect(!!((int32_t)a2 < 0 || a1 <= (int32_t)a2), 0)) {
         v1 = 0;
     } else {
         v2 = *(uint64_u *)(a3 + ((uint64_t)((uint32_t)a2 >> 6) << 3));

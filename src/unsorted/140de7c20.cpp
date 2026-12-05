@@ -76,7 +76,7 @@ void class_14647f7a0::vf10()
 
     sub_140de7d80(((struct s_14020cfc0_34 *)(((char *)((void *)this)) + 208)));
     v1 = (void *)this->f0xf8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_140de7e20(v1);
     }
     ((struct class_14647f600 *)((struct class_14647f600 *)this))->vf10(); return;
@@ -176,7 +176,7 @@ void sub_140de7e80(uint32_t a1, struct s_140de7e80_1 *a2)
                 v15 = ctz32(v14);
                 if (*(uint32_u *)(((char *)(v12)) + 16 + (uint64_t)v15 * 24) != a1) goto continue_140de7fc1;
                 v16 = ((struct s_140c6fc10_34 *)(*(ptr_u *)(((char *)(v4)) + (uint64_t)(((v11 << 4) | v15) >> 4) * 400 + (uint64_t)(v15 & 0xf) * 24 + 24)));
-                if (v16 == NULL) {
+                if (__builtin_expect(!!(v16 == NULL), 1)) {
                     v3 = v1;
                     goto break_b13;
                 }

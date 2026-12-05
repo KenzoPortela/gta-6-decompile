@@ -18,7 +18,7 @@ int8_t sub_140793cd0(uint32_t a1)
     v1 = (struct s_140793d00_0 *)sub_144e59150(a1);
     if (v1 != NULL) {
         v1 = (struct s_140793d00_0 *)sub_140793d00(v1);
-        if ((uint32_t)(uint64_t)v1 != 0) {
+        if (__builtin_expect(!!((uint32_t)(uint64_t)v1 != 0), 0)) {
             return 3;
         }
     }

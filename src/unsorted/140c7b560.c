@@ -21,7 +21,7 @@ int8_t sub_140c7b560(void *a1, void *a2)
     do {
         v3 = *(uint32_u *)(a1 + (v2 << 2) + 8);
         v4 = (uint64_t)v3 & 0x1ffff;
-        if (v4 == 0x1ffff) {
+        if (__builtin_expect(!!(v4 == 0x1ffff), 0)) {
             v5 = 0;
         } else {
             v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
@@ -35,7 +35,7 @@ int8_t sub_140c7b560(void *a1, void *a2)
             }
         }
         v10 = v5 == (uint64_t)a2;
-        if (v5 == (uint64_t)a2) {
+        if (__builtin_expect(!!(v5 == (uint64_t)a2), 1)) {
             return v10;
         }
         v2 = v2 + 1;

@@ -59,11 +59,11 @@ uint64_t sub_14059cca0(struct s_14059cca0_0 *a1, struct s_14059cca0_1 *a2)
     v1 = a2->f0x20_64;
     v2 = v1 == 0;
     a2->f0x20_64 = v2 ? (uint64_t)&a1->f0x208_64 : v1;
-    if (-v1 != 0) {
+    if (__builtin_expect(!!(-v1 != 0), 0)) {
         return v2 ? 0 : v1;
     }
     v3 = (struct s_14059cca0_1 *)a1->f0x210_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v3->f0x10_64 = (uint64_t)a2;
         v3 = (struct s_14059cca0_1 *)a1->f0x210_64;
         a2->f0x18_64 = (uint64_t)v3;

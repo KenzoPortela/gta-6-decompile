@@ -30,7 +30,7 @@ uint64_t sub_1400f6fe0(uint32_t a1)
                 v13 = ctz32(v12);
                 if (*(uint32_u *)(v9 + ((uint64_t)v13 << 3) + 16) != a1) goto continue_1400f7088;
                 v14 = (v8 << 4) | v13;
-                if (v14 != -1) {
+                if (__builtin_expect(!!(v14 != -1), 0)) {
                     return sub_14080e180(*(uint32_u *)(v5 + (uint64_t)(v14 >> 4) * 144 + ((uint64_t)(v13 & 0xf) << 3) + 20));
                 }
                 return 0;

@@ -11,13 +11,13 @@ int8_t sub_1403a8860(uint8_t a1)
     uint64_t v4, v6;
 
     v1 = *(uint8_t *)&g_14a9ec598;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 1;
     } else if (v1 == 1) {
         v2 = 0;
     } else {
         v3 = *(uint16_u *)&g_14926e7d8;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 1)) {
             v4 = v1;
             v5 = 0;
         } else {

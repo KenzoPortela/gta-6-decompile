@@ -24,7 +24,7 @@ void sub_1405d1aa0(struct s_1405d1aa0_0 *a1, struct s_1405d1aa0_1 *a2)
         return;
     }
     v2 = sub_1405d1b70(a2->f0x2b80_32, a2->f0x2b84_32);
-    if (1.0f > as_f32((uint32_t)v2)) {
+    if (__builtin_expect(!!(1.0f > as_f32((uint32_t)v2)), 0)) {
         sub_1450b0a40(a1, local_2c, &local_30);
         v3 = sub_14541e760(v2, 0.0f, 1.0f, 1.111f, local_30, 0);
         v4 = v1->f0x10_32;

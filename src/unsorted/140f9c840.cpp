@@ -31,7 +31,7 @@ uint64_t sub_140f9c890(struct s_140f9c890_0 *a1, struct s_140f9c890_1 *a2)
     uint32_t v3;
 
     v1 = (struct s_140f9c890_1 *)a1->f0x100_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return (uint64_t)a1;
     }
     if (a2 != NULL) {

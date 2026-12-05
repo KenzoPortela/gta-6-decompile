@@ -8,7 +8,7 @@ void *sub_1400518a0(uint32_t a1, void *a2, uint32_t a3)
     uint32_t v2, v3, v4, v6, v8;
     uint8_t v9, v10;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         v1 = 0;
         return (void *)(v1 == 0 ? v1 : v1 + 8);
     }
@@ -29,9 +29,9 @@ void *sub_1400518a0(uint32_t a1, void *a2, uint32_t a3)
             v1 = (uint64_t)a2 + v7;
             v8 = *(uint32_u *)v1;
             v9 = v8 != 0;
-            if ((v9 & (v8 != a3)) == 0) {
+            if (__builtin_expect(!!((v9 & (v8 != a3)) == 0), 1)) {
                 v10 = v9;
-                if (v10 == 0) {
+                if (__builtin_expect(!!(v10 == 0), 0)) {
                     v1 = 0;
                 }
                 return (void *)(v1 == 0 ? v1 : v1 + 8);

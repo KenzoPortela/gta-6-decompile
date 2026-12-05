@@ -45,7 +45,7 @@ void sub_140d5ca10(struct s_140d5ca10_0 *a1, struct s_140d5ca10_1 *a2)
 
 void class_14651eb50::vf2()
 {
-    if ((this->f0x8_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x8_8 & 1) == 0), 0)) {
         this->vt->vf4(this);
     }
     sub_140d5caf0(((struct class_1461969f8 *)(this))); return;

@@ -34,7 +34,7 @@ uint64_t sub_1408ea130(struct s_1408ea130_0 *a1)
     v9 = (v8 & 0x86) | 0x21;
     a1->f0x50_8 = v9;
     v10 = a1->f0x14_32;
-    if (v10 != 0) {
+    if (__builtin_expect(!!(v10 != 0), 0)) {
         v11 = (void *)a1->f0x18_64;
         v12 = 0;
         for (;;) {

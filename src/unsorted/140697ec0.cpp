@@ -8,7 +8,7 @@ void class_1465a9c60::vf4()
     uint8_t v1;
 
     v1 = this->f0x4aa_8;
-    if ((v1 & 4) == 0 && (*(uint8_t *)(this->f0x40_64 + 1248) & 2) != 0) {
+    if (__builtin_expect(!!((v1 & 4) == 0 && (*(uint8_t *)(this->f0x40_64 + 1248) & 2) != 0), 0)) {
         this->f0x4aa_8 = v1 | 4;
     }
     return;

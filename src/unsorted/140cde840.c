@@ -212,7 +212,7 @@ void sub_140cde840(void)
         v132 = v_shuffle32x4(v128, v_fmin_x86_32x4(v_fmin_x86_32x4(v_shuffle32x4(v131, v131, 1, 0, 6, 7), v_shuffle32x4(v130, v130, 1, 0, 6, 7)), v_fmin_x86_32x4(v_shuffle32x4(v120, v120, 1, 2, 6, 7), v_shuffle32x4(v124, v124, 1, 2, 6, 7))), 0, 3, 4, 5);
         v133 = v_shuffle32x4(v132, v132, 0, 2, 7, 5);
         local_208 = v133;
-        if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v129, v133)) & 7) == 0) {
+        if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v129, v133)) & 7) == 0), 0)) {
             v134 = v_shuffle32x4(0, local_1c8, 0, 1, 6, 3);
             v135 = v_fmul32x4(v134, u128(0x3f22f9833f22f983, 0x3f22f9833f22f983));
             v136 = v_ftosi_rtz32x4(v_fadd32x4(v135, (v135 & v3) | u128(0x3f0000003f000000, 0x3f0000003f000000)));

@@ -24,7 +24,7 @@ void sub_140da0b00(struct class_1465a8b10 *a1)
 int32_t sub_140da0b10(struct class_1465a8b10 *a1)
 {
     uint64_t v1, v10, v11, v15, v17, v18;
-    uint32_t v2, v4, v5, v6, v7, v13, v14, v16;
+    int32_t v2, v4, v5, v6, v7, v13, v14, v16;
     struct s_140da0b10_32 *v3;
     void *v8, *v9;
     struct s_140da0b10_33 *v12;

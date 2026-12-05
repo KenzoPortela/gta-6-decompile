@@ -24,7 +24,7 @@ void *sub_1401268f0(void)
 
 int32_t sub_140126900(void *a1, int64_t a2)
 {
-    if (*(uint8_t *)(((char *)(a1)) + (int32_t)a2 + 4396) == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(((char *)(a1)) + (int32_t)a2 + 4396) == 1), 1)) {
         return sub_140126920(a1, a2);
     }
     return 0;

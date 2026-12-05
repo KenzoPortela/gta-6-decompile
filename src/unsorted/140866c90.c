@@ -11,7 +11,7 @@ void sub_140866c90(struct s_140866c90_0 *a1)
     uint64_t local_18;
 
     sub_140866cd0(a1);
-    if (a1->f0xdc_32 != -1) {
+    if (__builtin_expect(!!(a1->f0xdc_32 != -1), 0)) {
         sub_1427bfeb0(&local_18);
         sub_142bc5100(a1->f0xdc_32);
         sub_1402a8f50(local_18);

@@ -65,10 +65,10 @@ uint64_t sub_140f091c0(void *a1, void *a2, uint64_t a3, uint64_t a4)
     }
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824;
     v2 = *(uint32_u *)v1;
-    if (((uint8_t)v2 & 6) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v2 & 6) != 0), 0)) {
         v3 = 296;
     } else {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
             v4 = *(uint32_u *)v1;
         } else {
@@ -88,7 +88,7 @@ uint64_t sub_140f091c0(void *a1, void *a2, uint64_t a3, uint64_t a4)
     v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));
     v12 = v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7));
     local_318 = v12;
-    if (as_f32((uint32_t)v12) >= 1.0f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v12) >= 1.0f), 0)) {
         v13 = local_318;
         v14 = (void *)local_330;
         v15 = (void *)local_338;
@@ -99,7 +99,7 @@ uint64_t sub_140f091c0(void *a1, void *a2, uint64_t a3, uint64_t a4)
         v19 = v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7));
         v20 = rsqrtps(v19);
         v21 = v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v19) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v20, v20), v19), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v20, v20), v19);
-        if ((v_fcmp_uge32x4(0, v21) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+        if (__builtin_expect(!!((v_fcmp_uge32x4(0, v21) & u128(0x8000000080000000, 0x8000000080000000)) != 0), 0)) {
             local_328 = u128(0x3f8000003f800000, 0x3f8000003f800000);
             v22 = 0;
         } else {
@@ -165,7 +165,7 @@ uint64_t sub_140f091c0(void *a1, void *a2, uint64_t a3, uint64_t a4)
         v51 = *(uint128_t *)(v28 + v49);
         v52 = *(uint128_t *)(v29 + v49);
         v53 = *(uint128_t *)(v30 + v49);
-        if (as_f32((uint32_t)local_318) >= 1.0f) {
+        if (__builtin_expect(!!(as_f32((uint32_t)local_318) >= 1.0f), 0)) {
             v54 = local_2e8;
             local_168 = local_298;
             local_1c8 = v54;

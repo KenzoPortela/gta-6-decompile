@@ -40,7 +40,7 @@ void sub_14087ec50(void)
         sub_144dc3790(&local_118, &local_108);
         *(uint32_u *)&g_14a951518 = (uint32_t)sub_140047380(local_f0, local_108);
     }
-    if ((uint8_t)sub_14087ed30() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14087ed30() != 0), 0)) {
         sub_1453ebea0(&g_14a951520); return;
     }
     return;

@@ -15,10 +15,10 @@ int32_t sub_1408bc4e0(uint32_t a1)
     uint32_t v2;
 
     v1 = (struct s_1408bc4e0_32 *)sub_1408bc520(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
-        if (v1->f0x30_8 == 1) {
+        if (__builtin_expect(!!(v1->f0x30_8 == 1), 0)) {
             sub_1408bc5c0(v1);
         }
         v2 = v1->f0x2c_32;
@@ -56,7 +56,7 @@ void *sub_1408bc570(uint64_t a1)
     v1 = *(ptr_u *)&g_1498f84a0;
     v2 = (uint32_t)a1 >> 8;
     v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
-    if ((~v3 & v1->f0x30_32) == 0 && ((v3 ^ ((uint32_t)a1 << 24)) & 0x7f000000) == 0) {
+    if (__builtin_expect(!!((~v3 & v1->f0x30_32) == 0 && ((v3 ^ ((uint32_t)a1 << 24)) & 0x7f000000) == 0), 1)) {
         v4 = (void *)v1->f0x0_64;
         if (v4 != NULL) {
             return *(ptr_u *)(v4 + v2 * v1->f0x8_32 + 24);

@@ -7,7 +7,7 @@ void sub_140fa8740(struct s_140fa8740_0 *a1)
     void *v1, *v3, *v6, *v8, *v9;
     uint32_t v2, v4, v10;
     struct s_140fa8740_33 *v5;
-    int32_t v7;
+    uint32_t v7;
 
     v1 = (void *)a1->f0x20_64;
     v2 = *(uint32_u *)v1;

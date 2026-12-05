@@ -31,7 +31,7 @@ void sub_140003ce0(void *a1, uint32_t a2, uint32_t a3, int32_t a4)
     struct s_140003ce0_33 *v3;
     void *v4;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return;
     }
     if (a2 == 0) {

@@ -40,10 +40,10 @@ void sub_140035c50(void *a1, uint16_t a2, uint32_t a3, uint32_t a4)
 
 void sub_140035c80(struct s_140035c80_0 *a1, uint32_t a2, uint32_t a3)
 {
-    if (a2 > 256) {
-        a1->f0x4_16 = a1->f0x4_16 & 0x8000;
-    } else {
+    if (__builtin_expect(!!(!(a2 > 256)), 1)) {
         a1->f0x4_16 = (a1->f0x4_32 & 0xffff8000) | a2;
+    } else {
+        a1->f0x4_16 = a1->f0x4_16 & 0x8000;
     }
     if (a3 != 0) {
         if (*(uint32_u *)(*(uint64_u *)&g_14a924088 + 5448) <= a3) {

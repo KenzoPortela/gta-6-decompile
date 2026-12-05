@@ -64,7 +64,7 @@ void sub_140c8b200(void *a1, void *a2, struct s_140c8b200_2 *a3)
                 v13 = v13 + 1;
             } while (v13 < *(uint16_u *)v12);
         continue_b10:
-            if ((uint32_t)v8 != (uint32_t)v6) {
+            if (__builtin_expect(!!((uint32_t)v8 != (uint32_t)v6), 0)) {
                 v8 = (uint32_t)(v8 + 1);
             } else {
                 break;

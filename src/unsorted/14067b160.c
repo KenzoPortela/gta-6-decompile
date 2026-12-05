@@ -10,7 +10,7 @@
 
 uint64_t sub_14067b160(struct s_14067b160_0 *a1, struct s_14067b160_1 *a2, struct s_14067b160_2 *a3)
 {
-    uint32_t v1, v5, v17, v19, v26, v27;
+    int32_t v1, v5, v17, v19, v26, v27;
     uint64_t v2, v3, v6, v7, v8, v9, v10, v11, v14, v15, v16, v18, v20, v22, v23, v24, v28, v29, v30;
     struct s_14067b160_32 *v4, *v12;
     uint16_t v13;
@@ -21,7 +21,7 @@ uint64_t sub_14067b160(struct s_14067b160_0 *a1, struct s_14067b160_1 *a2, struc
     }
     a2->f0x38_16 = a2->f0x38_16 + 1;
     v1 = a1->f0x58_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = __clobbered_r8;
         v3 = v1;
         v4 = NULL;
@@ -57,7 +57,7 @@ uint64_t sub_14067b160(struct s_14067b160_0 *a1, struct s_14067b160_1 *a2, struc
     v12 = v4 == NULL ? v4 : (void *)v4 + 8;
     v13 = a2->f0x38_16;
     a2->f0x38_16 = v13 - 1;
-    if (v13 == 1) {
+    if (__builtin_expect(!!(v13 == 1), 0)) {
         VCALL(a2, 0)(a2, 1, v2, v3);
     }
     VCALL(a3, 1)(a3);
@@ -80,7 +80,7 @@ uint64_t sub_14067b160(struct s_14067b160_0 *a1, struct s_14067b160_1 *a2, struc
                 do {
                     if (v22 != 0) goto continue_14067b33d;
                     v26 = v12->f0x4_32;
-                    if (v26 == v17 * 75 / 100) {
+                    if (__builtin_expect(!!(v26 == v17 * 75 / 100), 0)) {
                         sub_140ba3dc0(v12, v17 << 1);
                         goto continue_b10;
                     }
@@ -102,7 +102,7 @@ uint64_t sub_14067b160(struct s_14067b160_0 *a1, struct s_14067b160_1 *a2, struc
                 } while (((v29 >> 33) ^ v29) != v16);
                 v25 = v21;
             }
-            if (v17 == (uint32_t)v20) {
+            if (__builtin_expect(!!(v17 == (uint32_t)v20), 1)) {
                 v30 = v17;
             } else {
                 for (;;) {
@@ -144,7 +144,7 @@ uint64_t sub_14067b400(struct s_14067b400_0 *a1, struct s_14067b400_1 *a2)
     uint16_t v15;
 
     v1 = a2 == NULL;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 0)) {
         v2 = a1->f0x58_32;
         v3 = a1->f0x60_64;
     } else {
@@ -195,7 +195,7 @@ L_b11:
     if (!v1) {
         v15 = a2->f0x38_16;
         a2->f0x38_16 = v15 - 1;
-        if (v15 == 1) {
+        if (__builtin_expect(!!(v15 == 1), 0)) {
             VCALL(a2, 0)(a2, 1);
         }
     }

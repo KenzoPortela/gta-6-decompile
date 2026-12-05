@@ -20,7 +20,7 @@ struct s_14104b360_16 *sub_14104b360(struct s_14104b360_0 *a1, void *a2)
 
     v1 = a1->f0x38_32;
     v2 = *(ptr_u *)&g_14abbe8c8;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v3 = (void *)v2->f0x28_64;
         v4 = *(uint32_u *)(v3 + ((uint64_t)(v1 & 0x1ffff) << 2));
         if ((~v4 & v2->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v1 & 0xfffe0000) && v2->f0x0_64 != 0) {

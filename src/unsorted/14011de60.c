@@ -15,7 +15,7 @@ void sub_14011de60(uint32_t a1, void *a2)
     uint8_t v4;
     uint64_t v6, v7, v11, v13, v14;
     struct s_14011de60_34 *v8;
-    uint32_t v9, v10, v12;
+    int32_t v9, v10, v12;
     bool v15;
 
     if (a1 == 0) {

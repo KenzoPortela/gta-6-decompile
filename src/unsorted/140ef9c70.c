@@ -66,7 +66,7 @@ int32_t sub_140ef9c70(struct s_140ef9c70_0 *a1)
                             v30 = ctz32(v29);
                             if (*(uint32_u *)(v26 + ((uint64_t)v30 << 3) + 16) != v19) goto continue_140ef9dc9;
                             v31 = (v25 << 4) | v30;
-                            if (v31 == -1) {
+                            if (__builtin_expect(!!(v31 == -1), 1)) {
                                 v32 = (uint128_t)as_u32(f32_max_x86(v18->f0xc_f32, 1e-5f));
                                 v33 = v18->f0x54_f32;
                                 v34 = 0.0f;

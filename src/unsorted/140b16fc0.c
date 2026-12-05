@@ -47,7 +47,7 @@ int8_t sub_140b17040(struct s_140b17040_0 *a1, void *a2, void *a3)
     uint64_t v5, v8;
     uint8_t v9;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         *(uint8_t *)a2 = 0;
         *(uint8_t *)a3 = 0;
     } else {

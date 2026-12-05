@@ -12,7 +12,7 @@ int32_t sub_1400c6700(uint64_t a1)
     void *v3, *v4, *v9, *v10;
     uint64_t v5, v11, v12, v15;
     struct s_1400c6700_33 *v7;
-    int32_t v8;
+    uint32_t v8;
 
     v1 = *(ptr_u *)&g_14a922f30;
     if (((a1 == 0) | (v1 == NULL)) != 0) {

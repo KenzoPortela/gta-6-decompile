@@ -9,7 +9,7 @@ void class_146631be0::vf12()
 
     this->vt->vf10(this);
     v1 = (void *)this->f0x58_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 1)(v1); return;
     }
     return;

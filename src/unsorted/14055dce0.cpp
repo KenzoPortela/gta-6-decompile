@@ -24,10 +24,10 @@ void sub_14055dce0(void *a1, uint32_t a2)
         if (v1 + *(uint64_u *)&g_149e1dac8 > (uint64_t)a1) goto L_b2;
     }
     v2 = *(uint64_u *)&g_149e1dad0;
-    if (v2 <= (uint64_t)a1) {
+    if (__builtin_expect(!!(v2 <= (uint64_t)a1), 0)) {
         if (v2 + *(uint64_u *)&g_149e1dac8 > (uint64_t)a1) goto L_b2;
     }
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return;
     }
     v3 = ((char *)(a1)) - 16;
@@ -58,7 +58,7 @@ L_b2:
 struct class_1462090c0 *class_1462090c0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         sub_1400bc0e0(((uint64_t)(this)));
     }
     return this;
@@ -74,11 +74,11 @@ void class_1462090c0::dtor()
 
     this->vt = ((struct class_1462090c0_vtbl *)((void *)&g_1462090c0));
     v1 = this->f0xc0_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     v2 = this->f0xf8_16;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = 0;
         v4 = v2;
         for (;;) {
@@ -93,7 +93,7 @@ void class_1462090c0::dtor()
         }
     }
     v6 = (struct class_1462093e0 *)this->f0x108_64;
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         v7 = v6->f0x18_32;
         v6->f0x18_32 = v7 - 1;
         if (v7 == 1) {
@@ -101,7 +101,7 @@ void class_1462090c0::dtor()
         }
         this->f0x108_64 = 0;
     }
-    if (this->f0xfa_16 != 0) {
+    if (__builtin_expect(!!(this->f0xfa_16 != 0), 0)) {
         v8 = this->f0xf0_64;
         if (v8 != 0) {
             sub_144d9c130(v8);
@@ -115,7 +115,7 @@ void class_1462090c0::dtor()
 
 void sub_14055dec0(void *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         VCALL(a1, 0)(a1, 1); return;
     }
     return;
@@ -128,7 +128,7 @@ void sub_14055dee0(struct s_14055dee0_0 *a1)
     uint64_t v4;
 
     v1 = (struct s_14269baf0_0 *)a1->f0x0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = (struct s_14055dee0_32 *)sub_14269baf0(v1);

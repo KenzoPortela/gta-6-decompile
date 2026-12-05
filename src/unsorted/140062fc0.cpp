@@ -41,7 +41,7 @@ void sub_140063020(uint64_t a1, struct s_1400631f0_0 *a2, int32_t a3, struct s_1
     uint64_t v2;
 
     v1 = (uint32_t)a3 & 0x7fffffff;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else if (a3 < 0) {
         v2 = v1 + *(uint64_u *)&g_149fe64f0;
@@ -71,7 +71,7 @@ void class_1466759e0::vf5()
     v1 = (struct s_140063090_32 *)self->vt->vf6(self);
     v2 = (void *)self->f0x28_64;
     v3 = (struct s_140063090_33 *)self->f0x30_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v3->f0x28_64 = (uint64_t)v2;
     }
     *(ptr_u *)(v2 == NULL ? (uint64_t)v1 : (uint64_t)v2 + 48) = v3;
@@ -114,7 +114,7 @@ void sub_140063110(struct s_140063110_0 *a1, struct s_140063110_0 *a2, uint8_t a
     a2->f0x8_8 = a2->f0x8_8 & 0xdf;
     v3 = a1->f0x20_32;
     v4 = (uint64_t)(uint32_t)v3 & 0x7fffffff;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         *(ptr_u *)(a1->f0x38_64 + 144) = a2;
         a2->f0x20_32 = 0;
         if (a3 != 0) {
@@ -128,7 +128,7 @@ void sub_140063110(struct s_140063110_0 *a1, struct s_140063110_0 *a2, uint8_t a
         v5 = a2->f0xa_16;
         a2->f0xa_16 = v5 - 1;
     }
-    if (v5 == 1) {
+    if (__builtin_expect(!!(v5 == 1), 0)) {
         VCALL(a2, 0)(a2, 1);
     }
     return;
@@ -143,7 +143,7 @@ void sub_1400631f0(struct s_1400631f0_0 *a1, struct s_1400631f0_1 *a2)
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    int8_t v1;
+    uint8_t v1;
     struct s_144e499c0_1 *v2;
     uint64_t v3, v4, v5;
     struct s_1456a37c0_1 *v6;
@@ -168,7 +168,7 @@ void sub_1400631f0(struct s_1400631f0_0 *a1, struct s_1400631f0_1 *a2)
     v3 = (int64_t)v1 << 2;
     __chkstk();
     v4 = (uint64_t)local_48 - ((v3 + 15) & 0xfffffffffffffff0);
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
         memset(((void *)(v4)), 0, v3);
         if (v1 < 1) goto L_b7;
     } else {
@@ -200,7 +200,7 @@ void sub_140063300(struct class_1466784a0 *a1, uint64_t a2)
     uint64_t v5;
 
     v1 = a1->f0xe4_32;
-    if (v1 == a1->f0xe0_32) {
+    if (__builtin_expect(!!(v1 == a1->f0xe0_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v3 = (void *)sub_1401379f0((uint64_t)v2 << 2);
         v4 = a1->f0xe4_32;
@@ -229,7 +229,7 @@ void sub_1400633b0(struct s_1400633b0_0 *a1, struct s_1400633b0_1 *a2)
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    int8_t v1;
+    uint8_t v1;
     struct s_1400633b0_32 *v2, *v6;
     uint64_t v3, v4;
     struct s_144e499c0_0 *v5;
@@ -253,7 +253,7 @@ void sub_1400633b0(struct s_1400633b0_0 *a1, struct s_1400633b0_1 *a2)
     v3 = (int64_t)v1 << 2;
     __chkstk();
     v4 = (uint64_t)local_48 - ((v3 + 15) & 0xfffffffffffffff0);
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
         if (v1 != 1) {
             memset(((void *)(v4)), 0, v3);
         } else {

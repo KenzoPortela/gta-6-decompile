@@ -6,7 +6,7 @@
 
 void class_146470ec0::vf49()
 {
-    if ((this->f0x126_8 & 4) == 0) {
+    if (__builtin_expect(!!((this->f0x126_8 & 4) == 0), 0)) {
         return;
     }
     sub_144dee9c0(this->f0xa84_32, this->f0xa8c_32 & 0xffffff); return;

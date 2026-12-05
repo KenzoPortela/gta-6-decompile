@@ -42,7 +42,7 @@ void class_1466c8430::vf6(float a2, struct s_140738440_1 *a3)
         v10 = ((struct s_140738060_33 *)(*(ptr_u *)v9));
         if (v10 == NULL) goto continue_b10;
         v11 = ((struct class_1466c83b0 *)(*(ptr_u *)v8));
-        if (v11 != NULL) {
+        if (__builtin_expect(!!(v11 != NULL), 0)) {
             if (v11->f0x60_8 != 1) goto continue_b10;
             if ((this->f0x3c_8 & 4) != 0) {
                 v12 = v11->f0x58_32;
@@ -66,14 +66,14 @@ void class_1466c8430::vf6(float a2, struct s_140738440_1 *a3)
         v6 = v6 - 1;
     } while (v6 != 0);
     v15 = *(float_u *)(this->f0x40_64 + 56);
-    if (v15 > 0.0f) {
+    if (__builtin_expect(!!(v15 > 0.0f), 0)) {
         if (as_f32((uint32_t)v7) > 0.1f) {
             v16 = as_f32((uint32_t)v7) * v15;
             sub_14112d920(10, v_select32x4(insert128(v7, (uint32_t)-(int32_t)(v16 < 0.1f), 0, 32), u128(0x3dcccccd3dcccccd, 0x3dcccccd3dcccccd), insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v16)), 0, 32)), 0);
         }
     }
     v17 = this->f0x58_f32 + -1.0f;
-    if (!(1e-6f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v17) ^ u128(0x8000000080000000, 0x8000000080000000))), v17))) {
+    if (__builtin_expect(!!(!(1e-6f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v17) ^ u128(0x8000000080000000, 0x8000000080000000))), v17))), 0)) {
         v18 = sub_145761f20(((struct s_145761f20_0 *)(this->f0x20_64)));
         v19 = this->f0x5c_f32;
         this->f0x58_f32 = f32_fma(1.0f - as_f32((uint32_t)v18), 1.0f - v19, v19);
@@ -100,7 +100,7 @@ float sub_140738240(struct s_140738240_0 *a1, uint128_t a2)
     v10 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v5 <= 3.1415927f), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v5 + 3.1415927f), (uint128_t)as_u32(v5), v9), v9);
     a1->f0x24_32 = v10;
     v11 = v2->f0x18_32;
-    if (v11 != 0) {
+    if (__builtin_expect(!!(v11 != 0), 0)) {
         if (v11 != 1 || !(v3 > 1e-6f)) {
             v12 = 0.0f;
         } else {
@@ -162,7 +162,7 @@ void sub_140738440(uint128_t a1, struct s_140738440_1 *a2, uint32_t a3)
     void *v15, *v17, *v60, *v103;
     float v144, v146, v147, v148;
 
-    if (!f32_lessgreater(as_f32((uint32_t)a1), 0.0f) && !f32_unordered(as_f32((uint32_t)a1), 0.0f)) {
+    if (__builtin_expect(!!(!f32_lessgreater(as_f32((uint32_t)a1), 0.0f) && !f32_unordered(as_f32((uint32_t)a1), 0.0f)), 1)) {
         return;
     }
     if (a3 > 13) {

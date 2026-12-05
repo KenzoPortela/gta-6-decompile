@@ -14,7 +14,7 @@ uint64_t sub_1406c5220(struct s_1406c5220_0 *a1, uint32_t a2)
     uint8_t local_30[24];
 
     v1 = sub_14530d6f0(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 1)) {
         ((struct class_1461ac830 *)((struct class_1461ac830 *)local_30))->ctor(*(uint32_u *)(a1->f0x8_64 + 20), a2);
         v1 = sub_1406c5270(a1, ((uint64_t)(local_30)), 0);
     }
@@ -23,7 +23,7 @@ uint64_t sub_1406c5220(struct s_1406c5220_0 *a1, uint32_t a2)
 
 uint64_t sub_1406c5270(struct s_1406c5270_0 *a1, uint64_t a2, uint64_t a3)
 {
-    uint64_t v1;
+    int64_t v1;
     struct s_1406c5270_33 *v2;
     uint32_t v3, v4;
     uint8_t local_30[16];
@@ -31,7 +31,7 @@ uint64_t sub_1406c5270(struct s_1406c5270_0 *a1, uint64_t a2, uint64_t a3)
     sub_14530d770(((struct s_14530d770_0 *)(a1->f0x8_64)), local_30);
     v1 = sub_1406c52f0(((struct class_14630dd50 *)(*(uint64_u *)(a1->f0x8_64 + 48))), *(uint64_u *)local_30, a2, a3);
     v2 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_30[8]));
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0x8_32;
         v2->f0x8_32 = v3 - 1;
         if (v3 == 1) {

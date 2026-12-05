@@ -10,11 +10,11 @@ void *sub_140e758e0(struct s_140e758e0_0 *a1, uint64_t a2)
     void *v2;
     struct class_14639cab0 *v3;
 
-    if (a2 > 4088) {
+    if (__builtin_expect(!!(a2 > 4088), 0)) {
         return sub_1445961b0(a1, a2);
     }
     v1 = a1->f0x8_64;
-    if (v1 >= a2) {
+    if (__builtin_expect(!!(v1 >= a2), 0)) {
         v2 = (void *)a1->f0x0_64;
     } else {
         v3 = (struct class_14639cab0 *)a1->f0x18_64;

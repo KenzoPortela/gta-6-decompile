@@ -25,7 +25,7 @@ void sub_1405df740(struct s_1405df740_0 *a1)
     uint8_t v2;
 
     v1 = a1->f0x38c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = a1->f0x384_8;
         if (v2 != 0) {
             v3 = *(uint32_u *)&g_14abbef40;
@@ -55,7 +55,7 @@ void sub_1405df780(struct s_1405df780_0 *a1)
 
     v1 = (struct s_1405df780_32 *)a1->f0x58_64;
     v2 = (struct s_1405df780_33 *)sub_144f3aef0(v1->f0x9c_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     v3 = a1->f0x260_16;
@@ -70,7 +70,7 @@ void sub_1405df780(struct s_1405df780_0 *a1)
         if ((uint32_t)sub_1405df8c0(v6, v7, (uint8_t)v4) == 0) goto continue_b4;
         v8 = v4 << 2;
         v9 = *(uint32_u *)(a1->f0x258_64 + v8);
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 1)) {
             if ((uint8_t)sub_144db7770(v9) != 0) goto L_b8;
         }
         v10 = sub_1404b0330((uint8_t)v4);
@@ -96,7 +96,7 @@ void sub_1405df780(struct s_1405df780_0 *a1)
 
 int32_t sub_1405df8c0(uint32_t a1, void *a2, uint8_t a3)
 {
-    if (a3 >= a1) {
+    if (__builtin_expect(!!(a3 >= a1), 0)) {
         return 0;
     }
     return *(uint32_u *)(a2 + (uint64_t)a3 * 36 + 32);
@@ -110,13 +110,13 @@ void sub_1405df8e0(struct s_1405df8e0_0 *a1)
     struct s_141bee840_0 *v7;
     struct s_1405df8e0_32 *v9;
 
-    if (a1->f0x394_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x394_32 == 0), 1)) {
         return;
     }
     v1 = a1->f0x390_32;
     v2 = (void *)a1->f0x398_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -142,10 +142,10 @@ void sub_1405df8e0(struct s_1405df8e0_0 *a1)
         for (;;) {
             if ((uint8_t)sub_144db7770(v9->f0x4_32) != 0) break;
             v11 = v10;
-            if (v4 != v10) {
+            if (__builtin_expect(!!(v4 != v10), 0)) {
                 v12 = v4 + 1;
                 for (;;) {
-                    if (v12 >= v10) {
+                    if (__builtin_expect(!!(v12 >= v10), 0)) {
                         if (v12 == v10) break;
                     } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v12 >> 4) * 144 + (v12 & 0xf)))) {
                         v11 = v12;

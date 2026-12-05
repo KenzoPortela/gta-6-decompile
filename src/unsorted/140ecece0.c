@@ -20,16 +20,16 @@ int32_t sub_140ecece0(struct s_140ecece0_0 *a1, struct s_140ecece0_1 *a2)
     v9 = a1->f0x8_64 + v8;
     v10 = *(uint16_u *)v9;
     *(uint16_u *)v9 = v10 + (uint16_t)v1;
-    if ((uint16_t)((uint32_t)(((uint64_t)v1 & 0xffffffffffff0000) | v10) + v1) > 1024) {
+    if (__builtin_expect(!!((uint16_t)((uint32_t)(((uint64_t)v1 & 0xffffffffffff0000) | v10) + v1) > 1024), 0)) {
         v11 = a1->f0x8_64 + v8;
         *(uint16_u *)v11 = *(uint16_u *)v11 - (uint16_t)v1;
     } else {
         if (v6 != 0) {
-            if (v2 == 9) {
+            if (__builtin_expect(!!(v2 == 9), 0)) {
                 a1->f0x14_16 = a1->f0x14_16 + (uint16_t)v1;
                 goto L_140eced59;
             }
-            if (v2 == 5) {
+            if (__builtin_expect(!!(v2 == 5), 0)) {
                 a1->f0x10_16 = a1->f0x10_16 + (uint16_t)v1;
             }
         }

@@ -6,7 +6,7 @@
 
 void sub_140037a50(void *a1, uint8_t a2, uint8_t a3)
 {
-    uint8_t v1;
+    int8_t v1;
     uint32_t v2, v3, v4, v5, v7, v8, v9, v11;
     bool v6, v10;
 
@@ -16,7 +16,7 @@ void sub_140037a50(void *a1, uint8_t a2, uint8_t a3)
     if (a2 == 0) {
         v4 = v2;
         for (;;) {
-            if ((v4 >> 25) & 1) {
+            if (__builtin_expect(!!((v4 >> 25) & 1), 1)) {
                 return;
             }
             v5 = *(uint32_u *)a1;

@@ -9,7 +9,7 @@ float sub_14004bd60(uint32_t a1)
     uint8_t v3;
     void *v4, *v6, *v9;
 
-    if (*(uint32_u *)&g_1475289ac <= a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1475289ac <= a1), 0)) {
         v1 = 0x3f800000;
     } else {
         v2 = *(uint64_u *)&g_1475289b0 + (uint64_t)a1 * 24;
@@ -17,7 +17,7 @@ float sub_14004bd60(uint32_t a1)
         if ((v3 & 1) == 0) {
             return 0.0f;
         }
-        if ((v3 & 6) != 2) {
+        if (__builtin_expect(!!((v3 & 6) != 2), 1)) {
             if ((v3 & 8) != 0) {
                 return 1.0f;
             }

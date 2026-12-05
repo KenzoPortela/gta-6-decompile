@@ -9,7 +9,7 @@ int8_t sub_140cb2320(struct s_140cb2320_0 *a1, uint16_t a2, uint32_t a3)
     uint64_t v2, v3;
     void *v4;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = 0;
     } else if (a1->f0x1c_32 == a3) {
         v1 = 1;

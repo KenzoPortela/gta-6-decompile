@@ -34,11 +34,11 @@ void sub_140ef8970(struct s_140ef8970_0 *a1)
     uint8_t local_60[32];
 
     v1 = a1->f0x18_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = (void *)a1 + 8;
     } else {
         v3 = (void *)a1->f0x10_64;
-        if (v3 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL), 0)) {
             v2 = (void *)a1 + 8;
         } else {
             v4 = 0;
@@ -122,7 +122,7 @@ L_b10:
     sub_140ef8f90(v2);
     v22 = *(ptr_u *)&local_60[24];
     v23 = *(uint32_u *)&local_60[16];
-    if (v23 != 0) {
+    if (__builtin_expect(!!(v23 != 0), 0)) {
         v24 = 0;
         do {
             v25 = v22 + v24;
@@ -199,7 +199,7 @@ L_b10:
     }
     *(uint32_u *)&local_60[16] = 0;
     *(uint64_u *)&local_60[24] = 0;
-    if (*(uint16_u *)&local_60[10] != 0) {
+    if (__builtin_expect(!!(*(uint16_u *)&local_60[10] != 0), 0)) {
         v41 = *(uint64_u *)local_60;
         if (v41 != 0) {
             sub_144d9c130(v41);
@@ -228,7 +228,7 @@ void sub_140ef8c70(struct s_140ef8c70_0 *a1)
     v1 = *(ptr_u *)&g_1492c7410;
     v2 = sub_140ef8e20(v1->f0x10_64, v1->f0x18_16, a1->f0x2c_32);
     a1->f0x0_64 = v2;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return;
     }
     sub_140ef8c70(v2);
@@ -274,7 +274,7 @@ void sub_140ef8c70(struct s_140ef8c70_0 *a1)
     for (;;) {
         local_34 = v8->f0x0_32;
         v10 = v8->f0x4_32;
-        if (v10 < *(uint32_u *)sub_1454d2610(v9, &local_34)) {
+        if (__builtin_expect(!!(v10 < *(uint32_u *)sub_1454d2610(v9, &local_34)), 0)) {
             *(uint32_u *)sub_1454d2610(v9, &local_34) = v10;
         }
         v8 = (struct s_140ef8c70_35 *)v8->f0x8_64;
@@ -315,7 +315,7 @@ void *sub_140ef8e20(void *a1, uint16_t a2, uint32_t a3)
         }
         v4 = v2;
     } while (v4 > 0);
-    if ((uint64_t)v3 != (uint64_t)a1 + v1 * 296 && *(uint32_u *)v3 == a3) {
+    if (__builtin_expect(!!((uint64_t)v3 != (uint64_t)a1 + v1 * 296 && *(uint32_u *)v3 == a3), 0)) {
         return v3 + 8;
     }
     return NULL;
@@ -358,7 +358,7 @@ void sub_140ef8e80(struct s_140ef8e80_0 *a1)
     v1 = a1->f0x58_16;
     __chkstk();
     v2 = (uint64_t)local_58 - ((uint32_t)v1 << 4);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
         v4 = 0;
     } else {

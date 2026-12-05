@@ -36,7 +36,7 @@ void class_1461ecd90::sub_141043e20()
 
 uint64_t sub_141043ee0(uint8_t a1)
 {
-    if (a1 > 7) {
+    if (__builtin_expect(!!(a1 > 7), 0)) {
         return 0;
     }
     return *(uint64_u *)(g_1461ed9d0 + ((uint64_t)a1 << 3));

@@ -28,7 +28,7 @@ void sub_140cdd720(float a1)
         v4 = 0;
         do {
             v5 = (void *)(*(uint64_u *)&g_1490959c0 + v3);
-            if ((uint8_t)sub_14390e260(*(uint32_u *)(v5 + 40)) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_14390e260(*(uint32_u *)(v5 + 40)) == 0), 1)) {
                 if ((uint8_t)sub_142064eb0(*(uint64_u *)(v5 + 8)) != 0) goto continue_b5;
             }
             local_68 = v2;

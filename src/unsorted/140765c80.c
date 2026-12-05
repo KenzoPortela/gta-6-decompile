@@ -30,7 +30,7 @@ void sub_140765c80(struct class_14665a9a0 *a1, uint32_t a2)
     sub_140765db0(v1, 0xd740670, a1->f0x158_32);
     local_24 = 0;
     v2 = a1->f0x170_32 - 1;
-    if (v2 < 4) {
+    if (__builtin_expect(!!(v2 < 4), 0)) {
         switch ((uint64_t)v2) {
         case 0:
             local_24 = 0x7f17f79a;

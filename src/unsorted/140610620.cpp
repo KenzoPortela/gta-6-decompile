@@ -46,7 +46,7 @@ void class_1466fdb10::dtor()
         VCALL(v3, 0)(v3, 1);
     }
     v4 = (void *)this->f0x48_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         VCALL(v4, 0)(v4, 1); return;
     }
     return;

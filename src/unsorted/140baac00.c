@@ -17,7 +17,7 @@ int32_t sub_140baac00(struct s_140baac00_0 *a1)
     struct s_140baac00_32 *v3;
 
     v1 = a1->f0xa8_8;
-    if ((v1 & 1) == 0) {
+    if (__builtin_expect(!!((v1 & 1) == 0), 0)) {
         return (rax & 0xffffffffffffff00) | v1;
     }
     v2 = a1->f0x8_64 & 0xfffffffffffffff0;

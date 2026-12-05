@@ -90,7 +90,7 @@ int32_t sub_1402defd0(void *a1, void *a2, void *a3)
 void *sub_1402df060(void *a1, void *a2, void *a3, uint8_t a4, uint32_t a5, uint32_t a6, uint8_t a7)
 {
     uint8_t v1, v52;
-    uint32_t v2, v37;
+    int32_t v2, v37;
     void *v3, *v4, *v21, *v22, *v23, *v24, *v25, *v30, *v33, *v44, *v48, *v53, *v54;
     uint128_t v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v26, v27, v28,
         v29, v31, v32, v34, v35, v36, v38, v39, v40, v41, v42, v43, v45, v46, v47, v49, v50, v51;
@@ -180,7 +180,7 @@ void *sub_1402df060(void *a1, void *a2, void *a3, uint8_t a4, uint32_t a5, uint3
     v25 = a1 + 80;
     *(uint128_t *)v25 = v20;
     *(uint128_t *)(a1 + 16) = *(uint128_t *)a3;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v26 = *(uint128_t *)a3;
         v27 = *(uint128_t *)v4;
         local_258 = v_fadd32x4(v26, *(uint128_u *)a2);
@@ -412,7 +412,7 @@ uint64_t sub_1402dfa20(void *a1, struct s_1402dfa20_1 *a2)
     v1 = *(uint128_t *)(a1 + 80);
     v2 = a2->f0x4_32;
     v3 = (void *)a2 + 16;
-    if (v2 == a2->f0x0_32) {
+    if (__builtin_expect(!!(v2 == a2->f0x0_32), 0)) {
         v4 = (v2 > 1 ? v2 >> 1 : 1) + v2;
         if (v4 < 41) {
             v5 = v2;
@@ -425,7 +425,7 @@ uint64_t sub_1402dfa20(void *a1, struct s_1402dfa20_1 *a2)
             memcpy(v6, a2->f0x8_64, (uint64_t)v5 << 4);
         }
         v7 = (void *)a2->f0x8_64;
-        if (((v7 == NULL) | (v3 == v7)) == 0) {
+        if (__builtin_expect(!!(((v7 == NULL) | (v3 == v7)) == 0), 1)) {
             sub_144d9c130(v7);
         }
         a2->f0x8_64 = (uint64_t)v6;
@@ -560,7 +560,7 @@ int8_t sub_1402dfdf0(struct s_1402dfdf0_0 *a1, uint32_t a2, void *a3, uint32_t a
     uint32_t local_2c;
 
     v1 = a5;
-    if (((a2 != 0) & (a6 >> 1)) == 1) {
+    if (__builtin_expect(!!(((a2 != 0) & (a6 >> 1)) == 1), 0)) {
         v2 = (struct s_1400c0ec0_0 *)sub_144f57960(a1, v1);
         if (v2 != NULL) {
             local_2c = 0xffffffff;
@@ -755,7 +755,7 @@ uint64_t sub_1402e0270(struct s_1402e0270_0 *a1, void *a2, void *a3)
         } else {
             v42 = *(float_u *)&local_c0[8];
             v17 = ((uint64_t)v3 & 0xffffffffffffff00) | 1;
-            if (v42 == 0.0f) {
+            if (__builtin_expect(!!(v42 == 0.0f), 1)) {
                 return (v17 & 0xffffffffffffff00) | ((uint8_t)v17 & 1);
             }
             v43 = v_shuffle32x4(v33, 0, 0, 1, 2, 7);
@@ -787,7 +787,7 @@ uint64_t sub_1402e0270(struct s_1402e0270_0 *a1, void *a2, void *a3)
         v62 = v_shuffle32x4(v_fmul32x4(v57, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v61, v61), v60), u128(0x3f0000003f000000, 0x3f0000003f000000)), v61, v61)), 0, 0, 1, 2, 7);
         v63 = v_fadd32x4(v_shuffle32x4(v62, v62, 0, 2, 4, 6), v_shuffle32x4(v62, v62, 1, 3, 5, 7));
         v64 = v_fadd32x4(v_shuffle32x4(v63, v63, 0, 2, 4, 6), v_shuffle32x4(v63, v63, 1, 3, 5, 7));
-        if (!(0.0f >= f32_fma(v41, as_f32((uint32_t)(~insert128(v64, (uint32_t)-(int32_t)(as_f32((uint32_t)v64) < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)v64))), 0, 32))), v31))) {
+        if (__builtin_expect(!!(!(0.0f >= f32_fma(v41, as_f32((uint32_t)(~insert128(v64, (uint32_t)-(int32_t)(as_f32((uint32_t)v64) < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)v64))), 0, 32))), v31))), 1)) {
             v65 = *(float_u *)&local_c0[8];
             v17 = (v17 & 0xffffffffffffff00) | 1;
             if (v65 == 0.0f) {
@@ -868,7 +868,7 @@ int32_t sub_1402e0870(struct s_1402e0870_0 *a1, struct s_1402e0870_1 *a2, struct
     uint64_t local_48;
 
     v1 = a2->f0x180_32;
-    if (v1 == 48) {
+    if (__builtin_expect(!!(v1 == 48), 0)) {
         return 0;
     }
     *(ptr_u *)&local_64[4] = a3;
@@ -949,7 +949,7 @@ int8_t sub_1402e0aa0(struct s_1402e0aa0_0 *a1)
     uint8_t v2;
 
     v1 = (struct s_1402e0aa0_32 *)a1->f0x188_64;
-    if (v1 == NULL || (v1->f0xc4_8 & 2) == 0) {
+    if (__builtin_expect(!!(v1 == NULL || (v1->f0xc4_8 & 2) == 0), 1)) {
         v2 = 0;
     } else {
         v2 = 1;

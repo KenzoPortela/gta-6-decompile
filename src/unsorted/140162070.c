@@ -9,7 +9,7 @@ int8_t sub_140162070(void *a1, uint64_t a2)
     struct s_140162070_32 *v2;
     uint64_t v3;
 
-    if (((uint32_t)a2 & 0x3e0000) == 0x60000) {
+    if (__builtin_expect(!!(((uint32_t)a2 & 0x3e0000) == 0x60000), 0)) {
         v1 = *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)(((uint32_t)a2 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 54) << 1));
         if (v1 != 0xffff) {
             v2 = *(ptr_u *)&g_14abbeee8;

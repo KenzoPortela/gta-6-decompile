@@ -10,7 +10,7 @@ uint64_t class_14639c3d0::vf56()
     uint64_t v3, v5;
 
     v1 = this->f0x28_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)this->f0x20_64;
         v3 = 0;
         for (;;) {

@@ -202,7 +202,7 @@ void sub_141014770(struct s_141014770_0 *a1, int8_t a2, struct s_141014770_2 *a3
     v31 = *(ptr_u *)local_150;
     v32 = v30 & 0xf;
     v33 = v30 >> 4;
-    if (*(uint8_t *)&local_150[16] == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&local_150[16] == 1), 0)) {
         *(uint32_u *)(v31 + v33 * 144 + (v32 << 3) + 16) = a1->f0x1ec_32;
     }
     a1->f0x1ac_32 = *(uint32_u *)(v31 + v33 * 144 + (v32 << 3) + 20);
@@ -239,7 +239,7 @@ void sub_141014770(struct s_141014770_0 *a1, int8_t a2, struct s_141014770_2 *a3
     v47 = *(ptr_u *)local_150;
     v48 = v46 & 0xf;
     v49 = v46 >> 4;
-    if (*(uint8_t *)&local_150[16] == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&local_150[16] == 1), 1)) {
         *(uint32_u *)(v47 + v49 * 144 + (v48 << 3) + 16) = a1->f0x1fc_32;
     }
     a1->f0x1bc_32 = *(uint32_u *)(v47 + v49 * 144 + (v48 << 3) + 20);
@@ -465,7 +465,7 @@ void sub_1410153c0(struct s_1410153c0_0 *a1, void *a2)
 
     for (;;) {
         v1 = *(uint32_u *)&g_1499fae58;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v2 = 0;
         } else {
             v3 = *(uint32_u *)a2;
@@ -487,7 +487,7 @@ void sub_1410153c0(struct s_1410153c0_0 *a1, void *a2)
                         if (*(uint32_u *)(v11 + ((uint64_t)v15 << 3) + 16) != v3) goto continue_1410154c2;
                         v16 = v1 << 4;
                         v17 = v15 | (v10 << 4);
-                        if (v17 == v16) {
+                        if (__builtin_expect(!!(v17 == v16), 1)) {
                             v18 = v16;
                         } else {
                             v19 = v17;
@@ -523,7 +523,7 @@ void sub_1410153c0(struct s_1410153c0_0 *a1, void *a2)
                 *(uint8_t *)(v11 + v24) = v9;
                 *(uint32_u *)&g_1499fae5c = v23 + 1;
                 v26 = (v10 << 4) | v24;
-                if (v26 == v25) {
+                if (__builtin_expect(!!(v26 == v25), 1)) {
                     v27 = v25;
                 } else {
                     v28 = v26;
@@ -610,7 +610,7 @@ void sub_141015590(uint128_t a1, uint128_t a2, void *a3)
         v19 = *(uint32_u *)(local_158 + v18 + 176);
         *(uint32_u *)local_110 = v7;
         local_114 = v19;
-        if (v19 == -1) {
+        if (__builtin_expect(!!(v19 == -1), 0)) {
             sub_141015880(local_f8, local_e0, (uint32_t)v7, *(uint32_u *)&local_110[4], (uint32_t)v17, local_110, &local_114);
             v20 = local_114;
             if (v20 == -1) goto continue_b6;
@@ -683,19 +683,19 @@ int32_t sub_141015990(uint32_t a1, uint32_t a2)
         v2 = a1 + 512;
         break;
     case 1:
-        if (v1 == 511) {
+        if (__builtin_expect(!!(v1 == 511), 0)) {
             return 0xffffffff;
         }
         v2 = a1 + 513;
         break;
     case 2:
-        if (v1 == 511) {
+        if (__builtin_expect(!!(v1 == 511), 1)) {
             return 0xffffffff;
         }
         v2 = a1 + 1;
         break;
     case 3:
-        if (v1 == 511) {
+        if (__builtin_expect(!!(v1 == 511), 1)) {
             return 0xffffffff;
         }
         v2 = a1 - 511;
@@ -704,7 +704,7 @@ int32_t sub_141015990(uint32_t a1, uint32_t a2)
         v2 = a1 - 512;
         break;
     case 5:
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             return 0xffffffff;
         }
         v2 = a1 - 513;
@@ -716,7 +716,7 @@ int32_t sub_141015990(uint32_t a1, uint32_t a2)
         v2 = a1 - 1;
         break;
     case 7:
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             return 0xffffffff;
         }
         v2 = a1 + 511;

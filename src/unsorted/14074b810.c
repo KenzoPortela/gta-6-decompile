@@ -12,7 +12,7 @@ void sub_14074b810(struct s_14074b810_0 *a1, void *a2, uint64_t a3)
         v23, v24, v25, v26, v27;
 
     v1 = a1->f0x1d0_32;
-    if ((int32_t)a3 >= v1) {
+    if (__builtin_expect(!!((int32_t)a3 >= v1), 0)) {
         v2 = (void *)a1 + 416;
         a3 = (uint32_t)a3 - v1;
     } else {

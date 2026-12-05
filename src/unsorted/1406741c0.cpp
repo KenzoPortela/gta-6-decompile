@@ -26,7 +26,7 @@ int32_t sub_1406741e0(struct s_1406741e0_0 *a1, void *a2)
     uint128_t local_28;
     uint128_t local_18;
 
-    if (a1->f0x12c_8 == 2) {
+    if (__builtin_expect(!!(a1->f0x12c_8 == 2), 0)) {
         v1 = *(uint128_t *)a1;
         local_38 = *(uint128_t *)a2;
         local_28 = v1;
@@ -47,7 +47,7 @@ int32_t sub_140674230(struct s_140674230_0 *a1, struct s_140674230_1 *a2)
     uint8_t local_30[8];
     uint128_t local_28;
 
-    if (a1->f0x12e_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x12e_8 == 1), 0)) {
         local_28 = *(uint128_t *)a2;
         sub_1407f3b40(a1, ((struct s_140008a30_3 *)(local_30)), &local_28, 0);
         v1 = *(uint32_u *)local_30;
@@ -76,7 +76,7 @@ int8_t sub_140674320(struct s_140674320_0 *a1, uint8_t a2, int32_t a3)
     float v5, v6, v7, v8;
 
     v1 = a1->f0x48_8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = a1->f0x38_32;
@@ -93,7 +93,7 @@ int8_t sub_140674320(struct s_140674320_0 *a1, uint8_t a2, int32_t a3)
     } else {
         v8 = 1.0f - v7;
     }
-    if (v1 != a2) {
+    if (__builtin_expect(!!(v1 != a2), 0)) {
         a1->f0x48_8 = a2;
         v9 = v3 + f32_to_i32_trunc(v7 * v5);
         v10 = v9 + (v9 == 0);
@@ -128,11 +128,11 @@ int32_t class_1461976a0::vf19(uint64_t a2, struct s_140674770_0 *a3, float a4)
     uint8_t local_38[8];
 
     v1 = (struct s_1406743d0_32 *)sub_140655950(this->f0x20_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)v1->f0x18_64;
-        if (v3 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL), 0)) {
             *(uint128_t *)local_58 = 0;
             v4 = 0.0f;
         } else {
@@ -184,8 +184,8 @@ int32_t sub_1406744e0(struct s_140674770_0 *a1, struct s_1406744e0_1 *a2, uint12
     }
     v1 = VCALL(a2, 7)(a2);
     v2 = *(uint64_u *)(a2->f0x0_64 + 8);
-    if ((uint8_t)v1 == 0) {
-        if ((uint8_t)((fn_t)v2)(a2, 0x27acc35b)   == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
+        if (__builtin_expect(!!((uint8_t)((fn_t)v2)(a2, 0x27acc35b)   == 0), 0)) {
             if ((uint8_t)VCALL(a2, 1)(a2, 0xe63a0d71)   == 0) {
                 if ((uint8_t)VCALL(a2, 1)(a2, 0x9fde1ac6)   == 0) {
                     return 0;

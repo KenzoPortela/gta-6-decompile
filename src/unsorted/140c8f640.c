@@ -20,9 +20,9 @@ void sub_140c8f660(struct s_140c8f660_0 *a1, struct s_140c8f660_1 *a2)
 
     v1 = (struct s_140c8f660_32 *)a1->f0x8_64;
     v2 = (struct s_140c8f660_33 *)v1->f0x20_64;
-    if ((v2->f0x6c_8 & 0x1c) != 0) {
+    if (__builtin_expect(!!((v2->f0x6c_8 & 0x1c) != 0), 1)) {
         v3 = v2->f0x1c_32 + 0x7ffffff9;
-        if (v3 < 4) {
+        if (__builtin_expect(!!(v3 < 4), 0)) {
             switch ((uint64_t)v3) {
             case 0:
                 v4 = *(int8_t *)((void *)v1 + v1->f0x10_32 * a1->f0x10_32 + 40);
@@ -49,7 +49,7 @@ void sub_140c8f660(struct s_140c8f660_0 *a1, struct s_140c8f660_1 *a2)
                 *(uint64_u *)v5 = v9;
                 return;
             }
-            if (v7 != 4) {
+            if (__builtin_expect(!!(v7 != 4), 0)) {
                 memcpy(v5, v8, v7); return;
             }
             v4 = *(uint32_u *)v8;

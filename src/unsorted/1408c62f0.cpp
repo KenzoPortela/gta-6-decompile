@@ -39,10 +39,10 @@ void class_14655f6c0::sub_1408c6330()
     v1 = this->f0x20_32 + 1;
     this->f0x20_32 = v1;
     v2 = this->f0x10_16;
-    if (v1 < v2) {
+    if (__builtin_expect(!!(v1 < v2), 1)) {
         return;
     }
-    if ((this->f0x24_8 & 2) == 0) {
+    if (__builtin_expect(!!((this->f0x24_8 & 2) == 0), 0)) {
         v3 = (struct s_144e3f570_0 *)sub_144f97130(64);
         if (v3 != NULL) {
             sub_144e3f570(v3);
@@ -69,7 +69,7 @@ void class_14655f6c0::sub_1408c6330()
             sub_14521d3d0(v11, ((struct s_140075a70_38 *)(v8)), v10, v9, 1);
         }
         v12 = this->f0x10_16;
-        if (v12 == this->f0x12_16) {
+        if (__builtin_expect(!!(v12 == this->f0x12_16), 0)) {
             sub_145ebaf90(((struct s_140145b90_0 *)(((char *)((void *)this)) + 8)), (uint64_t)v12 + 16, v12);
             v13 = this->f0x10_16;
         } else {

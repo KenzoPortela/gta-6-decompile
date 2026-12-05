@@ -17,10 +17,10 @@ void sub_140bccb60(void *a1, void *a2, uint32_t a3)
     v4 = (uint16_t)(v1->f0x70_32 - v1->f0x73_8) + ((uint32_t)((uint64_t)a1 + 24) - (uint32_t)v3);
     v5 = v4 >= a3 ? a3 : v4;
     v6 = *(uint64_u *)&g_14abce1e8;
-    if (((v3 - v6 > 0xffffff) | (v3 < v6)) == 0) {
+    if (__builtin_expect(!!(((v3 - v6 > 0xffffff) | (v3 < v6)) == 0), 0)) {
         sub_1453c7fe0(v3, a2, v5); return;
     }
-    if (v3 == (uint64_t)a2) {
+    if (__builtin_expect(!!(v3 == (uint64_t)a2), 0)) {
         return;
     }
     memmove(v3, a2, v5); return;

@@ -41,7 +41,7 @@ void sub_140c38520(struct s_140c38520_0 *a1, struct s_140c38520_1 *a2, struct s_
     struct s_140c38520_33 *v16;
 
     v1 = a2->f0x20_32;
-    if (v1 > 2) {
+    if (__builtin_expect(!!(v1 > 2), 0)) {
         if (v1 == 3) {
             v2 = a2->f0x8_f32;
             v3 = a2->f0x4_f32;
@@ -61,7 +61,7 @@ void sub_140c38520(struct s_140c38520_0 *a1, struct s_140c38520_1 *a2, struct s_
         *(v256_u *)a1 = v8;
         v11 = a1->f0x5c_f32;
         a1->f0x114_f32 = 1.0f / v11;
-        if (v1 == 2) {
+        if (__builtin_expect(!!(v1 == 2), 0)) {
             v12 = a3->f0x40_32;
             a1->f0x114_f32 = 1.0f / a3->f0x3c_f32;
             if (a3->f0x30_32 != 0) {

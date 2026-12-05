@@ -11,7 +11,7 @@ int32_t sub_140e106a0(struct s_140e106a0_0 *a1)
     void *v4;
     struct s_140e106a0_32 *v5;
 
-    if (a1->f0x110_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x110_16 != 0), 1)) {
         v1 = 0;
         v2 = 0;
         for (;;) {

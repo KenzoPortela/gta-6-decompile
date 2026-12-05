@@ -19,7 +19,7 @@ struct s_140ad5cf0_0 *sub_140ad5cf0(struct s_140ad5cf0_0 *a1, uint64_t a2, uint1
     *(v256_u *)a1 = v256(0, 0, 0, 0);
     a1->f0x28_8 = 1;
     a1->f0x29_8 = v1;
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 0)) {
         a1->f0x20_64 = sub_140ad5db0();
         a2 = (uint32_t)a2;
         v2 = a1->f0x8_64 == 0;

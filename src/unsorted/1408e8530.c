@@ -11,13 +11,13 @@ void sub_1408e8530(void *a1)
     struct s_1408e8530_32 *v2, *v3, *v12;
     uint32_t v4, v8, v10, v11, v14, v15, v19, v21, v22, v24, v28, v30, v31, v32, v34, v35, v39, v41, v42,
         v49, v50;
-    uint8_t v5, v7, v16, v18, v25, v27, v36, v38, v46, v48;
+    int8_t v5, v7, v16, v18, v25, v27, v36, v38, v46, v48;
     uint16_t v6, v17, v26, v37, v47;
     uint64_t v9, v20, v29, v40, v44;
 
     v1 = a1 + 10;
     v2 = a1 + 24;
-    if (*(uint8_t *)v1 != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)v1 != 0), 0)) {
         v3 = v2;
         v4 = 0;
         for (;;) {

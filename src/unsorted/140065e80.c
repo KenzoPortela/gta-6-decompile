@@ -9,7 +9,7 @@ int8_t sub_140065e80(struct s_140065e80_0 *a1)
 
     v1 = a1->f0x7c_32;
     v2 = v1 & 0x418;
-    if (v2 != 0 || (v1 & 0x180) == 256) {
+    if (__builtin_expect(!!(v2 != 0 || (v1 & 0x180) == 256), 0)) {
         return v2 == 0;
     }
     return sub_144eab5e0(a1);

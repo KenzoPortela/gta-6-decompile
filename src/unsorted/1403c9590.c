@@ -5,7 +5,7 @@
 
 int32_t sub_1403c9590(uint32_t a1, uint32_t a2)
 {
-    if ((a1 >> 29) & 1) {
+    if (__builtin_expect(!!((a1 >> 29) & 1), 1)) {
         return sub_144dc06c0(a2);
     }
     return 0;

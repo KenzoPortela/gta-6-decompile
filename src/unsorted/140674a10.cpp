@@ -47,7 +47,7 @@ void class_14651c9a0::sub_140674ad0()
 {
     uint32_t v1;
 
-    if (this->f0x9a0_32 != 0) {
+    if (__builtin_expect(!!(this->f0x9a0_32 != 0), 0)) {
         v1 = this->f0x9a0_32;
         this->f0x9a0_32 = v1 + 0x80000000;
         if (v1 != 0) {

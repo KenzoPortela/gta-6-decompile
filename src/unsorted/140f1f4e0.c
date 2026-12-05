@@ -48,7 +48,7 @@ void sub_140f1f540(void)
     uint128_t local_e8;
 
     v1 = *(uint32_u *)&g_14a02d3e0;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 1)) {
         *(uint64_u *)&g_14a02d408 = *(uint8_t *)&g_14a02d337 != 0 ? (uint64_t)g_14a02d320 : 0;
     } else {
         if (v1 <= 1) {
@@ -86,7 +86,7 @@ void sub_140f1f540(void)
             } else {
                 v18 = 0x42c80000;
             }
-            if (*(uint8_t *)v5 != 0) {
+            if (__builtin_expect(!!(*(uint8_t *)v5 != 0), 1)) {
                 v19 = 1000.0f;
             } else {
                 v19 = 0.0f;
@@ -96,7 +96,7 @@ void sub_140f1f540(void)
             v22 = as_f32((uint32_t)-(int32_t)(v20 < 1.0f) & as_u32(1.0f - v20));
             v23 = insert128(v18, as_u32(f32_fma(v22, v22, as_f32((uint32_t)v18) + *(float_u *)v21 + v19 + f32_min_x86(f32_max_x86(f32_fma(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7))), 7.142858f, -6.142858f), 0.0f), 1.0f))), 0, 32);
             v24 = ((uint8_t)((uint32_t)v_fcmp_olt32x4(v6, v23) & (uint32_t)v_fcmp_olt32x4(0x44610000, v23)) & 1) != 0;
-            if (!v24) {
+            if (__builtin_expect(!!(!v24), 0)) {
                 v23 = v6;
             }
             *(uint32_u *)v21 = 0;

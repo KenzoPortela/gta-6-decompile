@@ -19,7 +19,7 @@ uint128_t sub_140b69280(void *a1, struct s_140b69400_0 *a2)
         v3 = a1 + v2;
         v4 = *(uint8_t *)(v3 + 260);
         if (v4 == 0) goto continue_b2;
-        if ((uint32_t)sub_14516db00(v4) > 17) {
+        if (__builtin_expect(!!((uint32_t)sub_14516db00(v4) > 17), 0)) {
             v5 = 0;
         } else {
             v5 = *(uint8_t *)(v3 + 208);
@@ -58,9 +58,9 @@ int8_t sub_140b69330(void *a1, uint8_t a2, uint32_t a3, uint32_t a4)
 
 int32_t sub_140b69380(uint8_t a1)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
 
-    if (a1 < 28) {
+    if (__builtin_expect(!!(a1 < 28), 1)) {
         v1 = (uint64_t)a1 - 2;
         if (v1 > 15) {
             if (a1 != 24) {

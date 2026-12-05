@@ -15,7 +15,7 @@ void sub_140542890(struct s_140542890_0 *a1)
     v1 = (struct s_140542890_32 *)a1->f0x38_64;
     v2 = (void *)v1 + 7536;
     sub_140542900(v1->f0x62be_8, local_1c);
-    if ((uint8_t)sub_140542940(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140542940(a1) != 0), 0)) {
         sub_1409c76b0(v2, local_1c, 0);
     } else if ((uint8_t)sub_140542920(v1->f0x1d98_64) != 0) {
         sub_1409c7640(v2); return;
@@ -33,11 +33,11 @@ int8_t sub_140542920(struct s_140542920_0 *a1)
 {
     uint32_t v1, v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         v1 = 0;
     } else {
         v2 = a1->f0x20_32;
-        if (v2 == 0x2489fd38) {
+        if (__builtin_expect(!!(v2 == 0x2489fd38), 0)) {
             return 1;
         }
         v1 = v2;

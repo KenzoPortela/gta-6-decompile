@@ -12,7 +12,7 @@ void sub_14095c8c0(struct s_14095c8c0_0 *a1, struct s_14095c8c0_1 *a2)
     a1->f0x45_8 = (a1->f0x45_8 & 0xfe) | a2->f0x4_8;
     a1->f0x47_8 = 2;
     v1 = (void *)a2->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         sub_14095c970(a1); return;
     }
     v2 = (void *)a1->f0x48_64;

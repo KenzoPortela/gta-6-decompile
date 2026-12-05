@@ -28,7 +28,7 @@ void *sub_140656510(uint32_t a1, void *a2, uint32_t a3, uint16_t a4)
                 v12 = ctz32(v11);
                 if (*(uint32_u *)(v8 + 16 + (v12 << 4)) != v1) goto continue_1406565dc;
                 v13 = (v7 << 4) | v12;
-                if (v13 != -1) {
+                if (__builtin_expect(!!(v13 != -1), 0)) {
                     return *(ptr_u *)(a2 + (uint64_t)(v13 >> 4) * 272 + ((v12 & 0xf) << 4) + 24);
                 }
                 return NULL;

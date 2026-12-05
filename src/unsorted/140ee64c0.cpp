@@ -36,7 +36,7 @@ void class_1466854c0::sub_140ee64c0()
     v3 = sub_140ee6640(v1, &local_64);
     local_68 = 0x3f800000;
     v4 = this->f0x508_f32;
-    if ((uint8_t)sub_140ee6610(((struct s_140303700_1 *)(*(uint64_u *)(this->f0x8_64 + 104))), v4, &local_68) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140ee6610(((struct s_140303700_1 *)(*(uint64_u *)(this->f0x8_64 + 104))), v4, &local_68) == 0), 1)) {
         return;
     }
     v5 = as_f32(local_68);
@@ -67,7 +67,7 @@ int8_t sub_140ee6610(struct s_140ee6610_0 *a1, float a2, void *a3)
     float v1, v3;
     uint32_t v2;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = a1->f0x0_f32;
         if (v1 > a2) {
             v2 = as_u32(v1);

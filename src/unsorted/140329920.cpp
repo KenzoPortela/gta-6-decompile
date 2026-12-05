@@ -22,7 +22,7 @@ int8_t class_1465f1cc0::vf7()
 
 uint64_t sub_140329960(uint8_t a1)
 {
-    if (a1 > 31 || *(uint64_u *)(g_149ab14c8 + ((uint64_t)a1 << 3)) == 0) {
+    if (__builtin_expect(!!(a1 > 31 || *(uint64_u *)(g_149ab14c8 + ((uint64_t)a1 << 3)) == 0), 1)) {
         return 0;
     }
     return ((uint64_t)(sub_14074a830(a1)));

@@ -99,7 +99,7 @@ void *sub_140d39360(uint64_t a1)
             v6 = v4 << 4;
             v7 = *(uint64_u *)(v3 + v6);
             v8 = v7 != 0;
-            if ((v8 & (v7 != a1)) == 0) {
+            if (__builtin_expect(!!((v8 & (v7 != a1)) == 0), 1)) {
                 v9 = v8;
                 break;
             }
@@ -154,7 +154,7 @@ int8_t sub_140d39450(struct s_140d39450_0 *a1, struct s_140d39450_1 *a2)
         }
     continue_140d394d0:
         v5 = v5 + 12;
-        if (((uint64_t)v3 << 2) + ((uint64_t)v3 << 3) == v5) {
+        if (__builtin_expect(!!(((uint64_t)v3 << 2) + ((uint64_t)v3 << 3) == v5), 1)) {
             return 0;
         }
     }

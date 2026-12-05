@@ -91,7 +91,7 @@ void class_1466e18d0::vf1(void *a2)
 {
     uint128_t v1, v7, v8, v9, v10, v11, v12, v17, v19, v20, v22, v23, v24, v25, v26, v27, v28;
     void *v2, *v4, *v6, *v15, *v18, *v21;
-    uint32_t v3, v13, v14;
+    int32_t v3, v13, v14;
     uint64_t v5, v16;
     uint128_t local_98;
     uint128_t local_88;
@@ -102,13 +102,13 @@ void class_1466e18d0::vf1(void *a2)
     v2 = ((char *)((void *)this)) + 32;
     *(uint128_t *)v2 = v1;
     v3 = this->f0x3c_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = (void *)this->f0x40_64;
         v5 = 0;
         for (;;) {
             v6 = ((char *)(v4)) + v5;
             v7 = *(uint128_t *)(((char *)(v6)) + 16);
-            if (*(uint8_t *)(((char *)(v6)) + 32) == 1) {
+            if (__builtin_expect(!!(*(uint8_t *)(((char *)(v6)) + 32) == 1), 0)) {
                 *(uint128_t *)&local_78[16] = v1;
                 v8 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v7, v7, 4, 12, 5, 13, 6, 14, 7, 15), 16));
                 v9 = rcpps(u128(0x4200000042000000, 0x4200000042000000));

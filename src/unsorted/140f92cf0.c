@@ -5,7 +5,7 @@
 void sub_140f92cf0(struct s_140f92cf0_0 *a1, void *a2, void *a3, void *a4, uint8_t a5, uint32_t a6)
 {
     uint8_t v1, v31;
-    uint32_t v2;
+    int32_t v2;
     uint64_t v3;
     void *v4, *v6, *v8;
     uint128_t v5, v7, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v22, v23, v24, v25, v26,

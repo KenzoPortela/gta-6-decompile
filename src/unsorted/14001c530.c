@@ -4,12 +4,12 @@
 
 void *sub_14001c530(void *a1, uint32_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
     bool v2;
     uint64_t v3, v4;
 
     v1 = a2 - 2;
-    if (v1 > 3) {
+    if (__builtin_expect(!!(v1 > 3), 0)) {
         return NULL;
     }
     switch ((uint64_t)v1) {

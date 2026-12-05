@@ -17,7 +17,7 @@ void sub_1400f52b0(struct s_1400f52b0_0 *a1)
     if (v2 > 3) {
         return;
     }
-    if (v2 != 2) {
+    if (__builtin_expect(!!(v2 != 2), 1)) {
         if (v2 == 1) {
             v3 = v1->f0x18_32;
         } else {
@@ -48,7 +48,7 @@ void sub_1400f52b0(struct s_1400f52b0_0 *a1)
             v18 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v16 < v5), (uint128_t)as_u32(v5), (uint128_t)as_u32(f32_min_x86(v10, v16))));
             a1->f0x18_f32 = v17;
             a1->f0x1c_f32 = v18;
-            if (v17 != v18) {
+            if (__builtin_expect(!!(v17 != v18), 0)) {
                 v19 = v1->f0x1c_f32;
                 if (!(v19 >= v17) || !(v19 >= v18)) {
                     if (!(v17 > v19) || !(v18 > v19)) {

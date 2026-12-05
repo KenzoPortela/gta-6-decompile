@@ -138,7 +138,7 @@ void sub_1406f8b30(struct s_144ebef90_0 *a1, uint32_t a2, uint128_t a3)
 void sub_1406f8b80(struct s_1452fbe00_1 *a1, void *a2, struct s_1406f8b80_2 *a3)
 {
     if (a3 != NULL) {
-        if (((uint32_t)28 >> (a3->f0x30_32 & 0x1f)) & 1) {
+        if (__builtin_expect(!!(((uint32_t)28 >> (a3->f0x30_32 & 0x1f)) & 1), 1)) {
             sub_140c39280(((void *)(*(uint64_u *)sub_1452fb970(a1, a3))), a2); return;
         }
     }

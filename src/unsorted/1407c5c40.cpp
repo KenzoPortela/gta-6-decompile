@@ -51,7 +51,7 @@ void class_1465c0c10::vf10(uint8_t a2)
     void *v2;
     uint64_t v3, v4, v6;
     bool v8, v10, v15, v19;
-    int64_t v12, v14, v16, v17, v18;
+    uint64_t v12, v14, v16, v17, v18;
     uint64_t local_48;
 
     v1 = this->f0xc_32;
@@ -60,7 +60,7 @@ void class_1465c0c10::vf10(uint8_t a2)
         v3 = 0;
         do {
             v4 = *(uint64_u *)(((char *)(v2)) + v3);
-            if ((uint8_t)this->vt->vf5(this, v4)   == 0) {
+            if (__builtin_expect(!!((uint8_t)this->vt->vf5(this, v4)   == 0), 0)) {
                 this->vt->vf4(this, v4);
             }
             v3 = v3 + 8;
@@ -69,7 +69,7 @@ void class_1465c0c10::vf10(uint8_t a2)
     v5 = this->f0x20_32;
     for (;;) {
         v6 = v5;
-        if ((v5 & 0x1ff0000) == 0) {
+        if (__builtin_expect(!!((v5 & 0x1ff0000) == 0), 0)) {
             v7 = this->f0x20_32;
             v8 = v5 == v7;
             this->f0x20_32 = v8 ? v5 + 1 : v7;

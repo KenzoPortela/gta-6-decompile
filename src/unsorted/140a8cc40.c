@@ -74,7 +74,7 @@ int8_t sub_140a8cc40(void *a1, void *a2, void *a3, uint8_t a4, uint64_t a5, uint
     }
     v46 = as_f32((uint32_t)v37) - v1;
     v47 = insert128(v37, as_u32(v46), 0, 32);
-    if (((uint8_t)(v_fcmp_olt32x4(v37, v41) >> 64) & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)(v_fcmp_olt32x4(v37, v41) >> 64) & 1) != 0), 0)) {
         v41 = v_shuffle32x4(v41, v37, 0, 1, 6, 3);
     } else {
         v42 = v_shuffle32x4(v42, v_fmax_x86_32x4(v45, v42), 0, 1, 6, 3);
@@ -112,7 +112,7 @@ int8_t sub_140a8cc40(void *a1, void *a2, void *a3, uint8_t a4, uint64_t a5, uint
     v57 = movemask32x4(v_fcmp_ole32x4(v49, v56));
     v58 = ~(uint8_t)v57;
     v59 = v58;
-    if ((v58 & 7) == 0) {
+    if (__builtin_expect(!!((v58 & 7) == 0), 0)) {
         if (!v51) {
             v55 = v50;
         }

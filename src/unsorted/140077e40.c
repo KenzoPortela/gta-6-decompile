@@ -14,7 +14,7 @@ int32_t sub_140077e40(struct s_140077e40_0 *a1)
 
     if (a1 != NULL) {
         v1 = (struct s_140077e60_0 *)a1->f0x20_64;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             return sub_140077e60(v1);
         }
     }
@@ -28,12 +28,12 @@ int8_t sub_140077e60(struct s_140077e60_0 *a1)
     uint32_t v3, v7, v14, v15, v19;
     void *v4, *v5, *v10, *v11, *v20;
     struct s_140077e60_33 *v8;
-    int32_t v9;
+    uint32_t v9;
     struct s_140077e60_34 *v17;
     uint8_t v22;
 
     v1 = *(ptr_u *)&g_14a922f30;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = a1->f0x60_64;

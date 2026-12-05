@@ -39,7 +39,7 @@ uint64_t sub_14087aa80(uint64_t a1)
 uint64_t sub_14087ab00(uint8_t a1, void *a2)
 {
     struct s_14087ab00_32 *v1;
-    uint32_t v2, v4, v9;
+    int32_t v2, v4, v9;
     uint64_t v3, v6, v8;
     bool v5;
     void *v7, *v10, *v11;

@@ -94,12 +94,12 @@ void sub_140fe73d0(struct s_140fe73d0_0 *a1, struct s_140fe73d0_1 *a2, void *a3)
         v7 = v1 + (uint64_t)v6 * 80;
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_eq8x16(v8, v_shuffle8x16((uint128_t)v4, (uint128_t)v4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             v10 = (uint16_t)v9;
             for (;;) {
                 v11 = ctz32(v10);
                 v12 = *(uint32_u *)(v7 + ((uint64_t)v11 << 2) + 16);
-                if (v12 != 0 && v12 == v3) {
+                if (__builtin_expect(!!(v12 != 0 && v12 == v3), 1)) {
                     v13 = v2 << 4;
                     v14 = v11 | (v6 << 4);
                     if (v14 == v13) {
@@ -177,7 +177,7 @@ void sub_140fe7590(uint32_t a1, struct s_140fe7590_1 *a2)
     uint8_t local_48[17];
 
     v1 = (struct s_140fe7590_32 *)sub_1450ed6c0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = (struct s_140fe7590_33 *)v1->f0x18_64;

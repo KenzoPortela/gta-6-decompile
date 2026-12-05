@@ -20,10 +20,10 @@ void *sub_140f1f340(uint64_t a1)
     void *v6, *v10;
     uint8_t v8;
 
-    if ((uint32_t)a1 == 0) {
+    if (__builtin_expect(!!((uint32_t)a1 == 0), 0)) {
         v1 = *(uint32_u *)&g_147453e00;
     } else {
-        if (*(int32_u *)&g_147453e10 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+        if (__builtin_expect(!!(*(int32_u *)&g_147453e10 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
             a1 = (uint32_t)a1;
             sub_1455db8cc(&g_147453e10);
             if (*(uint32_u *)&g_147453e10 == -1) {

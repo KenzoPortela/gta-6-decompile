@@ -17,7 +17,7 @@ int32_t sub_1406434b0(struct s_1406434b0_0 *a1, void *a2, struct s_140643540_2 *
     uint32_t v1;
     uint64_t local_20;
 
-    if ((uint8_t)VCALL(a1, 5)(a1)   == 0) {
+    if (__builtin_expect(!!((uint8_t)VCALL(a1, 5)(a1)   == 0), 0)) {
         v1 = 3;
     } else {
         local_20 = *(uint64_u *)a2;
@@ -32,7 +32,7 @@ uint64_t sub_140643500(void *a1)
     uint64_t v1;
 
     v1 = VCALL(a1, 3)(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return VCALL(a1, 4)(a1);
     }
     return (v1 & 0xffffffffffffff00) | 1;
@@ -58,7 +58,7 @@ void sub_140643540(struct s_140643540_0 *a1, void *a2, struct s_140643540_2 *a3)
     v2 = (void *)a1->f0x38_64;
     local_68 = *(uint64_u *)a2;
     v3 = (struct s_140643540_32 *)sub_1406435e0(v1, v2, &local_68);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = v3->f0x20_64;
         if (v4 != 0) {
             a3->f0x0_64 = v4;
@@ -100,7 +100,7 @@ void *sub_1406435f0(uint32_t a1, void *a2, uint32_t a3, uint32_t a4)
         v4 = a2 + (uint64_t)v3 * 272;
         v5 = *(uint128_t *)v4;
         v6 = movemask8x16(v_eq8x16(v5, v_shuffle8x16(v1, v1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             v7 = (uint16_t)v6;
             for (;;) {
                 v8 = ctz32(v7);
@@ -176,7 +176,7 @@ void sub_1406436a0(struct s_1406436a0_0 *a1, struct s_1406436a0_1 *a2, struct s_
         v12 = (uint32_t)v3 + 1;
         for (;;) {
             if (v12 >= v1) {
-                if (v12 == v1) {
+                if (__builtin_expect(!!(v12 == v1), 1)) {
                     v11 = v1;
                     v12 = v1;
                     break;

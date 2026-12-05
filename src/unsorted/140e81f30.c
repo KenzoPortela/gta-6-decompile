@@ -4,7 +4,7 @@
 
 int8_t sub_140e81f30(uint64_t a1)
 {
-    if ((uint8_t)sub_140e81f60(a1, 0) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140e81f60(a1, 0) != 0), 0)) {
         return 1;
     }
     return sub_140e81f60((uint32_t)a1, 1);

@@ -58,7 +58,7 @@ uint64_t sub_1405eac10(struct s_14532ec10_0 *a1)
     }
 break_b9:
     v19 = sub_14532ec10(a1);
-    if ((uint8_t)v19 == 0) {
+    if (__builtin_expect(!!((uint8_t)v19 == 0), 0)) {
         return v19;
     }
     v20 = (struct s_1405eac10_33 *)&g_14a17fb10;
@@ -102,15 +102,15 @@ break_b9:
                 v33 = v30 + (uint64_t)v32 * 272;
                 v34 = *(uint128_t *)v33;
                 v35 = movemask8x16(v_eq8x16(v34, v_shuffle8x16((uint128_t)v27, (uint128_t)v27, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v35 != 0) {
+                if (__builtin_expect(!!(v35 != 0), 0)) {
                     v36 = (uint16_t)v35;
                     for (;;) {
                         v37 = ctz32(v36);
-                        if (*(uint32_u *)(v33 + 16 + (v37 << 4)) == v3) {
+                        if (__builtin_expect(!!(*(uint32_u *)(v33 + 16 + (v37 << 4)) == v3), 0)) {
                             v38 = v32 << 4;
                             v39 = v28 << 4;
                             v40 = v37 | v38;
-                            if (v40 == v39) {
+                            if (__builtin_expect(!!(v40 == v39), 0)) {
                                 return v38;
                             }
                             v41 = v40;
@@ -136,7 +136,7 @@ break_b9:
                 v32 = (v32 + 1) & v31;
             }
             v44 = *(uint32_u *)&g_14a17fae4;
-            if (v44 != v28 * 1392 / 100) {
+            if (__builtin_expect(!!(v44 != v28 * 1392 / 100), 1)) {
                 v45 = ctz32(v43);
                 *(uint8_t *)(v33 + v45) = v27;
                 *(uint32_u *)&g_14a17fae4 = *(uint32_u *)&g_14a17fae4 + 1;
@@ -171,12 +171,12 @@ break_b9:
 
 int32_t sub_1405eaf60(uint32_t a1)
 {
-    uint32_t v1, v2, v3, v4, v7, v8, v11, v12, v13, v14, v15, v16, v17;
+    int32_t v1, v2, v3, v4, v7, v8, v11, v12, v13, v14, v15, v16, v17;
     void *v5, *v9;
     uint128_t v6, v10;
 
     v1 = *(uint32_u *)&g_14a02e300;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0xffff;
     }
     if ((~a1 & 0x7fff) == 0) {

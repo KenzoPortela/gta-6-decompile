@@ -46,7 +46,7 @@ void sub_140fea0e0(void *a1)
     int32_t v5;
 
     v1 = *(uint64_u *)a1;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)(v1 & 0xfffffffffffffffd);
@@ -62,7 +62,7 @@ void sub_140fea0e0(void *a1)
         *(uint32_u *)v3 = v5;
         v6 = (void *)(*(uint64_u *)(v2 + 32) & 0xfffffffffffffffc);
         if (((uint32_t)v5 & 0x3fffff) == 0) {
-            if (!(((uint32_t)v5 >> 24) & 1)) {
+            if (__builtin_expect(!!(!(((uint32_t)v5 >> 24) & 1)), 1)) {
                 *(uint32_u *)v3 = (uint32_t)v5 & 0x8ec00000;
                 if (v5 <= -1) {
                     sub_140d05660(v6, v2);
@@ -74,7 +74,7 @@ void sub_140fea0e0(void *a1)
             if (((uint32_t)v5 & 0x70000000) == 0x30000000) {
                 return;
             }
-            if (((uint32_t)v5 & 0x81000000) == 0) {
+            if (__builtin_expect(!!(((uint32_t)v5 & 0x81000000) == 0), 0)) {
                 sub_14044e720(v6, v2, 0); return;
             }
             v7 = ((uint32_t)v5 & 0x8fffffff) | 0x30000000;

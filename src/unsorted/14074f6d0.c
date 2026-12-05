@@ -42,7 +42,7 @@ int32_t sub_14074f750(struct s_14074f750_0 *a1, uint32_t a2)
     uint32_t v4;
     struct s_14074f750_32 *v5;
 
-    if ((~a2 & 0x7ffe) == 0) {
+    if (__builtin_expect(!!((~a2 & 0x7ffe) == 0), 0)) {
         if (a1->f0x80_64 == 0) {
             v1 = 104;
             return *(uint32_u *)(*(uint64_u *)((void *)a1 + v1) + ((uint64_t)(a2 >> 16) << 2));
@@ -57,12 +57,12 @@ int32_t sub_14074f750(struct s_14074f750_0 *a1, uint32_t a2)
             v5 = *(ptr_u *)&g_1498e6400;
         }
         v2 = (((uint32_t)1 << ((uint8_t)(a2 >> 1) & 7)) & *(uint8_t *)(v5->f0x28_64 + (v4 >> 3))) != 0 ? v4 * v5->f0x8_32 + v5->f0x0_64 : 0;
-        if (v2 == v3) {
+        if (__builtin_expect(!!(v2 == v3), 1)) {
             v1 = 104;
             return *(uint32_u *)(*(uint64_u *)((void *)a1 + v1) + ((uint64_t)(a2 >> 16) << 2));
         }
     }
-    if (v2 != a1->f0x88_64) {
+    if (__builtin_expect(!!(v2 != a1->f0x88_64), 0)) {
         return 0;
     }
     v1 = 168;

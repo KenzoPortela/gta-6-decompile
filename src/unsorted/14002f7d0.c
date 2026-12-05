@@ -12,7 +12,7 @@ uint128_t sub_14002f7d0(struct s_14002f7d0_0 *a1, float a2)
         return 0;
     }
     if (a1->f0x50_8 == 1) {
-        if (1.001f > a2) {
+        if (__builtin_expect(!!(1.001f > a2), 0)) {
             v1 = a2 + -0.101f;
             if (v1 != 0.0f) {
                 v2 = v1 * 1.112347f;
@@ -32,7 +32,7 @@ uint128_t sub_14002f7d0(struct s_14002f7d0_0 *a1, float a2)
             }
             return a1->f0x0_32;
         }
-        if (1.501f > a2) {
+        if (__builtin_expect(!!(1.501f > a2), 0)) {
             v8 = a2 + -1.001f;
             if (v8 != 0.0f) {
                 v9 = v8 * 2.0040083f;
@@ -52,7 +52,7 @@ uint128_t sub_14002f7d0(struct s_14002f7d0_0 *a1, float a2)
             }
             return a1->f0x4_32;
         }
-        if (!(2.001f > a2)) {
+        if (__builtin_expect(!!(!(2.001f > a2)), 0)) {
             v11 = a2 + -2.001f;
             if (v11 != 0.0f) {
                 v12 = v11 * 1.0010009f;
@@ -156,7 +156,7 @@ uint128_t sub_14002f7d0(struct s_14002f7d0_0 *a1, float a2)
             v30 = v29 * 1.0010009f;
             if (!(0.0f > v30)) {
                 v31 = f32_min_x86(1.0f, v30);
-                if (v31 > 0.0f) {
+                if (__builtin_expect(!!(v31 > 0.0f), 0)) {
                     v5 = a1->f0x1c_32;
                     v6 = insert128(0x3f800000, as_u32(v31), 0, 32);
                     v4 = a1->f0x20_32;

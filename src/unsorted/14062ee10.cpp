@@ -106,7 +106,7 @@ struct class_146675520 *class_146675520::ctor(uint16_t a2, uint16_t a3, uint16_t
     *(uint64_u *)(((char *)((void *)this)) + 40) = 0xffffffffffffffff;
     v2 = sub_14062f270(0);
     v3 = ((char *)((void *)this)) + 56;
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
         this->f0x58_64 = 0;
         *(v256_u *)v3 = v256(0, 0, 0, 0);
     } else {
@@ -159,7 +159,7 @@ struct class_146675460 *class_146675460::ctor(uint16_t a2, uint16_t a3, uint16_t
     v5 = ((char *)((void *)this)) + 72;
     this->f0x40_64 = 0xffffffffffffffff;
     *(v256_u *)(((char *)((void *)this)) + 32) = v256(0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff);
-    if ((uint8_t)v4 == 0) {
+    if (__builtin_expect(!!((uint8_t)v4 == 0), 0)) {
         this->f0x68_64 = 0;
         *(v256_u *)v5 = v256(0, 0, 0, 0);
     } else {

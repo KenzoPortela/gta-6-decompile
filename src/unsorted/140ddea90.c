@@ -27,7 +27,7 @@ void sub_140ddea90(uint64_t a1, uint64_t a2, struct s_140ddea90_2 *a3, uint64_t 
     v2 = (struct s_140ddea90_34 *)local_28;
     v3 = local_20;
     v4 = v2->f0x0_32;
-    if ((v4 & 0x1e) > 9) {
+    if (__builtin_expect(!!((v4 & 0x1e) > 9), 0)) {
         if ((v4 >> 9) & 1) {
             sub_141a1bbd0(v2);
         } else {

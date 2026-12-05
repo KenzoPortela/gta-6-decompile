@@ -8,7 +8,7 @@
 
 void sub_141043a50(struct s_141043a50_0 *a1, struct s_145061010_0 *a2)
 {
-    uint32_t v1, v7, v18, v19, v20, v27, v28, v30;
+    int32_t v1, v7, v18, v19, v20, v27, v28, v30;
     void *v2, *v3, *v5, *v6, *v10, *v13, *v23, *v29, *v31, *v33, *v34;
     uint64_t v4, v9, v12, v14, v16, v17, v22, v25, v26, v32;
     struct s_141043a50_35 *v8, *v11, *v15, *v21, *v24;
@@ -28,13 +28,13 @@ void sub_141043a50(struct s_141043a50_0 *a1, struct s_145061010_0 *a2)
             v6 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)*(uint64_u *)v5 + 8) + 24);
             if ((uint8_t)VCALL(v6, 20)(v6, v2)   != 0) goto continue_b12;
             v7 = (uint32_t)VCALL(v6, 26)(v6);
-            if (v7 == 0) {
+            if (__builtin_expect(!!(v7 == 0), 0)) {
                 local_68 = (uint64_t)a2;
                 v8 = (struct s_141043a50_35 *)a1->f0x290_64;
                 if (v8 != NULL) {
                     v9 = VCALL(v6, 2)(v6);
                     v10 = (void *)v8->f0x18_64;
-                    if (sub_141043d20(v8->f0x10_32, v10, (uint32_t)v9) != 0) {
+                    if (__builtin_expect(!!(sub_141043d20(v8->f0x10_32, v10, (uint32_t)v9) != 0), 0)) {
                         v11 = (struct s_141043a50_35 *)a1->f0x290_64;
                         v12 = VCALL(v6, 2)(v6, v10);
                         v13 = (void *)v11->f0x18_64;

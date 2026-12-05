@@ -6,14 +6,14 @@
 void sub_1400f9f00(struct s_1400f9f00_0 *a1, uint64_t a2)
 {
     int32_t v1, v2, v3, v4, v5, v11, v19, v22;
-    uint32_t v6, v8, v13, v14, v16, v17, v18, v21, v23, v24;
+    int32_t v6, v8, v13, v14, v16, v17, v18, v21, v23, v24;
     void *v7;
     uint64_t v9, v15, v20, v25;
     uint8_t v10, v12;
 
     v1 = *(uint32_u *)&g_14760e17c;
     v2 = (uint32_t)((a2 + 15) >> 4);
-    if (v2 < 1) {
+    if (__builtin_expect(!!(v2 < 1), 0)) {
         do {
             v3 = *(uint32_u *)&g_14760e168;
             v4 = *(uint32_u *)&g_14760e168;

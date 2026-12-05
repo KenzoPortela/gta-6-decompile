@@ -55,7 +55,7 @@ void sub_1402e3b70(void *a1, struct s_1402e3b70_1 *a2)
 
     v1 = a2->f0x0_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
+    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
         v3 = a2->f0xa8_64;
         if (v3 != 0) {
             v4 = 120;
@@ -67,7 +67,7 @@ void sub_1402e3b70(void *a1, struct s_1402e3b70_1 *a2)
     v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v5 == NULL) {
         v3 = a2->f0xa8_64;
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             ((fn_t)v3)(((uint64_t)a2 + 120 + 15) & 0xfffffffffffffff0); return;
         }
         return;
@@ -87,7 +87,7 @@ void sub_1402e3b70(void *a1, struct s_1402e3b70_1 *a2)
         if (v9 != 0) {
             v10 = v9 + (uint32_t)v2 * v5->f0x8_32;
             v11 = a2->f0x8_8;
-            if (v11 != 0) {
+            if (__builtin_expect(!!(v11 != 0), 0)) {
                 if ((uint32_t)((uint64_t)v11 - 2) < 3) {
                     return;
                 }

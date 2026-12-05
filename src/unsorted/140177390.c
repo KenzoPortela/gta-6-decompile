@@ -11,7 +11,7 @@ int32_t sub_140177390(struct s_140177390_0 *a1, struct s_140177390_1 *a2)
 
     v1 = a2->f0xc_32;
     v2 = a1->f0xc_32;
-    if (v1 == v2) {
+    if (__builtin_expect(!!(v1 == v2), 0)) {
         a1->f0x0_f32 = f32_fma(a2->f0x0_f32, a2->f0x14_f32, a1->f0x0_f32);
         v3 = a2->f0x10_8;
         a1->f0x10_8 = a1->f0x10_8 | v3;

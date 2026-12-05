@@ -21,7 +21,7 @@ void sub_14087f680(void *a1)
     bool v9;
 
     v1 = *(ptr_u *)a1;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     sub_14087f770(v1);
@@ -43,7 +43,7 @@ void sub_14087f680(void *a1)
             break;
         }
     }
-    if (v2->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v2->f0x18_64 != 0), 0)) {
         sub_140189080(v2, v1);
     }
     *(uint64_u *)a1 = 0;
@@ -103,10 +103,10 @@ int32_t sub_14087f790(struct s_14087f790_0 *a1)
     a1->f0x108_16 = 0;
     *(uint128_t *)((void *)a1 + 128) = 0;
     a1->f0x90_32 = 0;
-    if (a1->f0x130_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x130_64 != 0), 0)) {
         sub_140004b40(&g_14abbf350);
         v2 = (struct s_1452dfd90_0 *)a1->f0x130_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_1452dfd90(v2, (void *)a1 + 304);
         }
         a1->f0x130_64 = 0;

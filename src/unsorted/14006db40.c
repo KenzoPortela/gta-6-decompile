@@ -12,7 +12,7 @@ struct s_14006db40_1 *sub_14006db40(struct s_14006db40_0 *a1, struct s_14006db40
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32 - 1;
     v3 = v2 * 120 + (uint64_t)v1;
-    if (v3 != (uint64_t)a2) {
+    if (__builtin_expect(!!(v3 != (uint64_t)a2), 0)) {
         a2->f0x0_8 = *(uint8_t *)v3;
         v4 = a2->f0x68_64;
         if (v4 != 0) {

@@ -34,7 +34,7 @@ int8_t sub_1407ba510(void *a1, uint16_t a2)
     struct s_1407ba510_32 *v2;
     uint8_t v3;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = 0;
         for (;;) {
             v2 = *(ptr_u *)(a1 + v1);
@@ -45,7 +45,7 @@ int8_t sub_1407ba510(void *a1, uint16_t a2)
                 }
             }
             v1 = v1 + 8;
-            if ((uint32_t)a2 << 3 == v1) {
+            if (__builtin_expect(!!((uint32_t)a2 << 3 == v1), 1)) {
                 v3 = 0;
                 break;
             }

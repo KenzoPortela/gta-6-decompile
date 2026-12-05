@@ -19,7 +19,7 @@ int32_t sub_140865700(uint8_t a1, uint32_t a2)
     v1 = (rbx & 0xffffffffffffff00) | 2;
     if (a1 == 3) {
         v2 = (struct s_140865700_32 *)sub_144e59150(a2);
-        if (v2 != NULL && v2->f0x164_32 != 0) {
+        if (__builtin_expect(!!(v2 != NULL && v2->f0x164_32 != 0), 0)) {
             v1 = (rbx & 0xffffffffffffff00) | 3;
         }
     }

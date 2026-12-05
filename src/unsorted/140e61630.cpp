@@ -96,7 +96,7 @@ uint64_t sub_140e61870(struct s_140e61870_0 *a1, uint32_t a2, uint32_t a3)
 
     v1 = a3;
     v2 = VCALL(a1, 7)(a1, v1);
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         v3 = (uint8_t)a3 & 0x1f;
         a1->f0x1c_32 = a1->f0x1c_32 | shl32(1, v3);
         a1->f0x20_32 = a1->f0x20_32 & rol32(0xfffffffe, v3);

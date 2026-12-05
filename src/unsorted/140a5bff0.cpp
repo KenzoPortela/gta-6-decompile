@@ -27,7 +27,7 @@ void class_14651c9a0::sub_140a5c030()
     void *v1, *v2, *v4;
     uint32_t v3;
     uint64_t v5, v6, v9, v10, v11, v13;
-    uint16_t v7, v8, v12, v14, v16;
+    int16_t v7, v8, v12, v14, v16;
     bool v15;
 
     v1 = ((char *)((void *)this)) + ((int64_t)(int32_t)this->f0x968_32 << 4);

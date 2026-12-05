@@ -19,7 +19,7 @@ uint64_t sub_14026b0d0(struct s_14026b0d0_0 *a1, void *a2)
     }
     v4 = v_shuffle64x2(v2, v2, 1, 2);
     v5 = a1->f0x40_8;
-    if (v5 > 1) {
+    if (__builtin_expect(!!(v5 > 1), 0)) {
         if (v5 != 2) {
             return 0;
         }

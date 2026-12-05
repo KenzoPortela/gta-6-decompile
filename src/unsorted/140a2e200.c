@@ -6,7 +6,7 @@ uint128_t sub_140a2e200(uint128_t a1, uint32_t a2)
 {
     uint128_t v1;
 
-    if (a2 == 3) {
+    if (__builtin_expect(!!(a2 == 3), 0)) {
         a1 = insert128(a1, as_u32(f32_round_ceil(as_f32((uint32_t)a1))), 0, 32);
     } else {
         if (a2 == 2) {

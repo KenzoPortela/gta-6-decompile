@@ -35,14 +35,14 @@ void sub_140d31ca0(void)
     do {
         v2 = *(uint64_u *)(*(uint64_u *)&g_14ab7ead8 + (v1 << 3));
         local_28 = v2;
-        if ((v2 >> 40) & 1) {
+        if (__builtin_expect(!!((v2 >> 40) & 1), 0)) {
             sub_142b0c180(&local_28);
         }
         local_2c = 0;
         v3 = (struct s_140d31ca0_32 *)sub_140d31d90((uint32_t)v2);
         if (v3 == NULL) goto continue_140d31d3f;
         v4 = v3->f0x8_16;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             v5 = 0;
         } else {
             v6 = (void *)v3->f0x0_64;

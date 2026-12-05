@@ -9,9 +9,9 @@ uint64_t class_1466fdb10::vf3(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5
     void *v2;
 
     v1 = a5;
-    if (a2 != 0 && a4 != 0 && a3 <= v1) {
+    if (__builtin_expect(!!(a2 != 0 && a4 != 0 && a3 <= v1), 1)) {
         v2 = (void *)this->f0x58_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 1)) {
             v3 = VCALL(v2, 2)(v2, this->f0x40_64, a2, a3, a4);
             return v3;
         }

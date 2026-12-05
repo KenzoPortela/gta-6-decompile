@@ -26,7 +26,7 @@ int8_t sub_14094dff0(struct s_14094dff0_0 *a1)
     struct s_14094dff0_32 *v2;
 
     v1 = 1;
-    if (a1->f0x6b0_16 != 0xffff && a1->f0x6b4_16 != 0xffff) {
+    if (__builtin_expect(!!(a1->f0x6b0_16 != 0xffff && a1->f0x6b4_16 != 0xffff), 0)) {
         return v1;
     }
     if (a1->f0x709_8 != 0 || a1->f0x70a_8 != 0 || a1->f0x70b_8 != 0) {

@@ -9,7 +9,7 @@ uint64_t sub_140d2ab50(struct s_140d2ab50_0 *a1)
     uint64_t v2;
 
     v1 = a1->f0x458_32;
-    if (v1 == 6) {
+    if (__builtin_expect(!!(v1 == 6), 1)) {
         return 1;
     }
     if (v1 != 5) {

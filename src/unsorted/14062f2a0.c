@@ -10,7 +10,7 @@ void sub_14062f2a0(void)
 
     sub_14062f300();
     v1 = *(uint32_u *)&g_149276c68;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = NULL;
     } else {
         v3 = *(ptr_u *)(*(uint64_u *)&g_149276c60 + ((0xe4df46d5 % (uint64_t)v1) << 3));

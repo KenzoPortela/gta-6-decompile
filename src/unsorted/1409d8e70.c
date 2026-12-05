@@ -66,11 +66,7 @@ void sub_1409d8f20(struct s_1409d8f20_0 *a1, struct s_1409d8f20_1 *a2)
         v3 = *(ptr_u *)(a2->f0x0_64 + v2 + 136);
         if (v3 == NULL) goto continue_b10;
         v4 = v3->f0x8_32;
-        if (v4 != 0) {
-            if (v4 == 1 && *(uint32_u *)&g_14a9437ac > v3->f0xc_32) {
-                v3->f0x8_32 = 2;
-            }
-        } else {
+        if (!(v4 != 0)) {
             v3->f0x8_32 = 1;
             v5 = (void *)(a2->f0x0_64 + v2);
             *(uint32_u *)(*(uint64_u *)(v5 + 136) + 12) = *(uint32_u *)&g_14a9437ac;
@@ -104,6 +100,10 @@ void sub_1409d8f20(struct s_1409d8f20_0 *a1, struct s_1409d8f20_1 *a2)
                 v17 = a1->f0x58_32;
                 v7 = v17;
             } while (v11 - a1->f0x5c_32 < v7);
+        } else {
+            if (v4 == 1 && *(uint32_u *)&g_14a9437ac > v3->f0xc_32) {
+                v3->f0x8_32 = 2;
+            }
         }
     continue_b10:
         v1 = v1 + 1;

@@ -18,7 +18,7 @@ void class_1462e6510__vf86(struct class_1462e6510 *self, void *a2, void *a3, int
     v3 = a7;
     class_1462e68f0__vf86((struct class_1462e68f0 *)__noarg, a2, a3, (uint32_t)a4, __noarg, __noarg, v3);
     v4 = (struct s_140c65b10_32 *)sub_144f99da0(self->f0x9c_32);
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 1)) {
         return;
     }
     if (!(((uint32_t)28 >> (v4->f0x30_32 & 0x1f)) & 1)) {
@@ -50,7 +50,7 @@ void class_1462e68f0__vf86(uint64_t a1, void *a2, void *a3, int32_t a4, uint64_t
     int32_t v2;
 
     v1 = a7;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(uint32_u *)a3;
         if (v2 < a4) {
             *(uint32_u *)a3 = v2 + 1;

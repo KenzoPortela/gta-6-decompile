@@ -24,7 +24,7 @@ void sub_140976e40(struct s_140976e40_0 *a1, void *a2, uint64_t a3)
     sub_1402a5ca0(&local_28, ((struct s_1400bd5f0_0 *)(&g_1498fa980)));
     v2 = local_28;
     v3 = v2 == 0;
-    if (v3) {
+    if (__builtin_expect(!!(v3), 0)) {
         v4 = 0xffffffff;
     } else {
         v4 = (uint32_t)sub_145171ec0(v2);
@@ -36,7 +36,7 @@ void sub_140976e40(struct s_140976e40_0 *a1, void *a2, uint64_t a3)
         if (v5 + 0x1fffff >= v2) {
             v6 = *(uint64_u *)&g_14abce1e8;
             v7 = (uint64_t)a2 - v6;
-            if (((v7 > 0xffffff) | ((uint64_t)a2 < v6)) == 0) {
+            if (__builtin_expect(!!(((v7 > 0xffffff) | ((uint64_t)a2 < v6)) == 0), 0)) {
                 *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v7 >> 9)) = 1;
             }
         }
@@ -71,10 +71,10 @@ struct class_146501850 *class_146501850::ctor(void *a2)
     v1 = VCALL(a2, 3)(a2);
     self->f0x8_64 = v1;
     v2 = *(uint64_u *)&g_14abce178;
-    if (v2 <= v1 && v2 + 0x1fffff >= v1) {
+    if (__builtin_expect(!!(v2 <= v1 && v2 + 0x1fffff >= v1), 1)) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&self->f0x8_64 - v3;
-        if ((uint64_t)&self->f0x8_64 >= v3 && v4 <= 0xffffff) {
+        if (__builtin_expect(!!((uint64_t)&self->f0x8_64 >= v3 && v4 <= 0xffffff), 1)) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
         }
     }

@@ -22,7 +22,7 @@ void sub_140dd6840(void *a1, uint64_t a2, uint64_t a3)
     uint8_t local_7c[36];
 
     *(uint64_u *)&local_7c[28] = a2;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         a3 = (uint32_t)a3;
     }
@@ -66,7 +66,7 @@ void sub_140dd6840(void *a1, uint64_t a2, uint64_t a3)
         if (v21 > v22) {
             v23 = (void *)(v19 + (v22 << 3));
             do {
-                if ((uint8_t)sub_140dd6a60(((struct s_140936bd0_0 *)(*(uint64_u *)v23)), v3, v1, local_7c) != 0) {
+                if (__builtin_expect(!!((uint8_t)sub_140dd6a60(((struct s_140936bd0_0 *)(*(uint64_u *)v23)), v3, v1, local_7c) != 0), 0)) {
                     sub_140dd6ae0(((struct s_1400f8e20_33 *)(*(uint64_u *)&local_7c[28])), *(uint64_u *)v23, *(uint32_u *)local_7c, local_80); return;
                 }
                 v22 = v22 + 1;
@@ -81,7 +81,7 @@ void sub_140dd6840(void *a1, uint64_t a2, uint64_t a3)
         v24 = v18 + ((uint64_t)a1 + 1040) + ((int64_t)(int32_t)v20 << 3);
         if (*(uint64_u *)v24 != 0) goto continue_b16;
         v25 = (struct class_14655f058 *)sub_144f97130(4128);
-        if (v25 == NULL) {
+        if (__builtin_expect(!!(v25 == NULL), 0)) {
             v26 = *(uint64_u *)v24;
             *(uint64_u *)v24 = v26 == 0 ? 0 : v26;
             if (-v26 != 0) goto continue_b16;
@@ -106,12 +106,12 @@ void sub_140dd6840(void *a1, uint64_t a2, uint64_t a3)
 
 int32_t sub_140dd6a60(struct s_140dd6a60_0 *a1, uint32_t a2, uint32_t a3, void *a4)
 {
-    uint32_t v1, v4, v5, v6, v9;
+    int32_t v1, v4, v5, v6, v9;
     uint64_t v2, v3, v8;
     bool v7;
 
     v1 = a1->f0x1018_32;
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 1)) {
         return 0;
     }
     v2 = 0;
@@ -119,7 +119,7 @@ int32_t sub_140dd6a60(struct s_140dd6a60_0 *a1, uint32_t a2, uint32_t a3, void *
     do {
         v4 = a2 << ((uint8_t)v2 & 0x1f);
         v5 = v4 & (uint32_t)v3;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 0)) {
             v6 = a1->f0x1018_32;
             v7 = (uint32_t)v3 == v6;
             a1->f0x1018_32 = v7 ? v4 | (uint32_t)v3 : v6;

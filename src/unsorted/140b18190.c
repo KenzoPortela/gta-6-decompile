@@ -12,7 +12,7 @@ int32_t sub_140b18190(struct s_140b18190_0 *a1, uint8_t a2, uint128_t a3)
     uint8_t v10, v14;
 
     v1 = a1->f0x1c0_16;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v2 = (uint32_t)v1 & 0xfffe;
         a1->f0x1c0_16 = v2;
         a1->f0x1b9_8 = 0;

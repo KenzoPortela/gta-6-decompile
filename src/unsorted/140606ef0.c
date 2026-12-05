@@ -10,10 +10,21 @@ void *sub_140606ef0(int32_t a1)
         if (a1 > -1898524235) {
             if (a1 > -1585450624) {
                 if (a1 > -1325699390) {
-                    if (a1 < -104281576) {
+                    if (!(a1 < -104281576)) {
+                        if (__builtin_expect(!!(a1 == -104281576), 0)) {
+                            return (void *)7;
+                        }
+                        if (a1 == -93947479) {
+                            return (void *)30;
+                        }
+                        if (__builtin_expect(!!(a1 == -77931126), 0)) {
+                            return (void *)51;
+                        }
+                        v1 = 0xffffffff;
+                    } else {
                         if (a1 < -708389735) {
                             if (a1 > -1056235292) {
-                                if (a1 == -1056235291) {
+                                if (__builtin_expect(!!(a1 == -1325699389), 0)) {
                                     return (void *)12;
                                 }
                                 if (a1 == -918105922) {
@@ -53,22 +64,11 @@ void *sub_140606ef0(int32_t a1)
                                 v1 = 0xffffffff;
                             }
                         } else {
-                            if (a1 == -708389735) {
+                            if (__builtin_expect(!!(a1 == -708389735), 1)) {
                                 return (void *)48;
                             }
                             v1 = 0xffffffff;
                         }
-                    } else {
-                        if (a1 == -104281576) {
-                            return (void *)7;
-                        }
-                        if (a1 == -93947479) {
-                            return (void *)30;
-                        }
-                        if (a1 == -77931126) {
-                            return (void *)51;
-                        }
-                        v1 = 0xffffffff;
                     }
                 } else if (a1 < -1340906539) {
                     if (a1 == -1585450623) {
@@ -136,7 +136,7 @@ void *sub_140606ef0(int32_t a1)
         }
     } else if (a1 > 519761070) {
         if (a1 < 1808584223) {
-            if (a1 > 580840258) {
+            if (__builtin_expect(!!(a1 > 580840258), 1)) {
                 if (a1 > 784864709) {
                     if (a1 > 1187582334) {
                         if (a1 > 1569476195) {
@@ -169,7 +169,7 @@ void *sub_140606ef0(int32_t a1)
                             }
                             v1 = 0xffffffff;
                         } else {
-                            if (a1 == 1187582335) {
+                            if (__builtin_expect(!!(a1 == 1187582335), 1)) {
                                 return (void *)24;
                             }
                             if (a1 == 1311434948) {
@@ -182,7 +182,7 @@ void *sub_140606ef0(int32_t a1)
                             if (a1 == 894525235) {
                                 return (void *)34;
                             }
-                            if (a1 == 952441136) {
+                            if (__builtin_expect(!!(a1 == 952441136), 0)) {
                                 return (void *)45;
                             }
                             if (a1 == 1042843726) {
@@ -202,7 +202,7 @@ void *sub_140606ef0(int32_t a1)
                         if (a1 == 1145550384) {
                             return (void *)43;
                         }
-                        if (a1 == 1068653970) {
+                        if (__builtin_expect(!!(a1 == 1068653970), 0)) {
                             return (void *)65;
                         }
                         if (a1 == 1095209106) {
@@ -220,7 +220,7 @@ void *sub_140606ef0(int32_t a1)
                     v1 = 0xffffffff;
                 }
             } else {
-                if (a1 == 534024042) {
+                if (__builtin_expect(!!(a1 == 534024042), 1)) {
                     return (void *)10;
                 }
                 if (a1 == 519761071) {
@@ -229,20 +229,20 @@ void *sub_140606ef0(int32_t a1)
                 v1 = 0xffffffff;
             }
         } else if (a1 > 1841648907) {
-            if (a1 < 2005013236) {
-                if (a1 == 1841648908) {
-                    return (void *)17;
-                }
-                if (a1 == 1848043031) {
-                    return (void *)38;
-                }
-                v1 = 0xffffffff;
-            } else {
+            if (!(a1 < 2005013236)) {
                 if (a1 == 2005013236) {
                     return (void *)41;
                 }
                 if (a1 == 2026476578) {
                     return (void *)11;
+                }
+                v1 = 0xffffffff;
+            } else {
+                if (a1 == 1841648908) {
+                    return (void *)17;
+                }
+                if (a1 == 1848043031) {
+                    return (void *)38;
                 }
                 v1 = 0xffffffff;
             }
@@ -263,7 +263,7 @@ void *sub_140606ef0(int32_t a1)
             if (a1 == 471979556) {
                 return (void *)52;
             }
-            if (a1 == 442262895) {
+            if (__builtin_expect(!!(a1 == 442262895), 1)) {
                 return (void *)25;
             }
             v1 = 0xffffffff;
@@ -288,7 +288,7 @@ void *sub_140606ef0(int32_t a1)
             v1 = 0xffffffff;
         }
     } else {
-        if (a1 == -1740812) {
+        if (__builtin_expect(!!(a1 == -1740812), 0)) {
             return (void *)18;
         }
         if (a1 == 6279728) {

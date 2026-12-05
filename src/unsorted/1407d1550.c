@@ -78,7 +78,7 @@ double sub_1407d1550(uint32_t a1, uint32_t a2)
 
 double sub_1407d1730(uint64_t a1, uint64_t a2)
 {
-    if ((uint32_t)a1 > 11) {
+    if (__builtin_expect(!!((uint32_t)a1 > 11), 0)) {
         return 0.0;
     }
     return *(double_u *)(g_1465f6880 + ((uint64_t)(uint32_t)(a1 + ((uint64_t)(uint32_t)(a2 * 3) << 2) - 12) << 3));

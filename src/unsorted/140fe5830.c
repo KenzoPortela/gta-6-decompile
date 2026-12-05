@@ -39,7 +39,7 @@ void sub_140fe5840(void)
 
     for (;;) {
         v1 = *(uint16_u *)&g_14958752a;
-        if (v1 != 0xffff) {
+        if (__builtin_expect(!!(v1 != 0xffff), 0)) {
             v2 = *(uint64_u *)&g_149587518 + v1 * *(uint32_u *)&g_149587524;
             v3 = *(uint32_u *)v2;
             *(uint128_t *)&local_f9[1] = *(uint128_u *)(v2 + 4);
@@ -145,7 +145,7 @@ void sub_140fe5840(void)
 
 void *sub_140fe5bc0(void)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_140fe5bc0_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

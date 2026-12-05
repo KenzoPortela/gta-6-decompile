@@ -8,7 +8,7 @@
 
 void sub_140fa12a0(uint64_t a1, struct s_140fa12a0_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
-    uint8_t v1, v2;
+    int8_t v1, v2;
     struct s_140fa12a0_33 *v3;
     struct s_140fa12a0_34 *v4;
     uint64_t v5;
@@ -34,7 +34,7 @@ void sub_140fa12a0(uint64_t a1, struct s_140fa12a0_1 *a2, uint64_t a3, uint64_t 
     v4 = (struct s_140fa12a0_34 *)local_30;
     v5 = local_28;
     v6 = v4->f0x0_32;
-    if ((v6 & 0x1e) > 9) {
+    if (__builtin_expect(!!((v6 & 0x1e) > 9), 0)) {
         if ((v6 >> 9) & 1) {
             sub_141a1bbd0(v4);
         } else {

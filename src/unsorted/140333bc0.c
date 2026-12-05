@@ -8,7 +8,7 @@ void *class_1463d2b50__vf2(struct class_1463d2b50 *self)
     void *v1;
 
     v1 = (void *)self->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return *(ptr_u *)v1;
     }
     return NULL;

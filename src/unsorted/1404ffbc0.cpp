@@ -32,7 +32,7 @@ void class_1465613d0::vf1()
     *(uint128_t *)(((char *)((void *)this)) + 48) = *(uint128_t *)(((char *)((void *)v1)) + 64);
     *(uint128_t *)(((char *)((void *)this)) + 64) = *(uint128_t *)(((char *)((void *)v1)) + 32);
     this->f0x14_8 = 1;
-    if ((v1->f0x52_8 & 4) != 0) {
+    if (__builtin_expect(!!((v1->f0x52_8 & 4) != 0), 0)) {
         this->f0x10_8 = this->f0x10_8 | 1;
     }
     return;

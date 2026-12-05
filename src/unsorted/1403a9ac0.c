@@ -36,7 +36,7 @@ void sub_1403a9ac0(void)
         } while (v2 < v3);
     }
     v8 = *(uint32_u *)&g_14a938ae0;
-    if (v8 <= 0) {
+    if (__builtin_expect(!!(v8 <= 0), 1)) {
         return;
     }
     v9 = (struct s_1403a9ac0_32 *)(uint64_t)(5546150736 - ((int64_t)v8 << 7));

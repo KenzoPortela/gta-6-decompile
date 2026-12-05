@@ -7,7 +7,7 @@
 
 void class_146625840::vf4(uint64_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2;
     uint32_t local_74;
     uint8_t local_70[16];

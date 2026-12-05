@@ -9,7 +9,7 @@ void *sub_1408e6580(struct s_1408e6580_0 *a1)
     if ((uint8_t)sub_1408e65d0(a1->f0x10_64) != 0) {
         return (void *)a1->f0x38_64;
     }
-    if ((uint8_t)sub_144ddb170(a1->f0x30_16) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144ddb170(a1->f0x30_16) != 0), 1)) {
         return (void *)a1->f0x38_64;
     }
     if ((uint8_t)sub_1408e65d0(a1->f0x28_64) == 0) {
@@ -24,7 +24,7 @@ int8_t sub_1408e65d0(struct s_1408e65d0_0 *a1)
 {
     uint8_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else if (a1->f0x1c_32 != 0) {
         v1 = 1;

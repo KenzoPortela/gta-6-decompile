@@ -7,7 +7,7 @@
 
 void class_1466508f0::vf15()
 {
-    if ((uint8_t)sub_1401781c0(this->f0x248_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1401781c0(this->f0x248_32) != 0), 0)) {
         sub_14547cd30(((struct s_1400016d0_33 *)(this->f0x10_64)));
         this->f0x248_8 = this->f0x248_8 & 0xfb;
     }

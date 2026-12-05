@@ -5,7 +5,7 @@
 uint64_t sub_140047b90(struct s_140047b90_0 *a1, uint64_t a2, void *a3, void *a4)
 {
     uint64_t v1, v3;
-    int32_t v2, v4;
+    uint32_t v2, v4;
 
     *(uint32_u *)a4 = 0;
     v1 = a2 >> 32;

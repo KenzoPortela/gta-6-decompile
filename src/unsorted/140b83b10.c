@@ -73,7 +73,7 @@ void sub_140b83bd0(struct s_140b83bd0_0 *a1, void *a2)
     struct s_140b83bd0_41 *v24;
     struct s_140b83bd0_43 *v26;
     struct s_140b83bd0_44 *v30;
-    int64_t v34, v36, v38, v39, v40;
+    uint64_t v34, v36, v38, v39, v40;
     uint64_t local_40;
 
     *(uint128_t *)a1->f0x20ec0_64 = *(uint128_t *)a2;

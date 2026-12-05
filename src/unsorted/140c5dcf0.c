@@ -41,7 +41,7 @@ int32_t sub_140c5dd80(struct s_140c5dd80_0 *a1)
 {
     uint64_t v1, v2, v3;
 
-    if ((a1->f0xa0_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0xa0_8 & 1) != 0), 1)) {
         return 0;
     }
     if ((uint8_t)sub_140c5de00() == 0) {
@@ -151,7 +151,7 @@ uint64_t sub_140c5de90(struct s_140c5de90_0 *a1)
         v15 = (void *)(a1->f0x5730_64 + ((uint64_t)(v14 % v13) << 3));
         v16 = *(ptr_u *)v15;
         if (v16 == NULL) goto continue_b24;
-        if (v14 != v16->f0x0_32) {
+        if (__builtin_expect(!!(v14 != v16->f0x0_32), 0)) {
             for (;;) {
                 v17 = (struct s_140c5de90_33 *)v16->f0x8_64;
                 if (v17 == NULL) goto continue_b24;
@@ -244,7 +244,7 @@ void sub_140c5dfe0(struct s_140c5dfe0_0 *a1)
         v15 = (void *)(a1->f0x5700_64 + ((uint64_t)(v14 % v13) << 3));
         v16 = *(ptr_u *)v15;
         if (v16 == NULL) goto continue_b24;
-        if (v14 != v16->f0x0_32) {
+        if (__builtin_expect(!!(v14 != v16->f0x0_32), 0)) {
             for (;;) {
                 v17 = (struct s_140c5dfe0_33 *)v16->f0x10_64;
                 if (v17 == NULL) goto continue_b24;

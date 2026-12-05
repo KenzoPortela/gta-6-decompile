@@ -20,7 +20,7 @@ void class_146535930__vf39(uint64_t a1, struct s_140a5a270_1 *a2, uint64_t a3, v
     v3 = ((uint64_t)a2 & 0xffffffffffffff00) | a7;
     v4 = *(uint128_t *)a5;
     v5 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v2 << 4);
-    if (*(uint16_u *)(v5 + 8) != (uint16_t)(v2 >> 16)) {
+    if (__builtin_expect(!!(*(uint16_u *)(v5 + 8) != (uint16_t)(v2 >> 16)), 0)) {
         v6 = NULL;
     } else {
         v6 = *(ptr_u *)v5;
@@ -38,7 +38,7 @@ uint64_t sub_140a5a230(struct s_140a5a230_0 *a1, uint32_t a2)
     uint8_t v2;
 
     v1 = a2;
-    if (a1 == NULL || (uint8_t)a2 != 0) {
+    if (__builtin_expect(!!(a1 == NULL || (uint8_t)a2 != 0), 0)) {
         return v1;
     }
     v2 = a1->f0x155_8 - 8;

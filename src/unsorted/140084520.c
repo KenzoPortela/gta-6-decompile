@@ -32,7 +32,7 @@ void sub_140084520(struct s_140084520_0 *a1, void *a2, uint64_t a3, struct s_140
     uint128_t local_58;
 
     v1 = a5;
-    if ((uint8_t)sub_140084700(a3) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140084700(a3) != 0), 0)) {
         v2 = *(uint128_t *)((void *)a1 + 112);
         v3 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v2, v2, 4, 12, 5, 13, 6, 14, 7, 15), 16));
         v4 = *(v256_u *)((void *)a1 + 64);
@@ -46,9 +46,9 @@ void sub_140084520(struct s_140084520_0 *a1, void *a2, uint64_t a3, struct s_140
         if ((int32_t)a3 < 0) {
             sub_140084730(a4); return;
         }
-        if (a1->f0x30_8 == 3) {
+        if (__builtin_expect(!!(a1->f0x30_8 == 3), 1)) {
             sub_144efb3d0(a1, a4);
-            if ((a3 >> 45) & 1) {
+            if (__builtin_expect(!!((a3 >> 45) & 1), 0)) {
                 v6 = *(uint128_t *)a2;
                 local_88 = *(uint128_t *)((void *)a1 + 112);
                 sub_144dc3790(&local_88, &local_68);
@@ -112,7 +112,7 @@ uint128_t sub_140084790(void *a1, uint32_t a2)
 {
     uint128_t v1;
 
-    if ((a2 >> 20) & 1) {
+    if (__builtin_expect(!!((a2 >> 20) & 1), 1)) {
         v1 = 0x3f80000000000000;
     } else if ((a2 >> 21) & 1) {
         v1 = u128(0x8000000080000000, 0xbf80000080000000);

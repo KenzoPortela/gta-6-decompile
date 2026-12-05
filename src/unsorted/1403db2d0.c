@@ -15,7 +15,7 @@ int8_t sub_1403db2e0(uint32_t a1, uint8_t a2)
     if (a1 == 4) {
         return v1;
     }
-    if ((a2 & 0x10) == 0) {
+    if (__builtin_expect(!!((a2 & 0x10) == 0), 0)) {
         if (a1 == 1) {
             return v1;
         }

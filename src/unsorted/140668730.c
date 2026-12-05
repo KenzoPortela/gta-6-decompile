@@ -17,7 +17,7 @@ void sub_140668730(void)
     v1 = *(uint32_u *)&g_14abbef44;
     if (*(uint32_u *)&g_14a9515a8 != v1) {
         *(uint32_u *)&g_14a9515a8 = v1;
-        if ((uint8_t)sub_1406687c0() != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1406687c0() != 0), 0)) {
             *(uint8_t *)&g_14a9515b0 = 1;
             v2 = *(uint32_u *)&g_147ed5f70;
             v3 = *(uint8_t *)&g_14a951649;

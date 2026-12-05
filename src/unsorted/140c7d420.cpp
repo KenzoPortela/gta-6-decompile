@@ -24,7 +24,7 @@ void sub_140c7d420(struct s_140c7d420_0 *a1, uint128_t a2, struct s_140c7d420_2 
 {
     void *v1;
     float v2, v7;
-    uint32_t v3;
+    int32_t v3;
     struct s_140c7d420_32 *v4, *v5, *v6;
 
     v1 = (void *)a7;
@@ -45,7 +45,7 @@ void sub_140c7d420(struct s_140c7d420_0 *a1, uint128_t a2, struct s_140c7d420_2 
     v6 = (struct s_140c7d420_32 *)a1->f0x780_64;
     v6->f0x3c_f32 = v2;
     *(uint128_t *)(((char *)((void *)v6)) + 32) = *(uint128_t *)a3;
-    if ((~a1->f0x5c5_8 & 6) == 0) {
+    if (__builtin_expect(!!((~a1->f0x5c5_8 & 6) == 0), 0)) {
         *(float_u *)(a1->f0x780_64 + 40) = f32_min_x86(a3->f0x8_f32, 0.25f);
     }
     if (a4 >= 0.0f) {
@@ -88,7 +88,7 @@ float sub_140c7d610(struct class_1466dfd90 *a1, uint32_t a2, float a3)
     uint32_t v3;
 
     v1 = (void *)sub_14528f110(a1, a2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = VCALL(v1, 4)(v1);
         v3 = as_u32(as_f32((uint32_t)v2) * a3);
     } else {
@@ -148,7 +148,7 @@ float class_1466dfd90::vf34(float a2)
         return 0.0f;
     }
     v1 = this->f0xe0_32;
-    if (v1 != 3 && v1 != 1) {
+    if (__builtin_expect(!!(v1 != 3 && v1 != 1), 0)) {
         if (v1 != 2) {
             return 0.0f;
         }

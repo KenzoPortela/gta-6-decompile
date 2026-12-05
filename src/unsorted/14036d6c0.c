@@ -4,8 +4,8 @@
 
 uint64_t sub_14036d6c0(uint8_t a1)
 {
-    uint8_t v1, v2, v3, v4, v5, v6;
-    uint32_t v7;
+    int8_t v1, v2, v3, v4, v5, v6;
+    int32_t v7;
 
     v1 = *(uint8_t *)&g_1469cc698;
     if (v1 == 255) {
@@ -32,7 +32,7 @@ uint64_t sub_14036d6c0(uint8_t a1)
         return *(uint64_u *)(*(uint64_u *)&g_147c22948 + ((uint64_t)v6 << 3));
     }
     v7 = (uint32_t)a1 - 2;
-    if (v7 > 3) {
+    if (__builtin_expect(!!(v7 > 3), 0)) {
         return 0;
     }
     switch ((uint64_t)v7) {

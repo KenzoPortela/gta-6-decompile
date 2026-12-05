@@ -9,7 +9,7 @@ int8_t sub_1400fc120(struct s_1400fc120_0 *a1)
     bool v8;
     uint64_t v9;
 
-    if (*(uint32_u *)&g_149ab8174 == *(uint32_u *)&g_149ab8178) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149ab8174 == *(uint32_u *)&g_149ab8178), 0)) {
         v1 = 0;
     } else {
         do {

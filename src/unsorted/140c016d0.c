@@ -71,7 +71,7 @@ void sub_140c017e0(void *a1, uint32_t a2, void *a3)
 
 uint64_t sub_140c01800(struct s_140c01800_0 *a1)
 {
-    if ((uint32_t)strncmp(a1, "growbuffer:", 11) != 0) {
+    if (__builtin_expect(!!((uint32_t)strncmp(a1, "growbuffer:", 11) != 0), 0)) {
         return 0xffffffffffffffff;
     }
     return sub_140c01850((void *)a1 + ((uint64_t)(a1->f0xc_8 == 120) << 1) + 11);
@@ -83,7 +83,7 @@ void *sub_140c01850(void *a1)
     void *v3;
 
     v1 = sub_140c018a0((uint32_t)*(int8_t *)a1);
-    if ((uint32_t)v1 != -1) {
+    if (__builtin_expect(!!((uint32_t)v1 != -1), 1)) {
         v2 = 0;
         v3 = a1 + 1;
         for (;;) {
@@ -103,8 +103,8 @@ int32_t sub_140c018a0(uint64_t a1)
     uint32_t v1, v2;
 
     v1 = a1 - 48;
-    if (v1 > 9) {
-        if ((uint32_t)(a1 - 97) < 6) {
+    if (__builtin_expect(!!(v1 > 9), 0)) {
+        if (__builtin_expect(!!((uint32_t)(a1 - 97) < 6), 0)) {
             return (uint32_t)a1 - 87;
         }
         v2 = (uint32_t)(a1 - 65) < 6 ? (uint32_t)a1 - 55 : 0xffffffff;

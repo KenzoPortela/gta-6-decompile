@@ -16,7 +16,7 @@ int32_t class_1464779d0::vf6(struct s_14002dec0_36 *a2)
     struct s_140be73f0_0 *v1;
     uint32_t v2;
 
-    if (sub_144f96a30(a2->f0x80_64) == 0) {
+    if (__builtin_expect(!!(sub_144f96a30(a2->f0x80_64) == 0), 1)) {
         return 0;
     }
     v1 = (struct s_140be73f0_0 *)this->vt->vf4(this, a2);
@@ -50,11 +50,11 @@ uint64_t class_1464779d0::vf4(struct s_14002dec0_36 *a2)
     struct s_140be7190_37 *v19, *v22;
 
     v1 = (struct s_140be7190_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     v2 = (struct s_140be7190_33 *)v1->f0x18_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = (struct s_140be7190_35 *)v1->f0x10_64;
         if (v3 == NULL) {
             return 0;
@@ -102,9 +102,9 @@ uint64_t class_1464779d0::vf4(struct s_14002dec0_36 *a2)
 break_b19:
     v13 = ((char *)(v8)) + ((uint64_t)this->f0x48_32 << 3);
     v14 = *(uint32_u *)(((char *)(v13)) + 36);
-    if (v14 != 0) {
+    if (__builtin_expect(!!(v14 != 0), 0)) {
         v15 = (struct s_140be7190_33 *)v1->f0x18_64;
-        if (v15 != NULL) {
+        if (__builtin_expect(!!(v15 != NULL), 0)) {
             if ((uint8_t)VCALL(v15, 0)(v15, 0x299c2d7b)   != 0) {
                 v16 = (struct s_140be7190_38 *)v15->f0x8_64;
                 if ((uint8_t)VCALL(v16, 5)(v16, 0xc6d2b81e)   != 0) {
@@ -121,7 +121,7 @@ break_b19:
                 v19 = (struct s_140be7190_37 *)v18->f0x8_64;
                 if ((uint8_t)VCALL(v19, 5)(v19, 0xc6d2b81e)   != 0) {
                     v17 = (void *)sub_140be7460(v19->f0xbc_32, ((void *)(v19->f0xc0_64)), v14);
-                    if (v17 != NULL && v17 != this) {
+                    if (__builtin_expect(!!(v17 != NULL && v17 != this), 1)) {
                         return VCALL(v17, 4)(v17, a2);
                     }
                 }
@@ -181,7 +181,7 @@ int8_t sub_140be73f0(struct s_140be73f0_0 *a1)
     }
     local_c = 0x648b44ee;
     v4 = (struct s_140be73f0_33 *)VCALL(a1, 17)(a1, &local_c);
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         v5 = 0;
     } else {
         v5 = v4->f0x60_8;

@@ -26,7 +26,7 @@ uint64_t sub_140faf700(uint32_t a1)
         }
         v5 = v3;
     } while (v5 > 0);
-    if ((uint64_t)v4 != (uint64_t)v2 + (uint64_t)v1 * 172 && *(uint32_u *)v4 == a1) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v2 + (uint64_t)v1 * 172 && *(uint32_u *)v4 == a1), 0)) {
         return (uint64_t)v4 + 4;
     }
     return 0;

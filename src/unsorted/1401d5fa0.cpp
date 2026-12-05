@@ -164,7 +164,7 @@ void sub_1401d6230(struct s_1401d6230_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
             if ((v5->f0x0_32 ^ v4) > 255) goto continue_1401d6286;
             v7 = v5->f0x4_32;
             if (((v7 ^ v1) & 0x7fffffff) != 0) goto continue_1401d6286;
-            if (v7 < 0) {
+            if (__builtin_expect(!!(v7 < 0), 0)) {
                 v8 = (struct s_1452e2b10_0 *)v5->f0x10_64;
                 if (v8 == NULL) {
                     v9 = v7;

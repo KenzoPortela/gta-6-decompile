@@ -9,7 +9,7 @@ uint128_t sub_1404b4540(struct s_1404b4540_0 *a1, uint32_t a2)
     uint128_t v3;
     uint64_t v4, v5, v7;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return 0xbf800000;
     }
     if ((int32_t)a2 < 0 || a1->f0x24_32 <= a2) {

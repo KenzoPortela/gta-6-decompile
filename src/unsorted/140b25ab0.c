@@ -22,7 +22,7 @@ void sub_140b25ab0(struct s_140b25ab0_0 *a1, struct s_140b25ab0_1 *a2)
         a1->f0x10_32 = a1->f0x10_32 + 1;
         v2 = (struct s_140b25ab0_0 *)v1->f0x1d0_64;
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0x10_32;
         v2->f0x10_32 = v3 - 1;
         if (v3 == 1) {

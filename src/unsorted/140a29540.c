@@ -11,7 +11,7 @@ void sub_140a29540(void *a1, void *a2)
     v3 = NULL;
     for (;;) {
         v2 = *(ptr_u *)v2;
-        if (((v2 != NULL) & (v2 != a2)) != 0) {
+        if (__builtin_expect(!!(((v2 != NULL) & (v2 != a2)) != 0), 0)) {
             v3 = v2;
         } else {
             break;

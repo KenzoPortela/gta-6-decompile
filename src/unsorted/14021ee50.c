@@ -19,7 +19,7 @@ int8_t sub_14021ee50(void *a1, uint32_t a2)
     if (1e-6f >= f32_max_x86(as_f32(as_u32(v3) ^ 0x80000000), v3)) {
         return 0;
     }
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 0)) {
         return 1;
     }
     v4 = v_fmul32x4(v2, v2);

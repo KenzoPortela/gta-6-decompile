@@ -6,7 +6,7 @@
 
 void sub_140e14280(void *a1, struct s_140e14280_1 *a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint128_t local_48;
     uint128_t local_38;
 

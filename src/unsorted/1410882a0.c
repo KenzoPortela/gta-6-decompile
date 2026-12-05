@@ -5,7 +5,7 @@
 
 void sub_1410882a0(uint8_t a1, uint32_t a2)
 {
-    if (a1 != 255) {
+    if (__builtin_expect(!!(a1 != 255), 0)) {
         sub_1410882d0((uint64_t)a1 * 752 + 0x149e74e90, a2, *(uint8_t *)&g_149e8c690); return;
     }
     return;

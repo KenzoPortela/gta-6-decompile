@@ -16,7 +16,7 @@ float sub_1407df2a0(struct s_1407df2a0_0 *a1, struct s_1407df300_0 *a2, uint128_
         return as_f32((uint32_t)v1);
     }
     v2 = a1->f0x19ad4_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return as_f32((uint32_t)v1);
     }
     v3 = (void *)a1->f0x19ad8_64;
@@ -47,7 +47,7 @@ float sub_1407df300(struct s_1407df300_0 *a1, uint128_t a2)
     } else {
         v7 = as_f32((uint32_t)-(int32_t)(v1 <= as_f32((uint32_t)a2)) & 0x3f800000);
     }
-    if (v5 != 0.0f) {
+    if (__builtin_expect(!!(v5 != 0.0f), 0)) {
         v8 = (as_f32((uint32_t)a2) - v2) / v5;
         v9 = as_f32((uint32_t)v_select32x4(insert128(a2, (uint32_t)-(int32_t)(v8 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), insert128(0x3f800000, as_u32(1.0f - f32_min_x86(1.0f, v8)), 0, 32)));
     } else {

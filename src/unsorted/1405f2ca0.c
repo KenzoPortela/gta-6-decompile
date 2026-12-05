@@ -5,13 +5,13 @@
 
 void *sub_1405f2ca0(struct s_1405f2ca0_0 *a1, uint32_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v5;
     uint16_t v3;
     void *v4;
 
     v1 = a1->f0x14_32;
-    if (((v1 != 0) & (v1 == a2)) != 0) {
+    if (__builtin_expect(!!(((v1 != 0) & (v1 == a2)) != 0), 1)) {
         return (void *)(((uint64_t)v1 & 0xffffffffffffff00) | 1);
     }
     v2 = a1->f0x18_64;

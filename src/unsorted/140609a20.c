@@ -26,7 +26,7 @@ uint64_t sub_140609a20(struct s_140609c80_0 *a1, struct s_140609a20_1 *a2, uint8
     uint8_t local_58[8];
     uint8_t local_4c[12];
 
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 0)) {
         v1 = (struct s_140609a20_32 *)sub_140609d00(a2, a1);
         if (v1->f0x0_32 != 0) {
             v2 = v1->f0x4_32;
@@ -54,7 +54,7 @@ uint64_t sub_140609a20(struct s_140609c80_0 *a1, struct s_140609a20_1 *a2, uint8
                 v5 = sub_140609bc0(a1, *(uint32_u *)(v8 + 8));
                 if ((uint8_t)v5 == 0) goto continue_b16;
                 v9 = (uint8_t)sub_140609c10(*(uint32_u *)v8);
-                if (*(uint8_t *)(v8 + 4) != 1) {
+                if (__builtin_expect(!!(*(uint8_t *)(v8 + 4) != 1), 0)) {
                     v5 = v9;
                     v2 = ~(uint32_t)v9 & v2;
                     v4 = v4 | v9;
@@ -69,7 +69,7 @@ uint64_t sub_140609a20(struct s_140609c80_0 *a1, struct s_140609a20_1 *a2, uint8
             continue_b16:
                 v7 = v7 + 12;
             } while ((uint64_t)((uint32_t)v3 << 2) * 3 != v7);
-            if (a3 != 0) {
+            if (__builtin_expect(!!(a3 != 0), 0)) {
                 v2 = v2 | 0x80;
             } else if (v4 != 0) {
                 v10 = v2 & 0xffffff7f;
@@ -142,13 +142,13 @@ int8_t sub_140609c10(int32_t a1)
     uint8_t v1;
 
     if (a1 >= 39362290) {
-        if (a1 == 39362290) {
+        if (__builtin_expect(!!(a1 == 39362290), 0)) {
             return 2;
         }
         if (a1 == 1697918470) {
             v1 = 1;
         } else {
-            if (a1 != 1961370149) {
+            if (__builtin_expect(!!(a1 != 1961370149), 0)) {
                 return (a1 == -46293627) << 7;
             }
             v1 = 8;
@@ -186,7 +186,7 @@ void *sub_140609c80(struct s_140609c80_0 *a1, struct s_140609c80_1 *a2)
 
     a1->f0x59_8 = 1;
     v1 = a1->f0x2c_32;
-    if (v1 == a1->f0x28_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x28_32), 0)) {
         sub_141fe5960((void *)a1 + 40, (v1 > 1 ? v1 >> 1 : 1) + v1);
         v2 = a1->f0x2c_32;
     } else {

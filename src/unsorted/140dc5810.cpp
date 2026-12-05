@@ -55,7 +55,7 @@ void sub_140dc58a0(struct class_146306b10 *a1, void *a2, void *a3)
         v4 = 0;
     }
     v5 = a1->f0xc_f32;
-    if (v5 != 0.0f) {
+    if (__builtin_expect(!!(v5 != 0.0f), 0)) {
         v6 = *(uint64_u *)&g_14a92da40;
         v7 = ((struct s_14000b830_32 *)(*(ptr_u *)&g_146b16378));
         local_78 = *(uint128_t *)a3;

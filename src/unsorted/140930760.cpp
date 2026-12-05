@@ -26,7 +26,7 @@ int32_t sub_140930770(struct s_140930770_0 *a1, uint64_t a2, uint64_t a3)
 
     v1 = (struct s_140930770_32 *)a1->f0x0_64;
     v2 = v1->f0x0_32;
-    if (v2 > 0) {
+    if (__builtin_expect(!!(v2 > 0), 0)) {
         v3 = 0;
         v4 = v2;
         for (;;) {
@@ -46,7 +46,7 @@ int32_t sub_140930770(struct s_140930770_0 *a1, uint64_t a2, uint64_t a3)
         }
     }
     v10 = v1->f0x8_64;
-    if (v10 != 0) {
+    if (__builtin_expect(!!(v10 != 0), 0)) {
         sub_144d9c130(v10);
         v1 = (struct s_140930770_32 *)a1->f0x0_64;
     }

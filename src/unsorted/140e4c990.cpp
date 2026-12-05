@@ -12,7 +12,7 @@ void class_1461fa540::vf10(void *a2)
     struct class_1461fc7d0 *v1;
     uint16_t v2;
     int32_t v3, v4, v7, v14, v15, v19, v22, v24, v26, v28, v29, v30, v33;
-    uint32_t v5, v6, v8, v9, v13, v16, v17, v18, v20, v23, v25, v34, v35, v36;
+    int32_t v5, v6, v8, v9, v13, v16, v17, v18, v20, v23, v25, v34, v35, v36;
     uint64_t v10, v11, v12, v21, v27, v31, v32;
     void *v37;
 
@@ -20,13 +20,13 @@ void class_1461fa540::vf10(void *a2)
     v1->vt->vf4(v1);
     v2 = this->f0x30_16;
     if (v2 != 0) {
-        if (this->f0x40_8 != 1) {
+        if (__builtin_expect(!!(this->f0x40_8 != 1), 0)) {
             v3 = v1->f0xac_32;
-            if (v3 <= 31) {
+            if (__builtin_expect(!!(v3 <= 31), 0)) {
                 v4 = v3;
                 v5 = 0;
                 do {
-                    if (v4 > 31) {
+                    if (__builtin_expect(!!(v4 > 31), 0)) {
                         v4 = 32;
                     } else {
                         v6 = v1->f0xa4_32;
@@ -50,8 +50,8 @@ void class_1461fa540::vf10(void *a2)
                 v14 = v10 + 1;
                 v11 = (uint64_t)(uint32_t)v11 * 0x5cdcfaa7 + (v11 >> 32);
                 v15 = f32_to_i32_trunc((float)v14 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v11 & 0x7fff));
-                if (v15 == 0) {
-                    if ((uint32_t)v10 == 32) {
+                if (__builtin_expect(!!(v15 == 0), 0)) {
+                    if (__builtin_expect(!!((uint32_t)v10 == 32), 1)) {
                         v10 = 32;
                     } else {
                         *(uint32_u *)(((char *)((void *)v1)) + ((int64_t)(int32_t)v1->f0xa8_32 << 2) + 36) = v13;
@@ -191,7 +191,7 @@ void sub_140e4ccc0(struct class_1461fa540 *a1, struct s_140e4ccc0_1 *a2)
     v15 = a2->f0xa4_32;
     v16 = v15 != 0 ? v15 - 1 : 31;
     a2->f0xa4_32 = v16;
-    if (v6 > 32) {
+    if (__builtin_expect(!!(v6 > 32), 0)) {
         v17 = a2->f0x20_32;
     } else {
         v18 = v16 != 31 ? v16 + 1 : 0;

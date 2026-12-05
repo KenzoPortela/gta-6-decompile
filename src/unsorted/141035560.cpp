@@ -32,11 +32,11 @@ uint64_t sub_1410355a0(void)
 {
     struct class_146401e50 *v1;
 
-    if (sub_141035750(((struct s_141035750_0 *)(&g_14875f198))) == 0) {
+    if (__builtin_expect(!!(sub_141035750(((struct s_141035750_0 *)(&g_14875f198))) == 0), 1)) {
         return 0;
     }
     v1 = (struct class_146401e50 *)sub_144e96700(((struct s_141035750_0 *)(&g_14875f198)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct class_146401e50 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 928, 16);
         if (v1 == NULL) {
             return 0;

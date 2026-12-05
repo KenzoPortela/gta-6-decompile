@@ -5,14 +5,14 @@
 
 int32_t sub_140637c00(struct s_140637c40_0 *a1, uint8_t a2)
 {
-    uint64_t v1, v2;
+    int64_t v1, v2;
     uint32_t v3;
 
     v1 = a2;
     v2 = (uint64_t)a1 + (v1 << 2) + 0x3988;
     v3 = *(uint32_u *)v2;
     *(uint32_u *)v2 = v3 - 1;
-    if (v3 == 1) {
+    if (__builtin_expect(!!(v3 == 1), 0)) {
         v1 = sub_140637c40(a1);
         if ((uint8_t)v1 != 2) {
             return sub_145350d10(a1, (uint8_t)v1);
@@ -23,7 +23,7 @@ int32_t sub_140637c00(struct s_140637c40_0 *a1, uint8_t a2)
 
 int32_t sub_140637c40(struct s_140637c40_0 *a1)
 {
-    uint32_t v1, v2, v3;
+    int32_t v1, v2, v3;
 
     v1 = a1->f0x3990_32;
     if (v1 == 2) {

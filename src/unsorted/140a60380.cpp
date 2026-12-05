@@ -33,7 +33,7 @@ int32_t sub_140a603c0(struct s_140c17fb0_0 *a1, struct s_140a603c0_1 *a2)
     v1 = sub_140c17fb0(a1);
     if (a2 != NULL) {
         v2 = (struct s_140a603c0_32 *)a2->f0x1e0_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             v3 = v2->f0x5c0_32;
             if (v3 != -1) {
                 v1 = v3 > (int32_t)v1 ? (uint32_t)v3 : (uint32_t)v1;
@@ -57,7 +57,7 @@ uint64_t sub_140a60400(struct class_1463c04f0 *a1)
     if (v1 != NULL) {
         v2 = v1->f0x4_16;
         a1->f0x100_16 = v2;
-        if (((uint8_t)v2 & 2) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v2 & 2) != 0), 0)) {
             sub_141303c80(a1, 1);
         }
         v3 = (v1->f0x6_8 >> 1) & 8;

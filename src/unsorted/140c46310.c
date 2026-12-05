@@ -6,7 +6,7 @@
 int8_t sub_140c46310(void *a1, uint32_t a2, uint32_t a3, void *a4)
 {
     uint16_t v1, v5;
-    uint32_t v2, v6, v12, v13, v15, v16;
+    int32_t v2, v6, v12, v13, v15, v16;
     uint64_t v3;
     struct s_140c46310_32 *v4;
     bool v7, v14;

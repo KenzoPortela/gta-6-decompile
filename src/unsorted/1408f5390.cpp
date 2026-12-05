@@ -42,7 +42,7 @@ int32_t sub_1408f5390(struct s_1408f5390_0 *a1, void *a2, struct s_1408f5390_2 *
     struct s_1408f5b50_2 *v18;
     struct s_1408f5390_32 *v22;
     uint32_t v23, v36;
-    uint16_t v24, v28, v30, v34;
+    int16_t v24, v28, v30, v34;
     uint8_t local_1978[16];
     uint8_t local_1968[6312];
     uint8_t local_c0[33];
@@ -68,7 +68,7 @@ int32_t sub_1408f5390(struct s_1408f5390_0 *a1, void *a2, struct s_1408f5390_2 *
     local_40 = rbx;
     __chkstk();
     local_58 = xmm6;
-    if (a1->f0x48f_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x48f_8 == 1), 0)) {
         v1 = a4->f0x48_64;
         v2 = a1->f0x450_64;
         v3 = a1->f0x458_64;
@@ -127,7 +127,7 @@ int32_t sub_1408f5390(struct s_1408f5390_0 *a1, void *a2, struct s_1408f5390_2 *
         v5 = (v5 & 0xffffffffffffff00) | ((uint8_t)v5 | (uint8_t)sub_1408f5970(((struct s_1400d0610_32 *)(((char *)((void *)a1)) + 1184)), a2, ((struct s_14087fda0_41 *)(a3)), a4));
         return (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & 1);
     case 5:
-        if (a3->f0x142_8 == 1) {
+        if (__builtin_expect(!!(a3->f0x142_8 == 1), 0)) {
             v20 = (uint128_t)as_u32(a3->f0x2c_f32 - a1->f0x488_f32);
             v21 = v_fmax_x86_32x4(v_shuffle32x4(v20, v20, 0, 0, 0, 0), 0);
         } else {
@@ -137,7 +137,7 @@ int32_t sub_1408f5390(struct s_1408f5390_0 *a1, void *a2, struct s_1408f5390_2 *
         if (v22 == NULL) {
             v22 = (struct s_1408f5390_32 *)a1->f0x10_64;
         }
-        if (a1->f0x8_32 == 0 && (int32_t)v22->f0x0_32 >= 2) {
+        if (__builtin_expect(!!(a1->f0x8_32 == 0 && (int32_t)v22->f0x0_32 >= 2), 0)) {
             *(ptr_u *)&local_88[40] = a3;
             v23 = v22->f0x10_16;
             *(ptr_u *)&local_88[24] = a2;
@@ -372,7 +372,7 @@ int8_t sub_1408f5b50(void *a1, struct s_1408f5b50_1 *a2, struct s_1408f5b50_2 *a
         if (a2->f0x490_8 == 1) {
             v11 = a2->f0x460_64;
             v12 = a2->f0x468_64;
-            if (v11 != 0) {
+            if (__builtin_expect(!!(v11 != 0), 0)) {
                 v13 = ((fn_t)v12)(v11, local_130, a4, (uint32_t)v8, v10);
             } else {
                 v13 = ((fn_t)v12)(local_130, a4, (uint32_t)v8, v10);

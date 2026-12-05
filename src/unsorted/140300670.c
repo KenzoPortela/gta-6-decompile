@@ -10,7 +10,7 @@ void sub_140300670(struct s_140300670_0 *a1)
     struct s_140300670_32 *v3;
 
     v1 = a1->f0x34_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = a1->f0x10_64;
     } else {
         v3 = *(ptr_u *)(a1->f0x38_64 + ((uint64_t)(v1 - 1) << 3));

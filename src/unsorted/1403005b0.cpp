@@ -14,7 +14,7 @@ void class_1461867f0::sub_1403005b0(struct s_1402b5780_2 *a2)
 {
     uint16_t v1;
 
-    if ((uint8_t)sub_140698270(((struct s_140698270_0 *)(*(uint64_u *)&g_1499aad30))) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140698270(((struct s_140698270_0 *)(*(uint64_u *)&g_1499aad30))) != 0), 0)) {
         sub_144f4b5f0(((struct class_146186550 *)(this)), this->f0x5d4_32);
         sub_1402b5780(((struct class_146186550 *)(this)), this->f0x5d4_32, a2); return;
     }
@@ -34,7 +34,7 @@ void sub_140300630(void)
     struct s_140300630_32 *v1;
 
     v1 = ((struct s_140300630_32 *)(*(ptr_u *)&g_1499aad40));
-    if ((v1->f0x6f8_8 & 1) == 0) {
+    if (__builtin_expect(!!((v1->f0x6f8_8 & 1) == 0), 0)) {
         return;
     }
     sub_1402b5780(((struct class_146186550 *)(v1)), v1->f0x5d8_32, 0); return;

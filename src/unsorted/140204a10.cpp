@@ -89,7 +89,7 @@ void sub_140204b70(struct class_146676580 *a1, struct s_140204b70_1 *a2)
         a2->f0x10_32 = a2->f0x10_32 + 1;
         v1 = (struct s_140204b70_1 *)a1->f0x40_64;
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x10_32;
         v1->f0x10_32 = v2 - 1;
         if (v2 == 1) {

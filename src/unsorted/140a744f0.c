@@ -135,7 +135,7 @@ int16_t sub_140a74760(struct s_140a74760_0 *a1, void *a2)
     v9 = movemask64x2(v_sext32to64x2((uint64_t)v_sgt32x4(v8, u128(0x800000008, 0x800000008))));
     v10 = (uint8_t)v9 | a1->f0x1_8 | ((uint8_t)v9 >> 1);
     v11 = ((uint64_t)v9 & 0xffffffffffffff00) | v10;
-    if ((v10 & 1) == 0) {
+    if (__builtin_expect(!!((v10 & 1) == 0), 1)) {
         v12 = a1->f0x34_f32;
         if (f32_lessgreater(as_f32((uint32_t)v7), as_f32((uint32_t)v5)) || f32_unordered(as_f32((uint32_t)v7), as_f32((uint32_t)v5))) {
             a1->f0x0_8 = 1;

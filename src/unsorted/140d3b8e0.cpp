@@ -40,7 +40,7 @@ uint64_t sub_140d3b910(void *a1, void *a2)
     struct s_140d3b910_32 *v1;
 
     v1 = (struct s_140d3b910_32 *)VCALL(a1, 19)(a1, a2, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return VCALL(a2, 2)(a2);
     }
     return v1->f0x10_32;

@@ -17,7 +17,7 @@ int8_t sub_14027a020(void *a1, uint16_t a2)
     uint8_t v1;
     uint64_t v2;
 
-    if (a2 > 767) {
+    if (__builtin_expect(!!(a2 > 767), 0)) {
         v1 = 0;
     } else {
         v2 = a2;

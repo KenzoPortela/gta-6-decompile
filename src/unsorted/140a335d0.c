@@ -7,7 +7,7 @@
 
 uint64_t sub_140a335d0(uint32_t a1)
 {
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return sub_140a335f0(0);
     }
     if (a1 != 1) {

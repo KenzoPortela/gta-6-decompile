@@ -25,7 +25,7 @@ void *class_146319dd0::vf23(void *a2)
     uint32_t v2;
 
     v1 = (struct s_140c65990_32 *)this->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0xffffffff;
     } else {
         v2 = v1->f0x18_32;
@@ -69,7 +69,7 @@ void sub_140c65a70(uint64_t a1, void *a2, void *a3, void *a4, uint64_t a5)
     uint8_t v2, v3, v4, v5;
 
     v1 = (void *)a5;
-    if ((uint8_t)a1 != 0) {
+    if (__builtin_expect(!!((uint8_t)a1 != 0), 0)) {
         v2 = ((uint8_t)a1 >> 3) & 1;
         v3 = ((uint8_t)a1 >> 4) & 1;
         v4 = ((uint8_t)a1 >> 2) & 1;

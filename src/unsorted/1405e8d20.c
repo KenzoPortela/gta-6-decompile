@@ -14,7 +14,7 @@ void *sub_1405e8d20(void *a1)
 
     v1 = *(ptr_u *)&g_149e38478;
     v2 = *(uint32_u *)&g_149e38474;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = *(uint128_t *)a1;
         v4 = (uint64_t)v2 << 3;
         v5 = v1;

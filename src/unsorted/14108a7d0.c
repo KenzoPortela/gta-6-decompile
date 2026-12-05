@@ -10,7 +10,7 @@ void sub_14108a7d0(struct s_14108a7d0_0 *a1, uint64_t a2, uint64_t a3, uint128_t
     void *v2, *v6, *v7;
     v256_t v3, v9, v10, v11, v18, v19, v20, v23, v24, v27, v30, v32, v35, v36, v37;
     uint128_t v4, v12, v13, v14, v15, v16, v21, v22, v26;
-    uint64_t v5, v17, v25, v28, v29, v31, v33, v34;
+    int64_t v5, v17, v25, v28, v29, v31, v33, v34;
     int32_t v8;
 
     v1 = a1->f0x8_16;

@@ -19,7 +19,7 @@ struct s_1408623e0_1 *class_14652c420::vf22(struct s_1408623e0_1 *a2, struct s_1
 
     ((struct class_14652c220 *)((struct class_14652c220 *)this))->vf22(a2, a3);
     v1 = this->f0x2c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         a2->f0x44_32 = v1;
     }
     return a2;
@@ -38,7 +38,7 @@ struct s_1408623e0_1 *class_14652c220::vf22(struct s_1408623e0_1 *a2, struct s_1
     struct s_140862410_36 *v19;
     uint8_t local_88[72];
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         v1 = (void *)*(uint64_t __seg_gs *)0x58;
         v2 = *(uint64_u *)v1 + 5192;
@@ -111,7 +111,7 @@ L_b3:
 
 uint64_t sub_1408625e0(uint32_t a1)
 {
-    if ((~a1 & 0x3fffff) != 0) {
+    if (__builtin_expect(!!((~a1 & 0x3fffff) != 0), 0)) {
         return ((uint64_t)(sub_144e929d0(a1)));
     }
     return 0;

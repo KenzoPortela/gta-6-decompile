@@ -11,7 +11,7 @@ void class_14667d9c0::vf12(int32_t a2)
     uint8_t local_38[32];
 
     v1 = (uint32_t)this->vt->vf2(this)   - 1;
-    if (v1 > a2) {
+    if (__builtin_expect(!!(v1 > a2), 0)) {
         v2 = (void *)this->f0x8_64;
         v3 = (uint32_t)a2;
         v4 = ((char *)(v2)) + v3 * 36;

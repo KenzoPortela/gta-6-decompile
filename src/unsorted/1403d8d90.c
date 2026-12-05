@@ -20,7 +20,7 @@ uint128_t sub_1403d8d90(struct s_1403d8d90_0 *a1, struct s_1403d8d90_1 *a2)
     uint128_t local_48;
     uint128_t local_38;
 
-    if (a1->f0x190_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x190_8 != 0), 0)) {
         memcpy(a2, (void *)a1 + 96, 304);
         sub_1403d9110(a2, a1);
         sub_1403d9110((void *)a2 + 96, a1);

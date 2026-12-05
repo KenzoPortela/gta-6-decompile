@@ -11,7 +11,7 @@ void *sub_14047cbb0(uint32_t a1)
     void *v3, *v4, *v9, *v10, *v17;
     uint64_t v5, v11, v12, v18, v19;
     struct s_14047cbb0_33 *v7;
-    int32_t v8;
+    uint32_t v8;
     uint16_t v16;
 
     if (a1 == 0) {

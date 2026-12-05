@@ -6,7 +6,7 @@
 
 uint64_t class_146526470::vf4(uint64_t a2, uint64_t a3, uint64_t a4)
 {
-    uint32_t v1;
+    int32_t v1;
     int32_t v2, v8;
     uint64_t v3, v4;
     void *v5, *v6;
@@ -22,7 +22,7 @@ uint64_t class_146526470::vf4(uint64_t a2, uint64_t a3, uint64_t a4)
         v6 = ((char *)(v5)) + 205;
         v7 = *(uint8_t *)v6;
         *(uint8_t *)v6 = v7 == 0 ? 1 : v7;
-        if ((uint8_t)-v7 == 0) {
+        if (__builtin_expect(!!((uint8_t)-v7 == 0), 1)) {
             this->f0xc_32 = *(uint32_u *)&g_14abbef40;
             VCALL(v5, 1)(v5, v3, v4, 1);
             *(uint32_u *)(((char *)(v5)) + 12) = 1;

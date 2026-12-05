@@ -17,7 +17,7 @@ void sub_1408d03e0(struct s_1408d03e0_0 *a1, struct s_1408d03e0_1 *a2)
         ((fn_t)v1)(((uint64_t)a1 + 1455) & 0xfffffffffffffff0);
     }
     v2 = a2->f0x0_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = a2->f0x8_64;
         if (v3 == 0) {
             *(uint128_u *)&a1->f0x5f0_64 = 0;

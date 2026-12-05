@@ -28,8 +28,8 @@ void class_146679460::vf2(struct s_140004ce0_1 *a2)
         ((fn_t)this->f0x90_64)(v4, this->f0x8_64, this->f0xa0_32, this->f0x98_64);
         v2 = a2->f0x8_32;
     }
-    if (v2 < 16777216) {
-        if (v2 != 786458 && v2 != 851994) {
+    if (__builtin_expect(!!(v2 < 16777216), 0)) {
+        if (__builtin_expect(!!(v2 != 786458 && v2 != 851994), 1)) {
             return;
         }
         v5 = this->f0x30_64;

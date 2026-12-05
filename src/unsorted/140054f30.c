@@ -78,7 +78,7 @@ void sub_140054ff0(struct s_140054ff0_0 *a1, uint32_t a2)
         return;
     }
     v1 = (struct s_140054ff0_32 *)a1->f0x20_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x84_8;
@@ -125,7 +125,7 @@ void sub_140054ff0(struct s_140054ff0_0 *a1, uint32_t a2)
     }
     v16 = *(ptr_u *)&g_149f160c8;
     v17 = (uint32_t)v15;
-    if (v16 == NULL) {
+    if (__builtin_expect(!!(v16 == NULL), 0)) {
         v18 = v11;
         v19 = NULL;
     } else {

@@ -33,7 +33,7 @@ uint64_t sub_1406de5f0(void *a1)
 uint64_t sub_1406de690(struct s_1406de690_0 *a1, struct s_1406de690_1 *a2, struct s_1406de690_2 *a3, struct s_1406de690_3 *a4)
 {
     float v1, v2;
-    uint64_t v3, v6;
+    int64_t v3, v6;
     uint128_t v4, v5;
     uint128_t local_68;
 

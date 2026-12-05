@@ -43,7 +43,7 @@ void sub_1400fded0(struct s_1400fded0_0 *a1)
             } while (v2 < (int32_t)a1->f0x134_32);
         }
     }
-    if (a1->f0x10c_32 != v1->f0x38_32) {
+    if (__builtin_expect(!!(a1->f0x10c_32 != v1->f0x38_32), 0)) {
         sub_144d8a460(a1);
         v1->f0x38_32 = a1->f0x10c_32;
     }
@@ -64,7 +64,7 @@ void sub_1400fdf90(struct s_1400fdf90_0 *a1, uint64_t a2, uint8_t a3)
     v3 = v2 ? (uint32_t)(a2 + 16) : (uint32_t)a2;
     v4 = (void *)(v2 ? (uint64_t)v1 + 160 : (uint64_t)v1 + 128);
     v5 = *(ptr_u *)v4;
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 0)) {
         v6 = (void *)a1->f0x0_64;
         *(uint32_u *)(v6 + 40) = 50;
         *(uint32_u *)(v6 + 44) = v3;
@@ -124,7 +124,7 @@ void sub_1400fe120(struct s_1400fe120_0 *a1, uint64_t a2)
     v4 = v1 + 8;
     v5 = *(uint64_u *)v4;
     *(uint64_u *)v4 = v5 - 1;
-    if (v5 == 1) {
+    if (__builtin_expect(!!(v5 == 1), 0)) {
         if ((uint8_t)VTCALL(v1, 3)(a1, a2, v2, v3)   == 0) {
             v6 = (void *)a1->f0x0_64;
             *(uint32_u *)(v6 + 40) = 24;

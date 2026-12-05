@@ -11,7 +11,7 @@ uint64_t sub_140ca2eb0(struct s_140ca2eb0_0 *a1)
 
     v1 = movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)((void *)a1 + 48)));
     v2 = ~(uint8_t)v1;
-    if ((v2 & 7) != 0) {
+    if (__builtin_expect(!!((v2 & 7) != 0), 0)) {
         v3 = movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)((void *)a1 + 80)));
         v4 = ~(uint8_t)v3;
         v5 = ((uint64_t)v3 & 0xffffffffffffff00) | v4;

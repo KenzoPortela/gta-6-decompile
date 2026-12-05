@@ -23,7 +23,7 @@ void class_1465bd790::vf2()
 
 void class_1465bd790::sub_14074ba10()
 {
-    if (this->f0x24_8 == 0) {
+    if (__builtin_expect(!!(this->f0x24_8 == 0), 1)) {
         this->f0x30_8 = 1;
     }
     return;

@@ -10,7 +10,7 @@ void sub_140888bf0(uint64_t a1, struct s_140888c00_0 *a2)
 void sub_140888c00(struct s_140888c00_0 *a1, uint64_t a2)
 {
     uint64_t v1, v3;
-    uint32_t v2, v4;
+    int32_t v2, v4;
 
     v1 = a1->f0x18_64;
     v2 = (int64_t)(a2 - v1) / a1->f0x8_32;

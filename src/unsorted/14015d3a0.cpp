@@ -40,7 +40,7 @@ void sub_14015d3f0(struct s_14015d3f0_0 *a1, uint64_t a2)
 
     if ((int32_t)a1->f0x4_32 >= 63) {
         v1 = ((struct s_140151770_33 *)(*(ptr_u *)(a1->f0x8_64 + 496)));
-        if (v1 != NULL && v1->f0x10_64 != 0) {
+        if (__builtin_expect(!!(v1 != NULL && v1->f0x10_64 != 0), 0)) {
             v2 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab7a8));
             v3 = (a2 - v2->f0x0_64) / v2->f0x8_32;
             sub_143cb2580(v1, v3); return;
@@ -67,7 +67,7 @@ void class_1465a8e40::vf2()
         v3->f0x1_8 = this->f0x1c1_8;
     }
     v4 = (struct s_14015d430_33 *)this->f0x40_64;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 1)) {
         sub_14015d4d0(this); return;
     }
     v5 = (struct s_14015d430_34 *)sub_144e4f2e0(v4->f0x9c_32);

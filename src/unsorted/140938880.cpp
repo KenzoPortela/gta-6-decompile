@@ -21,7 +21,7 @@ void class_1461a2f00::vf25()
     uint8_t local_40[32];
 
     v1 = (struct s_140938940_0 *)((struct class_146209ce0 *)((struct class_146209ce0 *)this))->vf113();
-    if ((uint8_t)sub_14530d6f0(v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14530d6f0(v1) == 0), 1)) {
         return;
     }
     v2 = ((struct s_140938880_32 *)(*(ptr_u *)&g_1474f8b20));

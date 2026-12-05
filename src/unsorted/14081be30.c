@@ -20,7 +20,7 @@ void sub_14081be30(struct s_14081be30_0 *a1)
 
 void sub_14081be70(uint64_t a1, struct s_142e829d0_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_14081bf10(a2, a1 & 0xfffffffffffffff0); return;
     }
     return;
@@ -31,7 +31,7 @@ void sub_14081be90(struct s_14081be90_0 *a1)
     struct s_14081bef0_0 *v1, *v2;
 
     v1 = (struct s_14081bef0_0 *)a1->f0x1880_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     sub_14081bef0(v1);
@@ -53,7 +53,7 @@ void sub_14081bef0(struct s_14081bef0_0 *a1)
 
     v1 = a1->f0x2a094_8;
     a1->f0x2a094_8 = v1 - 1;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         a1->f0x2a080_32 = *(uint32_u *)&g_14abbef40;
     }
     return;

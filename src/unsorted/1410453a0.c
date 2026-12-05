@@ -8,7 +8,7 @@
 
 void sub_1410453a0(void)
 {
-    if (*(uint8_t *)&g_149e2abd1 == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149e2abd1 == 1), 0)) {
         *(uint32_u *)&g_149e27768 = 0xbf800000;
         *(uint32_u *)&g_149e28088 = 0x3f800000;
         sub_141045400(&g_149e26e60);

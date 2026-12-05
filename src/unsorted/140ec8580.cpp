@@ -35,7 +35,7 @@ int32_t class_1465a9830::vf24()
     v1 = *(uint32_u *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
     v2 = (struct s_140ec8580_33 *)sub_1450f21c0(v1);
     if (v2 != NULL) {
-        if ((uint8_t)sub_144ead4e0(v2->f0x8_64, ((void *)(v2->f0x28_64))) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144ead4e0(v2->f0x8_64, ((void *)(v2->f0x28_64))) != 0), 0)) {
             return 0;
         }
     }
@@ -59,7 +59,7 @@ int32_t class_1465a9830::vf24()
         v9 = -1000000.0f == v7->f0x648_f32;
     }
     v10 = *(uint32_u *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
-    if (sub_144dd7510(v10) != 0) {
+    if (__builtin_expect(!!(sub_144dd7510(v10) != 0), 1)) {
         return v8;
     }
     if ((v9 | ((this->f0x68_8 & 2) >> 1)) == 0) {

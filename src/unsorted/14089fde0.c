@@ -35,7 +35,7 @@ int32_t sub_14089fe00(void)
     struct s_14089fe00_32 *v2;
     uint32_t v3;
     struct s_14089fe00_33 *v4;
-    int32_t v5;
+    uint32_t v5;
     struct s_14089fe00_34 *v7;
     struct s_14537e3a0_0 *v8;
     struct s_14089fe00_35 *v9;

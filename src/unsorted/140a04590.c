@@ -18,7 +18,7 @@ void sub_140a045b0(void)
     uint32_t v5;
 
     v1 = *(ptr_u *)&g_14a9583e0;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = (void *)&g_14a9583e0;

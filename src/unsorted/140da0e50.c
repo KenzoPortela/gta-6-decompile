@@ -76,7 +76,7 @@ void sub_140da0fa0(struct s_140da0fa0_0 *a1, void *a2, uint64_t a3)
         v51, v53, v57, v58, v65, v70, v71, v72, v74, v75, v76, v79;
     void *v2, *v10, *v12, *v20, *v23, *v24, *v25, *v30, *v34, *v39, *v44, *v45, *v47, *v48, *v52, *v54,
         *v59, *v62, *v66, *v69, *v73;
-    int64_t v3, v5, v8, v9, v11, v14, v16, v17, v18, v19, v22, v26;
+    uint64_t v3, v5, v8, v9, v11, v14, v16, v17, v18, v19, v22, v26;
     float v27, v28, v35, v41, v49, v55, v56, v63, v64, v67, v68;
     struct s_140da0fa0_0 *v60, *v61, *v77, *v78, *v80, *v81;
 
@@ -240,7 +240,7 @@ void sub_140da0fa0(struct s_140da0fa0_0 *a1, void *a2, uint64_t a3)
                     v41 = *(float_u *)v25;
                 }
                 v45 = v25 + v33;
-                if (v41 > *(float_u *)v45) {
+                if (__builtin_expect(!!(v41 > *(float_u *)v45), 1)) {
                     v46 = *(uint64_u *)v45;
                     *(uint64_u *)v45 = *(uint64_u *)v25;
                     *(uint64_u *)v25 = v46;
@@ -387,15 +387,15 @@ void sub_140da0fa0(struct s_140da0fa0_0 *a1, void *a2, uint64_t a3)
                 }
             }
             a3 = (a3 >> 2) + (a3 >> 1);
-            if ((int64_t)((uint64_t)v30 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v61)) {
+            if (!((int64_t)((uint64_t)v30 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v61))) {
+                sub_140da0fa0(a1, v30, a3);
+                v2 = a2;
+                a1 = v61;
+            } else {
                 sub_140da0fa0(v61, a2, a3);
                 v2 = v30;
                 a2 = v30;
                 v61 = a1;
-            } else {
-                sub_140da0fa0(a1, v30, a3);
-                v2 = a2;
-                a1 = v61;
             }
             v1 = (uint64_t)v2 - (uint64_t)a1;
         } while ((int64_t)v1 > 256);
@@ -447,7 +447,7 @@ uint64_t sub_140da1580(float a1, float a2, float a3, float a4)
     uint8_t v1, v2;
     uint64_t v3;
 
-    if (!(a1 >= a3) || !(a4 >= a1)) {
+    if (__builtin_expect(!!(!(a1 >= a3) || !(a4 >= a1)), 1)) {
         v1 = !(a2 >= a3);
         v2 = ((!(a3 >= a1) | v1) & (!(a4 >= a2) | v1)) ^ 1;
         v3 = v2 | (uint8_t)(!(a4 >= a1) ? (uint32_t)v2 : (uint32_t)(a2 >= a4));

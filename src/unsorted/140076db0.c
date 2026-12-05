@@ -12,7 +12,7 @@ int8_t sub_140076db0(uint32_t a1)
 
     v1 = *(ptr_u *)&g_149276e28;
     v2 = *(uint32_u *)&g_149276e20 << 4;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = 0;
         for (;;) {
             if (!sub_overflow_s8(0, *(uint8_t *)(v1 + (uint64_t)(v3 >> 4) * 80 + (v3 & 0xf)))) break;
@@ -28,13 +28,13 @@ int8_t sub_140076db0(uint32_t a1)
     }
     v5 = (uint64_t)v2 * 5;
     v6 = (uint64_t)(v3 >> 4) * 80 + ((uint64_t)(v3 & 0xf) << 2);
-    if (v6 != v5) {
+    if (__builtin_expect(!!(v6 != v5), 0)) {
         v7 = v6 + 16;
         for (;;) {
             v8 = *(int16_u *)(v1 + v7);
             v9 = v8 == a1;
             v10 = v9;
-            if (v9) {
+            if (__builtin_expect(!!(v9), 1)) {
                 return v10;
             }
             if (v3 != v2) {

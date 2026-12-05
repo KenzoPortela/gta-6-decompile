@@ -13,7 +13,7 @@ int32_t sub_140f99670(void *a1)
     v1 = a1 + 1362;
     v2 = *(uint8_t *)v1;
     *(uint8_t *)v1 = 1;
-    if (*(uint8_t *)(a1 + 1361) != 0 || (v2 & 1) != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1 + 1361) != 0 || (v2 & 1) != 0), 1)) {
         return (rax & 0xffffffffffffff00) | v2;
     }
     return sub_140fdd430(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 2184), a1);

@@ -14,7 +14,7 @@ void *sub_1407f2ef0(struct s_1407f2ef0_0 *a1)
 
     v1 = a1->f0x9c_32;
     v2 = *(uint16_u *)(*(uint64_u *)&g_14abbe030 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbe024 + 3) << 1));
-    if (v2 != 0xffff) {
+    if (__builtin_expect(!!(v2 != 0xffff), 0)) {
         v3 = *(ptr_u *)&g_14abbe040;
         v4 = (void *)v3->f0x30_64;
         if (v4 != NULL) {

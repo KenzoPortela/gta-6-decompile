@@ -27,7 +27,7 @@ void sub_140b62500(void)
     uint64_t v5;
 
     v1 = *(uint32_u *)&g_147647df4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(ptr_u *)&g_14abbe2e8;

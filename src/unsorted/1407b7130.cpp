@@ -34,7 +34,7 @@ void class_1465c2a30::vf6()
     void *v5;
 
     v1 = this->f0x64_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = ((struct s_14004cb50_0 *)(*(ptr_u *)(this->f0x68_64 + ((uint64_t)(v1 - 1) << 3))));
         v3 = *(uint64_u *)(v2->f0x10_64 + ((uint64_t)(v2->f0xc_32 - 1) << 3)) + 96;
     } else {
@@ -56,7 +56,7 @@ void sub_1407b71d0(struct s_1407b71d0_0 *a1)
     void *v6;
 
     v1 = a1->f0x64_32 - 1;
-    if (v1 <= -1) {
+    if (__builtin_expect(!!(v1 <= -1), 1)) {
         return;
     }
     v2 = (uint64_t)(uint32_t)v1 + 1;
@@ -65,7 +65,7 @@ void sub_1407b71d0(struct s_1407b71d0_0 *a1)
         v4 = v2 << 3;
         v5 = ((struct s_1400c1000_0 *)(*(ptr_u *)(a1->f0x68_64 + v4 - 8)));
         sub_1406b73e0(v5);
-        if (v5->f0xc_32 == 0) {
+        if (__builtin_expect(!!(v5->f0xc_32 == 0), 0)) {
             sub_1456d9210(v5);
             sub_144d9c130(((uint64_t)(v5)));
             v6 = (void *)(a1->f0x68_64 + v4);

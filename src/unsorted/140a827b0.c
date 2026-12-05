@@ -14,7 +14,7 @@ void sub_140a827b0(struct s_140a827b0_0 *a1, struct class_14667b360 *a2, struct 
     struct s_140a827b0_37 *v5, *v8;
     uint16_t v7;
 
-    if (a4 != NULL) {
+    if (__builtin_expect(!!(a4 != NULL), 0)) {
         v1 = a4 + 264;
     } else {
         v1 = (void *)(*(uint64_u *)(a3->f0x0_64 + 16) + 32);
@@ -26,12 +26,12 @@ void sub_140a827b0(struct s_140a827b0_0 *a1, struct class_14667b360 *a2, struct 
     }
     v3 = a3->f0x41_8;
     v4 = v2->f0x88_64;
-    if (v3 != 1 || v4 != *(uint64_u *)(*(uint64_u *)(*(uint64_u *)(a3->f0x0_64 + 16) + 32) + 136) || (*(uint8_t *)(a1->f0x1a8_64 + 184) & 0x10) != 0) {
+    if (__builtin_expect(!!(v3 != 1 || v4 != *(uint64_u *)(*(uint64_u *)(*(uint64_u *)(a3->f0x0_64 + 16) + 32) + 136) || (*(uint8_t *)(a1->f0x1a8_64 + 184) & 0x10) != 0), 0)) {
         if (v4 != 0 && (a2 == NULL || a2->f0x88_64 == 0 || (a2->f0x9c_8 & 1) == 0)) {
             a3->f0x44_8 = 1;
         }
         if (v3 == 0) {
-            if (a2 != NULL) {
+            if (__builtin_expect(!!(a2 != NULL), 0)) {
                 if ((a2->f0x9c_8 & 2) == 0) {
                     a3->f0x45_8 = 1;
                 }

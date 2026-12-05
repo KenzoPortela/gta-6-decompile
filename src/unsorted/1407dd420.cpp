@@ -61,7 +61,7 @@ void class_1463013b0::vf3()
     v1 = this->f0x79_8;
     v2 = v1 == 1;
     this->f0x79_8 = v2 ? 0 : v1;
-    if (((uint8_t)(v2 ? (rax & 0xffffffffffffff00) | 1 : (rax & 0xffffffffffffff00) | v1) & 1) == 0) {
+    if (__builtin_expect(!!(((uint8_t)(v2 ? (rax & 0xffffffffffffff00) | 1 : (rax & 0xffffffffffffff00) | v1) & 1) == 0), 1)) {
         return;
     }
     v3 = this->f0x10_64;
@@ -79,7 +79,7 @@ void class_146195668::sub_1407dd4f0()
 {
     uint8_t local_28[16];
 
-    if (this->f0x250_32 != 0) {
+    if (__builtin_expect(!!(this->f0x250_32 != 0), 0)) {
         ((struct class_146188928 *)((struct class_146188928 *)local_28))->ctor();
         for (;;) {
             if ((uint8_t)sub_1456d95e0(((struct s_1456d95e0_0 *)(((char *)((void *)this)) + 48)), ((struct class_146188928 *)(local_28))) == 0) break;

@@ -112,7 +112,7 @@ uint64_t sub_140652670(struct s_140652670_0 *a1, uint64_t a2, uint128_t a3)
         return 0;
     }
     v1 = (uint32_t)a1->f0x0_8 - 129;
-    if (v1 > 67) {
+    if (__builtin_expect(!!(v1 > 67), 0)) {
         return 0;
     }
     v2 = *(int32_u *)(g_146768b98 + ((uint64_t)v1 << 2)) + (uint64_t)g_146768b98;

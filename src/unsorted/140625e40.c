@@ -16,7 +16,7 @@
 
 void sub_140625e40(struct s_140625e40_0 *a1, uint32_t a2)
 {
-    if (a1->f0x1133_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x1133_8 != 0), 0)) {
         return;
     }
     sub_140625e60(a1, a2, (void *)a1 + 4560, (void *)a1 + 5112); return;

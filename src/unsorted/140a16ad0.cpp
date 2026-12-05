@@ -38,7 +38,7 @@ void class_1466851e0::sub_140a16b20(void *a2)
 
     ((struct class_146685d60 *)(this))->sub_140a16b60(a2);
     v1 = *(ptr_u *)(this->f0x8_64 + 80);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         this->f0x180_64 = VCALL(v1, 3)(v1, a2);
         this->f0x188_8 = 1;
     }
@@ -55,7 +55,7 @@ __regs_t class_146685d60::sub_140a16b60(void *a2)
     ((void (*)(FD_ANYARGS))sub_14042a940)(this, a2,   &v1);
     v2 = (struct s_140a16b60_32 *)this->f0x8_64;
     v3 = (void *)v2->f0x40_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = (struct s_14067b3e0_0 *)VCALL(v3, 3)(v3, a2);
         this->f0x120_64 = (uint64_t)v4;
         return __tailcall(sub_14067b3e0(v4, this));
@@ -68,7 +68,7 @@ uint64_t class_14671d4c0__vf3(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_14abbbae8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = sub_14165d660(*(uint32_u *)(*(uint64_u *)&g_146dec808 + 104));
         *(uint64_u *)&g_14abbbae8 = v1;
         if (v1 == 0) {
@@ -118,7 +118,7 @@ struct class_1466854c0 *class_1466854c0::ctor(uint64_t a2)
     self->vt = ((struct class_1466854c0_vtbl *)((void *)&g_1466854c0));
     *(v256_u *)(((char *)((void *)self)) + 1040) = v256(0, 0, 0, 0);
     self->f0x430_64 = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
@@ -140,7 +140,7 @@ struct class_1466854c0 *class_1466854c0::ctor(uint64_t a2)
     *(v256_u *)(((char *)((void *)self)) + 1296) = v256(0, 0, 0, 0);
     self->f0x530_64 = 0x1ffff;
     self->f0x538_8 = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     self->f0x53c_64 = 0xffffffff00000000;
@@ -180,7 +180,7 @@ struct class_14671b038 *class_14671b038::ctor()
 
 struct s_140a16f40_0 *sub_140a16f40(struct s_140a16f40_0 *a1, struct class_1466854c0 *a2)
 {
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     a1->f0x8_64 = (uint64_t)a2;

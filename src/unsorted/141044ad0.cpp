@@ -8,7 +8,7 @@ uint64_t class_1463445a0::vf134()
     uint64_t v1;
     void *v2;
 
-    if ((this->f0x1e2_8 & 0x40) != 0) {
+    if (__builtin_expect(!!((this->f0x1e2_8 & 0x40) != 0), 0)) {
         v1 = 5;
     } else {
         v2 = *(ptr_u *)(g_149e41e90 + ((int64_t)(int32_t)this->f0x100_32 << 3));

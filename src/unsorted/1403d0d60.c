@@ -44,7 +44,7 @@ uint64_t sub_1403d0e20(uint64_t a1, uint64_t a2)
 
 void sub_1403d0e50(void)
 {
-    uint32_t v1, v2, v3;
+    int32_t v1, v2, v3;
     void *v4;
     uint64_t v5;
     struct s_1403d0e50_32 *v6;
@@ -84,7 +84,7 @@ void sub_1403d0f10(void)
     v2 = v1 + (uint64_t)((v1 + 1) / 3 * 0xfffffffd) + 1;
     *(uint32_u *)&g_148fca1ec = v2;
     v3 = *(uint32_u *)(g_148fca1e0 + ((uint64_t)v2 << 2));
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = (void *)&g_148fc72e8;
         v5 = v3;
         for (;;) {

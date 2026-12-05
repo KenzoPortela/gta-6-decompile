@@ -16,7 +16,7 @@ int8_t sub_14080b4b0(struct s_14080b4b0_0 *a1, uint64_t a2)
         v3 = 0;
         do {
             rax = (rax & 0xffffffffffffff00) | 1;
-            if (*(uint64_u *)*(uint64_u *)(v2 + v3) == a2) {
+            if (__builtin_expect(!!(*(uint64_u *)*(uint64_u *)(v2 + v3) == a2), 1)) {
                 return rax;
             }
             v3 = v3 + 16;

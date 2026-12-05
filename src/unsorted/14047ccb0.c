@@ -11,10 +11,10 @@ int32_t sub_14047ccb0(struct s_14047ccb0_0 *a1)
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v9, v13, v14;
     struct s_14047ccb0_33 *v8;
-    int32_t v10;
+    uint32_t v10;
 
     v1 = a1->f0x18_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_14aae38b8;
         if (v2 == NULL) {
             return 0;

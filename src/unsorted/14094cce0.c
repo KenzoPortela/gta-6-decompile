@@ -60,7 +60,7 @@ uint128_t sub_14094cf20(void *a1, uint8_t a2)
 {
     uint128_t v1;
 
-    if (a2 > 3) {
+    if (__builtin_expect(!!(a2 > 3), 0)) {
         *(uint128_t *)a1 = 0;
         return 0;
     }

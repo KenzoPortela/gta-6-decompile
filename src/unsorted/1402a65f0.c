@@ -14,7 +14,7 @@ int8_t sub_1402a6600(void *a1)
 
     if (a1 != NULL) {
         rax = VCALL(a1, 16)(a1, &g_1492516b0);
-        if ((uint8_t)rax != 0) {
+        if (__builtin_expect(!!((uint8_t)rax != 0), 0)) {
             return 3;
         }
     }

@@ -21,8 +21,8 @@ void sub_140b043b0(struct class_1466d0f60 *a1)
     struct s_140b043b0_32 *v12;
 
     v1 = a1->f0x411_8;
-    if (v1 != 0) {
-        if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
+        if (__builtin_expect(!!(v1 != 1), 1)) {
             if (v1 != 2) {
                 v2 = v1;
                 v3 = a1->f0x413_8 & 0xfe;

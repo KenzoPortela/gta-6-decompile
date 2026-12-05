@@ -68,7 +68,7 @@ void sub_140b6a890(struct s_140b6a890_0 *a1, struct s_140b6a890_1 *a2, int32_t a
     struct s_140b6a890_32 *v1;
     uint64_t v2;
 
-    if (a3 != -1 && a1->f0x18_16 > a3) {
+    if (__builtin_expect(!!(a3 != -1 && a1->f0x18_16 > a3), 0)) {
         v1 = (struct s_140b6a890_32 *)((uint64_t)(uint32_t)a3 * 20 + a1->f0x10_64);
     } else {
         v1 = (struct s_140b6a890_32 *)a1->f0x10_64;
@@ -90,11 +90,11 @@ void sub_140b6a8d0(struct class_1465c83c0 *a1, void *a2, struct s_140b6a8d0_2 *a
     uint8_t v11;
     float v13;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     *(uint32_u *)a2 = 0;
-    if (a4 == NULL) {
+    if (__builtin_expect(!!(a4 == NULL), 0)) {
         return;
     }
     v1 = a3->f0x9c_32;
@@ -118,7 +118,7 @@ void sub_140b6a8d0(struct class_1465c83c0 *a1, void *a2, struct s_140b6a8d0_2 *a
                 v9 = 0;
             } else if ((v11 & 2) == 0 || (v11 & 4) != 0 || (v12 & 0x400000) != 0) {
                 v13 = v10->f0x8_f32;
-                if (0.0f > v13) {
+                if (__builtin_expect(!!(0.0f > v13), 1)) {
                     v9 = ((uint32_t)((v12 >> 17) & 1) - 1) & 0x400;
                 } else if (0.01f > f32_min_x86(1.0f, v13)) {
                     v9 = ((uint32_t)((v12 >> 17) & 1) - 1) & 0x400;
@@ -133,7 +133,7 @@ void sub_140b6a8d0(struct class_1465c83c0 *a1, void *a2, struct s_140b6a8d0_2 *a
     v14 = (uint32_t)(((uint32_t)(uint8_t)v4 << 8) + (uint64_t)((uint32_t)(((uint32_t)((uint8_t)v2 ^ 1) << 4) + ((uint64_t)(uint8_t)v3 << 3) + ((uint64_t)((uint8_t)v3 ^ 1) << 2)) | ((uint32_t)((uint8_t)v4 ^ 1) << 9)) + 16) | v7;
     v15 = ((uint32_t)((uint8_t)v5 ^ 1) << 11) ^ ((v8 ^ v14) | v9);
     *(uint32_u *)a2 = v15;
-    if ((uint8_t)v2 != 0 && a1->f0x41_8 == 1) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0 && a1->f0x41_8 == 1), 0)) {
         if (sub_144e6ea40(a3->f0x9c_32) != 0) {
             *(uint32_u *)a2 = v15 & 0xffffffbf;
         }

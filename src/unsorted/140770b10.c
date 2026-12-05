@@ -65,7 +65,7 @@ void sub_140770b10(struct s_140770b10_0 *a1, void *a2)
     a1->f0xc30_f32 = v10 * *(float_u *)&g_147128840;
     a1->f0xc38_f32 = v8 * 0.022222223f * a1->f0x20_f32;
     a1->f0xc34_f32 = f32_max_x86(v5, v8 / a1->f0x1c_f32) * 0.017453292f;
-    if (a1->f0x4d_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x4d_8 != 0), 0)) {
         *(uint128_t *)((void *)a1 + 3056) = *(uint128_t *)v11;
         *(uint128_t *)local_68 = *(uint128_t *)a2;
         *(uint128_t *)&local_68[16] = *(uint128_t *)v11;

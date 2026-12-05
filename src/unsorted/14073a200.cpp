@@ -11,7 +11,7 @@ uint64_t class_1461ab1b0::vf8()
 
 uint64_t sub_14073a220(struct s_14073a220_0 *a1, void *a2)
 {
-    if (a1 == NULL || a2 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL || a2 == NULL), 0)) {
         return 0;
     }
     return sub_145055cd0(((void *)(a1->f0x8_64)), a2);

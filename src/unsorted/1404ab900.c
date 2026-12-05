@@ -129,7 +129,7 @@ L_b14:
             v36 = v26 + (uint64_t)v35 * 1168;
             v37 = *(uint128_t *)v36;
             v38 = movemask8x16(v_eq8x16(v37, v33));
-            if (v38 != 0) {
+            if (__builtin_expect(!!(v38 != 0), 0)) {
                 local_8c = v6;
                 v39 = (uint16_t)v38;
                 do {
@@ -283,13 +283,13 @@ L_b46:
                 break_b74:
                     v95 = (void *)(v76 + 4);
                     v96 = *(uint32_u *)v95;
-                    if ((int32_t)a3 >= 0) {
+                    if (__builtin_expect(!!((int32_t)a3 >= 0), 0)) {
                         v97 = v96 - 1;
                         if (v97 >= (uint32_t)a3) {
                             v98 = (void *)(v76 + 8);
                             v99 = *(ptr_u *)v98;
                             v100 = *(uint32_u *)v76;
-                            if (v96 != (uint32_t)a3) {
+                            if (__builtin_expect(!!(v96 != (uint32_t)a3), 0)) {
                                 if (v96 == v100) {
                                     local_90 = v5;
                                     v101 = (v96 > 1 ? v96 >> 1 : 1) + v96;
@@ -305,7 +305,7 @@ L_b46:
                                         memcpy(v103, v99, (uint64_t)v102 << 2);
                                         v99 = *(ptr_u *)v98;
                                     }
-                                    if (v76 + 16 != (uint64_t)v99 && v99 != NULL) {
+                                    if (__builtin_expect(!!(v76 + 16 != (uint64_t)v99 && v99 != NULL), 1)) {
                                         sub_144d9c130(v99);
                                     }
                                     *(ptr_u *)v98 = v103;
@@ -328,7 +328,7 @@ L_b46:
                                 *(uint32_u *)v108 = local_88;
                                 goto L_b92;
                             }
-                            if (v96 != v100) {
+                            if (__builtin_expect(!!(v96 != v100), 0)) {
                                 v110 = v96;
                             } else {
                                 v111 = ((uint32_t)a3 > 1 ? (uint32_t)a3 >> 1 : 1) + (uint32_t)a3;
@@ -339,7 +339,7 @@ L_b46:
                                     a3 = *(uint32_u *)v95;
                                     v99 = *(ptr_u *)v98;
                                 }
-                                if ((uint32_t)a3 != 0) {
+                                if (__builtin_expect(!!((uint32_t)a3 != 0), 0)) {
                                     memcpy(v112, v99, (uint64_t)(uint32_t)a3 << 2);
                                     v99 = *(ptr_u *)v98;
                                 }
@@ -401,7 +401,7 @@ L_b66:
     v122 = *(uint32_u *)&local_78[12];
     v123 = (uint64_t)(v122 >> 4) * 1168 + *(uint64_u *)local_78 + (uint64_t)(v122 & 0xf) * 72;
     v124 = (void *)(v123 + 24);
-    if (*(uint32_u *)v124 == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)v124 == 0), 0)) {
         *(uint32_u *)(v123 + 28) = 0;
         v125 = (void *)(v123 + 40);
         v126 = (void *)(v123 + 32);
@@ -437,7 +437,7 @@ L_b92:
     }
     v129->f0x8_32 = f32_to_i64_trunc(v132);
     v138 = (struct s_1404ab900_34 *)sub_14552eb50(v128);
-    if (((uint8_t)v130 & 1) != 0 && v130 <= 0x95ffffff) {
+    if (__builtin_expect(!!(((uint8_t)v130 & 1) != 0 && v130 <= 0x95ffffff), 1)) {
         v139 = *(ptr_u *)(v23 + ((uint64_t)(v130 >> 19) << 3) + 3120);
         if (v139 != NULL) {
             v140 = (v130 >> 5) & 0x3fff;
@@ -448,7 +448,7 @@ L_b92:
                     v143 = *(uint16_u *)v142;
                     if (v6 == v143) {
                         v144 = v138->f0x8_32;
-                        if (v144 == v5) {
+                        if (__builtin_expect(!!(v144 == v5), 0)) {
                             return v1;
                         }
                         v145 = *(uint32_u *)&g_14a02e330;
@@ -497,7 +497,7 @@ L_b92:
                         return v1;
                     }
                     v163 = *(uint32_u *)&g_14a02e330;
-                    if (v6 > 0xfffe) {
+                    if (__builtin_expect(!!(v6 > 0xfffe), 0)) {
                         v164 = v163;
                         v165 = v143;
                     } else {
@@ -521,7 +521,7 @@ L_b92:
                                     v178 = (uint16_t)v177;
                                     do {
                                         v179 = ctz32(v178);
-                                        if (*(uint32_u *)(v175 + 16 + ((uint64_t)v179 * 9 + (uint64_t)v179 * 18 + v179)) == v6) {
+                                        if (__builtin_expect(!!(*(uint32_u *)(v175 + 16 + ((uint64_t)v179 * 9 + (uint64_t)v179 * 18 + v179)) == v6), 0)) {
                                             v167 = v179 | (v174 << 4);
                                             goto break_b148;
                                         }
@@ -637,12 +637,12 @@ L_b92:
                                 v220 = v202 + (uint64_t)v219 * 464;
                                 v221 = *(uint128_t *)v220;
                                 v222 = movemask8x16(v_eq8x16(v221, v_shuffle8x16((uint128_t)v215, (uint128_t)v215, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                                if (v222 != 0) {
+                                if (__builtin_expect(!!(v222 != 0), 0)) {
                                     *(ptr_u *)&local_84[4] = v23;
                                     v223 = (uint16_t)v222;
                                     for (;;) {
                                         v224 = ctz32(v223);
-                                        if (*(uint32_u *)(v220 + 16 + ((uint64_t)v224 * 9 + (uint64_t)v224 * 18 + v224)) == (uint32_t)v165) {
+                                        if (__builtin_expect(!!(*(uint32_u *)(v220 + 16 + ((uint64_t)v224 * 9 + (uint64_t)v224 * 18 + v224)) == (uint32_t)v165), 0)) {
                                             v225 = v216 << 4;
                                             v226 = v224 | (v219 << 4);
                                             if (v226 == v225) {
@@ -898,7 +898,7 @@ void sub_1404aca80(uint32_t a1)
                     }
                     v24 = (void *)(v20 + 28);
                     if (v23 != 1) {
-                        if (v23 != 2) {
+                        if (__builtin_expect(!!(v23 != 2), 0)) {
                             memcpy(v24, (void *)v11 + 12, (uint64_t)v23 << 2);
                         } else {
                             *(uint64_u *)v24 = v11->f0xc_64;
@@ -983,7 +983,7 @@ void sub_1404acd30(uint64_t a1)
     uint64_t v17, v18, v38, v42, v72, v74;
 
     v1 = *(uint32_u *)&g_14a02e300;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         sub_1452b5360(a1); return;
     }
     if ((~(uint32_t)a1 & 0x7fff) == 0) {
@@ -1055,7 +1055,7 @@ void sub_1404acd30(uint64_t a1)
                                     v38 = (uint64_t)(v37 >> 4) * 1168 + (uint64_t)v21 + (uint64_t)(v35 & 0xf) * 72;
                                     v39 = (void *)(v38 + 28);
                                     v40 = *(uint32_u *)v39;
-                                    if (v40 > 1) {
+                                    if (__builtin_expect(!!(v40 > 1), 0)) {
                                         v41 = *(ptr_u *)(v38 + 32);
                                         v42 = (uint64_t)v40 << 2;
                                         v43 = v41 + v42;
@@ -1087,7 +1087,7 @@ void sub_1404acd30(uint64_t a1)
                                                 for (;;) {
                                                     v51 = ctz32(v50);
                                                     v52 = *(uint32_u *)(v47 + 16 + (uint64_t)v51 * 72);
-                                                    if (v52 == v20 && (v52 & 1) != 0) {
+                                                    if (__builtin_expect(!!(v52 == v20 && (v52 & 1) != 0), 1)) {
                                                         v53 = v51 | (v46 << 4);
                                                         if (v53 == -1) goto break_b29;
                                                         sub_1452b8740(v53);

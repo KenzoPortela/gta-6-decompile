@@ -52,7 +52,7 @@ void sub_140e10850(struct s_140e10850_0 *a1)
     uint64_t v4;
 
     v1 = (struct s_140e10c50_0 *)a1->f0x0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_140e10c50(v1, a1);
     }
     v2 = (void *)a1->f0x10_64;
@@ -106,7 +106,7 @@ struct class_1465d2220 *class_1465d2220::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -147,7 +147,7 @@ struct class_14647b780 *class_14647b780::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -182,7 +182,7 @@ struct class_14647d680 *class_14647d680::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -197,12 +197,12 @@ void class_14647d680::ctor()
     sub_140e10c00(this, 0);
     sub_140e10c00(this, 1);
     v1 = (struct s_140e10b80_32 *)this->f0x38_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14055dec0(((void *)(v1->f0x28_64)));
         sub_144d9c130(((uint64_t)(v1)));
     }
     v2 = (struct s_140e10b80_33 *)this->f0x20_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_14055dec0(((void *)(v2->f0x28_64)));
         sub_144d9c130(((uint64_t)(v2))); return;
     }
@@ -217,7 +217,7 @@ uint128_t sub_140e10c00(void *a1, uint32_t a2)
     v1 = ((char *)(a1)) + (uint64_t)a2 * 24;
     v2 = ((char *)(v1)) + 32;
     v3 = ((struct s_1400095a0_32 *)(*(ptr_u *)v2));
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_14055dec0(((void *)(v3->f0x28_64)));
         sub_144d9c130(((uint64_t)(v3)));
     }
@@ -260,7 +260,7 @@ __regs_t sub_140e10c50(struct s_140e10c50_0 *a1, struct s_140e10c50_1 *a2)
             v7 = (uint64_t)a1 + 8 + v6;
             if (v7 == (uint64_t)rax && *(uint8_t *)(((char *)((void *)a1)) + v6 + 2536) != 0) break;
             v6 = v6 + 2536;
-            if ((uint64_t)v5 * 2536 == v6) {
+            if (__builtin_expect(!!((uint64_t)v5 * 2536 == v6), 0)) {
                 return __tailcall(sub_144ecfdc0(v4));
             }
         }
@@ -281,7 +281,7 @@ void class_14647b780::ctor()
     this->vt = ((struct class_14647b780_vtbl *)((void *)&g_14647b780));
     v1 = (void *)this->f0x38_64;
     v2 = this->f0x30_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = 0;
         do {
             v4 = ((char *)(v1)) + v3;

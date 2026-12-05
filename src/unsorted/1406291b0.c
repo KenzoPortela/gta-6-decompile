@@ -34,17 +34,17 @@ void sub_1406291f0(void)
     sub_144f862f0();
     sub_144da3570(local_18);
     *(uint8_t *)&g_147451790 = (uint8_t)sub_144da3550(*(uint64_u *)&local_18[8]);
-    if ((uint8_t)sub_140629280() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140629280() != 0), 0)) {
         v1 = 3;
         *(uint32_u *)&g_14745178c = v1;
     } else {
         v2 = *(uint32_u *)&g_14745178c;
-        if (v2 > 0) {
+        if (__builtin_expect(!!(v2 > 0), 0)) {
             v3 = v2 - 1;
             *(uint32_u *)&g_14745178c = v3;
         }
     }
-    if ((uint8_t)sub_140629290() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140629290() != 0), 0)) {
         v4 = 3;
     } else {
         v5 = *(uint32_u *)&g_148efeb78;

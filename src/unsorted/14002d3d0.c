@@ -12,7 +12,7 @@ uint64_t sub_14002d3e0(struct s_14002d3e0_0 *a1, uint32_t a2, float a3)
 {
     uint64_t rax;
     uint8_t v1;
-    uint32_t v2;
+    int32_t v2;
     struct s_14002d3e0_32 *v3;
 
     v1 = a2 != 0;

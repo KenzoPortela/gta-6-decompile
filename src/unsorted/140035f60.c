@@ -9,7 +9,7 @@ void sub_140035f60(uint64_t a1, fn_t a2, struct s_140035f60_2 *a3)
     uint8_t local_8[6];
 
     v1 = a3->f0x8_64;
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         *(uint16_u *)&local_10[4] = a3->f0x16_16;
         *(uint32_u *)local_10 = a3->f0x12_32;
         a2(v1, local_10, 1, 0);

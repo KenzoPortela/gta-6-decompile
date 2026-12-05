@@ -9,7 +9,7 @@ uint64_t sub_14080b2d0(struct s_14080b2d0_0 *a1, uint64_t a2)
 {
     uint64_t v1;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = 0;
     } else {
         if ((uint8_t)sub_14080b320(((struct s_14020cfc0_34 *)(((char *)((void *)a1)) + 208)), a2) == 0) {
@@ -100,7 +100,7 @@ int8_t sub_14080b400(uint32_t a1, void *a2, uint64_t a3)
     uint64_t v1, v3;
     struct s_14080b320_0 *v2;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         return 0;
     }
     v1 = 0;
@@ -108,7 +108,7 @@ int8_t sub_14080b400(uint32_t a1, void *a2, uint64_t a3)
         v2 = ((struct s_14020cfc0_34 *)(*(ptr_u *)(((char *)(a2)) + v1)));
         if (v2 != NULL) {
             v3 = sub_14080b320(v2, a3);
-            if ((uint8_t)v3 != 0) {
+            if (__builtin_expect(!!((uint8_t)v3 != 0), 1)) {
                 return 1;
             }
         }

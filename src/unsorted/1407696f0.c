@@ -77,7 +77,7 @@ void sub_1407696f0(uint32_t a1)
                     v13 = v8 + (uint64_t)v12 * 528;
                     v14 = *(uint128_t *)v13;
                     v15 = movemask8x16(v_eq8x16(v14, v_shuffle8x16(v10, v10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                    if (v15 != 0) {
+                    if (__builtin_expect(!!(v15 != 0), 0)) {
                         v16 = (uint16_t)v15;
                         do {
                             v17 = ctz32(v16);
@@ -118,7 +118,7 @@ void sub_1407696f0(uint32_t a1)
                 v23 = (uint8_t)v6 & 0x7f;
                 v24 = v7;
                 for (;;) {
-                    if ((uint32_t)v24 == 0) {
+                    if (__builtin_expect(!!((uint32_t)v24 == 0), 0)) {
                         v25 = 0;
                     } else {
                         v26 = *(ptr_u *)&g_149df7930;
@@ -245,7 +245,7 @@ void sub_140769af0(void *a1, uint32_t a2)
                     v18 = *(uint32_u *)(v13 + 16 + (v17 << 4)) & 0x3fffff;
                     if ((uint8_t)(v18 != 0x3fffff ? (uint32_t)((v4 == v18) & v5) : (uint32_t)(v4 == 0x3fffff)) == 0) goto continue_140769bd0;
                     v19 = v17 | (v12 << 4);
-                    if (v19 == -1) {
+                    if (__builtin_expect(!!(v19 == -1), 1)) {
                         v3 = v1 << 4;
                         goto L_b10;
                     }
@@ -445,7 +445,7 @@ void sub_140769ee0(uint32_t a1)
             v27 = *(uint32_u *)v26;
             v28 = (void *)(v16 + 8);
             v29 = *(uint32_u *)v28;
-            if (((v29 != 0) | (v27 == 0)) != 1) {
+            if (__builtin_expect(!!(((v29 != 0) | (v27 == 0)) != 1), 0)) {
                 v30 = (void *)sub_144d9c140(4, (uint64_t)v27 << 2);
                 v31 = v24 + 32;
                 *(ptr_u *)v31 = v30;

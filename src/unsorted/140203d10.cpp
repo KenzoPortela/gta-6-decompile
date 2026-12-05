@@ -17,7 +17,7 @@ int8_t sub_140203d10(struct class_1463f0940 *a1)
     uint8_t v1;
     struct s_140203d10_32 *v2;
 
-    if ((uint8_t)sub_140203e30() == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140203e30() == 0), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_140203d10_32 *)sub_1450c9710(a1->f0x8_8);
@@ -55,7 +55,7 @@ int32_t sub_140203db0(struct s_140203db0_0 *a1)
     v1 = *(uint32_u *)(sub_140203e00() + 120);
     v2 = a1->f0xc_32;
     v3 = (rdi & 0xffffffffffffff00) | 1;
-    if (((v2 == -1) | (v2 == v1)) == 0) {
+    if (__builtin_expect(!!(((v2 == -1) | (v2 == v1)) == 0), 0)) {
         if ((uint8_t)sub_140b18a70(a1) == 0) {
             v3 = 0;
         } else {
@@ -85,7 +85,7 @@ uint64_t sub_140203e30(void)
         return 0;
     }
     v1 = *(uint32_u *)&g_148568a30;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 1)) {
         return 0;
     }
     if (v1 != 1) {

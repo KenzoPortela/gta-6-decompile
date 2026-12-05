@@ -8,7 +8,7 @@ uint64_t sub_1405d8680(uint32_t a1, struct s_1405d8680_1 *a2, struct s_1405d8680
 {
     float v1, v3;
     uint128_t v2;
-    uint32_t v4;
+    int32_t v4;
     uint8_t v5;
     uint64_t v6;
 
@@ -17,7 +17,7 @@ uint64_t sub_1405d8680(uint32_t a1, struct s_1405d8680_1 *a2, struct s_1405d8680
     v3 = v1 * 150.0f / as_f32((uint32_t)v2);
     v4 = (uint32_t)f32_to_i64_trunc(f32_round_trunc(v3 + as_f32((as_u32(v3) & 0x80000000) | 0x3effffff))) + a1;
     v5 = a4->f0x2_8;
-    if ((v5 & 1) == 0 || (a2->f0x31_8 & 1) == 0) {
+    if (__builtin_expect(!!((v5 & 1) == 0 || (a2->f0x31_8 & 1) == 0), 1)) {
         v6 = v4;
     } else {
         v6 = v4 + (uint32_t)f32_to_i64_trunc(v1 * 179.99998f);

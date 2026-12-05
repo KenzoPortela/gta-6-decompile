@@ -9,7 +9,7 @@ int8_t sub_140355bd0(uint32_t a1, void *a2, void *a3)
 
     v1 = (uint64_t)a1 << 3;
     v2 = a2 + v1;
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return a2 != v2;
     }
     do {

@@ -12,7 +12,7 @@ int8_t sub_140a97030(void *a1)
     bool v10, v24;
 
     v1 = *(uint16_u *)&g_1491ad92a;
-    if (v1 != 0xffff) {
+    if (__builtin_expect(!!(v1 != 0xffff), 0)) {
         *(uint64_u *)a1 = *(uint64_u *)(*(uint64_u *)&g_1491ad918 + v1 * *(uint32_u *)&g_1491ad924);
         v2 = *(uint16_u *)&g_1491ad92a;
         v3 = *(uint32_u *)&g_1491ad924;

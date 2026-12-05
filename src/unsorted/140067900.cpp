@@ -14,14 +14,14 @@ int32_t class_146370990::vf4(void *a2, struct s_140067900_2 *a3)
     uint64_t v7;
 
     v1 = ((struct s_140067900_32 *)(*(ptr_u *)a2));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 72;
     } else {
         v2 = f32_to_i32_trunc((float)(int32_t)v1->f0x9000_32 * 0.75f);
     }
     v3 = (struct s_140067900_33 *)a3->f0x8_64;
     v4 = v3->f0x20_16;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 1)) {
         v5 = (void *)v3->f0x18_64;
         v6 = 2 - (uint32_t)this->f0x40_8;
         v7 = 0;

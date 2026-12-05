@@ -27,7 +27,7 @@ void class_146528920::vf32(struct s_1403c84d0_38 *a2, struct s_14002cd70_0 *a3, 
     struct s_140c415f0_33 *v4;
 
     ((struct class_146535450 *)((struct class_146535450 *)this))->vf32(a2, a3, a4);
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 1)) {
         return;
     }
     if ((a3->f0x154_8 & 1) == 0) {
@@ -37,11 +37,11 @@ void class_146528920::vf32(struct s_1403c84d0_38 *a2, struct s_14002cd70_0 *a3, 
     if (v1 == NULL) {
         return;
     }
-    if (*(uint8_t *)a4 == 1 && v1->f0x30_8 == 4) {
+    if (__builtin_expect(!!(*(uint8_t *)a4 == 1 && v1->f0x30_8 == 4), 0)) {
         sub_1456f7ca0(((struct s_140664f40_34 *)(this->f0x8_64 & 0xfffffffffffffff0)), ((struct s_140664f40_34 *)(v1)));
     }
-    if (v1->f0x30_8 != 2 || (v1->f0xfa_8 & 0xfe) != 12) {
-        if ((uint8_t)sub_140c416c0(((void *)(v1->f0x20_64))) == 0) {
+    if (__builtin_expect(!!(v1->f0x30_8 != 2 || (v1->f0xfa_8 & 0xfe) != 12), 1)) {
+        if (__builtin_expect(!!((uint8_t)sub_140c416c0(((void *)(v1->f0x20_64))) == 0), 1)) {
             return;
         }
         v2 = v1->f0x30_32;

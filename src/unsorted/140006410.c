@@ -11,7 +11,7 @@ uint64_t sub_140006410(struct s_140006410_0 *a1)
 
     v1 = a1->f0x24_32;
     v2 = a1->f0x20_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (v1 == (uint32_t)v2) {
             v3 = 0;
         } else {

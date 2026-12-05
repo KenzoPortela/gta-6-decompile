@@ -33,7 +33,7 @@ struct class_1466b03a0 *class_1466b03a0::ctor(struct s_140fdecc0_1 *a2, uint32_t
     if ((*(uint8_t *)&g_14a955050 & 4) == 0) {
         *(uint64_u *)&g_14a955050 = *(uint64_u *)&g_14a955050 | 4;
     }
-    if ((*(uint8_t *)&g_14a9550d0 & 4) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)&g_14a9550d0 & 4) == 0), 0)) {
         *(uint64_u *)&g_14a9550d0 = *(uint64_u *)&g_14a9550d0 | 4;
     }
     return this;

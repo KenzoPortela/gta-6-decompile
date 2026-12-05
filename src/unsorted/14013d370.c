@@ -16,7 +16,7 @@ uint64_t sub_14013d370(void *a1, struct s_142571130_0 *a2)
     sub_1410a54f0(v1, &local_28);
     v2 = movemask32x4(v_fcmp_olt32x4(local_28 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000)));
     v3 = ~(uint8_t)v2;
-    if ((v3 & 7) == 0) {
+    if (__builtin_expect(!!((v3 & 7) == 0), 0)) {
         return sub_1410a54f0(v1, a2);
     }
     *(uint128_t *)a2 = 0;

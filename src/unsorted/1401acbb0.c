@@ -12,7 +12,7 @@ void sub_1401acbb0(struct s_1401acbb0_0 *a1)
     *(uint64_u *)((void *)a1 + 8) = 0;
     *(uint64_u *)((void *)a1 + 16) = 0x3f8000003f800000;
     v1 = (struct s_1401acbb0_32 *)a1->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_1401acbb0_33 *)v1->f0x18_64;
         v3 = v1->f0x10_32;
         v1->f0x10_32 = v3 - 1;

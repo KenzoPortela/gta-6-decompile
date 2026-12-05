@@ -22,7 +22,7 @@
 void sub_14055eea0(struct s_14055eea0_0 *a1, uint16_t a2, uint16_t a3, struct s_14055ef90_1 *a4, uint32_t a5, uint8_t a6, uint32_t a7, uint8_t a8, uint32_t a9, uint32_t a10)
 {
     uint8_t v1;
-    uint32_t v2;
+    int32_t v2;
 
     v1 = a8;
     v2 = a7;
@@ -124,14 +124,14 @@ void sub_14055ef90(struct s_14055ef90_0 *a1, struct s_14055ef90_1 *a2, uint32_t 
         }
     }
     v23 = a2->f0x280_32;
-    if (v23 <= 0) {
+    if (__builtin_expect(!!(v23 <= 0), 1)) {
         return;
     }
     v24 = 0;
     for (;;) {
         v25 = *(uint32_u *)((void *)a2 + (v24 << 2) + 544);
         v26 = (uint64_t)v25 & 0x1ffff;
-        if (v26 != 0x1ffff) {
+        if (__builtin_expect(!!(v26 != 0x1ffff), 0)) {
             v27 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v25 >> 17) & 0x1f) << 3));
             if (v27 != NULL) {
                 v28 = *(uint32_u *)(v27->f0x28_64 + (v26 << 2));

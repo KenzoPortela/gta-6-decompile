@@ -19,7 +19,7 @@ int8_t sub_140606ac0(struct s_140606ac0_0 *a1)
         rax = sub_140606b10(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 64), a1->f0xc2_16);
         if ((uint8_t)rax != 0) {
             rax = sub_140606b60(a1, 1, 1, 1);
-            if ((uint8_t)rax != 0) {
+            if (__builtin_expect(!!((uint8_t)rax != 0), 0)) {
                 return 3;
             }
         }

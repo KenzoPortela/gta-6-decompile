@@ -48,7 +48,7 @@ void sub_1404b6ba0(struct s_1404b6ba0_0 *a1, void *a2)
         *(uint32_u *)a2 = v1->f0x10_32 + (uint64_t)*(uint32_u *)a2 - 1;
     }
     v2 = a1->f0x9c_16;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return;
     }
     v3 = (void *)a1->f0xa0_64;

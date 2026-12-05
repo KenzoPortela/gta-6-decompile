@@ -17,16 +17,16 @@ void sub_141051e60(struct s_141051e60_0 *a1)
     a1->f0xb8_64 = sub_141051f70(a1->f0xb0_32);
     v1 = a1->f0x5c_32;
     a1->f0x68_32 = a1->f0x50_32;
-    if (v1 <= a1->f0x7a_16) {
+    if (__builtin_expect(!!(v1 <= a1->f0x7a_16), 0)) {
         v2 = v1;
     } else {
         v3 = a1->f0x78_16;
         v4 = (void *)a1->f0x70_64;
         v5 = (void *)sub_144d9c140(8, (int64_t)(int32_t)v1 << 3);
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             memcpy(v5, v4, (uint32_t)v3 << 3);
         }
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             sub_144d9c130(v4);
         }
         a1->f0x7a_16 = v1;

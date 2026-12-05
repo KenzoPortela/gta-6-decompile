@@ -9,7 +9,7 @@ int8_t sub_14008e7c0(struct s_14008e7c0_0 *a1)
     uint64_t v3, v4;
 
     v1 = a1->f0xac_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 1;
     } else if (*(uint8_t *)(a1->f0xb0_64 + 308) != 1) {
         v2 = 0;

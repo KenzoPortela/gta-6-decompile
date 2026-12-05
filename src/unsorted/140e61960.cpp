@@ -127,7 +127,7 @@ void *sub_140e61b80(struct s_140e61b80_0 *a1, uint32_t a2)
                     v10 = 0;
                     v9 = NULL;
                 }
-                if (((v9 != NULL) | (v10 != 0)) == 0) {
+                if (__builtin_expect(!!(((v9 != NULL) | (v10 != 0)) == 0), 1)) {
                     return NULL;
                 }
             }

@@ -10,7 +10,7 @@ void sub_1406ae0f0(struct s_1406ae0f0_0 *a1)
 
     *(v256_u *)((void *)a1 + 16) = v256(0, 0, 0, 0);
     v1 = (struct s_1406ae0f0_32 *)a1->f0xe0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1453726f0(v1->f0x34_32, v1->f0x38_64); return;
     }
     return;

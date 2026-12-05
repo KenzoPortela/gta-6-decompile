@@ -35,7 +35,7 @@ void class_1465c4800::vf6()
         return;
     }
     v1 = (struct s_140dcdc50_32 *)self->f0x58_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = ((char *)((void *)self)) + 56;
         local_20 = (uint64_t)v2;
         v3 = (struct s_140dcdc50_32 *)self->f0x58_64;
@@ -107,7 +107,7 @@ void sub_140dcdde0(struct class_1465c4800 *a1)
     uint64_t v3;
     uint128_t local_18;
 
-    if (a1->f0x68_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x68_64 != 0), 0)) {
         v1 = ((char *)((void *)a1)) + 96;
         v2 = *(uint32_u *)(((char *)(sub_144db7a60(((struct s_140214df0_32 *)(a1->f0x10_64))))) + 156);
         v3 = ((uint64_t)(sub_144d9f7c0(v2)));

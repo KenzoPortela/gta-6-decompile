@@ -24,7 +24,7 @@ uint64_t sub_1402ac1e0(void *a1, uint32_t a2, struct s_1402ac1e0_2 *a3, uint16_t
     v5 = a5;
     *(uint32_u *)&local_50[12] = *(uint32_u *)v3;
     *(uint32_u *)local_50 = *(uint32_u *)v4;
-    if (v5 < 2) {
+    if (__builtin_expect(!!(v5 < 2), 0)) {
         v6 = 1;
     } else {
         v7 = 1;
@@ -62,7 +62,7 @@ uint64_t sub_1402ac1e0(void *a1, uint32_t a2, struct s_1402ac1e0_2 *a3, uint16_t
             v7 = v7 + 1;
         } while (v7 != (uint32_t)v5);
     }
-    if (v1 == 5) {
+    if (__builtin_expect(!!(v1 == 5), 1)) {
         if (a4 == 0xffff) {
             return v2;
         }

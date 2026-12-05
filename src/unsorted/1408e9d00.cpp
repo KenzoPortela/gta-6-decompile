@@ -27,7 +27,7 @@ void class_14651c9a0::sub_1408e9d60()
 {
     uint32_t v1;
 
-    if (this->f0x9f0_32 != 0) {
+    if (__builtin_expect(!!(this->f0x9f0_32 != 0), 0)) {
         v1 = this->f0x9f0_32;
         this->f0x9f0_32 = v1 + 0x80000000;
         if (v1 != 0) {
@@ -42,7 +42,7 @@ void class_14651c9a0::sub_1408e9db0()
 {
     uint32_t v1;
 
-    if (this->f0xa00_32 != 0) {
+    if (__builtin_expect(!!(this->f0xa00_32 != 0), 0)) {
         v1 = this->f0xa00_32;
         this->f0xa00_32 = v1 + 0x80000000;
         if (v1 != 0) {
@@ -58,7 +58,7 @@ void class_14651c9a0::sub_1408e9e00()
     void *v1, *v2, *v4;
     uint32_t v3;
     uint64_t v5, v6, v9, v10, v11, v13;
-    uint16_t v7, v8, v12, v14, v16;
+    int16_t v7, v8, v12, v14, v16;
     bool v15;
 
     v1 = ((char *)((void *)this)) + ((int64_t)(int32_t)this->f0x968_32 << 4);

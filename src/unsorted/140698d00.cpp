@@ -62,7 +62,7 @@ uint64_t sub_140698e00(struct s_140698e00_0 *a1)
     void *v2;
     uint8_t local_18[12];
 
-    if ((uint8_t)sub_140203db0(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140203db0(a1) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = *(ptr_u *)&g_14a922f98;
@@ -116,7 +116,7 @@ uint64_t sub_140698ee0(struct s_14019bbb0_0 *a1, struct s_140698ee0_1 *a2)
     a2->f0x8_32 = *(uint32_u *)&local_24[8];
     a2->f0x0_64 = *(uint64_u *)local_24;
     v1 = (void *)sub_145059fd0(a1, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = VCALL(v1, 20)(v1);

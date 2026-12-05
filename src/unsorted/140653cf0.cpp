@@ -7,7 +7,7 @@
 
 uint64_t class_146645140::vf4()
 {
-    uint32_t v1, v2, v3;
+    int32_t v1, v2, v3;
     uint64_t v4;
     uint8_t local_20[8];
     uint128_t local_18;
@@ -21,7 +21,7 @@ uint64_t class_146645140::vf4()
         return 0;
     }
     v3 = this->f0x10_32;
-    if (v3 == 3) {
+    if (__builtin_expect(!!(v3 == 3), 1)) {
         *(uint32_u *)local_20 = v1;
         *(uint32_u *)&local_20[4] = v2;
         v4 = sub_140653d70(local_20);
@@ -62,7 +62,7 @@ uint64_t sub_140653d80(void *a1)
 
     v1 = *(ptr_u *)&g_149e38478;
     v2 = *(uint32_u *)&g_149e38474;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 << 3;
         v4 = v1;
         v5 = v3;

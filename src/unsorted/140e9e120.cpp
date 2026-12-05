@@ -13,7 +13,7 @@ uint64_t sub_140e9e120(void *a1, uint64_t a2, uint32_t a3, struct class_1465358c
 {
     uint64_t v1, v2, v6, v7, v8, v10;
     uint32_t v3;
-    uint8_t v4, v12;
+    int8_t v4, v12;
     struct s_140e9e120_32 *v5;
     bool v9;
     void *v11;
@@ -25,7 +25,7 @@ uint64_t sub_140e9e120(void *a1, uint64_t a2, uint32_t a3, struct class_1465358c
     if (v3 != 0) {
         v4 = *(uint8_t *)(g_14abbf41f + v1);
         if (v4 != 255) {
-            if (*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v3 * (a3 & 0x1ffff) + v4) << 1)) != 0xffff) {
+            if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v3 * (a3 & 0x1ffff) + v4) << 1)) != 0xffff), 0)) {
                 if (*(uint64_u *)(*(uint64_u *)(g_14abbf3e0 + v1) + ((uint32_t)v4 << 4)) != 0) {
                     a4 = NULL;
                     return (uint64_t)a4;

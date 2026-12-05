@@ -28,7 +28,7 @@ void sub_140fea4a0(struct s_140fea4a0_0 *a1, uint64_t a2, uint32_t a3, uint32_t 
 
     v1 = (struct s_140fea4a0_32 *)sub_1401bd080(a1, a4);
     sub_141151a60((void *)v1 + 32, a2, a3);
-    if (v1->f0x8_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x8_64 != 0), 0)) {
         return;
     }
     if (a4 <= 1) {
@@ -49,10 +49,10 @@ void sub_140fea560(struct s_140fea560_0 *a1, struct s_1403dbfb0_0 *a2, uint32_t 
 {
     struct s_140fea560_32 *v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         __trap("bp");
     }
-    if (a3 > 1) {
+    if (__builtin_expect(!!(a3 > 1), 0)) {
         return;
     }
     v1 = (struct s_140fea560_32 *)a1->f0x1d0_64;

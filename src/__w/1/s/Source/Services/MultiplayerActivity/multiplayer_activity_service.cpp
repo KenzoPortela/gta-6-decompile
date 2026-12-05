@@ -89,7 +89,7 @@ struct s_14563df20_0 *sub_14563df20(struct s_14563df20_0 *a1, struct s_145614dd0
     a1->f0x18_64 = 0;
     a1->f0x20_64 = 0;
     v1 = (struct s_14563df20_32 *)sub_1456136d0(40, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
         _CxxThrowException(local_28, &g_1467e1988);
     }
@@ -578,7 +578,7 @@ void *sub_14563ebb0(struct s_14563ebb0_0 *a1, struct s_14563ebb0_1 *a2, void *a3
             v10 = (struct s_14563ebb0_32 *)v2->f0x0_64;
             sub_145613720();
             a1->f0x10_64 = a1->f0x10_64 - 1;
-            if (v2 == v9) {
+            if (__builtin_expect(!!(v2 == v9), 1)) {
                 v2 = v10;
                 goto L_b6;
             }
@@ -604,7 +604,7 @@ L_b6:
         v16 = *(ptr_u *)v15;
         sub_145613720();
         a1->f0x10_64 = a1->f0x10_64 - 1;
-        if (v2 == v16) {
+        if (__builtin_expect(!!(v2 == v16), 1)) {
             v2 = v13;
             goto continue_b17;
         }
@@ -897,7 +897,7 @@ int32_t sub_14563f410(struct XblHttpCall *a1, void *a2)
     sub_1456138c0(local_78, a2);
     sub_1455f15a0(&local_70, ((char *)(a2)) + 8);
     v1 = (struct xbox__services__Function_T972da04c__Callable_T90ac6a92 *)sub_1456136d0(24, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_48))->ctor_4();
         _CxxThrowException(local_48, &g_1467e1988);
     }
@@ -919,7 +919,7 @@ int32_t sub_14563f410(struct XblHttpCall *a1, void *a2)
     v6 = v3 == NULL;
     if (!v6) {
         v7 = v3->vt->vf2(v3, shadow_2);
-        if ((uint64_t)&local_60 != v7) {
+        if (__builtin_expect(!!((uint64_t)&local_60 != v7), 1)) {
             v8 = *(uint64_u *)v7;
             *(uint64_u *)v7 = 0;
             v9 = (void *)local_60;
@@ -950,8 +950,8 @@ void sub_14563f5b0(struct s_14563f5b0_0 *a1, struct s_145617520_0 *a2)
     struct s_14563f5b0_32 *v2;
     int32_t v3;
     void *v4, *v14, *v15, *v21;
-    uint64_t v5, v19, v22;
-    uint32_t v6, v7, v9, v17, v18, v23, v24;
+    int64_t v5, v19, v22;
+    int32_t v6, v7, v9, v17, v18, v23, v24;
     double v8, v10;
     bool v11;
     struct xbox__services__Function_void_void__Callable_Ta9ab3fa7 *v12;
@@ -974,7 +974,7 @@ void sub_14563f5b0(struct s_14563f5b0_0 *a1, struct s_145617520_0 *a2)
         v1 = NULL;
     } else {
         v2 = (struct s_14563f5b0_32 *)a1->f0x10_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             v2->f0x8_32 = v2->f0x8_32 + 1;
             v2 = (struct s_14563f5b0_32 *)a1->f0x10_64;
         }
@@ -1017,7 +1017,7 @@ void sub_14563f5b0(struct s_14563f5b0_0 *a1, struct s_145617520_0 *a2)
             sub_1455f15a0(&local_e8, ((char *)((void *)a2)) + 8);
             local_108 = 0;
             v12 = (struct xbox__services__Function_void_void__Callable_Ta9ab3fa7 *)sub_1456136d0(40, 0);
-            if (v12 == NULL) {
+            if (__builtin_expect(!!(v12 == NULL), 0)) {
                 ((struct class_146623640 *)((struct class_146623640 *)local_70))->ctor_4();
                 _CxxThrowException(local_70, &g_1467e1988);
             }
@@ -1134,7 +1134,7 @@ struct long_xbox_services_multiplayer_activity_MultiplayerActivityService_FlushR
 
 void sub_14563f9e0(void *a1)
 {
-    uint64_t v1, v5, v10, v11, v14, v15;
+    int64_t v1, v5, v10, v11, v14, v15;
     void *v2, *v7, *v8, *v12, *v13;
     struct long_xbox_services_multiplayer_activity_MultiplayerActivityService_FlushRecentPlayers_class_services_multiplayer_activity_AsyncContext_class_xbox_services_Result_void_ref_ref__2__ServiceCall *v3;
     struct xbox__services__Function_T972da04c__Callable_Td6903786 *v4;
@@ -1158,7 +1158,7 @@ void sub_14563f9e0(void *a1)
         sub_1456138c0(local_b8, v2);
         sub_1455f15a0(&local_b0, ((char *)(a1)) + 24);
         v4 = (struct xbox__services__Function_T972da04c__Callable_Td6903786 *)sub_1456136d0(24, 0);
-        if (v4 == NULL) {
+        if (__builtin_expect(!!(v4 == NULL), 0)) {
             ((struct class_146623640 *)((struct class_146623640 *)local_98))->ctor_4();
             _CxxThrowException(local_98, &g_1467e1988);
         }
@@ -1365,7 +1365,7 @@ void *xbox__services__Function_T972da04c__Callable_T90ac6a92::vf2(void *a2)
     uint8_t local_28[32];
 
     v1 = (struct xbox__services__Function_T972da04c__Callable_T90ac6a92 *)sub_1456136d0(24, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
         _CxxThrowException(local_28, &g_1467e1988);
     }
@@ -1465,7 +1465,7 @@ void *xbox__services__Function_T972da04c__Callable_Td6903786::vf2(void *a2)
     uint8_t local_28[32];
 
     v1 = (struct xbox__services__Function_T972da04c__Callable_Td6903786 *)sub_1456136d0(24, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
         _CxxThrowException(local_28, &g_1467e1988);
     }
@@ -1491,7 +1491,7 @@ void *xbox__services__Function_void_void__Callable_Ta9ab3fa7::vf2(void *a2)
     uint8_t local_18[16];
 
     v1 = (struct xbox__services__Function_void_void__Callable_Ta9ab3fa7 *)sub_1456136d0(40, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_48))->ctor_4();
         _CxxThrowException(local_48, &g_1467e1988);
     }
@@ -1536,7 +1536,7 @@ struct s_145640350_0 *sub_145640350(struct s_145640350_0 *a1, uint64_t a2, struc
     local_48 = (uint64_t)shadow_3;
     local_40 = 0;
     v1 = (struct std__Ref_count_obj_alloc3_T4bc35c7c *)sub_1456136d0(384, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_38))->ctor_4();
         _CxxThrowException(local_38, &g_1467e1988);
     }

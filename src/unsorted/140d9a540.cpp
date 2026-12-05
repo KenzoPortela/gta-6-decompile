@@ -53,9 +53,9 @@ int32_t class_146523ca0::vf29()
 
     v1 = (struct s_140d9a540_32 *)this->f0x10_64;
     sub_140d9a8e0(this);
-    if ((v1->f0x31_8 & 2) != 0) {
+    if (__builtin_expect(!!((v1->f0x31_8 & 2) != 0), 0)) {
         v2 = (struct s_140d9a540_36 *)this->f0x498_64;
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 0)) {
             v3 = 0x3f400000;
         } else {
             v3 = *(uint32_u *)(g_1461766d0 + ((uint64_t)(v2->f0x40_32 - 1 < 2) << 2));
@@ -66,7 +66,7 @@ int32_t class_146523ca0::vf29()
     if (v4 != NULL) {
         if (v4->f0x137_8 == 1) {
             v5 = (struct s_140d9a540_34 *)sub_1450f21c0(v1->f0x9c_32);
-            if (v5 == NULL) {
+            if (__builtin_expect(!!(v5 == NULL), 0)) {
                 v6 = this->f0xd0_32 & 0x1fc0000;
                 if (v6 == 0x80000) goto L_b6;
                 v7 = v6;
@@ -95,7 +95,7 @@ L_b8:
     sub_140d9a930(this);
     sub_140d9a8c0(this);
     ((struct class_1466503a0 *)((struct class_1466503a0 *)this))->sub_140d9a740(((char *)((void *)this)) + 2408);
-    if ((this->f0x971_8 & 0x40) == 0) {
+    if (__builtin_expect(!!((this->f0x971_8 & 0x40) == 0), 1)) {
         sub_140d9a8d0(this);
         return 0;
     }
@@ -147,14 +147,14 @@ void sub_140d9a750(struct s_140d9a750_0 *a1, void *a2)
     v4 = v2->f0x54_f32;
     v5 = (struct s_140066b50_0 *)sub_144e6e9f0(((void *)(v3)));
     local_4c = 0;
-    if ((uint8_t)sub_14027f120(v5, 0xdaaf920e, &local_4c) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14027f120(v5, 0xdaaf920e, &local_4c) == 0), 0)) {
         local_4c = *(uint32_u *)a2;
     }
-    if ((uint8_t)sub_140066b50(v5, 0xc39bd620) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140066b50(v5, 0xc39bd620) != 0), 0)) {
         v6 = 0.21000001f;
     } else {
         v7 = (struct s_140d9a750_33 *)sub_144dd1230(a1->f0x9c_32);
-        if (v7 == NULL || (v7->f0x10_8 & 1) == 0) {
+        if (__builtin_expect(!!(v7 == NULL || (v7->f0x10_8 & 1) == 0), 1)) {
             v6 = 0.7f;
         } else {
             v8 = sub_140de03c0(((struct s_1400016d0_33 *)(a1)));

@@ -27,7 +27,7 @@ uint64_t sub_140bb2440(struct s_140bb2440_0 *a1, uint8_t a2, void *a3)
     *(uint64_u *)v2 = 0x3f8000003f800000;
     *(uint64_u *)(v2 + 8) = 0x3f8000003f800000;
     v3 = (struct s_140bb2440_32 *)sub_1450bb780(a1->f0x9c_32);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = *(v256_u *)((void *)a1 + 64);
         *(v256_u *)&local_f8[16] = *(v256_u *)((void *)a1 + 80);
         *(v256_u *)local_f8 = v4;

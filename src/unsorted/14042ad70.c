@@ -9,7 +9,7 @@ uint64_t sub_14042ad70(struct s_14042ad70_0 *a1, uint64_t a2, uint128_t a3)
     uint64_t v2;
 
     v1 = a1->f0x458_32 - 2;
-    if (v1 > 4) {
+    if (__builtin_expect(!!(v1 > 4), 1)) {
         v2 = 0;
     } else {
         if (a1->f0x8_64 != a2) {

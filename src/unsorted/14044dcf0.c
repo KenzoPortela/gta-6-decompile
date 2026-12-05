@@ -23,7 +23,7 @@ void sub_14044dcf0(struct s_14044dcf0_0 *a1)
         v6 = a1->f0x38_64;
         v7 = (uint64_t)(uint32_t)VCALL(v5, 4)(v5)   * 12;
         v8 = *(uint32_u *)(v6 == 0 ? v7 + (uint64_t)g_14ab76d40 : v7 + (uint64_t)&g_14ab76d44);
-        if (v8 - 1 <= 107) {
+        if (__builtin_expect(!!(v8 - 1 <= 107), 1)) {
             v9 = v1 + ((uint64_t)(v8 >> 5) << 2);
             *(uint32_u *)v9 = *(uint32_u *)v9 | ((uint32_t)1 << ((uint8_t)v8 & 0x1f));
         }

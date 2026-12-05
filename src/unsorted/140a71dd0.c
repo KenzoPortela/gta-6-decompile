@@ -22,7 +22,7 @@ void sub_140a71de0(void *a1, uint16_t a2, uint64_t a3, uint64_t a4, uint64_t a5,
     v1 = a6;
     v2 = a5;
     v3 = v2 == 0;
-    if (v3) {
+    if (__builtin_expect(!!(v3), 0)) {
         v4 = (uint32_t)sub_144d9f3c0(v1) >> 3;
     } else {
         v4 = v2;
@@ -30,7 +30,7 @@ void sub_140a71de0(void *a1, uint16_t a2, uint64_t a3, uint64_t a4, uint64_t a5,
     *(uint32_u *)local_a8 = v1;
     *(uint32_u *)&local_a8[4] = 1;
     *(uint64_u *)&local_a8[8] = 0;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         v5 = 1;
     } else {
         v5 = a4 / v4;

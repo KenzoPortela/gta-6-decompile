@@ -10,7 +10,7 @@
 
 int32_t sub_140a8cf50(struct s_140a8d630_0 *a1, struct s_140a8cf50_1 *a2, struct s_140a8d630_1 *a3, void *a4)
 {
-    uint64_t v1;
+    int64_t v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40,
         v41, v42, v48, v51, v53, v54, v55, v56, v57, v58, v60, v63, v64, v65, v66, v67, v68, v69, v70,
@@ -191,7 +191,7 @@ uint64_t sub_140a8d630(struct s_140a8d630_0 *a1, struct s_140a8d630_1 *a2, struc
 {
     uint32_t v1;
 
-    if ((uint8_t)sub_140a8d6a0(a2->f0x8_64, a1->f0x10_32, a3) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140a8d6a0(a2->f0x8_64, a1->f0x10_32, a3) != 0), 1)) {
         if ((uint8_t)sub_140a8d6a0(a2->f0x8_64, a1->f0x14_32, a4) != 0) {
             if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a3)) & 7) != 0) {
                 v1 = movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a4));

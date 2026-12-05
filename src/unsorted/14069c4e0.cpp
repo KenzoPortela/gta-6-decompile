@@ -21,7 +21,7 @@ void class_1464725d0::vf5()
 
     sub_14069c630(((void *)(*(uint64_u *)&g_14a9e88c0)));
     v1 = this->f0x38_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((fn_t)v1)(this->f0x48_64);
     }
     v2 = ((struct s_1401338a0_32 *)(*(ptr_u *)&g_14a4b9c48));
@@ -81,7 +81,7 @@ uint64_t sub_14069c5d0(struct class_1466c1a00 *a1, uint64_t a2)
     v1 = (void *)a1->f0x20_64;
     v2 = a1->f0x68_32 == 0;
     v3 = (v1 == NULL) | v2;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = VCALL(v1, 48)(v1, v3);
         if ((uint8_t)v4 != 0) {
             v5 = (void *)a1->f0x20_64;

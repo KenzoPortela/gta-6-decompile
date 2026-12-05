@@ -20,7 +20,7 @@ void class_14652ba50::vf11(struct s_140d880e0_1 *a2, struct s_1400016d0_33 *a3, 
     if ((uint8_t)class_14652b870__vf11(((uint64_t)((struct class_14652b870 *)__noarg)), a2, a3, a4) == 0) {
         return;
     }
-    if (a2->f0xa9_8 == 1) {
+    if (__builtin_expect(!!(a2->f0xa9_8 == 1), 0)) {
         if (a2->f0x44_32 == 1) {
             v2 = (struct s_140d880e0_32 *)sub_144e591d0(a3->f0x9c_32);
             if (v2 != NULL) {

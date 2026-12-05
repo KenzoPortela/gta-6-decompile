@@ -16,7 +16,7 @@ void sub_1406b88e0(uint32_t a1)
     }
     v2 = a1 & 0x1ffff;
     v3 = ~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & v1->f0x30_32;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         v4 = (void *)v1->f0x0_64;
         if (v4 != NULL) {
             v5 = ((char *)(v4)) + v2 * v1->f0x8_32;

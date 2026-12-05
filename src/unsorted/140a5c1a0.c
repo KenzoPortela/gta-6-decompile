@@ -33,7 +33,7 @@ int8_t sub_140a5c1d0(struct s_140a5c1d0_0 *a1)
         return v2;
     }
     v3 = a1->f0x2b8_16;
-    if (((uint8_t)v3 & 4) != 0 || ((v3 & 1) | (a1->f0x298_16 & 8)) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v3 & 4) != 0 || ((v3 & 1) | (a1->f0x298_16 & 8)) != 0), 1)) {
         return 0;
     }
     v4 = a1->f0xc4_32;
@@ -50,7 +50,7 @@ int8_t sub_140a5c1d0(struct s_140a5c1d0_0 *a1)
         }
     }
     if (a1->f0x2b0_32 == 0) {
-        if (((uint8_t)v3 & 2) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v3 & 2) != 0), 0)) {
             v2 = ((uint8_t)v3 & 0x18) != 0;
         }
         return v2;

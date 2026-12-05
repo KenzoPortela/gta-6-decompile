@@ -20,7 +20,7 @@ void sub_14040d010(struct s_14040d010_0 *a1, uint32_t a2)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v3 != v4) {
+        if (__builtin_expect(!!(v3 != v4), 0)) {
             if (v10 == 0) break;
             v11 = 0;
             for (;;) {
@@ -32,7 +32,7 @@ void sub_14040d010(struct s_14040d010_0 *a1, uint32_t a2)
                 v17 = ((v16 >> 7) ^ (v16 >> 23)) & (v1 - 1);
                 if ((v4 < v17 ? v1 : 0) + (v4 - v17) <= (v3 < v17 ? v1 : 0) + (v3 - v17)) break;
                 v11 = v11 + 1;
-                if (v10 == v11) {
+                if (__builtin_expect(!!(v10 == v11), 1)) {
                     v18 = v10;
                     goto L_b5;
                 }

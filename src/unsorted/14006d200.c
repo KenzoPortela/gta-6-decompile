@@ -60,7 +60,7 @@ void sub_14006d250(struct s_14006d250_0 *a1)
     *(ptr_u *)&local_70[8] = &local_58;
     *(ptr_u *)&local_70[16] = &local_50;
     local_58 = v1;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_14006d4b0(local_70, 1);
     }
     sub_14006d4b0(local_70, 0);
@@ -117,15 +117,15 @@ void sub_14006d390(void *a1, int32_t a2)
     uint32_t v2;
 
     if (a2 > -184236237) {
-        if (a2 == -184236236) {
-            v1 = 2;
-        } else {
+        if (!(a2 == -184236236)) {
             if (a2 != 1704829083) {
                 v2 = 0;
                 *(uint32_u *)a1 = v2;
                 return;
             }
             v1 = 0;
+        } else {
+            v1 = 2;
         }
     } else if (a2 == -1824554157) {
         v1 = 3;
@@ -156,7 +156,7 @@ float sub_14006d3e0(uint64_t a1)
     } else {
         v5 = as_f32((uint32_t)((uint128_t)as_u32(v3) ^ u128(0x8000000080000000, 0x8000000080000000)));
         v6 = f32_max_x86(v5, v3);
-        if (v6 > 1e-6f) {
+        if (__builtin_expect(!!(v6 > 1e-6f), 1)) {
             return v6;
         }
         v7 = v2->f0x28_f32;
@@ -281,7 +281,7 @@ void sub_14006d4b0(struct s_14006d4b0_0 *a1, uint8_t a2)
                 v33 = v30 > as_f32((uint32_t)v32);
                 v34 = (v31 & 0x7f) | (v33 << 7);
                 v4->f0x25_8 = v34;
-                if ((v31 > -1) ^ v33) {
+                if (__builtin_expect(!!((v31 > -1) ^ v33), 1)) {
                     v35 = v34;
                 } else {
                     v1->f0x60_8 = v1->f0x60_8 | 0x40;
@@ -305,7 +305,7 @@ void sub_14006d4b0(struct s_14006d4b0_0 *a1, uint8_t a2)
                 v42 = v14->f0xc_32;
                 v43 = v12->f0x4_16;
                 v44 = v4->f0x24_8;
-                if ((*(uint64_u *)(a1->f0x8_64 + ((uint64_t)((uint32_t)v44 >> 6) << 3)) >> ((uint64_t)v44 & 0x3f)) & 1) {
+                if (__builtin_expect(!!((*(uint64_u *)(a1->f0x8_64 + ((uint64_t)((uint32_t)v44 >> 6) << 3)) >> ((uint64_t)v44 & 0x3f)) & 1), 0)) {
                     __unknown("unlifted vcvtph2ps",   v12->f0x6_16,   &v45);
                 } else if (v42 != 0x9c5e7f37) {
                     v45 = 0;
@@ -316,7 +316,7 @@ void sub_14006d4b0(struct s_14006d4b0_0 *a1, uint8_t a2)
                 __unknown("unlifted vcvtph2ps",   v43,   &v46);
                 sub_1409013e0(v14, v45, v46);
             L_b18:
-                if (v42 == 0x9c5e7f37 && v41 == 0 && v14->f0x8_8 == 1) {
+                if (__builtin_expect(!!(v42 == 0x9c5e7f37 && v41 == 0 && v14->f0x8_8 == 1), 0)) {
                     sub_1445538b0(v8, v14);
                 }
             }

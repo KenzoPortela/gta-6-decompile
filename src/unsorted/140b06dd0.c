@@ -13,7 +13,7 @@ int32_t sub_140b06dd0(void)
     uint64_t v2;
     int32_t v3;
 
-    if (*(uint32_u *)&g_14a151a50 >= *(uint32_u *)&g_14a15e2a4) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14a151a50 >= *(uint32_u *)&g_14a15e2a4), 0)) {
         v1 = 0;
     } else {
         v2 = sub_140b06e30();

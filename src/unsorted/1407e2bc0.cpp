@@ -40,7 +40,7 @@ void class_1461dcdf0::vf6()
 
     sub_1453ebea0(((struct class_1463da560 *)(this)));
     v1 = sub_1450c5b80(0, 0);
-    if ((uint8_t)v1 != this->f0xd20f_8) {
+    if (__builtin_expect(!!((uint8_t)v1 != this->f0xd20f_8), 0)) {
         sub_141bafaa0(this);
     }
     v2 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
@@ -72,7 +72,7 @@ void sub_1407e2cf0(struct s_1407e2cf0_0 *a1)
     if (v1 == NULL) {
         VCALL(a1, 5)(a1); return;
     }
-    if ((uint8_t)sub_145254c50(0) == 0 && (int16_t)v1->f0x10_16 >= 1) {
+    if (__builtin_expect(!!((uint8_t)sub_145254c50(0) == 0 && (int16_t)v1->f0x10_16 >= 1), 1)) {
         VCALL(a1, 4)(a1);
         v2 = ((struct s_1407e2cf0_33 *)(*(ptr_u *)(a1->f0x18_64 + 0xb010)));
         if (v2 == NULL) {

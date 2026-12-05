@@ -22,7 +22,7 @@ void sub_140b400e0(struct s_140b400e0_0 *a1, uint128_t a2)
 void sub_140b40100(struct s_140b40100_0 *a1, uint128_t a2)
 {
     uint64_t rbx;
-    uint8_t v1, v9, v10;
+    int8_t v1, v9, v10;
     uint32_t v2;
     struct s_140b40100_33 *v3;
     struct s_140b40100_34 *v4;
@@ -64,7 +64,7 @@ void sub_140b40100(struct s_140b40100_0 *a1, uint128_t a2)
     }
     v8 = a1->f0xe4_32;
     if (v8 >= 0) {
-        if ((uint8_t)sub_1407caee0(a1->f0xe0_32, (uint32_t)v8) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1407caee0(a1->f0xe0_32, (uint32_t)v8) == 0), 1)) {
             v9 = a1->f0x136_8;
             if (v9 != 0) {
                 v10 = a1->f0x137_8;

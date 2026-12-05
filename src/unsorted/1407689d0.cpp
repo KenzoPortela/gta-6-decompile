@@ -22,7 +22,7 @@ void class_146510530::vf5()
     uint128_t xmm7;
     uint128_t xmm6;
     int32_t v1;
-    uint32_t v2, v3, v6, v10, v12, v19, v22, v24;
+    int32_t v2, v3, v6, v10, v12, v19, v22, v24;
     uint64_t v4, v5, v9, v17, v21, v28, v30, v31;
     void *v7, *v8, *v11, *v13, *v20, *v23, *v25;
     uint128_t v14, v27, v29;
@@ -62,7 +62,7 @@ void class_146510530::vf5()
     v2 = ((uint64_t)(uint32_t)v1 << 2) - 4;
     v3 = v1 - 1;
     *(uint32_u *)&local_b4[48] = v2;
-    if (v2 > 2048) {
+    if (__builtin_expect(!!(v2 > 2048), 0)) {
         *(uint64_u *)&local_b4[28] = v3;
         v4 = sub_144f97130((uint64_t)v3 << 2);
         v5 = (uint64_t)local_b8;
@@ -114,7 +114,7 @@ void class_146510530::vf5()
         v25 = (void *)this->f0x68_64;
         *(ptr_u *)v21 = &local_74;
         sub_140767480(v24, v25, (uint32_t)v17, local_b4, __unset(stack_28));
-        if (*(uint64_u *)&local_b4[28] != v17) {
+        if (__builtin_expect(!!(*(uint64_u *)&local_b4[28] != v17), 0)) {
             v26 = *(float_u *)(*(uint64_u *)&local_b4[36] + (v17 << 2) - 4) / this->f0xb0_f32 + v18;
             v27 = ~(uint128_t)(uint32_t)-(int32_t)(v26 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v26)), 0, 32);
             sub_140768d20(((struct class_1465104b0 *)(*(uint64_u *)&local_b4[52])), (uint32_t)v17, v27, local_70);
@@ -193,7 +193,7 @@ void sub_140768db0(struct class_146510530 *a1, uint64_t a2)
     uint8_t local_100[8];
 
     v1 = (uint32_t)a1->vt->vf3__purecall(a1);
-    if (v1 < 2) {
+    if (__builtin_expect(!!(v1 < 2), 1)) {
         return;
     }
     a1->f0xb0_32 = 0;
@@ -282,7 +282,7 @@ uint128_t sub_140769150(uint32_t a1, void *a2, uint32_t a3, uint128_t a4)
     void *v1;
     uint128_t v2;
 
-    if ((int32_t)a1 < 1) {
+    if (__builtin_expect(!!((int32_t)a1 < 1), 1)) {
         return 0;
     }
     if (a1 <= a3) {

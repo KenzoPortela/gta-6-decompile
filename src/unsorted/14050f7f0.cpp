@@ -63,7 +63,7 @@ void class_1463d7650::dtor()
         v1 = (void *)this->f0x10_64;
     }
     this->f0xc_32 = 0;
-    if (((v1 == NULL) | ((uint64_t)this + 24 == (uint64_t)v1)) == 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | ((uint64_t)this + 24 == (uint64_t)v1)) == 0), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x8_32 = 16;
@@ -93,8 +93,8 @@ int32_t sub_14050f910(int8_t a1, struct s_14050f910_1 *a2)
     uint64_t v1;
     uint32_t local_c;
 
-    if (a2->f0x30_32 == 4096) {
-        if (a2->f0x1c6_8 != 0) {
+    if (__builtin_expect(!!(a2->f0x30_32 == 4096), 0)) {
+        if (__builtin_expect(!!(a2->f0x1c6_8 != 0), 0)) {
             v1 = 108;
             sub_144ebc390(((char *)((void *)a2)) + v1, (uint32_t)a1, &local_c);
             return local_c;
@@ -131,7 +131,7 @@ uint64_t sub_14050f9d0(struct s_14050f9d0_0 *a1, uint64_t a2, struct s_14050f9d0
     bool v3, v24, v29, v33;
     uint64_t v5, v7, v9, v10, v11, v12, v13, v14, v16, v20, v22;
     struct s_14050f9d0_32 *v15;
-    uint16_t v19;
+    int16_t v19;
     int64_t v26, v28, v30, v31, v32;
     uint64_t local_58;
     uint8_t local_4a[10];
@@ -209,7 +209,7 @@ uint64_t sub_14050f9d0(struct s_14050f9d0_0 *a1, uint64_t a2, struct s_14050f9d0
         v23 = a1->f0x20_32;
         v24 = v1 == v23;
         a1->f0x20_32 = v24 ? v1 + 256 : v23;
-        if (v1 != v23) {
+        if (__builtin_expect(!!(v1 != v23), 1)) {
             v1 = v24 ? v22 : (uint64_t)v23;
             continue;
         }
@@ -217,16 +217,16 @@ uint64_t sub_14050f9d0(struct s_14050f9d0_0 *a1, uint64_t a2, struct s_14050f9d0
         v26 = a1->f0x28_64;
         v27 = v25;
         while (v27 != 0) {
-            if (v26 < 4294967296) {
-                pause();
-                v26 = a1->f0x28_64;
-            } else {
+            if (!(v26 < 4294967296)) {
                 v28 = a1->f0x28_64;
                 v29 = v26 == v28;
                 a1->f0x28_64 = v29 ? v26 + -4294967296 : v28;
                 v30 = v29 ? v26 : v28;
                 if (v26 == v30) goto L_b16;
                 v26 = v30;
+            } else {
+                pause();
+                v26 = a1->f0x28_64;
             }
             v27 = v27 - 1;
         }
@@ -283,7 +283,7 @@ int8_t sub_14050fc40(struct s_14050fc40_0 *a1)
         rax = 0;
     } else {
         if (v1 <= 8191) {
-            if (v1 != 4096) {
+            if (__builtin_expect(!!(v1 != 4096), 0)) {
                 return 255;
             }
             return a1->f0x1c6_8;
@@ -310,13 +310,13 @@ int8_t sub_14050fd30(struct s_14050fd30_0 *a1, uint64_t a2, uint32_t a3, uint8_t
 {
     uint32_t v1;
 
-    if ((((int32_t)a3 < 0) | (a1 == NULL)) == 0 && a1->f0x8_16 > a3) {
+    if (__builtin_expect(!!((((int32_t)a3 < 0) | (a1 == NULL)) == 0 && a1->f0x8_16 > a3), 0)) {
         v1 = *(uint8_t *)(a1->f0x0_64 + (uint64_t)a3 * 80 + 60);
         if (a4 != 255) {
             return (v1 >> ((uint32_t)a4 & 0x1f)) & 1;
         }
     } else {
-        if (a4 != 255) {
+        if (__builtin_expect(!!(a4 != 255), 0)) {
             v1 = (uint8_t)a2 & 0x7f;
             return (v1 >> ((uint32_t)a4 & 0x1f)) & 1;
         }
@@ -329,13 +329,13 @@ int8_t sub_14050fd90(struct s_14050fd90_0 *a1, uint64_t a2, uint32_t a3, uint8_t
 {
     uint32_t v1;
 
-    if ((((int32_t)a3 < 0) | (a1 == NULL)) == 0 && a1->f0x8_16 > a3) {
+    if (__builtin_expect(!!((((int32_t)a3 < 0) | (a1 == NULL)) == 0 && a1->f0x8_16 > a3), 0)) {
         v1 = *(uint8_t *)(a1->f0x0_64 + (uint64_t)a3 * 80 + 61);
         if (a4 != 255) {
             return (v1 >> ((uint32_t)a4 & 0x1f)) & 1;
         }
     } else {
-        if (a4 != 255) {
+        if (__builtin_expect(!!(a4 != 255), 0)) {
             v1 = (uint8_t)a2 & 0x7f;
             return (v1 >> ((uint32_t)a4 & 0x1f)) & 1;
         }
@@ -353,7 +353,7 @@ void class_1463d76d0::dtor()
     this->vt = ((struct class_1463d76d0_vtbl *)((void *)&g_1463d76d0));
     v1 = (void *)this->f0x10_64;
     v2 = this->f0xc_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = 0;
         do {
             v4 = *(uint64_u *)(((char *)(v1)) + v3 + 96);
@@ -365,7 +365,7 @@ void class_1463d76d0::dtor()
         v1 = (void *)this->f0x10_64;
     }
     this->f0xc_32 = 0;
-    if ((uint64_t)this + 24 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 24 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x8_32 = 4;

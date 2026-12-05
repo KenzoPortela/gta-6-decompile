@@ -35,7 +35,7 @@ void sub_140a1fe20(void *a1, void *a2, void *a3, uint32_t a4, uint32_t a5, uint3
             return;
         }
     }
-    if (v1 < 255) {
+    if (__builtin_expect(!!(v1 < 255), 0)) {
         *(uint32_u *)a2 = 0xffffffff;
         return;
     }

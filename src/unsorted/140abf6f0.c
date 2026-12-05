@@ -32,7 +32,7 @@ struct s_140abf6f0_0 *sub_140abf6f0(struct s_140abf6f0_0 *a1, struct s_140abf6f0
     a1->f0x48_16 = a2->f0x48_16;
     a1->f0x40_64 = a2->f0x40_64;
     a1->f0x50_32 = a3;
-    if (*(uint32_u *)&g_14ab56f70 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14ab56f70 != 0), 0)) {
         local_58 = *(uint128_t *)&g_14ab56f50;
     } else {
         sub_144f8c5c0(&local_58);
@@ -133,7 +133,7 @@ int8_t sub_140abf950(void *a1)
             v5 = *(ptr_u *)(v3 + v4);
             v6 = (v5->f0x3e8_8 & 0xf) == 3;
             v7 = v6;
-            if (v6) {
+            if (__builtin_expect(!!(v6), 1)) {
                 return v7;
             }
             if (((uint64_t)v2 << 3) - 8 == v4) {
@@ -151,7 +151,7 @@ int8_t sub_140abf9a0(struct s_140abf9a0_0 *a1)
     uint8_t v1;
     void *v2;
 
-    if (a1 == NULL || a1->f0x30_8 != 3) {
+    if (__builtin_expect(!!(a1 == NULL || a1->f0x30_8 != 3), 0)) {
         v1 = 0;
     } else {
         v2 = (void *)a1->f0x28_64;

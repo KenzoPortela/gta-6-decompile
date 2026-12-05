@@ -85,12 +85,12 @@ struct class_1465007b0 *class_1465007b0::ctor(struct s_140abfeb0_1 *a2, uint64_t
     sub_140ac04e0(local_a8, &local_b8);
     v8 = *(uint128_t *)local_a8;
     v9 = ((char *)((void *)this)) + 172;
-    if ((uint8_t)v6 != 0) {
+    if (__builtin_expect(!!((uint8_t)v6 != 0), 0)) {
         local_1c8 = v8;
         v10 = *(uint128_t *)v2;
         local_158 = v10;
         local_148 = v7;
-        if ((uint8_t)sub_140ac0500(&local_148, &local_158, &local_1c8) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140ac0500(&local_148, &local_158, &local_1c8) != 0), 0)) {
             v11 = this->f0xa8_32;
             this->f0xa8_32 = v11 + 1;
             v12 = ((char *)(v9)) + ((int64_t)v11 << 4);
@@ -113,7 +113,7 @@ struct class_1465007b0 *class_1465007b0::ctor(struct s_140abfeb0_1 *a2, uint64_t
         local_1c8 = v16;
         local_178 = v10;
         local_168 = v7;
-        if ((uint8_t)sub_140ac0500(&local_168, &local_178, &local_1c8) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140ac0500(&local_168, &local_178, &local_1c8) != 0), 0)) {
             v17 = this->f0xa8_32;
             this->f0xa8_32 = v17 + 1;
             v18 = ((char *)(v9)) + ((int64_t)v17 << 4);
@@ -136,7 +136,7 @@ struct class_1465007b0 *class_1465007b0::ctor(struct s_140abfeb0_1 *a2, uint64_t
         local_1c8 = v22;
         local_198 = v10;
         local_188 = v7;
-        if ((uint8_t)sub_140ac0500(&local_188, &local_198, &local_1c8) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140ac0500(&local_188, &local_198, &local_1c8) != 0), 0)) {
             v23 = this->f0xa8_32;
             this->f0xa8_32 = v23 + 1;
             v24 = ((char *)(v9)) + ((int64_t)v23 << 4);

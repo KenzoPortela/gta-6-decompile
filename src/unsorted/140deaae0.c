@@ -65,7 +65,7 @@ void sub_140deaae0(struct class_14665a4f0 *a1)
         v2->f0x17e0_f32 = v6;
     }
     v7 = (struct s_140deaae0_34 *)sub_145451d80(v2);
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         v8 = v7->f0xd0_f32;
         if (v8 != 1.0f) {
             v9 = v4 * v8;
@@ -87,7 +87,7 @@ void sub_140deaae0(struct class_14665a4f0 *a1)
     sub_144dc3790(&local_e8, &local_b8);
     v15 = v_fsub32x4(local_b8, local_a8);
     v16 = as_f32((uint32_t)sub_140deb040(v2->f0x1610_32, v2->f0x1614_32));
-    if (v16 > 0.0f) {
+    if (__builtin_expect(!!(v16 > 0.0f), 0)) {
         v17 = f32_min_x86(v16, 10.0f);
         v2->f0x160c_f32 = v17;
         v18 = v17 + v2->f0x1604_f32;
@@ -156,7 +156,7 @@ void sub_140deaae0(struct class_14665a4f0 *a1)
             }
             v44 = v43 * as_f32((uint32_t)v42);
             v45 = (uint128_t)as_u32(v44 * v44);
-            if ((v_fcmp_uge32x4(v_shuffle32x4(v45, v45, 0, 0, 0, 0), v_fadd32x4(v_shuffle32x4(v38, v38, 0, 2, 4, 6), v_shuffle32x4(v38, v38, 1, 3, 5, 7))) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+            if (__builtin_expect(!!((v_fcmp_uge32x4(v_shuffle32x4(v45, v45, 0, 0, 0, 0), v_fadd32x4(v_shuffle32x4(v38, v38, 0, 2, 4, 6), v_shuffle32x4(v38, v38, 1, 3, 5, 7))) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 0)) {
                 v46 = *(float_u *)&g_14a9509d4 * v2->f0x160c_f32;
                 if (v46 > 0.0f) {
                     v47 = f32_min_x86(v46, 10.0f);
@@ -171,7 +171,7 @@ void sub_140deaae0(struct class_14665a4f0 *a1)
         }
     }
     v50 = (struct s_140deaae0_38 *)sub_144f200a0(v13->f0x48_32);
-    if (v50 != NULL) {
+    if (__builtin_expect(!!(v50 != NULL), 0)) {
         if ((uint8_t)sub_144eb1320(v50->f0x9c_32) != 0) {
             v51 = *(float_u *)&g_14a9508e0 * v2->f0x1608_f32;
             if (v51 > 0.0f) {
@@ -189,7 +189,7 @@ void sub_140deaae0(struct class_14665a4f0 *a1)
 
 uint128_t sub_140deb040(uint128_t a1, uint32_t a2)
 {
-    if (*(uint32_u *)&g_14abbef40 >= a2) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14abbef40 >= a2), 0)) {
         a1 = 0xbf800000;
     }
     return a1;

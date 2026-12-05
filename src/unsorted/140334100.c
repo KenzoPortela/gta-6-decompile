@@ -6,7 +6,7 @@
 int8_t sub_140334100(void *a1)
 {
     struct s_140334100_32 *v1;
-    int32_t v2;
+    uint32_t v2;
     uint8_t v3;
 
     v1 = (struct s_140334100_32 *)VCALL(a1, 5)(a1);

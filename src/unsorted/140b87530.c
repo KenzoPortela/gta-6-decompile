@@ -106,7 +106,7 @@ void sub_140b877d0(void *a1, uint8_t a2)
     void *v1, *v2;
 
     v1 = a1 + 19;
-    if (*(uint8_t *)v1 == a2) {
+    if (__builtin_expect(!!(*(uint8_t *)v1 == a2), 1)) {
         return;
     }
     *(uint8_t *)v1 = a2;
@@ -160,7 +160,7 @@ void sub_140b87880(struct class_1464765b0 *a1, void *a2, void *a3, struct s_140b
     v1 = (void *)sub_144d9f7c0(a4->f0x9c_32);
     if (v1 != NULL) {
         v2 = as_f32((uint32_t)sub_144e2d5a0(v1 + 5264, a4, &local_48, 2, 0));
-        if (v2 > 1e-6f) {
+        if (__builtin_expect(!!(v2 > 1e-6f), 0)) {
             sub_144fb81a0(sub_144edcb10(v1), &local_48, 1);
             v3 = (uint128_t)as_u32(v2 * *(float_u *)(a1->f0x8_64 + 24));
             *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), local_48, *(uint128_u *)a3);

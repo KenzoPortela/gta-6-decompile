@@ -4,10 +4,10 @@
 
 int32_t sub_1404c7a90(float a1, uint32_t a2)
 {
-    if (a2 == 8) {
+    if (__builtin_expect(!!(a2 == 8), 0)) {
         return 0;
     }
-    if (a2 == 9) {
+    if (__builtin_expect(!!(a2 == 9), 0)) {
         return 1;
     }
     if (a2 != 11) {

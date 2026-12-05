@@ -23,7 +23,7 @@ float sub_14000be40(struct s_14000be40_0 *a1, float a2)
     v2 = f32_to_i32_trunc(a2);
     v3 = (void *)a1 + (int64_t)v2 * 160;
     v4 = *(float_u *)(v3 + 164);
-    if (v1 - 1 == v2) {
+    if (__builtin_expect(!!(v1 - 1 == v2), 1)) {
         return v4;
     }
     v5 = (float)v2;
@@ -39,7 +39,7 @@ float sub_14000be40(struct s_14000be40_0 *a1, float a2)
     v12 = v10 << 4;
     v13 = (int8_t)(v11 == 240 ? (uint32_t)v7 : (uint32_t)v11) >> 4;
     v14 = (int8_t)(v12 == 240 ? (uint32_t)v10 : (uint32_t)v12) >> 4;
-    if (v13 == v14) {
+    if (__builtin_expect(!!(v13 == v14), 0)) {
         v15 = as_u32(f32_fma(v9 - v4, v6, v4));
     } else {
         v16 = *(float_u *)(g_14615d3c8 + ((uint64_t)(v13 < v14) << 2));

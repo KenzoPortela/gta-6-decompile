@@ -17,7 +17,7 @@ void sub_140ba18f0(struct s_140ba18f0_0 *a1, uint64_t a2, void *a3, uint128_t a4
 
     v1 = !f32_lessgreater(as_f32((uint32_t)a4), 0.0f) & !f32_unordered(as_f32((uint32_t)a4), 0.0f) & ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a3)) & 7) == 0);
     v2 = a1->f0x0_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         if (v1 != 0) {
             return;
         }
@@ -39,7 +39,7 @@ void sub_140ba18f0(struct s_140ba18f0_0 *a1, uint64_t a2, void *a3, uint128_t a4
 
 void sub_140ba19b0(struct s_140ba19b0_0 *a1, void *a2, uint128_t a3, uint32_t a4)
 {
-    uint32_t v1, v10;
+    int32_t v1, v10;
     void *v2, *v7, *v12;
     uint64_t v3, v9, v11;
     float v4, v6;
@@ -48,7 +48,7 @@ void sub_140ba19b0(struct s_140ba19b0_0 *a1, void *a2, uint128_t a3, uint32_t a4
     uint128_t local_18;
 
     v1 = a1->f0x84_32;
-    if (v1 >= a4) {
+    if (__builtin_expect(!!(v1 >= a4), 0)) {
         v2 = (void *)a1 + ((int64_t)(int32_t)a1->f0x80_32 << 5);
         *(uint128_t *)v2 = v_fadd32x4(*(uint128_t *)v2, *(uint128_u *)a2);
         v3 = (uint64_t)a1 + ((int64_t)(int32_t)a1->f0x80_32 << 5) + 16;
@@ -113,7 +113,7 @@ void *sub_140ba1aa0(void)
             __trap("bp");
         }
         for (;;) {
-            if ((uint32_t)v3 == 0x1fffe) {
+            if (__builtin_expect(!!((uint32_t)v3 == 0x1fffe), 0)) {
                 v2 = NULL;
                 sub_144e9b630(&g_147c32ef0);
                 return (void *)v2;

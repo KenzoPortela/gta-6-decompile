@@ -10,7 +10,7 @@ void sub_14082ab50(void *a1, uint32_t a2)
     uint128_t v7, v11;
 
     v1 = *(uint32_u *)&g_14a02e300;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 0;
         *(uint32_u *)a1 = v2;
         return;
@@ -38,7 +38,7 @@ void sub_14082ab50(void *a1, uint32_t a2)
                 v15 = *(uint32_u *)(v10 + 16 + (v14 << 4));
                 if (v15 != a2 || (v15 & 0x7fff) == 0x7fff) goto continue_14082ac34;
                 v16 = (v9 << 4) | v14;
-                if (v16 == -1) {
+                if (__builtin_expect(!!(v16 == -1), 1)) {
                     v2 = 0;
                     *(uint32_u *)a1 = v2;
                     return;

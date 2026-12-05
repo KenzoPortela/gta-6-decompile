@@ -21,7 +21,7 @@ int32_t sub_1409eaa50(struct s_1409eaa50_0 *a1)
         return 0;
     }
     v1 = a1->f0xb4_32;
-    if ((uint8_t)sub_144fbbe40(v1, a1->f0xcc_32) != 0 || (int8_t)a1->f0x102_8 < 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144fbbe40(v1, a1->f0xcc_32) != 0 || (int8_t)a1->f0x102_8 < 0), 0)) {
         return 0;
     }
     if (!(((uint32_t)0x820008 >> ((uint32_t)((uint8_t)v1 >> 1) & 0x1f)) & 1)) {

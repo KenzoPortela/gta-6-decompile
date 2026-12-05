@@ -24,19 +24,19 @@ void sub_14089b5d0(struct s_14089b5d0_0 *a1, uint128_t a2)
     uint32_t v1, v2, v3, v4, v5;
 
     v1 = a1->f0x120_32;
-    if ((v1 & 0x1fffffff) != 0) {
+    if (__builtin_expect(!!((v1 & 0x1fffffff) != 0), 0)) {
         sub_14528f760(v1, a2);
     }
     v2 = a1->f0x124_32;
-    if ((v2 & 0x1fffffff) != 0) {
+    if (__builtin_expect(!!((v2 & 0x1fffffff) != 0), 0)) {
         sub_14528f760(v2, a2);
     }
     v3 = a1->f0x128_32;
-    if ((v3 & 0x1fffffff) != 0) {
+    if (__builtin_expect(!!((v3 & 0x1fffffff) != 0), 0)) {
         sub_14528f760(v3, a2);
     }
     v4 = a1->f0x12c_32;
-    if ((v4 & 0x1fffffff) != 0) {
+    if (__builtin_expect(!!((v4 & 0x1fffffff) != 0), 0)) {
         sub_14528f760(v4, a2);
     }
     v5 = a1->f0x130_32;

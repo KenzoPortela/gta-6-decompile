@@ -14,7 +14,7 @@ void sub_1406ce360(struct s_1406ce360_0 *a1, struct s_1406ce360_1 *a2)
     v1->f0x121a4_8 = 1;
     v2 = a2->f0x20_64;
     a2->f0x20_64 = 1;
-    if (v2 != 2) {
+    if (__builtin_expect(!!(v2 != 2), 1)) {
         sub_1453d5ea0(v1, a2); return;
     }
     a2->f0x20_64 = 0;

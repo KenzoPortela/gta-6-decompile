@@ -12,7 +12,7 @@ int32_t class_1463246b0::vf15(uint64_t a2, uint64_t a3, void *a4)
     float v5;
     uint32_t local_44;
 
-    if (a4 != NULL) {
+    if (__builtin_expect(!!(a4 != NULL), 0)) {
         *(uint32_u *)a4 = 0x3f800000;
         v1 = this->f0x10_16;
         if (v1 == 0) {

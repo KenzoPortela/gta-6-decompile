@@ -7,7 +7,7 @@ void *sub_1401377e0(struct s_1401377e0_0 *a1, uint64_t a2)
 {
     void *v1;
 
-    if (a1->f0x20_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x20_64 == 0), 1)) {
         __trap("bp");
     }
     if (a1->f0x28_64 >= a2) {

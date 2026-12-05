@@ -50,7 +50,7 @@ void sub_140fc2ce0(struct s_140fc2ce0_0 *a1, uint32_t a2)
     v5 = v2;
     do {
         v6 = ((struct s_140fc2ce0_32 *)(((char *)((void *)v2)) + 52));
-        if (v2->f0x10_32 == a2) {
+        if (__builtin_expect(!!(v2->f0x10_32 == a2), 0)) {
             if ((uint64_t)v6 != v3) {
                 do {
                     v7 = *(uint128_u *)&v6->f0x10_32;

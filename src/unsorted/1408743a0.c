@@ -13,12 +13,12 @@ void sub_1408743a0(struct s_1408743a0_0 *a1)
     void *v2;
 
     v1 = a1->f0x8_64;
-    if ((uint8_t)sub_140874410(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140874410(a1) == 0), 1)) {
         return;
     }
     v2 = (void *)(v1 & 0xfffffffffffffff0);
     if (v2 != NULL && *(uint8_t *)(v2 + 48) == 3) {
-        if ((uint8_t)sub_144da28f0(*(uint32_u *)(v2 + 156)) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144da28f0(*(uint32_u *)(v2 + 156)) != 0), 0)) {
             return;
         }
     }

@@ -13,7 +13,7 @@ uint64_t sub_1401174e0(uint16_t a1)
 
 uint64_t sub_140117500(uint8_t a1)
 {
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         return (uint64_t)&g_149df7ae8;
     }
     __trap("bp");

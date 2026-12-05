@@ -65,7 +65,7 @@ void sub_14066eaa0(void *a1, uint32_t a2)
     if (v2 == 1.0f) {
         return;
     }
-    if (v2 != 0.0f) {
+    if (__builtin_expect(!!(v2 != 0.0f), 0)) {
         if (*(uint8_t *)(v1 + 384) != 0 || *(uint8_t *)(v1 + 385) == 1) {
             sub_1400fac80(((void *)(v1 + 368)), v2); return;
         }
@@ -78,7 +78,7 @@ uint128_t sub_14066eaf0(struct s_14066eaf0_0 *a1)
     float v1;
 
     v1 = a1->f0x18c_f32;
-    if (v1 == 1.0f) {
+    if (__builtin_expect(!!(v1 == 1.0f), 0)) {
         return (uint128_t)as_u32(v1);
     }
     if (v1 != 0.0f && (a1->f0x180_8 != 0 || a1->f0x181_8 == 1)) {
@@ -107,7 +107,7 @@ float sub_14066eb40(struct s_14066eb40_0 *a1)
         }
     }
     v5 = a1->f0x1fc_f32;
-    if (v5 == 1.0f) {
+    if (__builtin_expect(!!(v5 == 1.0f), 1)) {
         return f32_max_x86(f32_max_x86(f32_max_x86(0.0f, v1), v3), v5);
     }
     if (v5 != 0.0f && (a1->f0x1f0_8 != 0 || a1->f0x1f1_8 == 1)) {

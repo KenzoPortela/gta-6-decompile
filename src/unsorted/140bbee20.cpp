@@ -61,7 +61,7 @@ void class_14662da30::vf2()
     if (v2 > 1.0f) {
         if ((v4 & 8) == 0) {
             if (as_f32((uint32_t)v5) > 0.0f) {
-                if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 104))) == 0) {
+                if (__builtin_expect(!!(sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 104))) == 0), 0)) {
                     v6 = (struct s_140bbee20_38 *)sub_144da3240(v1);
                     v7 = *(uint64_u *)(((char *)((void *)v3)) + ((uint32_t)(uint8_t)sub_14506c830(v6->f0x30_8, v6->f0x9c_32, 0) << 4) + 12);
                     v8 = (uint32_t)sub_144e66270((uint32_t)v7);
@@ -78,7 +78,7 @@ void class_14662da30::vf2()
                 sub_144dc3790(&local_4a8, local_468);
                 ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_468,   &v9);
                 v10 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 112)));
-                if (2500.0f > as_f32((uint32_t)v9)) {
+                if (__builtin_expect(!!(2500.0f > as_f32((uint32_t)v9)), 0)) {
                     if (v10 == NULL) {
                         v11 = (uint32_t)sub_144e66270(v3->f0x14_32);
                         if (v11 != 0xe38fcf16 && v11 != 0) {
@@ -157,7 +157,7 @@ void class_14662da30::vf2()
                     sub_144e63040(((void *)(v50->f0xd4_16 * *(uint32_u *)&g_14ab73a8c + *(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)v50->f0x7e_8 * 0x8ad0 + 0x8ac0))), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v51 + -1e-5f), insert128(__clobbered_xmm5, as_u32(f32_fma(v52, f32_fma(v52, -0.34484765f, 2.024681f), (float)(int32_t)((as_u32(v51) >> 23) - 127) + -1.6749035f) * 6.0206003f), 0, 32), u128(0xc2c80000c2c80000, 0xc2c80000c2c80000)));
                 }
                 v53 = (void *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 112)));
-                if (v53 == NULL) {
+                if (__builtin_expect(!!(v53 == NULL), 1)) {
                     return;
                 }
                 v54 = *(ptr_u *)v53;

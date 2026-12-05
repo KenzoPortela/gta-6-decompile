@@ -44,7 +44,7 @@ void sub_1400c6450(struct s_1400c6450_0 *a1, uint64_t a2, uint128_t a3)
                 v10 = a1->f0x50_f32;
             }
             v11 = f32_fma(v9 * v10, v8, v6);
-            if (a1->f0x2f_8 == 1) {
+            if (__builtin_expect(!!(a1->f0x2f_8 == 1), 0)) {
                 v12 = f32_round_floor(v6);
                 v13 = f32_round_floor(v11);
                 a1->f0x44_f32 = f32_min_x86(f32_round_floor(v6 + 1.0f), v11);
@@ -67,7 +67,7 @@ uint128_t sub_1400c6610(struct s_1400c6610_0 *a1, uint64_t a2, uint128_t a3)
     uint128_t v4;
 
     v1 = a1->f0x28_32;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = (float)(int32_t)(uint32_t)a1->f0x2c_16 * 48.000004f;
         v3 = (float)(int64_t)(uint64_t)(a1->f0x48_32 << 8);
         v4 = insert128(a3, (uint32_t)-(int32_t)(v2 < v3), 0, 32) & insert128(a3, as_u32((v3 - v2) / ((float)v1 * 48.000004f)), 0, 32);

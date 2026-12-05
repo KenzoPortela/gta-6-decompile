@@ -27,7 +27,7 @@ void sub_140af3140(struct class_146721410 *a1, struct s_140af3140_1 *a2, struct 
     } else {
         v2 = v1->f0x294_32;
     }
-    if (v1->f0x29c_8 == 0) {
+    if (__builtin_expect(!!(v1->f0x29c_8 == 0), 0)) {
         if (v1->f0x29d_8 != 0) {
             v3 = 1;
         } else if (v1->f0x29e_8 != 0) {
@@ -181,7 +181,7 @@ L_b7:
     v91 = a1->f0x46b_8;
     v92 = a1->f0x46c_8;
     v93 = a1->f0x46d_8;
-    if (v84->f0x2a8_8 != 1) {
+    if (__builtin_expect(!!(v84->f0x2a8_8 != 1), 1)) {
         v94 = 0;
     } else if (v84->f0x29f_8 == 0) {
         v94 = (uint32_t)(1.0f > a1->f0x2cc_f32) << 3;
@@ -256,7 +256,7 @@ void sub_140af3ae0(struct class_146721410 *a1, void *a2, void *a3, float a4)
                 v15 = v14 + v12;
                 v16 = as_f32((uint32_t)~(int32_t)-(int32_t)(v15 < 0.0f) & as_u32(f32_min_x86(1.0f, v15)));
                 a1->f0x2f4_f32 = v16;
-                if (v16 == 1.0f) {
+                if (__builtin_expect(!!(v16 == 1.0f), 1)) {
                     a1->f0x303_8 = a1->f0x303_8 | 0x10;
                     v17 = v_shuffle32x4((uint128_t)v10, (uint128_t)v10, 0, 0, 0, 0);
                     *(uint128_t *)a2 = v_shuffle32x4(v17, 0x3f800000, 0, 1, 2, 4);

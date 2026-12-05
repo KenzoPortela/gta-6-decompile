@@ -8,7 +8,7 @@ void sub_1400f7c90(uint64_t a1, uint64_t a2)
     uint32_t v1;
     uint64_t v2, v3, v4, v5, v6, v7;
 
-    if ((uint32_t)a2 > 1) {
+    if (__builtin_expect(!!((uint32_t)a2 > 1), 0)) {
         v1 = a1 + 1;
         v2 = (uint64_t)(uint32_t)a2 - 1;
         for (;;) {

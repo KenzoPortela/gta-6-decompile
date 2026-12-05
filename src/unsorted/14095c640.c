@@ -25,7 +25,7 @@ uint128_t sub_14095c690(void)
     float v2, v3;
 
     v1 = sub_14095c700();
-    if (*(uint32_u *)&g_14a210c54 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14a210c54 != 0), 0)) {
         v2 = *(float_u *)&g_14a210c68;
         if (1.0f > v2) {
             sub_14095c720(v2);

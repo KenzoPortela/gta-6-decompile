@@ -27,7 +27,7 @@ void sub_1408b8300(struct s_1408b8300_0 *a1)
     uint64_t v3, v6, v7;
     bool v8;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     sub_1408b84c0(*(uint64_u *)&g_149ab14a8, a1->f0x0_64);
@@ -63,7 +63,7 @@ void sub_1408b83f0(struct s_1408b83f0_0 *a1)
 
     sub_1408b8450(a1);
     v1 = (struct s_1452e2b10_0 *)a1->f0x48_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1452e2b10(v1, a1->f0x40_16);
     }
     a1->f0x48_64 = 0;
@@ -118,7 +118,7 @@ void sub_1408b84c0(struct s_1408b84c0_0 *a1, uint64_t a2)
         v6 = v2 + (uint64_t)v5 * 272;
         v7 = *(uint128_t *)v6;
         v8 = movemask8x16(v_eq8x16(v7, v_shuffle8x16(v3, v3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v8 != 0) {
+        if (__builtin_expect(!!(v8 != 0), 0)) {
             v9 = (uint16_t)v8;
             do {
                 v10 = ctz32(v9);
@@ -138,7 +138,7 @@ void sub_1408b84c0(struct s_1408b84c0_0 *a1, uint64_t a2)
                     v19 = *(uint128_t *)v18;
                     v20 = movemask8x16(v_select8x16(v19, v_neg8x16(v19), v19) & v_ne8x16(v19, 0));
                     v21 = v20 == 0 ? 16 : ctz32(v20);
-                    if (v12 != v13) {
+                    if (__builtin_expect(!!(v12 != v13), 0)) {
                         if (v21 == 0) break;
                         v22 = v18 + 16;
                         v23 = 0;

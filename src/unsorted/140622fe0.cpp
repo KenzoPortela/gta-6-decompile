@@ -11,7 +11,7 @@ float class_14631a150::vf14(struct s_140622fe0_1 *a2)
 
     v1 = (struct s_140622fe0_32 *)a2->f0x18_64;
     v2 = v1->f0xc_32;
-    if (v2 > 5) {
+    if (__builtin_expect(!!(v2 > 5), 0)) {
         v3 = as_f32(this->f0x8_32);
         v4 = v3 * a2->f0x20_f32;
         a2->f0x20_f32 = v4;

@@ -10,7 +10,7 @@ float sub_14038aa60(int32_t a1, void *a2)
     uint32_t v5, v6, v8, v9, v11;
     uint8_t v7;
 
-    if (a1 >= 1) {
+    if (__builtin_expect(!!(a1 >= 1), 1)) {
         v1 = (uint32_t)a1;
         v2 = 0;
         v3 = 0.0f;

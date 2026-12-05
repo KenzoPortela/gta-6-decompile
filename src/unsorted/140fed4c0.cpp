@@ -19,7 +19,7 @@ void class_1465d15b0::vf31()
     }
     v1->f0x0_64 = 0;
     v2 = (struct s_140fed4c0_33 *)v1->f0x10_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0x8_32;
         v2->f0x8_32 = v3 - 1;
         if (v3 == 1) {

@@ -14,7 +14,7 @@ int8_t sub_140ebf5e0(void *a1, void *a2, uint64_t a3)
     }
     v1 = (uint64_t)a2 + (a3 << 1);
     v2 = *(uint16_u *)a2;
-    if (v2 != 45) {
+    if (__builtin_expect(!!(v2 != 45), 0)) {
         if (v2 == 43) {
             v3 = 1.0;
             a2 = a2 + 2;
@@ -25,7 +25,7 @@ int8_t sub_140ebf5e0(void *a1, void *a2, uint64_t a3)
         v3 = -1.0;
         a2 = a2 + 2;
     }
-    if ((uint64_t)a2 >= v1) {
+    if (__builtin_expect(!!((uint64_t)a2 >= v1), 0)) {
         v4 = 0.0;
     } else {
         v5 = 0.0;

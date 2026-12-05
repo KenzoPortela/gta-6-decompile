@@ -6,7 +6,7 @@
 struct s_14036e490_2 *sub_14036e490(struct s_14036e490_0 *a1, uint16_t a2, struct s_14036e490_2 *a3)
 {
     uint64_t v1, v7, v8, v9, v10, v12, v13, v14, v15, v17, v18, v19, v20, v22, v23, v24, v25;
-    uint8_t v2;
+    int8_t v2;
     uint32_t v3;
     void *v4;
     struct s_14036e490_32 *v5;

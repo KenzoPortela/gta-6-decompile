@@ -11,9 +11,9 @@ float sub_1406edf20(struct s_1406edf20_0 *a1, float a2, uint64_t a3)
         return 0.0f;
     }
     v1 = a1->f0x8_f32;
-    if (v1 != 3.4028235e38f) {
+    if (__builtin_expect(!!(v1 != 3.4028235e38f), 0)) {
         v2 = a1->f0x14_32;
-        if (((uint32_t)a3 | v2) != 0) {
+        if (__builtin_expect(!!(((uint32_t)a3 | v2) != 0), 0)) {
             if (v2 >= (int32_t)a3) {
                 if ((uint32_t)v2 != (uint32_t)a3 || !(v1 > a2)) {
                     return v1;

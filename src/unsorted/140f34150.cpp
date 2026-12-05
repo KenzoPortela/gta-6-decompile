@@ -8,7 +8,7 @@ void sub_140f34150(void)
     struct class_14658fbe0 *v1;
 
     v1 = (struct class_14658fbe0 *)sub_144d9c160(48);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14658fbe0 *)(v1))->ctor();
     }
     return;

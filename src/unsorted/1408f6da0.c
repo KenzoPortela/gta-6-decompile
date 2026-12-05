@@ -16,13 +16,13 @@ void sub_1408f6da0(struct s_1408f6da0_0 *a1, int32_t a2, struct s_1408f6da0_2 *a
     if (v1 == 0) {
         return;
     }
-    if ((a3->f0x14_8 & 1) == 0) {
+    if (__builtin_expect(!!((a3->f0x14_8 & 1) == 0), 0)) {
         v2 = a3->f0x10_32;
         if ((*(uint8_t *)(a3->f0x20_64 + 108) & 1) == 0) {
             v3 = (uint64_t)a3 + a4 * v2 + 40;
             v4 = *(uint64_u *)&g_14abce1e8;
             v5 = (void *)a1 + a2 * a1->f0x10_32 + 40;
-            if (v3 >= v4 && v3 - v4 <= 0xffffff) {
+            if (__builtin_expect(!!(v3 >= v4 && v3 - v4 <= 0xffffff), 1)) {
                 sub_1453c7fe0(v3, v5, v2 * (uint64_t)(uint32_t)v1); return;
             }
             if (v3 == (uint64_t)v5) {
@@ -54,7 +54,7 @@ uint64_t sub_1408f6e60(void *a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5
     v2 = a1 + (a3 << 3) + 40;
     v3 = a2 + (a4 << 3) + 40;
     v4 = *(uint64_u *)&g_14abce1e8;
-    if ((uint64_t)v2 < v4 || (uint64_t)v2 - v4 >= 0x1000000) {
+    if (__builtin_expect(!!((uint64_t)v2 < v4 || (uint64_t)v2 - v4 >= 0x1000000), 0)) {
         return memmove(v2, v3, v1 << 3);
     }
     return sub_1408f6ea0(v2, v3, v1);
@@ -71,7 +71,7 @@ uint64_t sub_1408f6ea0(void *a1, void *a2, int64_t a3)
     v2 = a2 + v1;
     v3 = (uint64_t)a2 < (uint64_t)a1;
     v4 = (void *)((rax & 0xffffffffffffff00) | v3);
-    if ((((uint64_t)v2 > (uint64_t)a1) & v3) == 1) {
+    if (__builtin_expect(!!((((uint64_t)v2 > (uint64_t)a1) & v3) == 1), 0)) {
         if (a3 >= 1) {
             v5 = a1 + v1;
             v6 = v2 - 8;

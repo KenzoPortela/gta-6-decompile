@@ -34,7 +34,7 @@ void sub_1408695a0(struct s_1408695a0_0 *a1, uint8_t a2, struct s_140ed3180_1 *a
     }
     v2 = a1->f0x128_64;
     v3 = a1->f0x8c_32;
-    if ((uint32_t)v3 == a1->f0x88_32) {
+    if (__builtin_expect(!!((uint32_t)v3 == a1->f0x88_32), 0)) {
         v4 = v3 / 2;
         sub_140987450((void *)a1 + 136, (uint32_t)(((uint32_t)(v3 + 1) > 2 ? v4 : 1) + v3));
         v5 = a1->f0x8c_32;
@@ -47,7 +47,7 @@ void sub_1408695a0(struct s_1408695a0_0 *a1, uint8_t a2, struct s_140ed3180_1 *a
     if (v6 != NULL) {
         sub_140869770(v7, a2, a3, a4, v2, v1);
     }
-    if ((uint8_t)sub_140869680(*(uint64_u *)(v7 + 128)) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140869680(*(uint64_u *)(v7 + 128)) != 0), 0)) {
         a1->f0x205_8 = a1->f0x205_8 | 1;
     }
     return;
@@ -55,7 +55,7 @@ void sub_1408695a0(struct s_1408695a0_0 *a1, uint8_t a2, struct s_140ed3180_1 *a
 
 int8_t sub_140869680(struct s_140869680_0 *a1)
 {
-    if (a1->f0x20_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x20_32 != 0), 0)) {
         return (a1->f0x24_8 & 4) >> 2;
     }
     return 0;
@@ -93,7 +93,7 @@ float sub_140869730(struct s_140869730_0 *a1, float a2)
     } else {
         a1->f0x340_f32 = a2;
         v2 = a1->f0x34c_f32;
-        if (v2 >= 0.0f) {
+        if (__builtin_expect(!!(v2 >= 0.0f), 0)) {
             v3 = f32_max_x86(v2, a2 * 1.1f);
             a1->f0x34c_f32 = v3;
             v1 = as_u32(v3);
@@ -135,7 +135,7 @@ struct s_140869770_0 *sub_140869770(struct s_140869770_0 *a1, uint8_t a2, struct
     a1->f0x134_8 = ((a4->f0x30_16 == 0) << 1) | v5;
     a1->f0xc8_64 = v_fmul32x4(v_sitof32x4(v_zext8to32x4((uint32_t)insert128((uint128_t)v3, a4->f0x238_8, 8, 8))), u128(0x3b8080813b808081, 0x3b8080813b808081));
     sub_1453fbe20(a1);
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         sub_140869af0(a1);
         sub_140ed3180(a1, a3);
     }
@@ -231,7 +231,7 @@ int8_t sub_140869af0(struct s_140869af0_0 *a1)
 
     v1 = a1->f0x132_16;
     v2 = a1->f0x134_8;
-    if ((v2 & 0x40) != 0) {
+    if (__builtin_expect(!!((v2 & 0x40) != 0), 0)) {
         __unknown("unlifted vcvtph2ps",   v1,   &v3);
         if (as_f32((uint32_t)v3) > 0.0f) {
             v4 = (struct s_140869af0_32 *)a1->f0x80_64;

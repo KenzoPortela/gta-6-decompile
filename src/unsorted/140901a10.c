@@ -6,7 +6,7 @@
 
 void sub_140901a10(struct s_140901a10_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v9, v10, v11, v12, v18, v27, v28;
+    int32_t v1, v2, v3, v9, v10, v11, v12, v18, v27, v28;
     uint64_t v4, v6, v14, v15, v16, v17, v19, v20, v29, v36, v37;
     void *v5, *v7, *v21, *v22, *v23, *v24, *v25, *v30, *v31, *v32, *v33, *v34, *v35, *v38;
     uint128_t v8, v26;
@@ -106,7 +106,7 @@ void sub_140901a10(struct s_140901a10_0 *a1, uint32_t a2)
     v37 = (uint64_t)v2 * 400 + (uint64_t)v5;
     *(uint8_t *)(v36 + v37) = 128;
     v38 = *(ptr_u *)(v37 + v36 * 24 + 32);
-    if (v38 != NULL) {
+    if (__builtin_expect(!!(v38 != NULL), 0)) {
         VCALL(v38, 0)(v38, 1, v5);
     }
     a1->f0x4_32 = a1->f0x4_32 - 1;

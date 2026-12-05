@@ -9,7 +9,7 @@ void sub_140e77540(void *a1)
     if (a1 != NULL) {
         v1 = (void *)VCALL(a1, 16)(a1);
         if (v1 != NULL) {
-            if ((uint8_t)VCALL(v1, 16)(v1)   == 0) {
+            if (__builtin_expect(!!((uint8_t)VCALL(v1, 16)(v1)   == 0), 1)) {
                 VCALL(v1, 5)(v1); return;
             }
         }

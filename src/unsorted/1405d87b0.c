@@ -15,16 +15,16 @@ uint128_t sub_1405d87b0(struct s_1405d87b0_0 *a1)
 
     v1 = (void *)a1 + 48;
     v2 = (struct s_1405d87b0_32 *)sub_1405d8860(v1);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v2->f0x18_32 = *(uint32_u *)&g_14abbef40;
         sub_143819af0(a1, *(uint32_u *)v2->f0x0_64, a1->f0x844_32 - v2->f0xc_32);
     }
     v3 = sub_1405d8850(v1, 0);
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_141b8d000(a1, *(uint32_u *)*(uint64_u *)v3, 0);
     }
     v4 = sub_1405d8850(v1, 1);
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         sub_141b8d000(a1, *(uint32_u *)*(uint64_u *)v4, 1);
     }
     return sub_1405d8870(v1);

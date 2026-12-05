@@ -46,7 +46,7 @@ int8_t sub_1405d7810(struct s_1405d7810_0 *a1, uint64_t a2, uint32_t a3, uint64_
             *(uint16_u *)(v15 + 8) = v8;
             *(uint32_u *)(v15 + 10) = 0xffffffff;
             *(uint16_u *)(v15 + 14) = 0xffff;
-            if ((uint32_t)(-a3 + v7 + 1) == 1) {
+            if (__builtin_expect(!!((uint32_t)(-a3 + v7 + 1) == 1), 0)) {
                 return v2 >= v3;
             }
             v7 = (uint32_t)v7 + 1;
@@ -71,7 +71,7 @@ int8_t sub_1405d7810(struct s_1405d7810_0 *a1, uint64_t a2, uint32_t a3, uint64_
         *(uint16_u *)(v25 + 8) = v24 * v4 + v6;
         *(uint32_u *)(v25 + 10) = 0xffffffff;
         *(uint16_u *)(v25 + 14) = 0xffff;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             v26 = v24 * v17;
             v27 = 0;
             do {

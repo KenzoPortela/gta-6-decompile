@@ -17,7 +17,7 @@ int32_t class_146637080::vf105(uint8_t a2)
         return (uint32_t)(a2 ^ 1);
     }
     v1 = (uint8_t)sub_1402bc4d0(this);
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v2 = (uint32_t)v1 - 1;
     } else {
         v2 = v1;

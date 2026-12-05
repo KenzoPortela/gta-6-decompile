@@ -11,7 +11,7 @@ void sub_140d65560(struct s_140d65560_0 *a1)
     struct s_140d65560_32 *v3;
 
     v1 = a1->f0x358_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = 0;

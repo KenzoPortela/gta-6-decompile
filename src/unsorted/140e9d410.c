@@ -30,7 +30,7 @@ void sub_140e9d410(struct class_1466a5a40 *a1)
     v1 = (struct s_144db7a60_0 *)a1->f0x10_64;
     v2 = (struct s_140e9d410_32 *)sub_144db7a60(v1);
     v3 = *(ptr_u *)(sub_144d9f7c0(v2->f0x9c_32) + 7784);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = 0;
     } else {
         v4 = v3->f0x1d_8;
@@ -49,7 +49,7 @@ void sub_140e9d410(struct class_1466a5a40 *a1)
     v8 = (uint8_t)sub_14527f5c0(v2, 0, 0, 1);
     v9 = v4 & v8;
     sub_140f2f4f0(v5, v9 ^ 1);
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         return;
     }
     v10 = sub_1409e2730(a1->f0x198_32);

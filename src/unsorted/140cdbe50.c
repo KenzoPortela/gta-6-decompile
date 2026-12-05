@@ -30,7 +30,7 @@ void sub_140cdbe50(void)
     uint32_t v2;
 
     v1 = *(uint16_u *)&g_14926e7fc;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         *(uint16_u *)&g_14926e7fe = *(uint16_u *)&g_14926e7fe + v1;
         *(uint16_u *)&g_14926e7fc = 0;
     }
@@ -38,7 +38,7 @@ void sub_140cdbe50(void)
     *(uint8_t *)&g_14926abed = 0;
     sub_140cdbeb0();
     v2 = *(uint32_u *)&g_14a943788;
-    if (v2 - *(uint32_u *)&g_14926e7f8 > 9999) {
+    if (__builtin_expect(!!(v2 - *(uint32_u *)&g_14926e7f8 > 9999), 0)) {
         *(uint32_u *)&g_14926e7f8 = v2;
     }
     return;
@@ -50,12 +50,12 @@ void sub_140cdbeb0(void)
     uint32_t v2, v3;
 
     v1 = *(uint8_t *)&g_14a9ec598;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(uint32_u *)&g_14926e7e4;
     v3 = (uint32_t)sub_145308bf0(v2) + 0x4e20;
-    if ((uint32_t)sub_140cdbfa0(v2) > v3) {
+    if (__builtin_expect(!!((uint32_t)sub_140cdbfa0(v2) > v3), 0)) {
         sub_140cdc1b0(0); return;
     }
     if (v1 == 2) {
@@ -65,7 +65,7 @@ void sub_140cdbeb0(void)
             }
             *(uint8_t *)&g_149283b51 = 0;
         }
-        if (*(int32_u *)(*(uint64_u *)&g_14aad3cd0 + 48) < 1) {
+        if (__builtin_expect(!!(*(int32_u *)(*(uint64_u *)&g_14aad3cd0 + 48) < 1), 0)) {
             sub_140cdc1b0((__clobbered_rcx & 0xffffffffffffff00) | 3); return;
         }
         if (*(uint32_u *)&g_14926e7e8 != 0) {
@@ -113,7 +113,7 @@ int32_t sub_140cdbfb0(void)
     if ((uint8_t)sub_144e3f230(*(uint32_u *)&g_149274014, *(uint32_u *)&g_14927f940) != 0) {
         return v1;
     }
-    if (*(uint32_u *)&g_14928250c != 0 || (*(uint32_u *)&g_149282404 | *(uint32_u *)&g_14928d7d4) != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14928250c != 0 || (*(uint32_u *)&g_149282404 | *(uint32_u *)&g_14928d7d4) != 0), 0)) {
         return v1;
     }
     v2 = *(uint32_u *)&g_14927f8ec;
@@ -179,20 +179,20 @@ int8_t sub_140cdc0e0(struct s_140cdc0e0_0 *a1)
     struct s_140cdc0e0_33 *v6, *v8;
 
     v1 = (struct s_140cdc0e0_32 *)a1->f0x38_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x1b0_32;
         if (v2 != 0x1ffff) {
             v3 = *(ptr_u *)&g_14abb6918;
             v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v2 & 0x1ffff) << 2));
             if ((~v4 & v3->f0x30_32) == 0) {
-                if ((v4 & 0x7fe0000) == (v2 & 0xfffe0000)) {
+                if (__builtin_expect(!!((v4 & 0x7fe0000) == (v2 & 0xfffe0000)), 0)) {
                     if (v3->f0x0_64 != 0) goto L_140cdc108;
                 }
             }
         }
         if ((v1->f0x8_32 & 0xfffffffe) == 4) {
             v5 = sub_1453092b0(v1);
-            if ((uint8_t)v5 == 0) {
+            if (__builtin_expect(!!((uint8_t)v5 == 0), 1)) {
                 return 1;
             }
             v6 = (struct s_140cdc0e0_33 *)a1->f0x40_64;
@@ -205,7 +205,7 @@ int8_t sub_140cdc0e0(struct s_140cdc0e0_0 *a1)
     }
 L_140cdc108:
     v8 = (struct s_140cdc0e0_33 *)a1->f0x40_64;
-    if (v8 == NULL || v8->f0xb0_64 != 0) {
+    if (__builtin_expect(!!(v8 == NULL || v8->f0xb0_64 != 0), 1)) {
         return 0;
     }
     v9 = v8->f0x8_32 - 3;
@@ -225,7 +225,7 @@ __regs_t sub_140cdc1b0(uint64_t a1)
     uint128_t xmm0;
     uint64_t v1, v2;
 
-    if (*(uint8_t *)&g_14a9ec598 == (uint8_t)a1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14a9ec598 == (uint8_t)a1), 0)) {
         return __regs(  rax,   xmm0);
     }
     v1 = (uint8_t)a1;
@@ -255,7 +255,7 @@ __regs_t sub_140cdc1b0(uint64_t a1)
 
 void sub_140cdc220(void)
 {
-    if (*(uint8_t *)&g_149283b50 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149283b50 == 0), 1)) {
         *(uint8_t *)&g_149283b50 = 1;
     }
     return;
@@ -304,7 +304,7 @@ uint64_t sub_140cdc280(void)
         if ((~*(uint32_u *)(v4 + ((uint64_t)v8 << 2)) & v5) != 0) goto continue_140cdc2b9;
         v9 = v3 + v8 * v6;
         v10 = *(ptr_u *)(v9 + 56);
-        if (v10 != NULL && v10->f0x20c_8 != 0) {
+        if (__builtin_expect(!!(v10 != NULL && v10->f0x20c_8 != 0), 1)) {
             return (uint64_t)v9;
         }
     continue_140cdc2b9:

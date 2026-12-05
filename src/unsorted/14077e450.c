@@ -29,11 +29,11 @@ uint64_t sub_14077e450(struct s_1453c0990_0 *a1, struct s_1407800a0_0 *a2, uint6
     uint64_t v3, v4, v6, v7, v8, v11;
     uint8_t v5;
     void *v9;
-    uint32_t v10;
+    int32_t v10;
 
     v1 = (struct s_1453c0990_3 *)a5;
     v2 = (struct s_14077e450_33 *)sub_144febb80(a1);
-    if (v2->f0xd0_32 != 3) {
+    if (__builtin_expect(!!(v2->f0xd0_32 != 3), 1)) {
         return sub_14077e560(a1, a2, a4, v1);
     }
     v3 = sub_1453c1f40(a2);
@@ -154,8 +154,8 @@ int32_t sub_14077e570(void *a1, struct s_1411a7720_0 *a2, struct s_14077e570_2 *
     __chkstk();
     v4 = (uint64_t)&local_1d8 - ((uint32_t)(v3 + 15) & 0xfffffff0);
     *(uint64_u *)&local_1b8[104] = v4;
-    if (v2 == NULL) {
-        if (v1 == 0) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v5 = 0;
         } else {
             v6 = v_eq32x4(xmm7, xmm7);
@@ -174,7 +174,7 @@ int32_t sub_14077e570(void *a1, struct s_1411a7720_0 *a2, struct s_14077e570_2 *
                 v18 = v_truncsats32to16x4(v_sgt64x2(trunc128_256(v17) ^ u128(0x8000000000000000, 0x8000000000000000), v12));
                 v19 = v_truncsats32to16x4((((uint128_t)v18 << 64) | v18) ^ v6);
                 v20 = v_truncsats16to8x8(((uint128_t)v19 << 64) | v19);
-                if (((uint8_t)v20 & 1) != 0) {
+                if (__builtin_expect(!!(((uint8_t)v20 & 1) != 0), 1)) {
                     *(uint16_u *)(v9 + (v15 << 1)) = v1 + v15 - 1;
                 }
                 if (((uint8_t)(v20 >> 8) & 1) != 0) {
@@ -303,7 +303,7 @@ int32_t sub_14077e570(void *a1, struct s_1411a7720_0 *a2, struct s_14077e570_2 *
             v66 = *(ptr_u *)(a3->f0x70_64 + ((uint64_t)v65 << 3));
             if (v66 == NULL) goto continue_b58;
             v67 = (void *)a3->f0x88_64;
-            if (v67 != NULL) {
+            if (__builtin_expect(!!(v67 != NULL), 1)) {
                 v68 = *(uint128_u *)(v67 + ((uint32_t)v65 << 4));
                 v69 = *(ptr_u *)(*(uint64_u *)&local_138[72] + 64);
                 if (v69 != NULL) {

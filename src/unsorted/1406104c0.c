@@ -11,8 +11,8 @@ uint64_t sub_1406104c0(struct s_1406104c0_0 *a1, int32_t a2, uint8_t a3)
     uint32_t v2, v4, v5;
     struct s_1406104c0_33 *v3;
 
-    if (a2 == 18) {
-        if (a3 != 0) {
+    if (__builtin_expect(!!(a2 == 18), 0)) {
+        if (__builtin_expect(!!(a3 != 0), 0)) {
             return sub_144f3a220(a1->f0xf20_32);
         }
         v1 = (void *)a1 + 3472;

@@ -5,10 +5,10 @@
 uint64_t sub_14037c050(uint8_t a1, void *a2)
 {
     uint64_t rax;
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v10;
 
-    if (a1 == 74) {
+    if (__builtin_expect(!!(a1 == 74), 1)) {
         *(uint8_t *)a2 = 9;
         return (rax & 0xffffffffffffff00) | 11;
     }

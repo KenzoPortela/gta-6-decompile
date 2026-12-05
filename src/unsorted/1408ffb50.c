@@ -11,7 +11,7 @@ int32_t sub_1408ffb50(void *a1, void *a2)
     uint8_t local_38[32];
 
     *(v256_u *)local_38 = *(v256_u *)a2;
-    if ((uint8_t)sub_1408ffbc0(a1, 0, local_38) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1408ffbc0(a1, 0, local_38) == 0), 0)) {
         *(v256_u *)local_38 = *(v256_u *)a2;
         if ((uint8_t)sub_1408ffbc0(a1, 1, local_38) == 0) {
             __trap("bp");
@@ -40,11 +40,11 @@ int32_t sub_1408ffbc0(void *a1, uint32_t a2, struct s_1408ffbc0_2 *a3)
     }
     v5 = v1 + 64;
     v6 = *(uint64_u *)v5;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         ((fn_t)v6)(((uint64_t)v1 + 15) & 0xfffffffffffffff0, 1);
     }
     v7 = a3->f0x0_64;
-    if (v7 == 0) {
+    if (__builtin_expect(!!(v7 == 0), 0)) {
         v8 = a3->f0x8_64;
         if (v8 == 0) {
             *(uint128_u *)(v1 + 48) = 0;

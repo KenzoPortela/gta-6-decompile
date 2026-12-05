@@ -12,7 +12,7 @@ uint64_t sub_1410142c0(struct s_1410142c0_0 *a1)
 
     if (a1 != NULL) {
         rax = (struct s_1410143a0_0 *)sub_1450da490(a1->f0x9c_32);
-        if (rax != NULL) {
+        if (__builtin_expect(!!(rax != NULL), 0)) {
             return ((uint64_t (*)(FD_ANYARGS))sub_1410143a0)(rax, 0);
         }
     }
@@ -25,12 +25,12 @@ void sub_1410142f0(struct s_1410142f0_0 *a1)
     struct s_141014380_0 *v2;
     struct s_1410142f0_32 *v4;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = a1->f0x9c_32;
     v2 = (struct s_141014380_0 *)sub_1450da490(v1);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_141014380(v2, 0);
         v3 = a1->f0x9c_32;
     } else {
@@ -51,7 +51,7 @@ void sub_1410142f0(struct s_1410142f0_0 *a1)
 
 void sub_141014380(struct s_141014380_0 *a1, uint8_t a2)
 {
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         a1->f0xa18_32 = 0xbf800000;
         return;
     }

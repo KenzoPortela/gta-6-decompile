@@ -41,7 +41,7 @@ uint64_t sub_140b39dd0(void *a1, int32_t a2)
 {
     uint64_t v1;
 
-    if (a2 > 29) {
+    if (__builtin_expect(!!(a2 > 29), 0)) {
         if (a2 == 31) {
             v1 = 0x2fd1deea;
             *(uint32_u *)a1 = v1;
@@ -58,7 +58,7 @@ uint64_t sub_140b39dd0(void *a1, int32_t a2)
             *(uint32_u *)a1 = v1;
             return v1;
         }
-        if (a2 == 29) {
+        if (__builtin_expect(!!(a2 == 29), 0)) {
             v1 = 0xc090afad;
             *(uint32_u *)a1 = v1;
             return v1;

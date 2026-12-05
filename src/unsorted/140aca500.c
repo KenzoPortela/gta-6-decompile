@@ -47,7 +47,7 @@ int32_t sub_140aca500(struct s_140aca500_0 *a1, struct s_140aca500_1 *a2, uint12
     *(uint32_u *)local_c8 = 0x3f800000;
     *(uint32_u *)&local_c8[20] = 0x3f800000;
     *(uint32_u *)&local_c8[40] = 0x3f800000;
-    if (a2->f0x20_8 == 1) {
+    if (__builtin_expect(!!(a2->f0x20_8 == 1), 0)) {
         v5 = 1.0f / v3;
         v6 = v2 * v5;
         v7 = v5 * v1;

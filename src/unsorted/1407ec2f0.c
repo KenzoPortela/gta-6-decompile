@@ -18,7 +18,7 @@ void *sub_1407ec2f0(uint32_t a1, void *a2, uint32_t a3)
     v3 = *(uint32_u *)(a2 + (v2 << 3));
     v4 = v3 != 0;
     v5 = v4;
-    if (((v3 != a3) & v4) == 1) {
+    if (__builtin_expect(!!(((v3 != a3) & v4) == 1), 1)) {
         do {
             v2 = (uint32_t)(((uint64_t)a2 + 8 + (v2 << 3) - (uint64_t)a2) >> 3) & v1;
             v6 = *(uint32_u *)(a2 + (v2 << 3));

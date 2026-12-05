@@ -100,7 +100,7 @@ void sub_14100c6e0(void *a1, struct s_14100c6e0_1 *a2)
     uint64_t v3, v4, v5, v6;
 
     v1 = (struct s_14100c6e0_32 *)sub_140593240(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     if (v1->f0x16c_32 == 0) {
@@ -112,7 +112,7 @@ void sub_14100c6e0(void *a1, struct s_14100c6e0_1 *a2)
         if (v3 != 0) {
             v4 = a2->f0x0_64;
             v5 = a2->f0x8_64;
-            if (v4 == 0) {
+            if (__builtin_expect(!!(v4 == 0), 0)) {
                 v6 = ((fn_t)v5)(v3);
             } else {
                 v6 = ((fn_t)v5)(v4, v3);
@@ -135,7 +135,7 @@ uint64_t sub_14100c770(struct s_14100c770_0 *a1, uint8_t a2)
     uint64_t local_38;
 
     v1 = a1->f0x16c_32;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         return 0;
     }
     v2 = v1;
@@ -166,7 +166,7 @@ void sub_14100c800(struct class_1461b1bf0 *a1, void *a2, void *a3, uint32_t a4, 
 
     v1 = a5;
     local_7c = a4;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         *(ptr_u *)local_70 = a1;
         *(ptr_u *)&local_70[8] = a2;
         *(uint32_u *)&local_70[16] = a4;

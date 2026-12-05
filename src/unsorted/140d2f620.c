@@ -28,7 +28,7 @@ int8_t sub_140d2f630(void *a1)
     uint128_t local_58;
 
     v1 = *(uint32_u *)&g_149e70c3c;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         for (;;) {
             v3 = *(uint32_u *)(g_149e70c40 + (v2 << 2));
@@ -45,7 +45,7 @@ int8_t sub_140d2f630(void *a1)
         }
     }
     v7 = *(uint32_u *)&g_149e70ce4;
-    if (v7 == 0) {
+    if (__builtin_expect(!!(v7 == 0), 1)) {
         return 0;
     }
     v8 = *(uint128_t *)(a1 + 112);

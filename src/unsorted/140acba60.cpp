@@ -35,13 +35,13 @@ void class_1467236a0::sub_140acba60(uint32_t a2, struct s_140015390_0 *a3, uint3
     v4 = as_f32(a6);
     v5 = ((char *)((void *)this)) + ((uint64_t)a4 << 5) + 1232;
     v6 = sub_145028490(((struct s_14016dc20_32 *)(*(uint64_u *)v5)));
-    if (!(v3 > 0.0f) && !(v4 > 0.0f)) {
-        if ((uint8_t)v6 != 0) {
+    if (__builtin_expect(!!(!(v3 > 0.0f) && !(v4 > 0.0f)), 0)) {
+        if (__builtin_expect(!!((uint8_t)v6 != 0), 0)) {
             this->sub_140acc040(a4); return;
         }
         return;
     }
-    if ((uint8_t)v6 == 0) {
+    if (__builtin_expect(!!((uint8_t)v6 == 0), 0)) {
         this->sub_140acbc80(v5, ((uint64_t)(a4 != 0) << 2) + 18);
     } else if (v2 == 0) {
         sub_1450283f0(v5, a3, a2); return;
@@ -58,7 +58,7 @@ void sub_140acbb80(void *a1, struct s_140acbb80_1 *a2)
 
     v1 = a2->f0x0_32;
     sub_140acbbe0(&local_24, v1, a2->f0x4_32);
-    if (local_24 == -1) {
+    if (__builtin_expect(!!(local_24 == -1), 0)) {
         sub_140acbc00(a1, 0x8029e96f);
         v2 = 0xe07f9912;
     } else {
@@ -118,11 +118,11 @@ void class_1467236a0::sub_140acbc80(void *a2, uint32_t a3)
     sub_14016e200(a2, *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)a3 << 2) + 1484));
     sub_140acbf60(a2, 1.0f);
     v3 = *(ptr_u *)&local_68[32];
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         VCALL(v3, 0)(v3, 1);
     }
     v4 = ((struct s_1400189b0_35 *)(*(ptr_u *)&local_68[24]));
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = v4->f0x10_32;
         v4->f0x10_32 = v5 - 1;
         if (v5 == 1) {
@@ -134,10 +134,10 @@ void class_1467236a0::sub_140acbc80(void *a2, uint32_t a3)
         v7 = (struct s_140acbc80_35 *)v6->f0x18_64;
         v8 = v6->f0x10_32;
         v6->f0x10_32 = v8 - 1;
-        if (v8 == 1) {
+        if (__builtin_expect(!!(v8 == 1), 0)) {
             VCALL(v6, 0)(v6, 1);
         }
-        if (v7 != NULL) {
+        if (__builtin_expect(!!(v7 != NULL), 0)) {
             v9 = v7->f0x10_32;
             v7->f0x10_32 = v9 - 1;
             if (v9 == 1) {
@@ -155,7 +155,7 @@ void class_1467236a0::sub_140acbc80(void *a2, uint32_t a3)
                 *(uint8_t *)v13 = 128;
             }
             v14 = ((char *)(v13)) + 1;
-            if (!sub_overflow_s8(0, *(uint8_t *)v14)) {
+            if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v14)), 0)) {
                 *(uint8_t *)v14 = 128;
             }
             v15 = ((char *)(v13)) + 2;

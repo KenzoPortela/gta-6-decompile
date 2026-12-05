@@ -12,7 +12,7 @@ int32_t sub_1407e0a00(struct s_1407e0a00_0 *a1, uint64_t a2)
 {
     uint32_t v1;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = 0;
     } else {
         a1->f0x0_64 = a2;

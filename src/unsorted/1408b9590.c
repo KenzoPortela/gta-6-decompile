@@ -15,7 +15,7 @@ void sub_1408b9590(struct s_1408b9590_0 *a1)
     struct s_1408b9590_33 *v12;
     struct s_1408b9590_34 *v16;
 
-    if (a1->f0x1d8_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x1d8_64 != 0), 0)) {
         v1 = a1->f0x1a0_16;
         if (v1 != 0) {
             v2 = (void *)a1->f0x198_64;

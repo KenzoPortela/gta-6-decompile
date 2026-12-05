@@ -13,7 +13,7 @@ void *sub_140e1f280(struct s_140e1f280_0 *a1, struct s_140e1f280_1 *a2)
     void *v3, *v7, *v8;
 
     sub_140e1f3d0(a2);
-    if (a2->f0x8_32 - 256 < 3072) {
+    if (__builtin_expect(!!(a2->f0x8_32 - 256 < 3072), 0)) {
         v1 = sub_145059ca0((void *)a2 + 8);
         v2 = a1->f0x8_16;
         v3 = (void *)a1->f0x0_64;
@@ -67,7 +67,7 @@ void sub_140e1f3d0(struct s_140e1f3d0_0 *a1)
     uint16_t v1, v2;
     uint64_t v3, v9, v11;
     void *v4, *v5, *v8;
-    uint8_t v6, v10;
+    int8_t v6, v10;
     uint32_t v7;
 
     a1->f0x38_8 = 0;
@@ -81,12 +81,12 @@ void sub_140e1f3d0(struct s_140e1f3d0_0 *a1)
             v4 = (void *)a1->f0x28_64;
             v5 = v4 + (v3 << 4);
             v6 = *(uint8_t *)(v5 + 8) - 89;
-            if (v6 >= 2) {
+            if (__builtin_expect(!!(v6 >= 2), 1)) {
                 r11 = (r11 & 0xffffffffffffff00) | v6;
                 goto continue_b3;
             }
             r11 = (r11 & 0xffffffffffff0000) | 0xffff;
-            if (v2 != 0) {
+            if (__builtin_expect(!!(v2 != 0), 0)) {
                 v7 = *(uint32_u *)(v5 + 12);
                 v8 = v4 + 8;
                 v9 = 0;
@@ -111,7 +111,7 @@ void sub_140e1f3d0(struct s_140e1f3d0_0 *a1)
     }
     a1->f0x18_64 = a1->f0x28_64;
     a1->f0x26_16 = v2;
-    if (a1->f0x39_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x39_8 != 0), 0)) {
         v11 = (uint64_t)1 << (a1->f0x11_8 & 0x3f);
         a1->f0x20_32 = -(uint32_t)v11 & (uint32_t)(a1->f0x20_32 + v11 - 1);
     }

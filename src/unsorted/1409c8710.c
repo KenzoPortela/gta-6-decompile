@@ -12,7 +12,7 @@ int32_t sub_1409c8710(struct s_1409c8710_0 *a1, struct s_1409c8710_1 *a2, uint32
     a1->f0x2af0_32 = a3;
     v1 = *(uint32_u *)&g_14abbef40;
     a1->f0x2b08_32 = v1;
-    if (a2 == NULL || a3 != 1) {
+    if (__builtin_expect(!!(a2 == NULL || a3 != 1), 0)) {
         v2 = v1;
     } else {
         v3 = a2->f0x2034_32;

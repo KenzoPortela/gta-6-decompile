@@ -13,7 +13,7 @@ int32_t sub_14005af70(void *a1, uint32_t a2, uint16_t a3)
     v1 = *(uint64_u *)&g_149e47720;
     v2 = *(uint32_u *)&g_149e4772c;
     v3 = *(uint64_u *)&g_149e47718;
-    if ((~v3 & 0xffff00000000) != 0) {
+    if (__builtin_expect(!!((~v3 & 0xffff00000000) != 0), 0)) {
         for (;;) {
             v4 = (uint16_t)(v3 >> 32) * v2;
             v5 = (void *)(v1 + v4);

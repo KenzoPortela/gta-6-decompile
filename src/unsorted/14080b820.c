@@ -67,7 +67,7 @@ void sub_14080b8a0(void)
     void *v4;
 
     *(uint32_u *)&g_149f160c4 = 0;
-    if (*(uint32_u *)&g_149f160d4 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149f160d4 != 0), 0)) {
         v1 = 0;
         v2 = 0;
         do {
@@ -134,7 +134,7 @@ void sub_14080b960(void)
     v6 = *(ptr_u *)&g_14a94d9f0;
     *(uint32_u *)&g_149f36150 = v5->f0x6d8_32;
     *(uint64_u *)&g_149f36128 = 0xffffffffffffffff;
-    if (v6 == NULL) {
+    if (__builtin_expect(!!(v6 == NULL), 1)) {
         return;
     }
     v7 = (struct s_14080b960_35 *)v6->f0x878_64;

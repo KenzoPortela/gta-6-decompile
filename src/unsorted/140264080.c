@@ -20,7 +20,7 @@ void sub_140264080(struct s_140264080_0 *a1, uint64_t a2, struct s_140264080_2 *
     }
     v1 = a1->f0x96_16;
     v2 = ((uint8_t)v1 & 0xf) != 0;
-    if (((a3 != NULL) | v2) == 0) {
+    if (__builtin_expect(!!(((a3 != NULL) | v2) == 0), 0)) {
         a1->f0x96_16 = v1 | 5;
     }
     if (as_f32((uint32_t)xmm1) > 0.0f) {

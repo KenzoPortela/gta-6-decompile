@@ -15,7 +15,7 @@ void sub_1403a9da0(struct s_1403a9da0_0 *a1)
     v1 = (struct s_1403a9da0_32 *)a1->f0x0_64;
     v2 = v1->f0x10_32;
     v1->f0x10_32 = v2 - 1;
-    if (v2 == 1) {
+    if (__builtin_expect(!!(v2 == 1), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     v3 = (struct s_1403a9da0_32 *)a1->f0x0_64;

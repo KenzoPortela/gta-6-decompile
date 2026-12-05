@@ -5,7 +5,7 @@
 
 void sub_1407721c0(struct s_1407721c0_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v9, v10, v11, v17, v22, v23;
+    int32_t v1, v2, v3, v9, v10, v11, v17, v22, v23;
     uint64_t v4, v6, v13, v14, v15, v16, v18, v19, v24;
     void *v5, *v7, *v12, *v20;
     uint128_t v8, v21;
@@ -28,7 +28,7 @@ void sub_1407721c0(struct s_1407721c0_0 *a1, uint32_t a2)
             v13 = 0;
             while ((v14 = *(uint32_u *)(v12 + 4), v15 = (((uint64_t)*(uint32_u *)v12 + 0x651e95c4d06fbfb1) ^ v14) * 0x9ddfea08eb382d69, v16 = ((v15 >> 47) ^ (v14 ^ v15)) * 0x9ddfea08eb382d69, v17 = ((((uint32_t)(v16 >> 47) ^ (uint32_t)v16) * 0xeb382d69) >> 7) & (v11 - 1), v2 - v17 + (v2 < v17 ? v11 : 0) > (v1 < v17 ? v11 : 0) + (v1 - v17))) {
                 v13 = v13 + 1;
-                if (v10 == v13) {
+                if (__builtin_expect(!!(v10 == v13), 0)) {
                     v18 = v10;
                     goto L_b5;
                 }

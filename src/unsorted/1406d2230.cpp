@@ -51,7 +51,7 @@ void class_1463d1380__vf7(uint64_t a1, struct s_1406d2230_1 *a2, uint64_t a3)
         v5 = 0xffffffff;
     } else {
         v6 = (struct s_1406d2230_34 *)v4->f0x170_64;
-        if (v6 == NULL) {
+        if (__builtin_expect(!!(v6 == NULL), 1)) {
             v5 = 0xffffffff;
         } else {
             v7 = v6->f0x4ac_32;
@@ -80,10 +80,10 @@ void class_1463d1380__vf7(uint64_t a1, struct s_1406d2230_1 *a2, uint64_t a3)
     v15 = sub_1406d2460(v13);
     v16 = sub_1406d2460(v14);
     v17 = (v5 != v14) & ((v5 != (uint32_t)v13) & ((v5 != (uint32_t)v2) & (v5 != -1)));
-    if (v17 != 0) {
+    if (__builtin_expect(!!(v17 != 0), 0)) {
         v18 = (struct s_1406d2230_32 *)sub_1406d2460(v5);
         v19 = (struct s_1406d2230_36 *)local_a0;
-        if (ne1_256(and256(v_eq64x4(concat256_128(*(uint128_u *)(v15 + 16), *(uint128_u *)&v3->f0x10_64), v256(0, 0, 0, 0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v256(0, 0, 0, 0)) || v18->f0x10_64 == 0 || v18->f0x18_64 == 0) {
+        if (__builtin_expect(!!(ne1_256(and256(v_eq64x4(concat256_128(*(uint128_u *)(v15 + 16), *(uint128_u *)&v3->f0x10_64), v256(0, 0, 0, 0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v256(0, 0, 0, 0)) || v18->f0x10_64 == 0 || v18->f0x18_64 == 0), 1)) {
             return;
         }
     } else {
@@ -129,10 +129,10 @@ uint64_t class_14633bc80::vf1(uint32_t a2)
     v1 = ((char *)((void *)this)) + 0x82388;
     sub_140004b40(((struct s_140004b40_0 *)(v1)));
     v2 = (struct s_1406d2490_32 *)sub_14537c410(a2);
-    if (v2->f0x10_64 == 0) {
+    if (__builtin_expect(!!(v2->f0x10_64 == 0), 0)) {
         sub_1406d28d0(v2->f0x20_32, ((char *)((void *)v2)) + 16, ((char *)((void *)this)) + ((int64_t)(int32_t)v2->f0x28_32 << 2) + 0x823b0);
     }
-    if (v2->f0x18_64 == 0) {
+    if (__builtin_expect(!!(v2->f0x18_64 == 0), 0)) {
         sub_1406d28d0(v2->f0x24_32, ((char *)((void *)v2)) + 24, ((char *)((void *)this)) + ((int64_t)(int32_t)v2->f0x28_32 << 2) + 0x823c0);
     }
     sub_14537c470(v2);

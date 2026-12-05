@@ -191,7 +191,7 @@ void sub_140de3450(struct s_140de3450_0 *a1, struct s_140de37a0_1 *a2, void *a3)
     v36 = rcpps(v35);
     v37 = v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v36, v35, u128(0xbf800000bf800000, 0xbf800000bf800000))), v36, v36);
     v38 = v_fmul32x4(v37, v9);
-    if (0.01f > f32_max_x86(as_f32((uint32_t)v_fmuladd32x4(v_fneg32x4(v9), v37, u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v38))) {
+    if (__builtin_expect(!!(0.01f > f32_max_x86(as_f32((uint32_t)v_fmuladd32x4(v_fneg32x4(v9), v37, u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v38))), 0)) {
         v38 = v_shuffle32x4(v38, 0, 4, 1, 2, 3);
     }
     v39 = as_f32((uint32_t)v_shuffle32x4(v38, v38, 1, 1, 3, 3));
@@ -205,7 +205,7 @@ void sub_140de3450(struct s_140de3450_0 *a1, struct s_140de37a0_1 *a2, void *a3)
 void sub_140de37a0(struct s_140de37a0_0 *a1, struct s_140de37a0_1 *a2)
 {
     float v1, v5, v6, v7, v8, v11;
-    uint32_t v2, v13;
+    int32_t v2, v13;
     struct s_140de37a0_32 *v3;
     struct s_140de37a0_33 *v4;
     uint64_t v9, v10, v12;
@@ -216,12 +216,12 @@ void sub_140de37a0(struct s_140de37a0_0 *a1, struct s_140de37a0_1 *a2)
         return;
     }
     v1 = a1->f0x4b0_f32;
-    if (!(v1 > 0.0f)) {
+    if (__builtin_expect(!!(!(v1 > 0.0f)), 1)) {
         return;
     }
     v2 = a2->f0x9c_32;
     v3 = (struct s_140de37a0_32 *)sub_145299740(v2);
-    if (v3 == NULL || v3->f0x278_32 != 3) {
+    if (__builtin_expect(!!(v3 == NULL || v3->f0x278_32 != 3), 0)) {
         v4 = (struct s_140de37a0_33 *)sub_144db7b80(v2);
         if (v4 == NULL) {
             return;

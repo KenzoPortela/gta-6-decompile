@@ -64,7 +64,7 @@ void class_1462b0490::vf5(float a2)
 
     sub_140004b40(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
     v1 = this->f0xa0c_32;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab7f9a0))); return;
     }
     v2 = 0;
@@ -123,7 +123,7 @@ void sub_1408a78b0(struct s_1408a78b0_0 *a1)
                         v12 = v2->f0x28_64;
                         local_48 = v12;
                         for (;;) {
-                            if (v12 < 0) {
+                            if (__builtin_expect(!!(v12 < 0), 1)) {
                                 if ((uint8_t)sub_1400062d0(((char *)((void *)v2)) + 40, v11, &local_48) != 0) break;
                                 v12 = local_48;
                             } else {
@@ -145,14 +145,14 @@ void sub_1408a78b0(struct s_1408a78b0_0 *a1)
                     v17 = (uint32_t)v15 == v16;
                     v2->f0x20_32 = v17 ? (uint32_t)(v15 - 0x10000) : v16;
                     v18 = (uint32_t)v15 != v16;
-                    if (v18) {
+                    if (__builtin_expect(!!(v18), 1)) {
                         v15 = v17 ? (uint64_t)(uint32_t)v15 : (uint64_t)v16;
                     } else {
                         v19 = v2->f0x30_64;
                         for (;;) {
                             local_48 = v19;
                             for (;;) {
-                                if (v19 > -1) {
+                                if (__builtin_expect(!!(v19 > -1), 1)) {
                                     v20 = v2->f0x30_64;
                                     v21 = v19 == v20;
                                     v2->f0x30_64 = v21 ? v19 + 4294967296 : v20;
@@ -189,7 +189,7 @@ void sub_1408a78b0(struct s_1408a78b0_0 *a1)
     }
     v24 = v23->f0x20_32;
     for (;;) {
-        if ((v24 & 0x1ff0000) == 0) {
+        if (__builtin_expect(!!((v24 & 0x1ff0000) == 0), 0)) {
             v25 = v23->f0x20_32;
             v26 = v24 == v25;
             v23->f0x20_32 = v26 ? v24 + 1 : v25;

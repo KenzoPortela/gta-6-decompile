@@ -34,7 +34,7 @@ struct s_1406024f0_0 *sub_14079d9d0(struct s_14079d9d0_0 *a1)
     uint64_t v5, v6;
     struct s_1406024f0_0 *v7;
 
-    if ((*(uint8_t *)&g_14929a464 & 1) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)&g_14929a464 & 1) != 0), 0)) {
         v1 = *(float_u *)&g_14abbef4c;
         v2 = v1 * 0.1f;
         v3 = (struct s_14006d0b0_0 *)sub_14518cf10(a1->f0x9c_32);
@@ -56,7 +56,7 @@ struct s_1406024f0_0 *sub_14079d9d0(struct s_14079d9d0_0 *a1)
         }
     }
     v7 = (struct s_1406024f0_0 *)sub_144ec2d10(a1->f0x9c_32);
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 0)) {
         return v7;
     }
     return ((struct s_1406024f0_0 * (*)(FD_ANYARGS))sub_1406024f0)(v7);

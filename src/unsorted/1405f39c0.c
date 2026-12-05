@@ -18,7 +18,7 @@ int16_t sub_1405f39c0(void *a1, struct s_1405f39c0_1 *a2, void *a3)
     } else if ((v1 & 8) != 0) {
         v2 = 576;
     } else {
-        if ((a2->f0x71_8 & 0x20) == 0) {
+        if (__builtin_expect(!!((a2->f0x71_8 & 0x20) == 0), 1)) {
             v3 = *(uint128_t *)a3;
             v4 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v3, v3, 4, 12, 5, 13, 6, 14, 7, 15), 16));
             v5 = (uint128_t)as_u32(a2->f0x124_f32 * 0.5f);

@@ -8,7 +8,7 @@ void class_146600110::vf37(void *a2, void *a3, void *a4)
 {
     uint64_t v1, v2;
 
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v1 = sub_140c12680(this->f0x28_32, a3);
     } else {
         v2 = VCALL(a4, 4)(a4);
