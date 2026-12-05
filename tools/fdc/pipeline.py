@@ -17,8 +17,8 @@ import types_index
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 EXE = os.path.join(ROOT, "executable", "game_scarlett_master.exe")
-EXPORT = os.path.join(ROOT, "build", "export")
-DBDIR = os.path.join(ROOT, "build", "db")
+EXPORT = os.environ.get("FD_EXPORT") or os.path.join(ROOT, "build", "export")
+DBDIR = os.environ.get("FD_DB") or os.path.join(ROOT, "build", "db")
 CLANG = os.path.join(ROOT, "toolchain", "LLVM-19.1.7-macOS-ARM64", "bin", "clang")
 INCLUDE = os.path.join(ROOT, "include")
 

@@ -65,6 +65,7 @@ def scan(methods):
     refs = collections.Counter()
     calls = collections.Counter()
     bad = set()
+    extra = collections.Counter()
     want = {n: param_count(v[3]) for n, v in methods.items()}
     for path in list(walk(".c")) + list(walk(".cpp")) + list(walk(".cc")):
         with open(path) as f:
@@ -84,9 +85,19 @@ def scan(methods):
                 if want[n] is not None and line_start != m.start():
                     args, _ = split_args(text, j + 1)
                     got = len(args) if args and args[0] else 0
-                    if got != want[n]:
+                    if got < want[n]:
                         bad.add(n)
-    return refs, calls, bad
+                    elif got > want[n]:
+                        extra[n] = max(extra[n], got - want[n])
+    return refs, calls, bad, extra
+
+
+def extend(args, n, more):
+    if not more:
+        return args
+    base = "" if args.strip() in ("", "void") else args
+    tail = ", ".join(f"uint64_t x{k + 1}" for k in range(more))
+    return f"{base}, {tail}" if base else tail
 
 
 def rewrite_calls(text, eligible, used, top=True):
@@ -112,7 +123,9 @@ def rewrite_calls(text, eligible, used, top=True):
         if not args or not args[0]:
             continue
         args = [rewrite_calls(a, eligible, used, False) for a in args]
-        cls, meth = info
+        cls, meth = info[:2]
+        if len(info) > 2 and len(args) > info[2]:
+            args = args[:info[2]] + [f"(uint64_t)({a})" for a in args[info[2]:]]
         used.add(cls)
         a0 = args[0]
         obj = f"((struct {cls} *)({a0}))"
@@ -354,12 +367,13 @@ def main():
                 if m and m.group("end") == ";":
                     methods[m.group("name")] = (m.group("cls"), method_name(m.group("name"), m.group("cls")), m.group("ret").strip(), m.group("args") or "")
     aliases = load_aliases()
-    refs, calls, bad = scan(methods)
+    refs, calls, bad, more_args = scan(methods)
     eligible = {}
     for n, (cls, meth, ret, args) in methods.items():
         if refs[n] == calls[n] and n not in bad:
-            eligible[n] = (cls, meth)
-            decls[cls].append(canon(f"{ret} {meth}({args});", aliases))
+            eligible[n] = (cls, meth, param_count(args)) if more_args[n] else (cls, meth)
+            for k in range(more_args[n] + 1):
+                decls[cls].append(canon(f"{ret} {meth}({extend(args, n, k)});", aliases))
     defined = {}
     for path in walk(".h"):
         with open(path) as f:
@@ -437,8 +451,8 @@ def main():
             if m and not m.group("end"):
                 n = m.group("name")
                 if n in eligible:
-                    cls, meth = eligible[n]
-                    lines[k] = canon(m.group("ret"), aliases) + f"{cls}::{meth}(" + canon(m.group("args") or "", aliases) + ")"
+                    cls, meth = eligible[n][:2]
+                    lines[k] = canon(m.group("ret"), aliases) + f"{cls}::{meth}(" + canon(extend(m.group("args") or "", n, more_args[n]), aliases) + ")"
                     cpp = True
         new = "\n".join(lines)
         cpp = cpp or bool(used) or native

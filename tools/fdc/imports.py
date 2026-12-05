@@ -8,7 +8,7 @@ import pefile
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 LIBDATA = os.path.join(ROOT, "tools", "fast-decomp", "crates", "fd-libdata", "data")
 EXE = os.path.join(ROOT, "executable", "game_scarlett_master.exe")
-OUT = os.path.join(ROOT, "build", "db", "imports.h")
+OUT = os.path.join(os.environ.get("FD_DB") or os.path.join(ROOT, "build", "db"), "imports.h")
 
 SCALARS = {
     "v": "void", "c": "char", "a": "int8_t", "h": "uint8_t", "s": "int16_t", "t": "uint16_t",

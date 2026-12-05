@@ -6,8 +6,8 @@ import pickle
 from multiprocessing import Pool
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-EXPORT = os.path.join(ROOT, "build", "export")
-DBDIR = os.path.join(ROOT, "build", "db")
+EXPORT = os.environ.get("FD_EXPORT") or os.path.join(ROOT, "build", "export")
+DBDIR = os.environ.get("FD_DB") or os.path.join(ROOT, "build", "db")
 
 HEADER_RE = re.compile(r"^// 0x([0-9a-f]+) (\S+) \((\d+) bytes\)$", re.M)
 STRUCT_PTR_RE = re.compile(r"\bstruct\s+[A-Za-z_]\w*\s*\*")

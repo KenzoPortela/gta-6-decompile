@@ -8,7 +8,7 @@ import collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools", "fdc"))
-DB = os.path.join(ROOT, "build", "db")
+DB = os.environ.get("FD_DB") or os.path.join(ROOT, "build", "db")
 EXPORT = os.environ.get("FD_EXPORT") or os.path.join(ROOT, "build", "export")
 SRC = os.environ.get("FD_SRC") or os.path.join(ROOT, "src")
 MANIFEST = os.path.join(SRC, "srctree.tsv") if os.environ.get("FD_SRC") else os.path.join(ROOT, "build", "srctree.tsv")

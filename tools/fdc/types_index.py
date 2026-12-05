@@ -4,8 +4,8 @@ import sys
 import pickle
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-EXPORT = os.path.join(ROOT, "build", "export")
-DBDIR = os.path.join(ROOT, "build", "db")
+EXPORT = os.environ.get("FD_EXPORT") or os.path.join(ROOT, "build", "export")
+DBDIR = os.environ.get("FD_DB") or os.path.join(ROOT, "build", "db")
 
 IDENT_RE = re.compile(r"\b[A-Za-z_]\w*\b")
 DEF_STRUCT_RE = re.compile(r"^(struct|union)\s+(\w+)\s*\{")
