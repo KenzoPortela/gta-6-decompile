@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import pipeline
 import coff
 
-SRC = os.path.join(pipeline.ROOT, "src")
+SRC = os.environ.get("FD_SRC") or os.path.join(pipeline.ROOT, "src")
 RESULTS = os.path.join(pipeline.ROOT, "build", "results")
 ERR_RE = re.compile(r"^(.*?):(\d+):\d+: error: (.*)$", re.M)
 NOTE_RE = re.compile(r"note: '(\w+)' declared here")
@@ -260,7 +260,7 @@ def main():
         rets[f["c_name"]] = re.sub(r"\s+", " ", r) or "uint64_t"
     del funcs
     tus = []
-    with open(os.path.join(pipeline.ROOT, "build", "srctree.tsv")) as f:
+    with open(os.path.join(SRC, "srctree.tsv") if os.environ.get("FD_SRC") else os.path.join(pipeline.ROOT, "build", "srctree.tsv")) as f:
         f.readline()
         for line in f:
             v = line.rstrip("\n").split("\t")
