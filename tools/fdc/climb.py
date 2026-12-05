@@ -17,7 +17,7 @@ RESULTS = tree_run.RESULTS
 IF_RE = re.compile(r"^(\s*)if \((.*)\) \{$")
 LOCAL_RE = re.compile(r"^(\s+)(u?)int(8|16|32|64)_t (v\d+(?:, v\d+)*);$")
 EXPECT_RE = re.compile(r"^(\s*)if \(__builtin_expect\(!!\((.*)\), [01]\)\) \{$")
-MAX_TRIES = 40
+MAX_TRIES = 300
 
 _w = {}
 
@@ -77,18 +77,6 @@ def apply(body, mv):
     return new
 
 
-def score_text(prefix, body, addr, name, size, flags, tag):
-    data, err = tree_run.compile_text(prefix + "\n".join(body) + "\n", _w["tmp"], tag, flags, _w.get("cpp", False))
-    if data is None:
-        return None, None
-    obj = coff.Coff(data)
-    r = pipeline.compare(_w["res"], _w["img"], addr, size, obj, name)
-    if "error" in r:
-        return None, None
-    r["obj"] = obj
-    return r["score"], r
-
-
 def make_pch(prefix, flags, tag):
     import subprocess
     h = os.path.join(_w["tmp"], tag + ".h")
@@ -130,6 +118,30 @@ def touched(mv):
     return (i,) + tuple(arg) if kind == "swap" else (i,)
 
 
+def score_batch(prefix, bodies, flags, tag):
+    meta = _w["meta"]
+    text = prefix + "\n\n".join("\n".join(b) for b in bodies.values()) + "\n"
+    data, err = tree_run.compile_text(text, _w["tmp"], tag, flags, _w.get("cpp", False))
+    if data is None:
+        if len(bodies) == 1:
+            return {a: (None, None) for a in bodies}
+        out = {}
+        for a, b in bodies.items():
+            out.update(score_batch(prefix, {a: b}, flags, tag))
+        return out
+    obj = coff.Coff(data)
+    out = {}
+    for a in bodies:
+        name, size = meta[a]
+        r = pipeline.compare(_w["res"], _w["img"], a, size, obj, name)
+        if "error" in r:
+            out[a] = (None, None)
+        else:
+            r["obj"] = obj
+            out[a] = (r["score"], r)
+    return out
+
+
 def tu_job(args):
     path, todo, flags = args
     meta = _w["meta"]
@@ -138,19 +150,18 @@ def tu_job(args):
         text = f.read()
     lines = text.split("\n")
     last_inc = 0
-    names = [meta[a][0] for a in todo]
     spans = tree_run.def_lines(lines, _w["names"])
     for i, line in enumerate(lines):
         if line.startswith("#include"):
             last_inc = i
     prefix = "\n".join(lines[: last_inc + 1]) + "\n\n"
+    tag = f"c{min(todo):x}"
     pch = make_pch(prefix, flags, f"p{min(todo):x}")
     if pch is not None:
         flags = flags + ["-include-pch", pch]
         prefix = ""
-    out = []
-    changed = False
-    for addr, base in todo.items():
+    st = {}
+    for addr in todo:
         name, size = meta[addr]
         if name not in spans:
             continue
@@ -158,43 +169,67 @@ def tu_job(args):
         body = lines[s:e]
         while body and not body[-1].strip():
             body.pop()
-        tag = f"c{addr:x}"
-        best, full = score_text(prefix, body, addr, name, size, flags, tag)
-        if best is None:
+        st[addr] = {"body": body, "orig": len(body), "tries": 0, "moves": [], "pass": 0, "queue": None, "dirty": set(),
+                    "gained": False, "done": False}
+    base = score_batch(prefix, {a: v["body"] for a, v in st.items()}, flags, tag)
+    for a in list(st):
+        sc, r = base[a]
+        if sc is None:
+            del st[a]
             continue
-        start = best
-        tries = 0
-        accepted = []
-        for _ in range(2):
-            if best >= 100.0 or tries >= MAX_TRIES:
-                break
-            dirty = set()
-            gained = False
-            for mv in moves(body):
-                if tries >= MAX_TRIES or best >= 100.0:
+        st[a].update(best=sc, start=sc, full=r)
+    while True:
+        cands = {}
+        for a, v in st.items():
+            while not v["done"]:
+                if v["best"] >= 100.0 or v["tries"] >= MAX_TRIES:
+                    v["done"] = True
+                    v["converged"] = v["best"] >= 100.0
                     break
-                if dirty & set(touched(mv)):
+                if v["queue"] is None:
+                    v["queue"] = moves(v["body"])
+                    v["dirty"] = set()
+                    v["gained"] = False
+                if not v["queue"]:
+                    v["pass"] += 1
+                    if v["gained"]:
+                        v["queue"] = None
+                        continue
+                    v["done"] = True
+                    v["converged"] = not v["gained"]
+                    break
+                mv = v["queue"].pop(0)
+                if v["dirty"] & set(touched(mv)):
                     continue
-                cand = apply(body, mv)
-                tries += 1
-                sc, r = score_text(prefix, cand, addr, name, size, flags, tag)
-                if sc is not None and sc > best + 1e-9:
-                    best, full, body = sc, r, cand
-                    accepted.append(mv[0])
-                    dirty |= set(touched(mv))
-                    gained = True
-            if not gained:
+                v["tries"] += 1
+                v["cand"] = (mv, apply(v["body"], mv))
+                cands[a] = v["cand"][1]
                 break
-        r = {"addr": addr, "ok": True, "score": round(best, 3), "exact": bool(full.get("exact")), "tu": path, "final": True,
-             "tuned": True, "start": start, "tries": tries, "moves": accepted}
+        if not cands:
+            break
+        res = score_batch(prefix, cands, flags, tag)
+        for a in cands:
+            v = st[a]
+            mv, cand = v.pop("cand")
+            sc, r = res[a]
+            if sc is not None and sc > v["best"] + 1e-9:
+                v.update(best=sc, full=r, body=cand)
+                v["moves"].append(mv[0])
+                v["dirty"] |= set(touched(mv))
+                v["gained"] = True
+    out = []
+    changed = False
+    for addr in sorted(st, key=lambda a: spans[meta[a][0]][0], reverse=True):
+        v = st[addr]
+        name, size = meta[addr]
+        r = {"addr": addr, "ok": True, "score": round(v["best"], 3), "exact": bool(v["full"].get("exact")), "tu": path,
+             "final": True, "tuned": True, "start": v["start"], "tries": v["tries"], "moves": v["moves"],
+             "converged": bool(v.get("converged"))}
         if not r["exact"]:
-            r["residual"] = residual(addr, size, name, full)
-        if accepted:
-            pad = lines[s + len(body): e]
-            lines[s:e] = body + pad
-            delta = len(body) + len(pad) - (e - s)
-            if delta:
-                spans = {k: ((a + delta if a > s else a), (b + delta if b > s else b)) for k, (a, b) in spans.items()}
+            r["residual"] = residual(addr, size, name, v["full"])
+        if v["moves"]:
+            s, e = spans[name]
+            lines[s: s + v["orig"]] = v["body"]
             changed = True
         out.append(r)
     if pch is not None:
