@@ -18,10 +18,14 @@ WRAP = [
 ARG_RE = re.compile(r"no known conversion from '[^']+'(?: \(aka '[^']+'\))? to '([^']+)'(?: \(aka '[^']+'\))? for (\d+)(?:st|nd|rd|th) argument|cannot convert argument of incomplete type '[^']+'(?: \(aka '[^']+'\))? to '([^']+)'(?: \(aka '[^']+'\))? for (\d+)(?:st|nd|rd|th) argument")
 
 
-def flags():
+DIAG = ["-fsyntax-only", "-ferror-limit=0", "-fno-caret-diagnostics", "-fdiagnostics-print-source-range-info"]
+
+
+def flags(cpp=True):
+    if not cpp:
+        return [f for f in pipeline.BASE_FLAGS if f != "-c"] + DIAG + pipeline.DEFAULT_OPT
     return [f for f in pipeline.BASE_FLAGS if not f.startswith("-std=") and "implicit" not in f and f != "-c"] + \
-        ["-std=gnu++17", "-x", "c++", "-fsyntax-only", "-ferror-limit=0", "-fno-caret-diagnostics",
-         "-fdiagnostics-print-source-range-info"] + pipeline.DEFAULT_OPT
+        ["-std=gnu++17", "-x", "c++"] + DIAG + pipeline.DEFAULT_OPT
 
 
 def split_args(text, start):
@@ -50,8 +54,11 @@ def split_args(text, start):
     return None
 
 
+_LANG = {"cpp": True}
+
+
 def wrap(text, a, b, to):
-    if text.startswith(f"(({to})(", a):
+    if text.startswith(f"(({to})(", a) and _LANG["cpp"]:
         return (a, b, "FD_ANY(", ")")
     return (a, b, f"(({to})(", "))")
 
@@ -151,12 +158,13 @@ def offsets(lines):
     return out
 
 
-def repair(path, src_root, rounds=12):
+def repair(path, src_root, rounds=12, cpp=True):
     with open(path) as f:
         text = f.read()
     inc = ["-I", os.path.join(src_root, "include"), "-I", src_root]
+    _LANG["cpp"] = cpp
     for rnd in range(rounds):
-        p = subprocess.run([pipeline.CLANG] + flags() + inc + [path], capture_output=True, text=True)
+        p = subprocess.run([pipeline.CLANG] + flags(cpp) + inc + [path], capture_output=True, text=True)
         if p.returncode == 0:
             return True, rnd
         lines = text.split("\n")
@@ -183,7 +191,7 @@ def repair(path, src_root, rounds=12):
                 a, b = offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1
                 edits.append(wrap(text, a, b, to))
                 continue
-            m = re.match(r"(?:C-style cast from '(?:const )?void' to '([^']+)'|cannot cast from type '(?:float|double|long double)' to pointer type '([^']+)')", msg)
+            m = re.match(r"(?:C-style cast from '(?:const )?void' to '([^']+)'|cannot cast from type '(?:float|double|long double|void)' to pointer type '([^']+)')", msg)
             if m and ranges:
                 l1, c1, l2, c2 = ranges[0]
                 a, b = offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1
@@ -208,7 +216,12 @@ def repair(path, src_root, rounds=12):
                 if tm and "*" in tm[0]:
                     edits.append(wrap(text, a, b, tm[0]))
                 continue
-            if msg.startswith("arithmetic on a pointer to void"):
+            m = re.match(r"invalid operands to binary expression \('([^']+)'(?: \(aka '[^']+'\))? and '([^']+)'", msg)
+            if m and len(ranges) == 2 and ("*" in m.group(1)) != ("*" in m.group(2)):
+                l1, c1, l2, c2 = ranges[0 if "*" in m.group(1) else 1]
+                edits.append((offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1, "((uint64_t)(", "))"))
+                continue
+            if msg.startswith(("arithmetic on a pointer to void", "arithmetic on a pointer to an incomplete type")):
                 span = left_operand(text, offs[int(d.group("line")) - 1] + int(d.group("col")) - 1)
                 if span is None and ranges:
                     l1, c1, l2, c2 = ranges[0]

@@ -82,11 +82,21 @@ def compile_text(text, tmp, tag, flags, cpp=False):
 
 def tu_job(args):
     path, addrs, flags = args
-    meta = _w["meta"]
-    tmp = _w["tmp"]
     if is_cpp(path):
         import cppfix
         cppfix.repair(os.path.join(SRC, path), SRC)
+    out = score_tu(path, addrs, flags)
+    if not is_cpp(path) and any(r.get("error") for r in out):
+        import cppfix
+        good, rnd = cppfix.repair(os.path.join(SRC, path), SRC, cpp=False)
+        if rnd:
+            out = score_tu(path, addrs, flags)
+    return out
+
+
+def score_tu(path, addrs, flags):
+    meta = _w["meta"]
+    tmp = _w["tmp"]
     with open(os.path.join(SRC, path)) as f:
         text = f.read()
     lines = text.split("\n")
