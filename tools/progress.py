@@ -11,12 +11,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RUN = os.environ.get("FD_RUN", "tree")
 
 
-def run_path():
-    return os.path.join(ROOT, "build", "results", RUN + ".jsonl")
+def run_paths():
+    out = [os.path.join(ROOT, "build", "results", RUN + ".jsonl")]
+    extra = os.path.join(ROOT, "build", "results", "thunks.jsonl")
+    if os.path.exists(extra):
+        out.append(extra)
+    return out
 
 
 def report():
-    out = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "report"), "--json", run_path()], capture_output=True, text=True, check=True)
+    out = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "report"), "--json"] + run_paths(), capture_output=True, text=True, check=True)
     return json.loads(out.stdout)
 
 
@@ -51,7 +55,7 @@ def errors():
     counts = collections.Counter()
     worst = []
     best = {}
-    for p in [run_path()]:
+    for p in run_paths():
         with open(p) as f:
             for line in f:
                 try:

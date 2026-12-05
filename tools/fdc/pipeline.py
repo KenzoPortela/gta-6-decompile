@@ -277,12 +277,17 @@ def run_rounds(ctx, addrs, flags, max_rounds=4, log=None):
 _worker = {}
 
 
+def load_shared():
+    if "res" not in _worker:
+        with open(os.path.join(DBDIR, "names.pkl"), "rb") as f:
+            names = pickle.load(f)
+        img = Image()
+        _worker["res"] = Resolver(img, names)
+        _worker["img"] = img
+
+
 def _init_worker():
-    with open(os.path.join(DBDIR, "names.pkl"), "rb") as f:
-        names = pickle.load(f)
-    img = Image()
-    _worker["res"] = Resolver(img, names)
-    _worker["img"] = img
+    load_shared()
     _worker["tmp"] = tempfile.mkdtemp(prefix="fdc_")
 
 
@@ -334,6 +339,7 @@ def jobs(n=None):
 
 
 def pool(n=None):
+    load_shared()
     ctx = mp.get_context("fork")
     return ctx.Pool(jobs(n), initializer=_init_worker)
 

@@ -8,6 +8,7 @@ import collections
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pipeline
+import coff
 import diff
 
 import pefile
@@ -15,6 +16,7 @@ import pefile
 ROOT = pipeline.ROOT
 BIN = os.path.join(ROOT, "toolchain", "LLVM-19.1.7-macOS-ARM64", "bin")
 SRC_REL = "linker/import_thunks.c"
+TAIL_REL = "unsorted/import_tail_calls.c"
 NOTE = "toolchain: upstream lld writes 6-byte FF 25 import thunks, the original linker wrote REX.W 48 FF 25"
 
 
@@ -60,6 +62,8 @@ def main():
             print(f"0x{a:x} {name}: no import slot", file=sys.stderr)
             continue
         want.append((a, size, name, t) + iats[t])
+    tail = [w for w in want if img.read(w[0], 3) == b"\x48\xff\x25"]
+    want = [w for w in want if img.read(w[0], 3) != b"\x48\xff\x25"]
     src = os.path.join(pipeline.ROOT, "src", SRC_REL)
     os.makedirs(os.path.dirname(src), exist_ok=True)
     with open(os.path.join(pipeline.ROOT, "src", "include", "imports.h")) as f:
@@ -132,12 +136,44 @@ def main():
         s = diff.score(to, tc)
         results.append({"addr": a, "ok": True, "score": round(s, 3), "exact": mo == mc and to == tc, "n_orig": len(to), "n_comp": len(tc),
                         "size_comp": len(code_c), "tu": SRC_REL, "note": NOTE, "final": True})
+    results += tail_calls(img, res, tail, tmp)
     path = os.path.join(pipeline.ROOT, "build", "results", "thunks.jsonl")
     with open(path, "w") as f:
         for r in results:
             f.write(json.dumps(r) + "\n")
     ok = sum(r["ok"] for r in results)
-    print(f"thunks {len(rows)} scored {ok} exact {sum(r['exact'] for r in results)} avg {sum(r['score'] for r in results) / max(1, len(results)):.2f}", file=sys.stderr)
+    print(f"thunks {len(rows)} linker {len(want)} tail calls {len(tail)} scored {ok} exact {sum(r['exact'] for r in results)} avg {sum(r['score'] for r in results) / max(1, len(results)):.2f}", file=sys.stderr)
+
+
+def tail_calls(img, res, tail, tmp):
+    lines = ['#include "fd_prelude.h"', ""]
+    seen = {}
+    for a, size, name, t, dll, iname in tail:
+        sym = "fd_ord_" + re.sub(r"\W", "_", os.path.splitext(dll)[0]) + "_" + iname[1:] if iname.startswith("#") else iname
+        res.name2addr["__imp_" + sym] = t
+        if sym not in seen:
+            c = sym if re.fullmatch(r"[A-Za-z_]\w*", sym) else f"fd_import_tail_{len(seen)}"
+            seen[sym] = c
+            lines.append(f'__declspec(dllimport) void {c}(void){"" if c == sym else f" __asm__({chr(34)}{sym}{chr(34)})"};')
+    lines.append("")
+    for a, size, name, t, dll, iname in tail:
+        sym = "fd_ord_" + re.sub(r"\W", "_", os.path.splitext(dll)[0]) + "_" + iname[1:] if iname.startswith("#") else iname
+        lines.append(f"void sub_{a:x}(void)\n{{\n    {seen[sym]}();\n}}\n")
+    src = os.path.join(pipeline.ROOT, "src", TAIL_REL)
+    os.makedirs(os.path.dirname(src), exist_ok=True)
+    with open(src, "w") as f:
+        f.write("\n".join(lines))
+    obj = os.path.join(tmp, "import_tail_calls.obj")
+    subprocess.run([pipeline.CLANG] + pipeline.BASE_FLAGS + pipeline.DEFAULT_OPT + ["-x", "c", "-I", os.path.join(pipeline.ROOT, "src", "include"),
+                    src, "-o", obj], check=True)
+    with open(obj, "rb") as f:
+        o = coff.Coff(f.read())
+    out = []
+    for a, size, name, t, dll, iname in tail:
+        r = pipeline.compare(res, img, a, size, o, f"sub_{a:x}")
+        r.update({"addr": a, "ok": "error" not in r, "tu": TAIL_REL, "final": True})
+        out.append(r)
+    return out
 
 
 if __name__ == "__main__":
