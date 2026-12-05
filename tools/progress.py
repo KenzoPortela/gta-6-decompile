@@ -13,10 +13,32 @@ RUN = os.environ.get("FD_RUN", "tree")
 
 def run_paths():
     out = [os.path.join(ROOT, "build", "results", RUN + ".jsonl")]
-    extra = os.path.join(ROOT, "build", "results", "thunks.jsonl")
-    if os.path.exists(extra):
-        out.append(extra)
+    for name in ("thunks", "climb"):
+        extra = os.path.join(ROOT, "build", "results", name + ".jsonl")
+        if os.path.exists(extra):
+            out.append(extra)
     return out
+
+
+def tuning():
+    p = os.path.join(ROOT, "build", "results", "climb.jsonl")
+    tuned = gain = 0
+    moves = collections.Counter()
+    residual = collections.Counter()
+    if os.path.exists(p):
+        with open(p) as f:
+            for line in f:
+                try:
+                    r = json.loads(line)
+                except ValueError:
+                    continue
+                tuned += 1
+                gain += r.get("score", 0) - r.get("start", 0)
+                moves.update(r.get("moves", []))
+                for part in (r.get("residual") or "").split():
+                    k = part.rsplit(":", 1)[0]
+                    residual[k] += 1
+    return tuned, gain, moves, residual
 
 
 def report():
@@ -99,6 +121,11 @@ def main(since, decompiler, blocked, nxt):
     errs = table(errors().most_common(20), ["compile error (normalized)", "functions"])
     log = "\n".join(f"- {line}" for line in changelog()) or "- none"
     cov = o["coverage_pct"]
+    tuned, gain, moves, residual = tuning()
+    below = o["functions"] - o["exact"]
+    mv = ", ".join(f"{k} {v}" for k, v in moves.most_common()) or "none yet"
+    res = table([(k, v) for k, v in residual.most_common(15)], ["instruction difference left after tuning (- original, + ours)", "functions"]) if residual else "Not measured yet."
+    cpp_files = sum(1 for d, _, fs in os.walk(os.path.join(ROOT, "src")) for x in fs if x.endswith((".cpp", ".cc")))
     text = f"""# Progress
 
 ```
@@ -117,14 +144,14 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 | fast-decomp vendored as a subtree, built, run on the whole exe | done |
 | Original compiler and flags identified, candidates compared | done: clang 19.1.7 (RSG-LLVM 0.0.105) from `.xbld`; GDK April 2026 Update 5 props confirm `-march=znver2` and `/fp:fast`; upstream LLVM 19.1.7 chosen; `-Os` beat `-O2`, `-ffast-math` scored lower, `-fno-inline-functions` scored higher for whole files |
 | Per-function diff tool and `tools/report` | done |
-| Source traces mined into `tools/symbols/` with confirmed/inferred marks | done; more to mine (Xbox services object names, PDB paths) |
+| Source traces mined into `tools/symbols/` with confirmed/inferred marks | done: RTTI, imports, exports, paths, `.CRT$XCU` initializers, library matches, and Xbox services source paths from the PC library's debug info (`xsapi_map.tsv`) |
 | Original folder structure and file names | partial: {orig} files at recovered paths, {unsorted} in `unsorted/` |
-| Translation units recovered from `.text` layout | partial: runs joined by calls, shared data and the `.CRT$XCU` initializer table; still over-split |
+| Translation units recovered from `.text` layout | partial: runs joined by calls, shared data and the `.CRT$XCU` initializer table; runs that share an Xbox services source file are merged; still over-split |
 | Original names and naming conventions | partial: RTTI, import and library names used; placeholder names do not follow the original conventions yet |
-| C vs C++, classes, templates, header layout | not done: every file is C so far; C++ output for class code is next after coverage |
+| C vs C++, classes, templates, header layout | partial: {cpp_files} C++ files; methods of recovered classes are member functions declared inside their class (`tools/cpp.py`), C++ casts repaired from clang diagnostics (`tools/cppfix.py`); templates not recovered yet |
 | Every function compiles | {cov:.2f}% |
-| Every function below 100% tuned, leftovers logged as toolchain-caused | not started |
-| Work order: leaves, then library code, then outward through the call graph | tuning loop will follow this order |
+| Every function below 100% tuned, leftovers logged as toolchain-caused | in progress: {tuned} of {below} tuned, total gain {gain:.0f} points; accepted edits: {mv} |
+| Work order: leaves, then library code, then outward through the call graph | the tuner orders files by call-graph layer: leaves, then library matches, then outward |
 | Recurring decompiler errors fixed with regression tests in separate commits | ongoing, see changelog |
 
 ## Sections
@@ -146,6 +173,12 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 ## Decompiler changelog
 
 {log}
+
+## Toolchain-caused differences
+
+What stays different after tuning. The original build used Rockstar's clang fork and, judging by block layout, profile-guided optimization; upstream clang 19.1.7 without the profile lays out blocks and allocates registers differently. Branch hints (`__builtin_expect`) recover part of the layout.
+
+{res}
 
 ## Deferred functions
 

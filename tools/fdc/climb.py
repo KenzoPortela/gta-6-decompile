@@ -207,6 +207,47 @@ def tu_job(args):
     return out
 
 
+def call_order(meta):
+    callees = collections.defaultdict(set)
+    with open(os.path.join(pipeline.EXPORT, "xrefs.tsv")) as f:
+        f.readline()
+        for line in f:
+            v = line.split("\t")
+            if v[3] == "call":
+                callees[int(v[0], 16)].add(int(v[2], 16))
+    library = set()
+    lib = os.path.join(pipeline.ROOT, "tools", "symbols", "libmatch.tsv")
+    if os.path.exists(lib):
+        with open(lib) as f:
+            f.readline()
+            library = {int(line.split("\t")[0], 16) for line in f}
+    callers = collections.defaultdict(set)
+    pending = {}
+    for a in meta:
+        cs = {c for c in callees.get(a, ()) if c in meta and c != a}
+        pending[a] = len(cs)
+        for c in cs:
+            callers[c].add(a)
+    layer = {}
+    frontier = [a for a, n in pending.items() if n == 0]
+    depth = 0
+    while frontier:
+        nxt = []
+        for a in frontier:
+            layer[a] = depth
+            for c in callers[a]:
+                pending[c] -= 1
+                if pending[c] == 0:
+                    nxt.append(c)
+        frontier = nxt
+        depth += 1
+    rank = {}
+    for a in meta:
+        d = layer.get(a, depth)
+        rank[a] = 0 if d == 0 else (1 if a in library else 1 + d)
+    return rank
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default="tree")
@@ -245,7 +286,9 @@ def main():
     for a, r in best.items():
         if a not in done:
             by_tu[r["tu"]][a] = r["score"]
-    jobs = [(p, dict(sorted(t.items())), args.flags.split()) for p, t in sorted(by_tu.items())]
+    rank = call_order(meta)
+    jobs = [(p, dict(sorted(t.items())), args.flags.split()) for p, t in by_tu.items()]
+    jobs.sort(key=lambda j: (min(rank.get(a, 1 << 30) for a in j[1]), j[0]))
     if args.limit:
         jobs = jobs[: args.limit]
     import multiprocessing as mp
