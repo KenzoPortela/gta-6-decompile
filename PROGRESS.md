@@ -1,12 +1,12 @@
 # Progress
 
 ```
-Covered: 103474/441667 functions (23.43%), exact: 23699, avg similarity: 14.59%
+Covered: 441667/441667 functions (100.00%), exact: 152197, avg similarity: 71.49%
 Source tree: 26 files in original paths, 206516 in unsorted/, 807 names confirmed
-Since last: rescoring with thunk calls, merged escaped frames and movemask intrinsics; repairs for c files
-Decompiler: --thunk-calls, --escaped-objects, movemask intrinsics, tail calls of register sets
+Since last: every function compiles and is scored (441,667 of 441,667); the source tree is committed
+Decompiler: none this round; the C++ converter and repair step learned native C++ files, missing fields, two-register results, float bit operations, long calls and C linkage
 Blocked: nothing
-Next: finish scoring, rerun failing files from clean copies, tune
+Next: tune every function below 100% with climb.py
 ```
 
 Target: `executable/game_scarlett_master.exe`, built with clang 19.1.7 (RSG-LLVM 0.0.105, GDK April 2026 Update 5) and lld.
@@ -26,8 +26,8 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 | Translation units recovered from `.text` layout | partial: runs joined by calls, shared data and the `.CRT$XCU` initializer table; runs that share an Xbox services source file are merged; still over-split |
 | Original names and naming conventions | partial: RTTI, import and library names used; placeholder names do not follow the original conventions yet |
 | C vs C++, classes, templates, header layout | partial: 61632 C++ files; methods of recovered classes are member functions declared inside their class (`tools/cpp.py`), C++ casts repaired from clang diagnostics (`tools/cppfix.py`); templates not recovered yet |
-| Every function compiles | 23.43% |
-| Every function below 100% tuned, leftovers logged as toolchain-caused | in progress: 0 of 417968 tuned (0 until no move improves), total gain 0 points; accepted edits: none yet |
+| Every function compiles | 100.00% |
+| Every function below 100% tuned, leftovers logged as toolchain-caused | in progress: 0 of 289470 tuned (0 until no move improves), total gain 0 points; accepted edits: none yet |
 | Work order: leaves, then library code, then outward through the call graph | the tuner orders files by call-graph layer: leaves, then library matches, then outward |
 | Recurring decompiler errors fixed with regression tests in separate commits | ongoing, see changelog |
 
@@ -35,59 +35,39 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 
 |  | functions | compiling | coverage | exact | avg similarity | avg (compiling) |
 |---|---|---|---|---|---|---|
-| .text | 441667 | 103474 | 23.43% | 23699 | 14.59% | 62.26% |
+| .text | 441667 | 441667 | 100.00% | 152197 | 71.49% | 71.49% |
 
 ## Subsystems
 
 |  | functions | compiling | coverage | exact | avg similarity | avg (compiling) |
 |---|---|---|---|---|---|---|
-| game | 342742 | 86169 | 25.14% | 17782 | 15.20% | 60.47% |
-| game-virtual | 98346 | 17065 | 17.35% | 5677 | 12.28% | 70.78% |
-| crt | 230 | 205 | 89.13% | 205 | 89.13% | 100.00% |
-| xbox-services | 186 | 0 | 0.00% | 0 | 0.00% | 0.00% |
-| std | 163 | 35 | 21.47% | 35 | 21.47% | 100.00% |
+| game | 342742 | 342742 | 100.00% | 109728 | 69.62% | 69.62% |
+| game-virtual | 98346 | 98346 | 100.00% | 42194 | 78.06% | 78.06% |
+| crt | 230 | 230 | 100.00% | 205 | 92.59% | 92.59% |
+| xbox-services | 186 | 186 | 100.00% | 11 | 29.72% | 29.72% |
+| std | 163 | 163 | 100.00% | 59 | 64.06% | 64.06% |
 
 ## Score distribution
 
 | bucket | functions |
 |---|---|
-|   0-9% | 1163 |
-|  10-19% | 4604 |
-|  20-29% | 8832 |
-|  30-39% | 12726 |
-|  40-49% | 12337 |
-|  50-59% | 11493 |
-|  60-69% | 10874 |
-|  70-79% | 8269 |
-|  80-89% | 5937 |
-|  90-99% | 3522 |
-| 100-109% | 18 |
-| exact | 23699 |
-| not compiling | 338193 |
+|   0-9% | 3683 |
+|  10-19% | 12640 |
+|  20-29% | 23967 |
+|  30-39% | 39148 |
+|  40-49% | 37160 |
+|  50-59% | 37188 |
+|  60-69% | 42717 |
+|  70-79% | 34613 |
+|  80-89% | 34245 |
+|  90-99% | 23802 |
+| 100-109% | 307 |
+| exact | 152197 |
 
 ## Not compiling yet
 
 | compile error (normalized) | functions |
 |---|---|
-| invalid parameter name: 'X' is a keyword | 879 |
-| invalid use of 'X' outside of a non-static member function | 84 |
-| invalid operands to binary expression ('X' and 'X' (aka 'X')) | 17 |
-| assigning to 'X' (aka 'X') from incompatible type 'X' | 13 |
-| cannot convert 'X' to 'X' (aka 'X') without a conversion operator | 11 |
-| arithmetic on a pointer to an incomplete type 'X' | 9 |
-| operand of type 'X' where arithmetic or pointer type is required | 6 |
-| cannot cast from type 'X' to pointer type 'X' | 5 |
-| too many arguments to function call, expected 1, have 2 | 4 |
-| use of undeclared identifier 'X' | 4 |
-| non-constant-expression cannot be narrowed from type 'X' (aka 'X') to 'X' (aka 'X') in initializer list [-Wc++11-narrowing] | 3 |
-| too many arguments to function call, expected 2, have 3 | 3 |
-| invalid operands to binary expression ('X' and 'X') | 3 |
-| use of undeclared identifier 'X'; did you mean 'X'? | 3 |
-| no matching function for call to 'X' | 3 |
-| too many arguments to function call, expected 3, have 4 | 2 |
-| invalid operands to binary expression ('X' (aka 'X') and 'X') | 2 |
-| cannot initialize a parameter of type 'X' with an lvalue of type 'X' (aka 'X') | 1 |
-| no member named 'X' in 'X' | 1 |
 
 ## Decompiler changelog
 
