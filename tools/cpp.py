@@ -141,6 +141,32 @@ ALIAS_RE = re.compile(r"^#define s_\w+ s_\w+$")
 CAST_RE = re.compile(r"\(\(struct (\w+) \*\)\(")
 
 
+ALIAS_ANY_RE = re.compile(r"^#define (s_\w+) (\w+)$", re.M)
+STRUCT_NAME_RE = re.compile(r"\bstruct (s_\w+)\b")
+
+
+def load_aliases():
+    raw = {}
+    for path in walk(".h"):
+        with open(path) as f:
+            text = f.read()
+        for m in ALIAS_ANY_RE.finditer(text):
+            raw[m.group(1)] = m.group(2)
+    out = {}
+    for k in raw:
+        v = k
+        seen = set()
+        while v in raw and v not in seen:
+            seen.add(v)
+            v = raw[v]
+        out[k] = v
+    return out
+
+
+def canon(text, aliases):
+    return STRUCT_NAME_RE.sub(lambda m: "struct " + aliases.get(m.group(1), m.group(1)), text)
+
+
 def hoist_aliases(text):
     lines = text.split("\n")
     aliases = [l for l in lines if ALIAS_RE.match(l)]
@@ -304,12 +330,13 @@ def main():
                 m = PROTO_RE.match(line.rstrip("\n"))
                 if m and m.group("end") == ";":
                     methods[m.group("name")] = (m.group("cls"), method_name(m.group("name"), m.group("cls")), m.group("ret").strip(), m.group("args") or "")
+    aliases = load_aliases()
     refs, calls, bad = scan(methods)
     eligible = {}
     for n, (cls, meth, ret, args) in methods.items():
         if refs[n] == calls[n] and n not in bad:
             eligible[n] = (cls, meth)
-            decls[cls].append(f"{ret} {meth}({args});")
+            decls[cls].append(canon(f"{ret} {meth}({args});", aliases))
     defined = {}
     for path in walk(".h"):
         with open(path) as f:
@@ -387,7 +414,7 @@ def main():
                 n = m.group("name")
                 if n in eligible:
                     cls, meth = eligible[n]
-                    lines[k] = f"{m.group('ret')}{cls}::{meth}({m.group('args') or ''})"
+                    lines[k] = canon(m.group("ret"), aliases) + f"{cls}::{meth}(" + canon(m.group("args") or "", aliases) + ")"
                     cpp = True
         new = "\n".join(lines)
         cpp = cpp or bool(used)
