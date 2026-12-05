@@ -112,6 +112,9 @@ def tu_job(args):
     if changed:
         with open(os.path.join(SRC, path), "w") as f:
             f.write("\n".join(lines))
+    if data is None:
+        return [{"addr": a, "ok": False, "score": 0.0, "exact": False, "tu": path,
+                 "error": failed.get(meta[a][0]) or "still failing after 10 repair rounds: " + err[-1200:]} for a in addrs]
     obj = coff.Coff(data)
     out = []
     for a in addrs:
