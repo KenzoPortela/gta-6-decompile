@@ -59,26 +59,21 @@ def wrap(text, a, b, to):
 CAST_TAIL_RE = re.compile(r"\((?:const )?(?:struct |unsigned )?\w+(?: \w+)? ?\**\) ?$")
 
 
-def left_operand(text, at):
-    if at >= len(text) or text[at] not in "+-[":
-        return None
-    e = at - 1
-    while e >= 0 and text[e] == " ":
-        e -= 1
+def operand_start(text, e):
     if e < 0:
         return None
-    b = e + 1
     if text[e].isalnum() or text[e] == "_":
         while e >= 0 and (text[e].isalnum() or text[e] == "_"):
             e -= 1
         a = e + 1
-    elif text[e] == ")":
+    elif text[e] in ")]":
+        close, open_ = text[e], "(" if text[e] == ")" else "["
         depth = 0
         a = None
         while e >= 0:
-            if text[e] == ")":
+            if text[e] == close:
                 depth += 1
-            elif text[e] == "(":
+            elif text[e] == open_:
                 depth -= 1
                 if depth == 0:
                     a = e
@@ -86,10 +81,33 @@ def left_operand(text, at):
             e -= 1
         if a is None:
             return None
-        while a > 0 and (text[a - 1].isalnum() or text[a - 1] == "_"):
-            a -= 1
+        if a > 0 and (text[a - 1].isalnum() or text[a - 1] == "_" or text[a - 1] in ")]"):
+            inner = operand_start(text, a - 1)
+            if inner is not None and not CAST_TAIL_RE.search(text, max(0, a - 120), a):
+                a = inner
     else:
         return None
+    if text[a - 2: a] == "->":
+        obj = operand_start(text, a - 3)
+        if obj is not None:
+            return obj
+    elif a > 0 and text[a - 1] == ".":
+        obj = operand_start(text, a - 2)
+        if obj is not None:
+            return obj
+    return a
+
+
+def left_operand(text, at):
+    if at >= len(text) or text[at] not in "+-[":
+        return None
+    e = at - 1
+    while e >= 0 and text[e] == " ":
+        e -= 1
+    a = operand_start(text, e)
+    if a is None:
+        return None
+    b = e + 1
     while True:
         m = CAST_TAIL_RE.search(text, max(0, a - 120), a)
         if m:
@@ -103,6 +121,18 @@ def left_operand(text, at):
                 a -= 1
                 continue
         return a, b
+
+
+def matching(text, a):
+    depth = 0
+    for i in range(a, len(text)):
+        if text[i] == "(":
+            depth += 1
+        elif text[i] == ")":
+            depth -= 1
+            if depth == 0:
+                return i
+    return None
 
 
 def callee_in(text, a, b):
@@ -132,6 +162,7 @@ def repair(path, src_root, rounds=12):
         lines = text.split("\n")
         offs = offsets(lines)
         edits = []
+        repl = []
         undeclared = set()
         diags = list(LINE_RE.finditer(p.stderr))
         for k, d in enumerate(diags):
@@ -159,6 +190,16 @@ def repair(path, src_root, rounds=12):
                 callee = callee_in(text, a, b)
                 if callee:
                     edits.append((callee[0], callee[1], f"(({m.group(1) or m.group(2)} (*)(FD_ANYARGS))", ")"))
+                elif m.group(1) and text[a] == "(":
+                    close = matching(text, a)
+                    if close is not None and close < b:
+                        repl.append((a, b, f"__tailcall_value({m.group(1)}, {text[close + 1: b].strip()})"))
+                continue
+            m = re.match(r"no viable conversion from returned value of type '__regs_t' to function return type '([^']+)'", msg)
+            if m and ranges:
+                l1, c1, l2, c2 = ranges[0]
+                to = m.group(1)
+                edits.append((offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1, f"(({to})(uint64_t)(" if "*" in to else f"(({to})(", ").reg[0])"))
                 continue
             if msg.startswith("incompatible operand types") and len(ranges) == 2:
                 tm = re.findall(r"'([^']+)'", msg)
@@ -220,8 +261,16 @@ def repair(path, src_root, rounds=12):
             m = re.match(r"use of undeclared identifier '([A-Za-z_]\w*)'", msg)
             if m:
                 undeclared.add(m.group(1))
-        if not edits and not undeclared:
+        if not edits and not undeclared and not repl:
             return False, rnd
+        if repl:
+            last = len(text) + 1
+            for a, b, new in sorted(set(repl), reverse=True):
+                if b <= last:
+                    text = text[:a] + new + text[b:]
+                    last = a
+            edits = []
+            undeclared = set()
         seen = set()
         inserts = []
         for a, b, pre, post in edits:
