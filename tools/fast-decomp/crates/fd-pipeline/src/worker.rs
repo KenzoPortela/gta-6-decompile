@@ -1240,6 +1240,7 @@ impl Worker {
             options: EmitOptions {
                 addr_comments: options.addresses,
                 escaped_objects: session.options().escaped_objects,
+                keep_order: session.options().keep_order,
                 ..EmitOptions::default()
             },
         };

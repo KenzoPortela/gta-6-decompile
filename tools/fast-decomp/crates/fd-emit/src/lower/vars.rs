@@ -148,6 +148,7 @@ impl Lower<'_, '_> {
     /// Typically the copy of a block argument into a returned parameter, in a copied exit.
     /// Returns the assignments to leave out.
     fn fuse_returns(&mut self, dead: &[crate::StmtId], fused: &mut Vec<crate::StmtId>) {
+        let keep_order = self.opts.keep_order;
         let ast = &mut *self.ast;
         for id in ast.stmts.ids() {
             let Stmt::Assign { var, value } = ast.stmts[id].stmt else { continue };
@@ -163,6 +164,7 @@ impl Lower<'_, '_> {
             let effect = ast.effects[effect];
             if !matches!(ast.vars[var].kind, VarKind::Local | VarKind::Temp)
                 || !matches!(effect.kind, crate::EffectKind::Return | crate::EffectKind::TailCall)
+                || keep_order && effect.kind == crate::EffectKind::TailCall
                 || effect.target.is_some() && reads_var(ast, effect.target, var)
                 || !fusable(ast, value, effect.kind == crate::EffectKind::Return, 16)
             {

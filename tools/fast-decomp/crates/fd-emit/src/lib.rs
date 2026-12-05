@@ -103,6 +103,12 @@ pub struct EmitOptions {
     /// the next escaping address, the stack pointer at entry or a private range: the callee may
     /// reach all of it (premise P8(c)), and a C compiler keeps the stores to it.
     pub escaped_objects: bool,
+    /// A scalar value a pure operation computes is folded into its user's expression only when
+    /// nothing that changes memory or is an event (a call above all) stands between the two in
+    /// its block, as for a load: the text then computes it where the machine code does, before
+    /// the call, which a C compiler keeps (an address held across a call in a callee-saved
+    /// register). For text that is compiled again.
+    pub keep_order: bool,
 }
 
 /// Everything [`emit`] reads.

@@ -672,6 +672,8 @@ impl Lower<'_, '_> {
                 if op.may_trap() {
                     sens = sens.min(epoch);
                     flags |= ONCE;
+                } else if self.opts.keep_order && !is_cast(op) && data.lane().is_scalar() {
+                    sens = sens.min(epoch);
                 }
                 if self.t.uses[inst] == 0 {
                     // Kept for its trap alone.
