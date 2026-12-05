@@ -1,0 +1,267 @@
+import os
+import re
+import sys
+import json
+import time
+import argparse
+import collections
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pipeline
+import coff
+import diff
+import tree_run
+
+SRC = tree_run.SRC
+RESULTS = tree_run.RESULTS
+IF_RE = re.compile(r"^(\s*)if \((.*)\) \{$")
+LOCAL_RE = re.compile(r"^(\s+)(u?)int(8|16|32|64)_t (v\d+(?:, v\d+)*);$")
+EXPECT_RE = re.compile(r"^(\s*)if \(__builtin_expect\(!!\((.*)\), [01]\)\) \{$")
+MAX_TRIES = 40
+
+_w = {}
+
+
+def init(meta):
+    pipeline._init_worker()
+    _w.update(pipeline._worker)
+    _w["meta"] = meta
+    _w["names"] = [n for n, _ in meta.values()]
+
+
+def block_end(lines, start, indent):
+    for i in range(start + 1, len(lines)):
+        line = lines[i]
+        if line.startswith(indent + "}") and not line.startswith(indent + " "):
+            return i
+    return None
+
+
+def moves(body):
+    out = []
+    for i, line in enumerate(body):
+        m = EXPECT_RE.match(line)
+        if m:
+            out.append(("unexpect", i, f"{m.group(1)}if ({m.group(2)}) {{"))
+            continue
+        m = IF_RE.match(line)
+        if m:
+            ind, cond = m.group(1), m.group(2)
+            out.append(("expect0", i, f"{ind}if (__builtin_expect(!!({cond}), 0)) {{"))
+            out.append(("expect1", i, f"{ind}if (__builtin_expect(!!({cond}), 1)) {{"))
+            mid = block_end(body, i, ind)
+            if mid is not None and body[mid] == ind + "} else {":
+                end = block_end(body, mid, ind)
+                if end is not None and body[end] == ind + "}":
+                    out.append(("swap", i, (mid, end)))
+            continue
+        m = LOCAL_RE.match(line)
+        if m:
+            ind, u, bits, names = m.groups()
+            out.append(("sign", i, f"{ind}{'' if u else 'u'}int{bits}_t {names};"))
+    return out
+
+
+def apply(body, mv):
+    kind, i, arg = mv
+    new = list(body)
+    if kind == "swap":
+        mid, end = arg
+        m = IF_RE.match(body[i])
+        ind, cond = m.group(1), m.group(2)
+        then = body[i + 1: mid]
+        other = body[mid + 1: end]
+        new[i: end + 1] = [f"{ind}if (!({cond})) {{"] + other + [ind + "} else {"] + then + [ind + "}"]
+        return new
+    new[i] = arg
+    return new
+
+
+def score_text(prefix, body, addr, name, size, flags, tag):
+    data, err = tree_run.compile_text(prefix + "\n".join(body) + "\n", _w["tmp"], tag, flags)
+    if data is None:
+        return None, None
+    obj = coff.Coff(data)
+    r = pipeline.compare(_w["res"], _w["img"], addr, size, obj, name)
+    if "error" in r:
+        return None, None
+    r["obj"] = obj
+    return r["score"], r
+
+
+def make_pch(prefix, flags, tag):
+    import subprocess
+    h = os.path.join(_w["tmp"], tag + ".h")
+    pch = os.path.join(_w["tmp"], tag + ".pch")
+    with open(h, "w") as f:
+        f.write(prefix)
+    p = subprocess.run([pipeline.CLANG] + pipeline.BASE_FLAGS + flags + ["-x", "c-header", "-I", os.path.join(SRC, "include"), "-I", SRC,
+                        h, "-o", pch], capture_output=True, text=True)
+    if p.returncode != 0:
+        os.unlink(h)
+        return None
+    return pch
+
+
+def residual(addr, size, name, r):
+    obj = r["obj"]
+    fn = obj.function(name)
+    if fn is None:
+        return ""
+    code_c, relocs = fn
+    to, _ = diff.tokens_original(_w["img"].read(addr, size), addr, _w["res"].addr_token)
+    tc, _ = diff.tokens_compiled(code_c, relocs, pipeline.compiled_resolver(_w["res"], obj))
+    import difflib
+    c = collections.Counter()
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, to, tc, autojunk=False).get_opcodes():
+        if op == "equal":
+            continue
+        for t in to[i1:i2]:
+            c["-" + t.split(" ", 1)[0]] += 1
+        for t in tc[j1:j2]:
+            c["+" + t.split(" ", 1)[0]] += 1
+    return " ".join(f"{k}:{v}" for k, v in c.most_common(6))
+
+
+def touched(mv):
+    kind, i, arg = mv
+    return (i,) + tuple(arg) if kind == "swap" else (i,)
+
+
+def tu_job(args):
+    path, todo, flags = args
+    meta = _w["meta"]
+    with open(os.path.join(SRC, path)) as f:
+        text = f.read()
+    lines = text.split("\n")
+    last_inc = 0
+    names = [meta[a][0] for a in todo]
+    spans = tree_run.def_lines(lines, _w["names"])
+    for i, line in enumerate(lines):
+        if line.startswith("#include"):
+            last_inc = i
+    prefix = "\n".join(lines[: last_inc + 1]) + "\n\n"
+    pch = make_pch(prefix, flags, f"p{min(todo):x}")
+    if pch is not None:
+        flags = flags + ["-include-pch", pch]
+        prefix = ""
+    out = []
+    changed = False
+    for addr, base in todo.items():
+        name, size = meta[addr]
+        if name not in spans:
+            continue
+        s, e = spans[name]
+        body = lines[s:e]
+        while body and not body[-1].strip():
+            body.pop()
+        tag = f"c{addr:x}"
+        best, full = score_text(prefix, body, addr, name, size, flags, tag)
+        if best is None:
+            continue
+        start = best
+        tries = 0
+        accepted = []
+        for _ in range(2):
+            if best >= 100.0 or tries >= MAX_TRIES:
+                break
+            dirty = set()
+            gained = False
+            for mv in moves(body):
+                if tries >= MAX_TRIES or best >= 100.0:
+                    break
+                if dirty & set(touched(mv)):
+                    continue
+                cand = apply(body, mv)
+                tries += 1
+                sc, r = score_text(prefix, cand, addr, name, size, flags, tag)
+                if sc is not None and sc > best + 1e-9:
+                    best, full, body = sc, r, cand
+                    accepted.append(mv[0])
+                    dirty |= set(touched(mv))
+                    gained = True
+            if not gained:
+                break
+        r = {"addr": addr, "ok": True, "score": round(best, 3), "exact": bool(full.get("exact")), "tu": path, "final": True,
+             "tuned": True, "start": start, "tries": tries, "moves": accepted}
+        if not r["exact"]:
+            r["residual"] = residual(addr, size, name, full)
+        if accepted:
+            pad = lines[s + len(body): e]
+            lines[s:e] = body + pad
+            delta = len(body) + len(pad) - (e - s)
+            if delta:
+                spans = {k: ((a + delta if a > s else a), (b + delta if b > s else b)) for k, (a, b) in spans.items()}
+            changed = True
+        out.append(r)
+    if pch is not None:
+        for x in (pch, pch[:-4] + ".h"):
+            if os.path.exists(x):
+                os.unlink(x)
+    if changed:
+        with open(os.path.join(SRC, path), "w") as f:
+            f.write("\n".join(lines))
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--base", default="tree")
+    ap.add_argument("--name", default="climb")
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--jobs", type=int, default=None)
+    ap.add_argument("--flags", default=" ".join(pipeline.DEFAULT_OPT + ["-fno-inline-functions"]))
+    args = ap.parse_args()
+    meta = {}
+    with open(os.path.join(pipeline.EXPORT, "index.tsv")) as f:
+        head = f.readline().rstrip("\n").split("\t")
+        for line in f:
+            r = dict(zip(head, line.rstrip("\n").split("\t")))
+            meta[int(r["address"], 16)] = (r["c_name"], int(r["size"]))
+    best = {}
+    with open(os.path.join(RESULTS, args.base + ".jsonl")) as f:
+        for line in f:
+            try:
+                r = json.loads(line)
+            except ValueError:
+                continue
+            if r.get("ok") and not r.get("exact") and r.get("score", 0) < 100.0:
+                best[r["addr"]] = r
+            elif r["addr"] in best:
+                del best[r["addr"]]
+    out = os.path.join(RESULTS, args.name + ".jsonl")
+    done = set()
+    if os.path.exists(out):
+        with open(out) as f:
+            for line in f:
+                try:
+                    done.add(json.loads(line)["addr"])
+                except (ValueError, KeyError):
+                    pass
+    by_tu = collections.defaultdict(dict)
+    for a, r in best.items():
+        if a not in done:
+            by_tu[r["tu"]][a] = r["score"]
+    jobs = [(p, dict(sorted(t.items())), args.flags.split()) for p, t in sorted(by_tu.items())]
+    if args.limit:
+        jobs = jobs[: args.limit]
+    import multiprocessing as mp
+    pipeline.load_shared()
+    t0 = time.time()
+    n = 0
+    gain = 0.0
+    with open(out, "a") as fo, mp.get_context("fork").Pool(pipeline.jobs(args.jobs), initializer=init, initargs=(meta,)) as p:
+        for res in p.imap_unordered(tu_job, jobs, chunksize=2):
+            for r in res:
+                fo.write(json.dumps(r) + "\n")
+                gain += r["score"] - r["start"]
+            n += 1
+            if n % 500 == 0:
+                fo.flush()
+                el = time.time() - t0
+                print(f"{n}/{len(jobs)} files {el:.0f}s eta {el / n * (len(jobs) - n):.0f}s gain {gain:.1f}", file=sys.stderr, flush=True)
+    print(f"done {n} files in {time.time() - t0:.0f}s, total gain {gain:.1f}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
