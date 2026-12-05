@@ -825,7 +825,7 @@ fn call_args(
                 }
                 extra_passed = set;
             }
-            if ctx.trailing_args && abi.args_share_positions && extra == 0 && !shape.variadic && shape.stack_slots == 0 {
+            if ctx.trailing_args && abi.args_share_positions && !shape.variadic && shape.stack_slots == 0 {
                 let ints = abi.int_args.len().min(16);
                 let positions = ints.min(abi.vec_args.len()).min(16 - ints);
                 let top = (0..positions)

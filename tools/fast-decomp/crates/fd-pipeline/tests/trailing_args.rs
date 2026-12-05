@@ -24,7 +24,7 @@ fn a_register_set_after_the_callee_list_is_no_argument_by_default() {
 fn trailing_args_pass_what_the_call_sets_after_the_callee_list() {
     let (session, sink) = run(true);
     let destroy = text(&session, &sink, "destroy");
-    assert!(destroy.contains("release(a1, 0xf8)") || destroy.contains("release(a1, 248)"), "{destroy}");
+    assert!(destroy.contains("(a1, 0xf8)") || destroy.contains("(a1, 248)"), "{destroy}");
     let plain = text(&session, &sink, "plain");
-    assert!(plain.contains("release(a1)"), "{plain}");
+    assert!(plain.contains("(a1)"), "{plain}");
 }

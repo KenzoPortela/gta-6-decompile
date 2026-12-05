@@ -466,7 +466,7 @@ pub struct InterfaceContext<'a> {
     /// the program supplies it): `likely` parameters (INTERFACE.md section 3, "Passed-on
     /// parameters").
     pub extra_params: u16,
-    /// Win64: a direct call of a callee with a closed register list passes, as `likely`
+    /// Win64: a direct call passes, as `likely`
     /// arguments, the integer positions after the list that the call sets for it, in order and
     /// without a gap. Identical-code folding gives one body to functions with different
     /// parameter lists (`operator delete(p)` and `operator delete(p, size)`), so the folded

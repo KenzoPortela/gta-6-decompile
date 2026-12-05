@@ -1,10 +1,15 @@
         .intel_syntax noprefix
         .text
+        .globl  free_impl
+        .p2align 4, 0xcc
+free_impl:
+        xor     edx, edx
+        jmp     qword ptr [rcx + 8]
+
         .globl  release
         .p2align 4, 0xcc
 release:
-        mov     qword ptr [rcx], 0
-        ret
+        jmp     free_impl
 
         .globl  prepare
         .p2align 4, 0xcc
