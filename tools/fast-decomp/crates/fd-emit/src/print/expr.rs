@@ -721,6 +721,25 @@ impl Printer<'_> {
         }
         // A sign extension is unsigned only when asked to be; a truncation signed only then.
         let signed = if op == Op::SExt { want != Want::Z } else { want == Want::S };
+        if op == Op::Trunc
+            && bits < 64
+            && is_standard(bits)
+            && let Expr::Call(effect) = self.ast.expr(operand)
+            && self.untyped_callee(&self.ast.effects[effect])
+        {
+            let effect = &self.ast.effects[effect];
+            self.out.push_str("((");
+            self.out.push_str(if signed { signed_type(bits) } else { unsigned_type(bits) });
+            self.out.push_str(" (*)(FD_ANYARGS))");
+            self.callee(effect);
+            self.out.push_str(")(");
+            self.effect_args(effect, true);
+            self.out.push(')');
+            if effect.likely {
+                self.out.push_str(" /* likely */");
+            }
+            return;
+        }
         let parens = ctx.prec > P_UNARY;
         self.open(parens);
         self.out.push('(');
@@ -1930,6 +1949,22 @@ impl Printer<'_> {
         // The argument list is a heuristic of the analysis.
         if effect.likely {
             self.out.push_str(" /* likely */");
+        }
+    }
+
+    fn untyped_callee(&self, effect: &Effect) -> bool {
+        let names = self.input.names;
+        if effect.direct.is_some() || names.import_at(effect.va).is_some() {
+            return false;
+        }
+        if let Some(vcall) = effect.vcall {
+            return vcall.resolved.is_none();
+        }
+        match self.ast.expr(effect.target) {
+            Expr::Const(_) => false,
+            Expr::Load(slot) => !matches!(self.ast.expr(slot), Expr::Const(imm) if names.import_name(Va(imm)).is_some()),
+            Expr::Var(var) => self.ast.vars[var].class != VarClass::Pointer(crate::ast::CODE),
+            _ => true,
         }
     }
 
