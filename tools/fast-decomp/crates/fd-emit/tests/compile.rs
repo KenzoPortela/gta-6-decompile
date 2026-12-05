@@ -1065,3 +1065,27 @@ fn every_clobbered_register_name_is_declared() {
         .unwrap();
     assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
 }
+
+#[test]
+fn helpers_inline_when_the_build_inlines_nothing_else() {
+    let clang = std::env::var("FD_CLANG").unwrap_or_else(|_| "clang".to_string());
+    let probe = Command::new(&clang).args(["--target=x86_64-pc-windows-msvc", "--version"]).output();
+    if !probe.is_ok_and(|o| o.status.success()) {
+        println!("no clang for x86-64: skipping");
+        return;
+    }
+    let dir = scratch_dir("helpers_inline");
+    let source = "#include \"fd_prelude.h\"\n\
+        float f(float *p, uint32_t m) {\n\
+            return f32_max_x86(p[0], as_f32(as_u32(p[1]) & m));\n\
+        }\n";
+    std::fs::write(dir.join("h.c"), source).unwrap();
+    let out = Command::new(&clang)
+        .current_dir(&dir)
+        .args(["--target=x86_64-pc-windows-msvc", "-march=znver2", "-Os", "-fno-inline-functions", "-std=gnu17", "-S", "-o", "-", "h.c"])
+        .output()
+        .unwrap();
+    assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
+    let asm = String::from_utf8_lossy(&out.stdout);
+    assert!(!asm.contains("call"), "{asm}");
+}

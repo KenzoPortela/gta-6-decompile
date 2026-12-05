@@ -54,7 +54,7 @@ typedef void *__attribute__((aligned(1))) ptr_u;
 _Static_assert(sizeof(ptr_u) == 8 && _Alignof(ptr_u) == 1, "ptr_u: 8 bytes at any address");
 typedef struct { uint128_t reg[16]; } __regs_t;
 
-#define FD_INLINE static inline __attribute__((unused))
+#define FD_INLINE static inline __attribute__((unused, always_inline))
 
 /* ---- literals and markers ---- */
 
