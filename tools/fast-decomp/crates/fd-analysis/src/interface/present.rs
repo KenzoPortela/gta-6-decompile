@@ -2025,8 +2025,14 @@ fn decide_result(
     {
         let other = if Some(reg) == vec { int } else { vec };
         if computed_for(func, cfg, other, marks, walk, dead) {
-            also = other;
-            out.notes.push("both result registers hold a value computed for the result: both are printed");
+            if !abi.args_share_positions {
+                also = other;
+                out.notes.push("both result registers hold a value computed for the result: both are printed");
+            } else if other == int {
+                shape.reg = int;
+                shape.bits = 0;
+                out.notes.push("both result registers hold a value computed for the result: one register returns a value here, the integer one");
+            }
         }
     }
     let unused_voids = beside_call && shape.kind == ResultKind::Value && shape.evidence == Evidence::Likely;
