@@ -26,13 +26,10 @@
 typedef unsigned __int128 uint128_t;
 typedef __int128 int128_t;
 typedef uint128_t v128_t;
-/* 256- and 512-bit values (AVX registers): vectors of 64-bit limbs, least significant first;
-   the v256(..)/v512(..) constants name the limbs most significant first, like a number. */
 typedef uint64_t v256_t __attribute__((vector_size(32)));
 typedef uint64_t v512_t __attribute__((vector_size(64)));
-/* The address of the thread's own block, which the segment base points to: the TEB's self
-   pointer at gs:0x30 on Windows x64, the TCB's at fs:0 on Linux. Loads through a segment base
-   plus a constant are segment loads, `*(uint64_t __seg_gs *)0x58`. */
+typedef uint64_t v256_u __attribute__((vector_size(32), aligned(1)));
+typedef uint64_t v512_u __attribute__((vector_size(64), aligned(1)));
 #define fd_gs_base() (*(uint64_t __seg_gs *)0x30)
 #define fd_fs_base() (*(uint64_t __seg_fs *)0x0)
 #define v256(l3, l2, l1, l0) ((v256_t){ (l0), (l1), (l2), (l3) })
@@ -408,6 +405,9 @@ FD_FTOI(f64, double, 64, u, uint64_t, 0.0, 18446744073709551616.0, UINT64_MAX, U
  * to 128 bits and `bits_` is the lane width; the result is cut to the lane. 256- and 512-bit
  * vectors (AVX) are named in the text but not defined here. */
 
+#if defined(__x86_64__) && defined(__clang__) && defined(__AVX2__) && !defined(FD_NO_VNATIVE)
+#define FD_VNATIVE 1
+#endif
 #define FD_LANE(x_, i_, L) (((x_) >> ((L) * (i_))) & fdp_mask(L))
 #define FD_V1(NAME, L, N, BODY)                                                                    \
     FD_INLINE uint128_t v_##NAME##L##x##N(uint128_t a_) {                                        \
@@ -444,6 +444,7 @@ FD_FTOI(f64, double, 64, u, uint64_t, 0.0, 18446744073709551616.0, UINT64_MAX, U
     }
 #define FD_V_ALL(KIND, NAME, BODY) KIND(NAME, 8, 16, BODY) KIND(NAME, 16, 8, BODY) KIND(NAME, 32, 4, BODY) KIND(NAME, 64, 2, BODY)
 
+#if !defined(FD_VNATIVE)
 FD_V_ALL(FD_V2, add, a + b)
 FD_V_ALL(FD_V2, sub, a - b)
 FD_V_ALL(FD_V2, mul, a * b)
@@ -473,15 +474,20 @@ FD_V_ALL(FD_V2, sge, sext(a, bits_) >= sext(b, bits_) ? fdp_mask(bits_) : 0)
 FD_V_ALL(FD_V2, shlv, shl_w(a, b, bits_))
 FD_V_ALL(FD_V2, lshrv, lshr_w(a, b, bits_))
 FD_V_ALL(FD_V2, ashrv, ashr_w(a, b, bits_))
+#endif
 FD_V_ALL(FD_V2, rolv, rol_w(a, b, bits_))
 FD_V_ALL(FD_V2, rorv, ror_w(a, b, bits_))
+#if !defined(FD_VNATIVE)
 FD_V_ALL(FD_VS, shl, shl_w(a, b, bits_))
 FD_V_ALL(FD_VS, lshr, lshr_w(a, b, bits_))
 FD_V_ALL(FD_VS, ashr, ashr_w(a, b, bits_))
+#endif
 FD_V_ALL(FD_VS, rol, rol_w(a, b, bits_))
 FD_V_ALL(FD_VS, ror, ror_w(a, b, bits_))
+#if !defined(FD_VNATIVE)
 FD_V_ALL(FD_V1, not, ~a)
 FD_V_ALL(FD_V1, neg, -a)
+#endif
 FD_V_ALL(FD_V1, clz, clz_w(a, bits_))
 FD_V_ALL(FD_V1, ctz, ctz_w(a, bits_))
 FD_V_ALL(FD_V1, popcnt, popcnt_w(a, bits_))
@@ -497,7 +503,9 @@ FD_V_ALL(FD_V1, bswap, bswap_w(a, bits_))
         }                                                                                        \
         return r_;                                                                               \
     }
+#if !defined(FD_VNATIVE)
 FD_V_ALL(FD_VSEL, select, 0)
+#endif
 
 /* Lane `i` of the result is lane `t_i` of `a` (0 .. N-1) then `b` (N .. 2N-1); -1 is a zero lane. */
 #define FD_VSHUF(NAME, L, N, BODY)                                                                 \
@@ -513,7 +521,9 @@ FD_V_ALL(FD_VSEL, select, 0)
         __builtin_va_end(table_);                                                                \
         return r_;                                                                               \
     }
+#if !defined(FD_VNATIVE)
 FD_V_ALL(FD_VSHUF, shuffle, 0)
+#endif
 
 /* Float lanes: `a`, `b` are the lanes as float (32x4) or double (64x2). */
 #define FD_VF2(NAME, BODY)                                                                         \
@@ -579,14 +589,17 @@ FD_V_ALL(FD_VSHUF, shuffle, 0)
 #define FD_ULT(T, F) FD_MASK_OF(T, !(a >= b))
 #define FD_ULE(T, F) FD_MASK_OF(T, !(a > b))
 #define FD_UNE(T, F) FD_MASK_OF(T, !(a == b))
+#if !defined(FD_VNATIVE)
 FD_VF2(fadd, FD_FADD)
 FD_VF2(fsub, FD_FSUB)
 FD_VF2(fmul, FD_FMUL)
 FD_VF2(fdiv, FD_FDIV)
 FD_VF2(fmin_x86_, FD_FMIN_X86)
 FD_VF2(fmax_x86_, FD_FMAX_X86)
+#endif
 FD_VF2(fmin_ieee, FD_FMIN_IEEE)
 FD_VF2(fmax_ieee, FD_FMAX_IEEE)
+#if !defined(FD_VNATIVE)
 FD_VF2(fmin_num, FD_FMIN_NUM)
 FD_VF2(fmax_num, FD_FMAX_NUM)
 FD_VF1(fsqrt, FD_FSQRT)
@@ -606,6 +619,31 @@ FD_VF2(fcmp_uge, FD_UGE)
 FD_VF2(fcmp_ult, FD_ULT)
 FD_VF2(fcmp_ule, FD_ULE)
 FD_VF2(fcmp_une, FD_UNE)
+#define FD_RTZ(T, F) FD_BITS_OF(T, F, sizeof(T) == 4 ? (T)__builtin_truncf(a) : (T)__builtin_trunc(a))
+#define FD_RDN(T, F) FD_BITS_OF(T, F, sizeof(T) == 4 ? (T)__builtin_floorf(a) : (T)__builtin_floor(a))
+#define FD_RUP(T, F) FD_BITS_OF(T, F, sizeof(T) == 4 ? (T)__builtin_ceilf(a) : (T)__builtin_ceil(a))
+#define FD_RNE(T, F) FD_BITS_OF(T, F, sizeof(T) == 4 ? (T)__builtin_nearbyintf(a) : (T)__builtin_nearbyint(a))
+#define FD_RNA(T, F) FD_BITS_OF(T, F, sizeof(T) == 4 ? (T)__builtin_roundf(a) : (T)__builtin_round(a))
+FD_VF1(fround_rtz, FD_RTZ)
+FD_VF1(fround_rdn, FD_RDN)
+FD_VF1(fround_rup, FD_RUP)
+FD_VF1(fround_rne, FD_RNE)
+FD_VF1(fround_rna, FD_RNA)
+FD_INLINE uint128_t v_fmuladd32x4(uint128_t a_, uint128_t b_, uint128_t c_) {
+    uint128_t r_ = 0;
+    for (unsigned i_ = 0; i_ < 4; i_++)
+        r_ |= (uint128_t)as_u32(__builtin_fmaf(as_f32((uint32_t)FD_LANE(a_, i_, 32)), as_f32((uint32_t)FD_LANE(b_, i_, 32)),
+                                               as_f32((uint32_t)FD_LANE(c_, i_, 32)))) << (32 * i_);
+    return r_;
+}
+FD_INLINE uint128_t v_fmuladd64x2(uint128_t a_, uint128_t b_, uint128_t c_) {
+    uint128_t r_ = 0;
+    for (unsigned i_ = 0; i_ < 2; i_++)
+        r_ |= (uint128_t)as_u64(__builtin_fma(as_f64((uint64_t)FD_LANE(a_, i_, 64)), as_f64((uint64_t)FD_LANE(b_, i_, 64)),
+                                              as_f64((uint64_t)FD_LANE(c_, i_, 64)))) << (64 * i_);
+    return r_;
+}
+#endif
 
 
 /* Lane conversions: `v_<op><from>to<to>x<lanes>` (operand lanes of `from` bits, result lanes of
@@ -630,12 +668,14 @@ FD_VF2(fcmp_une, FD_UNE)
     FD_VCONV(NAME, 16, 8, 8, uint64_t, BODY) FD_VCONV(NAME, 32, 8, 4, uint32_t, BODY)            \
     FD_VCONV(NAME, 64, 8, 2, uint16_t, BODY) FD_VCONV(NAME, 32, 16, 4, uint64_t, BODY)           \
     FD_VCONV(NAME, 64, 16, 2, uint32_t, BODY) FD_VCONV(NAME, 64, 32, 2, uint64_t, BODY)
+#if !defined(FD_VNATIVE)
 FD_VWIDEN(zext, a)
 FD_VWIDEN(sext, (uint128_t)sext(a, from_))
 FD_VNARROW(trunc, a)
 FD_VNARROW(truncsatu, truncsat_u_w(a, to_))
 FD_VNARROW(truncsats, truncsat_s_w(sext(a, from_), to_))
 FD_VNARROW(truncsatsu, truncsat_su_w(sext(a, from_), to_))
+#endif
 
 #define FD_VF_CONV(NAME, BODY32, BODY64)                                                          \
     FD_INLINE uint128_t v_##NAME##32x4(uint128_t a_) {                                           \
@@ -654,19 +694,345 @@ FD_VNARROW(truncsatsu, truncsat_su_w(sext(a, from_), to_))
         }                                                                                        \
         return r_;                                                                               \
     }
+#if !defined(FD_VNATIVE)
 FD_VF_CONV(sitof, as_u32((float)(int32_t)a), as_u64((double)(int64_t)a))
 FD_VF_CONV(uitof, as_u32((float)a), as_u64((double)a))
 FD_VF_CONV(ftosi_rtz, f32_to_i32_trunc(as_f32(a)), f64_to_i64_trunc(as_f64(a)))
 FD_VF_CONV(ftosi_rne, f32_to_i32_nearest(as_f32(a)), f64_to_i64_nearest(as_f64(a)))
+#endif
 FD_VF_CONV(ftoui_rtz, f32_to_u32_trunc(as_f32(a)), f64_to_u64_trunc(as_f64(a)))
 FD_VF_CONV(ftoui_rne, f32_to_u32_nearest(as_f32(a)), f64_to_u64_nearest(as_f64(a)))
 /* binary32 lanes to binary64 lanes, and back (the result is the low 64 bits). */
+#if !defined(FD_VNATIVE)
 FD_INLINE uint128_t v_fconvert32to64x2(uint64_t a_) {
     return (uint128_t)as_u64((double)as_f32((uint32_t)a_)) | (uint128_t)as_u64((double)as_f32((uint32_t)(a_ >> 32))) << 64;
 }
 FD_INLINE uint64_t v_fconvert64to32x2(uint128_t a_) {
     return (uint64_t)as_u32((float)as_f64((uint64_t)a_)) | (uint64_t)as_u32((float)as_f64((uint64_t)(a_ >> 64))) << 32;
 }
+#endif
+
+#if defined(FD_VNATIVE)
+#define FDN_INLINE static inline __attribute__((unused, always_inline))
+#define FDN_V(T, B) T __attribute__((vector_size(B)))
+#define FDN_S(L, B) FDN_V(int##L##_t, B)
+#define FDN_U(L, B) FDN_V(uint##L##_t, B)
+#define FDN_FT32 float
+#define FDN_FT64 double
+#define FDN_F(L, B) FDN_V(FDN_FT##L, B)
+#define FDN_C128 uint128_t
+#define FDN_C256 v256_t
+#define FDN_CV128(x) ((uint128_t)(x))
+#define FDN_CV256(x) ((v256_t){0} + (x))
+#define FDN_BC(T, x) __builtin_bit_cast(T, x)
+#define FDN_SPLAT(a, x) ((__typeof__(a)){0} + (__typeof__((a)[0]))(x))
+#define FDN_ID(...) __VA_ARGS__
+
+#define FDN_K1(NAME, L, N, W, T, EXPR)                                                             \
+    FDN_INLINE FDN_C##W v_##NAME##L##x##N(FDN_C##W a_) {                                         \
+        const int lane_ = L;                                                                     \
+        T(L, W / 8) a = FDN_BC(T(L, W / 8), a_);                                                 \
+        (void)lane_;                                                                             \
+        return FDN_BC(FDN_C##W, EXPR);                                                           \
+    }
+#define FDN_K2(NAME, L, N, W, T, EXPR)                                                             \
+    FDN_INLINE FDN_C##W v_##NAME##L##x##N(FDN_C##W a_, FDN_C##W b_) {                            \
+        const int lane_ = L;                                                                     \
+        T(L, W / 8) a = FDN_BC(T(L, W / 8), a_), b = FDN_BC(T(L, W / 8), b_);                    \
+        (void)lane_;                                                                             \
+        return FDN_BC(FDN_C##W, EXPR);                                                           \
+    }
+#define FDN_K3(NAME, L, N, W, T, EXPR)                                                             \
+    FDN_INLINE FDN_C##W v_##NAME##L##x##N(FDN_C##W a_, FDN_C##W b_, FDN_C##W c_) {               \
+        T(L, W / 8) a = FDN_BC(T(L, W / 8), a_), b = FDN_BC(T(L, W / 8), b_), c = FDN_BC(T(L, W / 8), c_); \
+        return FDN_BC(FDN_C##W, EXPR);                                                           \
+    }
+#define FDN_KSH(NAME, L, N, W, T, EXPR)                                                            \
+    FDN_INLINE FDN_C##W v_##NAME##L##x##N(FDN_C##W a_, uint128_t b_) {                           \
+        const int lane_ = L;                                                                     \
+        T(L, W / 8) a = FDN_BC(T(L, W / 8), a_);                                                 \
+        int b = b_ >= L ? L : (int)b_;                                                           \
+        return FDN_BC(FDN_C##W, EXPR);                                                           \
+    }
+#define FDN_KSEL(NAME, L, N, W, T, EXPR)                                                           \
+    FDN_INLINE FDN_C##W v_select##L##x##N(FDN_C##W m_, FDN_C##W a_, FDN_C##W b_) {               \
+        FDN_S(L, W / 8) m = FDN_BC(FDN_S(L, W / 8), m_) < 0;                                     \
+        FDN_S(L, W / 8) a = FDN_BC(FDN_S(L, W / 8), a_), b = FDN_BC(FDN_S(L, W / 8), b_);        \
+        return FDN_BC(FDN_C##W, (a & m) | (b & ~m));                                             \
+    }
+#define FDN_ALL(KIND, NAME, T, EXPR)                                                               \
+    KIND(NAME, 8, 16, 128, T, EXPR) KIND(NAME, 16, 8, 128, T, EXPR)                              \
+    KIND(NAME, 32, 4, 128, T, EXPR) KIND(NAME, 64, 2, 128, T, EXPR)                              \
+    KIND(NAME, 8, 32, 256, T, EXPR) KIND(NAME, 16, 16, 256, T, EXPR)                             \
+    KIND(NAME, 32, 8, 256, T, EXPR) KIND(NAME, 64, 4, 256, T, EXPR)
+#define FDN_FALL(KIND, NAME, EXPR)                                                                 \
+    KIND(NAME, 32, 4, 128, FDN_F, EXPR) KIND(NAME, 64, 2, 128, FDN_F, EXPR)                      \
+    KIND(NAME, 32, 8, 256, FDN_F, EXPR) KIND(NAME, 64, 4, 256, FDN_F, EXPR)
+
+FDN_ALL(FDN_K2, add, FDN_U, a + b)
+FDN_ALL(FDN_K2, sub, FDN_U, a - b)
+FDN_ALL(FDN_K2, mul, FDN_U, a * b)
+FDN_ALL(FDN_K2, and, FDN_U, a & b)
+FDN_ALL(FDN_K2, or, FDN_U, a | b)
+FDN_ALL(FDN_K2, xor, FDN_U, a ^ b)
+FDN_ALL(FDN_K2, umin, FDN_U, __builtin_elementwise_min(a, b))
+FDN_ALL(FDN_K2, umax, FDN_U, __builtin_elementwise_max(a, b))
+FDN_ALL(FDN_K2, smin, FDN_S, __builtin_elementwise_min(a, b))
+FDN_ALL(FDN_K2, smax, FDN_S, __builtin_elementwise_max(a, b))
+FDN_ALL(FDN_K2, addsatu, FDN_U, __builtin_elementwise_add_sat(a, b))
+FDN_ALL(FDN_K2, subsatu, FDN_U, __builtin_elementwise_sub_sat(a, b))
+FDN_ALL(FDN_K2, addsats, FDN_S, __builtin_elementwise_add_sat(a, b))
+FDN_ALL(FDN_K2, subsats, FDN_S, __builtin_elementwise_sub_sat(a, b))
+FDN_ALL(FDN_K2, eq, FDN_U, a == b)
+FDN_ALL(FDN_K2, ne, FDN_U, a != b)
+FDN_ALL(FDN_K2, ult, FDN_U, a < b)
+FDN_ALL(FDN_K2, ule, FDN_U, a <= b)
+FDN_ALL(FDN_K2, ugt, FDN_U, a > b)
+FDN_ALL(FDN_K2, uge, FDN_U, a >= b)
+FDN_ALL(FDN_K2, slt, FDN_S, a < b)
+FDN_ALL(FDN_K2, sle, FDN_S, a <= b)
+FDN_ALL(FDN_K2, sgt, FDN_S, a > b)
+FDN_ALL(FDN_K2, sge, FDN_S, a >= b)
+FDN_ALL(FDN_K1, not, FDN_U, ~a)
+FDN_ALL(FDN_K1, neg, FDN_U, -a)
+FDN_ALL(FDN_KSH, shl, FDN_U, b >= lane_ ? a ^ a : a << FDN_SPLAT(a, b))
+FDN_ALL(FDN_KSH, lshr, FDN_U, b >= lane_ ? a ^ a : a >> FDN_SPLAT(a, b))
+FDN_ALL(FDN_KSH, ashr, FDN_S, a >> FDN_SPLAT(a, b >= lane_ ? lane_ - 1 : b))
+FDN_ALL(FDN_KSEL, select, FDN_S, 0)
+
+#define FDN_SHLV(a, b) ((__typeof__(a))(b < lane_) & (a << (b & (lane_ - 1))))
+#define FDN_LSHRV(a, b) ((__typeof__(a))(b < lane_) & (a >> (b & (lane_ - 1))))
+#define FDN_ASHRV(a, b) (a >> ((b & ~((b < 0) | (b >= lane_))) | (FDN_SPLAT(b, lane_ - 1) & ((b < 0) | (b >= lane_)))))
+FDN_K2(shlv, 8, 16, 128, FDN_U, FDN_SHLV(a, b))
+FDN_K2(shlv, 16, 8, 128, FDN_U, FDN_SHLV(a, b))
+FDN_K2(shlv, 32, 4, 128, FDN_S, __builtin_ia32_psllv4si(a, b))
+FDN_K2(shlv, 64, 2, 128, FDN_S, __builtin_ia32_psllv2di(a, b))
+FDN_K2(shlv, 8, 32, 256, FDN_U, FDN_SHLV(a, b))
+FDN_K2(shlv, 16, 16, 256, FDN_U, FDN_SHLV(a, b))
+FDN_K2(shlv, 32, 8, 256, FDN_S, __builtin_ia32_psllv8si(a, b))
+FDN_K2(shlv, 64, 4, 256, FDN_S, __builtin_ia32_psllv4di(a, b))
+FDN_K2(lshrv, 8, 16, 128, FDN_U, FDN_LSHRV(a, b))
+FDN_K2(lshrv, 16, 8, 128, FDN_U, FDN_LSHRV(a, b))
+FDN_K2(lshrv, 32, 4, 128, FDN_S, __builtin_ia32_psrlv4si(a, b))
+FDN_K2(lshrv, 64, 2, 128, FDN_S, __builtin_ia32_psrlv2di(a, b))
+FDN_K2(lshrv, 8, 32, 256, FDN_U, FDN_LSHRV(a, b))
+FDN_K2(lshrv, 16, 16, 256, FDN_U, FDN_LSHRV(a, b))
+FDN_K2(lshrv, 32, 8, 256, FDN_S, __builtin_ia32_psrlv8si(a, b))
+FDN_K2(lshrv, 64, 4, 256, FDN_S, __builtin_ia32_psrlv4di(a, b))
+FDN_K2(ashrv, 8, 16, 128, FDN_S, FDN_ASHRV(a, b))
+FDN_K2(ashrv, 16, 8, 128, FDN_S, FDN_ASHRV(a, b))
+FDN_K2(ashrv, 32, 4, 128, FDN_S, __builtin_ia32_psrav4si(a, b))
+FDN_K2(ashrv, 64, 2, 128, FDN_S, FDN_ASHRV(a, b))
+FDN_K2(ashrv, 8, 32, 256, FDN_S, FDN_ASHRV(a, b))
+FDN_K2(ashrv, 16, 16, 256, FDN_S, FDN_ASHRV(a, b))
+FDN_K2(ashrv, 32, 8, 256, FDN_S, __builtin_ia32_psrav8si(a, b))
+FDN_K2(ashrv, 64, 4, 256, FDN_S, FDN_ASHRV(a, b))
+
+#define FDN_MULHI(a, b, WT) __builtin_convertvector((__builtin_convertvector(a, WT) * __builtin_convertvector(b, WT)) >> lane_, __typeof__(a))
+FDN_K2(mulhiu, 8, 16, 128, FDN_U, FDN_MULHI(a, b, FDN_U(16, 32)))
+FDN_K2(mulhiu, 16, 8, 128, FDN_U, FDN_MULHI(a, b, FDN_U(32, 32)))
+FDN_K2(mulhiu, 32, 4, 128, FDN_U, FDN_MULHI(a, b, FDN_U(64, 32)))
+FDN_K2(mulhiu, 16, 16, 256, FDN_U, FDN_MULHI(a, b, FDN_U(32, 64)))
+FDN_K2(mulhiu, 32, 8, 256, FDN_U, FDN_MULHI(a, b, FDN_U(64, 64)))
+FDN_K2(mulhis, 8, 16, 128, FDN_S, FDN_MULHI(a, b, FDN_S(16, 32)))
+FDN_K2(mulhis, 16, 8, 128, FDN_S, FDN_MULHI(a, b, FDN_S(32, 32)))
+FDN_K2(mulhis, 32, 4, 128, FDN_S, FDN_MULHI(a, b, FDN_S(64, 32)))
+FDN_K2(mulhis, 16, 16, 256, FDN_S, FDN_MULHI(a, b, FDN_S(32, 64)))
+FDN_K2(mulhis, 32, 8, 256, FDN_S, FDN_MULHI(a, b, FDN_S(64, 64)))
+FD_V2(mulhiu, 64, 2, mulhi_u_w(a, b, bits_))
+FD_V2(mulhis, 64, 2, mulhi_s_w(a, b, bits_))
+#define FDN_M2(X, p0, p1) X(p0), X(p1)
+#define FDN_M4(X, p0, p1, p2, p3) FDN_M2(X, p0, p1), FDN_M2(X, p2, p3)
+#define FDN_M8(X, p0, p1, p2, p3, p4, p5, p6, p7) FDN_M4(X, p0, p1, p2, p3), FDN_M4(X, p4, p5, p6, p7)
+#define FDN_M16(X, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15) FDN_M8(X, p0, p1, p2, p3, p4, p5, p6, p7), FDN_M8(X, p8, p9, p10, p11, p12, p13, p14, p15)
+#define FDN_M32(X, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20, p21, p22, p23, p24, p25, p26, p27, p28, p29, p30, p31) FDN_M16(X, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15), FDN_M16(X, p16, p17, p18, p19, p20, p21, p22, p23, p24, p25, p26, p27, p28, p29, p30, p31)
+#define FDN_SI(i) ((i) < 0 ? 0 : (i))
+#define FDN_SK(i) ((i) < 0 ? 0 : -1)
+#define FDN_SHUF(T, W, a, b, IDX, KEEP)                                                            \
+    FDN_BC(FDN_C##W, (T)__builtin_shufflevector(FDN_BC(T, FDN_CV##W(a)), FDN_BC(T, FDN_CV##W(b)), FDN_ID IDX) & (T){ FDN_ID KEEP })
+#define FDN_SHUFN(L, N, W, M, a, b, ...) FDN_SHUF(FDN_S(L, W / 8), W, a, b, (M(FDN_SI, __VA_ARGS__)), (M(FDN_SK, __VA_ARGS__)))
+#define v_shuffle8x16(a, b, ...) FDN_SHUFN(8, 16, 128, FDN_M16, a, b, __VA_ARGS__)
+#define v_shuffle16x8(a, b, ...) FDN_SHUFN(16, 8, 128, FDN_M8, a, b, __VA_ARGS__)
+#define v_shuffle32x4(a, b, ...) FDN_SHUFN(32, 4, 128, FDN_M4, a, b, __VA_ARGS__)
+#define v_shuffle64x2(a, b, ...) FDN_SHUFN(64, 2, 128, FDN_M2, a, b, __VA_ARGS__)
+#define v_shuffle8x32(a, b, ...) FDN_SHUFN(8, 32, 256, FDN_M32, a, b, __VA_ARGS__)
+#define v_shuffle16x16(a, b, ...) FDN_SHUFN(16, 16, 256, FDN_M16, a, b, __VA_ARGS__)
+#define v_shuffle32x8(a, b, ...) FDN_SHUFN(32, 8, 256, FDN_M8, a, b, __VA_ARGS__)
+#define v_shuffle64x4(a, b, ...) FDN_SHUFN(64, 4, 256, FDN_M4, a, b, __VA_ARGS__)
+#define v_shuffle128x2(a, b, i0, i1)                                                               \
+    FDN_SHUF(FDN_S(64, 32), 256, a, b, (FDN_SI(i0) * 2, FDN_SI(i0) * 2 + 1, FDN_SI(i1) * 2, FDN_SI(i1) * 2 + 1), \
+             (FDN_SK(i0), FDN_SK(i0), FDN_SK(i1), FDN_SK(i1)))
+
+FDN_FALL(FDN_K2, fadd, a + b)
+FDN_FALL(FDN_K2, fsub, a - b)
+FDN_FALL(FDN_K2, fmul, a * b)
+FDN_FALL(FDN_K2, fdiv, a / b)
+FDN_FALL(FDN_K2, fmin_num, __builtin_elementwise_min(a, b))
+FDN_FALL(FDN_K2, fmax_num, __builtin_elementwise_max(a, b))
+FDN_FALL(FDN_K1, fsqrt, __builtin_elementwise_sqrt(a))
+FDN_FALL(FDN_K1, fneg, -a)
+FDN_FALL(FDN_K1, fabs, __builtin_elementwise_abs(a))
+FDN_FALL(FDN_K3, fmuladd, __builtin_elementwise_fma(a, b, c))
+FDN_FALL(FDN_K1, fround_rtz, __builtin_elementwise_trunc(a))
+FDN_FALL(FDN_K1, fround_rdn, __builtin_elementwise_floor(a))
+FDN_FALL(FDN_K1, fround_rup, __builtin_elementwise_ceil(a))
+FDN_FALL(FDN_K1, fround_rne, __builtin_elementwise_roundeven(a))
+FDN_FALL(FDN_K1, fround_rna, __builtin_elementwise_round(a))
+FDN_FALL(FDN_K2, fcmp_oeq, a == b)
+FDN_FALL(FDN_K2, fcmp_ogt, a > b)
+FDN_FALL(FDN_K2, fcmp_oge, a >= b)
+FDN_FALL(FDN_K2, fcmp_olt, a < b)
+FDN_FALL(FDN_K2, fcmp_ole, a <= b)
+FDN_FALL(FDN_K2, fcmp_one, (a < b) | (a > b))
+FDN_FALL(FDN_K2, fcmp_ord, (a == a) & (b == b))
+FDN_FALL(FDN_K2, fcmp_uno, (a != a) | (b != b))
+FDN_FALL(FDN_K2, fcmp_ueq, ~((a < b) | (a > b)))
+FDN_FALL(FDN_K2, fcmp_ugt, ~(a <= b))
+FDN_FALL(FDN_K2, fcmp_uge, ~(a < b))
+FDN_FALL(FDN_K2, fcmp_ult, ~(a >= b))
+FDN_FALL(FDN_K2, fcmp_ule, ~(a > b))
+FDN_FALL(FDN_K2, fcmp_une, a != b)
+FDN_K2(fmin_x86_, 32, 4, 128, FDN_F, __builtin_ia32_minps(a, b))
+FDN_K2(fmin_x86_, 64, 2, 128, FDN_F, __builtin_ia32_minpd(a, b))
+FDN_K2(fmin_x86_, 32, 8, 256, FDN_F, __builtin_ia32_minps256(a, b))
+FDN_K2(fmin_x86_, 64, 4, 256, FDN_F, __builtin_ia32_minpd256(a, b))
+FDN_K2(fmax_x86_, 32, 4, 128, FDN_F, __builtin_ia32_maxps(a, b))
+FDN_K2(fmax_x86_, 64, 2, 128, FDN_F, __builtin_ia32_maxpd(a, b))
+FDN_K2(fmax_x86_, 32, 8, 256, FDN_F, __builtin_ia32_maxps256(a, b))
+FDN_K2(fmax_x86_, 64, 4, 256, FDN_F, __builtin_ia32_maxpd256(a, b))
+FDN_K1(sitof, 32, 4, 128, FDN_S, __builtin_convertvector(a, FDN_F(32, 16)))
+FDN_K1(sitof, 64, 2, 128, FDN_S, __builtin_convertvector(a, FDN_F(64, 16)))
+FDN_K1(sitof, 32, 8, 256, FDN_S, __builtin_convertvector(a, FDN_F(32, 32)))
+FDN_K1(sitof, 64, 4, 256, FDN_S, __builtin_convertvector(a, FDN_F(64, 32)))
+FDN_K1(uitof, 32, 4, 128, FDN_U, __builtin_convertvector(a, FDN_F(32, 16)))
+FDN_K1(uitof, 64, 2, 128, FDN_U, __builtin_convertvector(a, FDN_F(64, 16)))
+FDN_K1(uitof, 32, 8, 256, FDN_U, __builtin_convertvector(a, FDN_F(32, 32)))
+FDN_K1(uitof, 64, 4, 256, FDN_U, __builtin_convertvector(a, FDN_F(64, 32)))
+FDN_K1(ftosi_rtz, 32, 4, 128, FDN_F, __builtin_ia32_cvttps2dq(a))
+FDN_K1(ftosi_rtz, 32, 8, 256, FDN_F, __builtin_ia32_cvttps2dq256(a))
+FDN_K1(ftosi_rne, 32, 4, 128, FDN_F, __builtin_ia32_cvtps2dq(a))
+FDN_K1(ftosi_rne, 32, 8, 256, FDN_F, __builtin_ia32_cvtps2dq256(a))
+FDN_INLINE uint128_t v_ftosi_rtz64x2(uint128_t a_) {
+    FDN_F(64, 16) a = FDN_BC(FDN_F(64, 16), a_);
+    return (uint128_t)f64_to_i64_trunc(a[0]) | (uint128_t)f64_to_i64_trunc(a[1]) << 64;
+}
+FDN_INLINE uint128_t v_ftosi_rne64x2(uint128_t a_) {
+    FDN_F(64, 16) a = FDN_BC(FDN_F(64, 16), a_);
+    return (uint128_t)f64_to_i64_nearest(a[0]) | (uint128_t)f64_to_i64_nearest(a[1]) << 64;
+}
+
+#define FDN_CVT(NAME, FROM, TO, N, IT, OT, ET, RT, EXPR)                                         \
+    FDN_INLINE OT v_##NAME##FROM##to##TO##x##N(IT a_) {                                          \
+        const int to_ = TO;                                                                      \
+        ET(FROM, N * FROM / 8) a = FDN_BC(ET(FROM, N * FROM / 8), a_);                           \
+        (void)to_;                                                                               \
+        return FDN_BC(OT, __builtin_convertvector(EXPR, RT(TO, N * TO / 8)));                    \
+    }
+#define FDN_WIDEN(NAME, ET, RT)                                                                    \
+    FDN_CVT(NAME, 8, 16, 8, uint64_t, uint128_t, ET, RT, a)                                     \
+    FDN_CVT(NAME, 8, 32, 4, uint32_t, uint128_t, ET, RT, a)                                     \
+    FDN_CVT(NAME, 8, 64, 2, uint16_t, uint128_t, ET, RT, a)                                     \
+    FDN_CVT(NAME, 16, 32, 4, uint64_t, uint128_t, ET, RT, a)                                    \
+    FDN_CVT(NAME, 16, 64, 2, uint32_t, uint128_t, ET, RT, a)                                    \
+    FDN_CVT(NAME, 32, 64, 2, uint64_t, uint128_t, ET, RT, a)                                    \
+    FDN_CVT(NAME, 8, 16, 16, uint128_t, v256_t, ET, RT, a)                                      \
+    FDN_CVT(NAME, 8, 32, 8, uint64_t, v256_t, ET, RT, a)                                        \
+    FDN_CVT(NAME, 8, 64, 4, uint32_t, v256_t, ET, RT, a)                                        \
+    FDN_CVT(NAME, 16, 32, 8, uint128_t, v256_t, ET, RT, a)                                      \
+    FDN_CVT(NAME, 16, 64, 4, uint64_t, v256_t, ET, RT, a)                                       \
+    FDN_CVT(NAME, 32, 64, 4, uint128_t, v256_t, ET, RT, a)
+FDN_WIDEN(zext, FDN_U, FDN_U)
+FDN_WIDEN(sext, FDN_S, FDN_S)
+#define FDN_NARROW(NAME, ET, RT, EXPR)                                                             \
+    FDN_CVT(NAME, 16, 8, 8, uint128_t, uint64_t, ET, RT, EXPR)                                  \
+    FDN_CVT(NAME, 32, 8, 4, uint128_t, uint32_t, ET, RT, EXPR)                                  \
+    FDN_CVT(NAME, 64, 8, 2, uint128_t, uint16_t, ET, RT, EXPR)                                  \
+    FDN_CVT(NAME, 32, 16, 4, uint128_t, uint64_t, ET, RT, EXPR)                                 \
+    FDN_CVT(NAME, 64, 16, 2, uint128_t, uint32_t, ET, RT, EXPR)                                 \
+    FDN_CVT(NAME, 64, 32, 2, uint128_t, uint64_t, ET, RT, EXPR)                                 \
+    FDN_CVT(NAME, 16, 8, 16, v256_t, uint128_t, ET, RT, EXPR)                                   \
+    FDN_CVT(NAME, 32, 8, 8, v256_t, uint64_t, ET, RT, EXPR)                                     \
+    FDN_CVT(NAME, 64, 8, 4, v256_t, uint32_t, ET, RT, EXPR)                                     \
+    FDN_CVT(NAME, 32, 16, 8, v256_t, uint128_t, ET, RT, EXPR)                                   \
+    FDN_CVT(NAME, 64, 16, 4, v256_t, uint64_t, ET, RT, EXPR)                                    \
+    FDN_CVT(NAME, 64, 32, 4, v256_t, uint128_t, ET, RT, EXPR)
+#define FDN_CLAMP(a, lo, hi) __builtin_elementwise_min(__builtin_elementwise_max(a, FDN_SPLAT(a, lo)), FDN_SPLAT(a, hi))
+FDN_NARROW(trunc, FDN_U, FDN_U, a)
+FDN_NARROW(truncsatu, FDN_U, FDN_U, __builtin_elementwise_min(a, FDN_SPLAT(a, (1ULL << to_) - 1)))
+FDN_NARROW(truncsats, FDN_S, FDN_S, FDN_CLAMP(a, -(1LL << (to_ - 1)), (1LL << (to_ - 1)) - 1))
+FDN_NARROW(truncsatsu, FDN_S, FDN_U, FDN_CLAMP(a, 0, (1LL << to_) - 1))
+FDN_CVT(sitof, 32, 64, 2, uint64_t, uint128_t, FDN_S, FDN_F, a)
+FDN_CVT(sitof, 32, 64, 4, uint128_t, v256_t, FDN_S, FDN_F, a)
+FDN_CVT(uitof, 32, 64, 2, uint64_t, uint128_t, FDN_U, FDN_F, a)
+FDN_CVT(uitof, 32, 64, 4, uint128_t, v256_t, FDN_U, FDN_F, a)
+FDN_CVT(fconvert, 32, 64, 2, uint64_t, uint128_t, FDN_F, FDN_F, a)
+FDN_CVT(fconvert, 32, 64, 4, uint128_t, v256_t, FDN_F, FDN_F, a)
+FDN_CVT(fconvert, 64, 32, 2, uint128_t, uint64_t, FDN_F, FDN_F, a)
+FDN_CVT(fconvert, 64, 32, 4, v256_t, uint128_t, FDN_F, FDN_F, a)
+FDN_INLINE uint64_t v_ftosi_rtz64to32x2(uint128_t a_) {
+    return (uint64_t)FDN_BC(uint128_t, __builtin_ia32_cvttpd2dq(FDN_BC(FDN_F(64, 16), a_)));
+}
+FDN_INLINE uint128_t v_ftosi_rtz64to32x4(v256_t a_) {
+    return FDN_BC(uint128_t, __builtin_ia32_cvttpd2dq256(FDN_BC(FDN_F(64, 32), a_)));
+}
+FDN_INLINE uint64_t v_ftosi_rne64to32x2(uint128_t a_) {
+    return (uint64_t)FDN_BC(uint128_t, __builtin_ia32_cvtpd2dq(FDN_BC(FDN_F(64, 16), a_)));
+}
+FDN_INLINE uint128_t v_ftosi_rne64to32x4(v256_t a_) {
+    return FDN_BC(uint128_t, __builtin_ia32_cvtpd2dq256(FDN_BC(FDN_F(64, 32), a_)));
+}
+
+FDN_INLINE uint128_t trunc128_256(v256_t a) { return FDN_BC(uint128_t, __builtin_shufflevector(a, a, 0, 1)); }
+FDN_INLINE uint64_t trunc64_256(v256_t a) { return a[0]; }
+FDN_INLINE uint32_t trunc32_256(v256_t a) { return (uint32_t)a[0]; }
+FDN_INLINE uint16_t trunc16_256(v256_t a) { return (uint16_t)a[0]; }
+FDN_INLINE uint8_t trunc8_256(v256_t a) { return (uint8_t)a[0]; }
+FDN_INLINE uint64_t fdn_bits256(v256_t a, unsigned lo) {
+    unsigned i = lo / 64, s = lo % 64;
+    uint64_t r = a[i & 3] >> s;
+    if (s && i < 3)
+        r |= a[(i + 1) & 3] << (64 - s);
+    return r;
+}
+FDN_INLINE uint128_t extract128_256(v256_t a, unsigned lo) {
+    if (lo == 0)
+        return trunc128_256(a);
+    if (lo == 128)
+        return FDN_BC(uint128_t, __builtin_shufflevector(a, a, 2, 3));
+    return (uint128_t)fdn_bits256(a, lo) | (uint128_t)(lo + 64 < 256 ? fdn_bits256(a, lo + 64) : 0) << 64;
+}
+FDN_INLINE uint64_t extract64_256(v256_t a, unsigned lo) { return lo % 64 == 0 ? a[(lo / 64) & 3] : fdn_bits256(a, lo); }
+FDN_INLINE uint32_t extract32_256(v256_t a, unsigned lo) { return (uint32_t)fdn_bits256(a, lo); }
+FDN_INLINE uint16_t extract16_256(v256_t a, unsigned lo) { return (uint16_t)fdn_bits256(a, lo); }
+FDN_INLINE uint8_t extract8_256(v256_t a, unsigned lo) { return (uint8_t)fdn_bits256(a, lo); }
+FDN_INLINE bool extract1_256(v256_t a, unsigned lo) { return fdn_bits256(a, lo) & 1; }
+FDN_INLINE v256_t zext256_128(uint128_t a) {
+    return __builtin_shufflevector(FDN_BC(FDN_U(64, 16), a), (FDN_U(64, 16)){0}, 0, 1, 2, 3);
+}
+FDN_INLINE v256_t zext256_96(uint128_t a) { return zext256_128(a & fdp_mask(96)); }
+FDN_INLINE v256_t zext256_64(uint64_t a) { return (v256_t){ a, 0, 0, 0 }; }
+FDN_INLINE v256_t zext256_32(uint32_t a) { return (v256_t){ a, 0, 0, 0 }; }
+FDN_INLINE v256_t zext256_16(uint16_t a) { return (v256_t){ a, 0, 0, 0 }; }
+FDN_INLINE v256_t zext256_8(uint8_t a) { return (v256_t){ a, 0, 0, 0 }; }
+FDN_INLINE v256_t concat256_128(uint128_t high, uint128_t low) {
+    return __builtin_shufflevector(FDN_BC(FDN_U(64, 16), low), FDN_BC(FDN_U(64, 16), high), 0, 1, 2, 3);
+}
+FDN_INLINE v256_t and256(v256_t a, v256_t b) { return a & b; }
+FDN_INLINE v256_t or256(v256_t a, v256_t b) { return a | b; }
+FDN_INLINE v256_t xor256(v256_t a, v256_t b) { return a ^ b; }
+FDN_INLINE v256_t not256(v256_t a) { return ~a; }
+FDN_INLINE bool eq1_256(v256_t a, v256_t b) { return __builtin_reduce_or(a ^ b) == 0; }
+FDN_INLINE bool ne1_256(v256_t a, v256_t b) { return __builtin_reduce_or(a ^ b) != 0; }
+FDN_INLINE bool slt1_256(v256_t a, v256_t b) {
+    if (a[3] != b[3])
+        return (int64_t)a[3] < (int64_t)b[3];
+    if (a[2] != b[2])
+        return a[2] < b[2];
+    if (a[1] != b[1])
+        return a[1] < b[1];
+    return a[0] < b[0];
+}
+#endif
 
 
 #if defined(__x86_64__)

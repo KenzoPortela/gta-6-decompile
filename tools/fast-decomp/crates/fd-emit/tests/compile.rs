@@ -1007,3 +1007,38 @@ fn x86_intrinsics_compile_to_their_instructions() {
         assert!(asm.contains(insn), "{insn} missing:\n{asm}");
     }
 }
+
+#[test]
+fn vector_helpers_compile_to_their_instructions() {
+    let clang = std::env::var("FD_CLANG").unwrap_or_else(|_| "clang".to_string());
+    let probe = Command::new(&clang).args(["--target=x86_64-pc-windows-msvc", "--version"]).output();
+    if !probe.is_ok_and(|o| o.status.success()) {
+        println!("no clang for x86-64: skipping");
+        return;
+    }
+    let dir = scratch_dir("vector_helpers");
+    let source = "#include \"fd_prelude.h\"\n\
+        void f(uint128_t *p, v256_t *q, uint64_t *r, uint32_t s) {\n\
+            uint128_t m = v_fcmp_olt32x4(p[0], p[1]);\n\
+            p[2] = v_select32x4(m, v_fmuladd32x4(p[0], p[1], p[2]), v_shuffle32x4(p[3], 0, 0, 0, 0, 0));\n\
+            p[3] = v_fmin_x86_32x4(v_sitof32x4(v_ftosi_rtz32x4(p[4])), v_fround_rdn32x4(p[5]));\n\
+            r[0] = v_truncsats32to16x4(v_shlv32x4(p[6], p[7]));\n\
+            p[4] = v_shuffle32x4((uint128_t)s, 0, 0, 0, 0, 0);\n\
+            q[0] = v_fmuladd32x8(q[1], q[2], v_sitof32x8(v_zext16to32x8(p[8])));\n\
+            q[1] = concat256_128(v_fconvert64to32x4(q[3]), extract128_256(q[4], 128));\n\
+        }\n";
+    std::fs::write(dir.join("vec.c"), source).unwrap();
+    let out = Command::new(&clang)
+        .current_dir(&dir)
+        .args(["--target=x86_64-pc-windows-msvc", "-march=znver2", "-Os", "-std=gnu17", "-S", "-o", "-", "vec.c"])
+        .output()
+        .unwrap();
+    assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
+    let asm = String::from_utf8_lossy(&out.stdout);
+    for insn in ["vcmpltps", "vblendvps", "vfmadd", "vbroadcastss", "vminps", "vcvttps2dq", "vcvtdq2ps", "vroundps",
+        "vpsllvd", "vpackssdw", "vpbroadcastd", "vpmovzxwd", "vcvtpd2ps"]
+    {
+        assert!(asm.contains(insn), "{insn} missing:\n{asm}");
+    }
+    assert!(!asm.contains("call"), "{asm}");
+}
