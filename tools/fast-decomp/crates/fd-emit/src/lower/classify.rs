@@ -32,6 +32,8 @@ impl Lower<'_, '_> {
         t.num.reset(n, 0);
         t.epoch.reset(n, 0);
         t.sens.reset(n, NO_SENS);
+        t.cepoch.reset(n, 0);
+        t.csens.reset(n, NO_SENS);
         t.depth.reset(n, 0);
         t.root.reset(n, Inst::NONE);
         t.cand.reset(n, NO_CAND);
@@ -419,6 +421,19 @@ impl Lower<'_, '_> {
         }
     }
 
+    fn call_sens(&self, inst: Inst) -> u32 {
+        let mut csens = self.t.csens[inst];
+        if !self.opts.keep_order {
+            return csens;
+        }
+        self.for_each_operand_read(inst, |arg| {
+            if self.t.class[arg] == Class::Inline {
+                csens = csens.min(self.t.csens[arg]);
+            }
+        });
+        csens
+    }
+
     /// Depth, sensitivity and flags that the inlined operands of `inst` pass on to it, and
     /// whether one of them holds a call. The operands are those the statement prints, which
     /// are not always the instruction's own (narrowed arguments, a call fact's arguments).
@@ -456,6 +471,10 @@ impl Lower<'_, '_> {
         // A load or a trapping operation is only moved within its block, and not across
         // anything that changes memory or is an event.
         if sens != NO_SENS && (!same_block || t.epoch[user] != sens) {
+            return false;
+        }
+        let csens = self.call_sens(inst);
+        if csens != NO_SENS && (!same_block || t.cepoch[user] != csens) {
             return false;
         }
         if flags & ONCE != 0 {
@@ -523,12 +542,17 @@ impl Lower<'_, '_> {
             // Positions and epochs first: deciding whether a value may move to its user needs
             // the epoch of the user, which comes later in the block.
             let mut epoch = 0u32;
+            let mut cepoch = 0u32;
             for inst in func.block_insts(block) {
                 self.t.num[inst] = num;
                 num += 1;
                 self.t.epoch[inst] = epoch;
+                self.t.cepoch[inst] = cepoch;
                 if self.t.flags[inst] & NEEDED != 0 && is_barrier(self, inst) {
                     epoch += 1;
+                    if matches!(func.op(inst), Op::Call | Op::Unknown) {
+                        cepoch += 1;
+                    }
                 }
             }
             // The `CallDef` of a call that is being inlined into the statement after it.
@@ -673,7 +697,7 @@ impl Lower<'_, '_> {
                     sens = sens.min(epoch);
                     flags |= ONCE;
                 } else if self.opts.keep_order && !is_cast(op) && data.lane().is_scalar() {
-                    sens = sens.min(epoch);
+                    self.t.csens[inst] = self.t.cepoch[inst];
                 }
                 if self.t.uses[inst] == 0 {
                     // Kept for its trap alone.
@@ -754,6 +778,7 @@ impl Lower<'_, '_> {
             self.t.depth[inst] = depth;
             self.t.sens[inst] = sens;
             self.t.flags[inst] |= flags;
+            self.t.csens[inst] = self.call_sens(inst);
             Class::Inline
         } else {
             Class::Var

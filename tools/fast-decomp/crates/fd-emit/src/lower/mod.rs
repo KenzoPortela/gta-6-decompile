@@ -106,6 +106,8 @@ pub struct LowerScratch {
     pub(crate) epoch: IdxVec<Inst, u32>,
     /// Epoch of the earliest load or trapping op in the value's inline expression.
     pub(crate) sens: IdxVec<Inst, u32>,
+    pub(crate) cepoch: IdxVec<Inst, u32>,
+    pub(crate) csens: IdxVec<Inst, u32>,
     pub(crate) depth: IdxVec<Inst, u8>,
     /// The statement an inlined instruction ends up in.
     pub(crate) root: IdxVec<Inst, Inst>,

@@ -27,3 +27,13 @@ update:
         add     rsp, 0x20
         pop     rsi
         jmp     store
+
+        .globl  fill
+        .p2align 4, 0xcc
+fill:
+        sub     rsp, 0x28
+        lea     rdx, [rcx + 0x38]
+        mov     dword ptr [rcx + 0x14], 5
+        call    store
+        add     rsp, 0x28
+        ret
