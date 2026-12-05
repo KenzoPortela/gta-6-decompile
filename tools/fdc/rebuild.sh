@@ -2,6 +2,7 @@
 set -e
 cd "$(dirname "$0")/../.."
 PY=.venv/bin/python
+cargo build --release -j 6 --manifest-path tools/fast-decomp/Cargo.toml
 tools/fast-decomp/target/release/fast-decomp export executable/game_scarlett_master.exe --out build/export --jobs 6
 mkdir -p build/db
 $PY tools/fdc/db.py

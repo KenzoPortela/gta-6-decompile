@@ -17,7 +17,6 @@ ROOT = pipeline.ROOT
 BIN = os.path.join(ROOT, "toolchain", "LLVM-19.1.7-macOS-ARM64", "bin")
 SRC_REL = "linker/import_thunks.c"
 TAIL_REL = "unsorted/import_tail_calls.c"
-NOTE = "toolchain: upstream lld writes 6-byte FF 25 import thunks, the original linker wrote REX.W 48 FF 25"
 
 
 def thunk_rows():
@@ -135,7 +134,7 @@ def main():
         tc, mc = diff.tokens_original(code_c, va, lambda x, op="", s=tc_slot, o=orig_slot[key]: res.addr_token(o, op) if x == s else f"A:{x:x}")
         s = diff.score(to, tc)
         results.append({"addr": a, "ok": True, "score": round(s, 3), "exact": mo == mc and to == tc, "n_orig": len(to), "n_comp": len(tc),
-                        "size_comp": len(code_c), "tu": SRC_REL, "note": NOTE, "final": True})
+                        "size_comp": len(code_c), "tu": SRC_REL, "final": True})
     results += tail_calls(img, res, tail, tmp)
     path = os.path.join(pipeline.ROOT, "build", "results", "thunks.jsonl")
     with open(path, "w") as f:

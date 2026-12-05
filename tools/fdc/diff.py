@@ -88,7 +88,7 @@ def tokens_compiled(code, relocs, resolve_reloc):
             if typ == 4 or 5 <= typ <= 9:
                 masked[k:k + 4] = b"\0\0\0\0"
                 target = resolve_reloc(name, sym, addend, op)
-                if mn in BRANCH or mn.startswith("j"):
+                if (mn in BRANCH or mn.startswith("j")) and "[" not in op:
                     toks.append(f"{_tail(mn)} {target}")
                     continue
                 if "rip" in op:
