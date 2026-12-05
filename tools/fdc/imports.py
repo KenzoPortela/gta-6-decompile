@@ -2,6 +2,7 @@ import os
 import re
 import sys
 import glob
+import pickle
 import pefile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -107,8 +108,10 @@ def main():
     pe = pefile.PE(EXE, fast_load=True)
     pe.parse_data_directories(directories=[pefile.DIRECTORY_ENTRY["IMAGE_DIRECTORY_ENTRY_IMPORT"]])
     names = []
+    slots = []
     for imp in pe.DIRECTORY_ENTRY_IMPORT:
         for s in imp.imports:
+            slots.append(s.address)
             if s.name:
                 names.append(s.name.decode())
     lines = []
@@ -126,10 +129,14 @@ def main():
             lines.append(p)
         else:
             missing.append(n)
+    with open(os.path.join(os.path.dirname(OUT), "globals.pkl"), "rb") as f:
+        known = pickle.load(f)
+    undeclared = [f"uint64_t {n}();" for n in missing if re.fullmatch(r"[A-Za-z_]\w*", n)]
+    slot_decls = [f"extern uint64_t g_{a:x};" for a in sorted(set(slots)) if f"g_{a:x}" not in known]
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
         f.write("#pragma once\n")
-        f.write("\n".join(lines) + "\n")
+        f.write("\n".join(lines + undeclared + slot_decls) + "\n")
     with open(OUT.replace(".h", "_missing.txt"), "w") as f:
         f.write("\n".join(missing) + "\n")
     print(f"{len(lines)} prototypes, {len(missing)} without data", file=sys.stderr)
