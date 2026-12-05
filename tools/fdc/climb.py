@@ -68,6 +68,8 @@ def apply(body, mv):
     if kind == "swap":
         mid, end = arg
         m = IF_RE.match(body[i])
+        if m is None or end >= len(body) or body[mid] != m.group(1) + "} else {" or body[end] != m.group(1) + "}":
+            return new
         ind, cond = m.group(1), m.group(2)
         then = body[i + 1: mid]
         other = body[mid + 1: end]
