@@ -153,12 +153,56 @@ def tu_job(args):
     return out
 
 
+def marked_callee(snippet):
+    rows = snippet.split("\n")
+    for k in range(len(rows) - 1):
+        code = re.match(r"^\s*\d+ \| (.*)$", rows[k])
+        mark = re.match(r"^\s*\| (.*)$", rows[k + 1])
+        if code and mark:
+            col = next((i for i, c in enumerate(mark.group(1)) if c in "~^"), None)
+            if col is None:
+                return None
+            m = re.match(r"[A-Za-z_]\w*", code.group(1)[col:])
+            return m.group() if m else None
+    return None
+
+
+def drop_args(line, name, keep):
+    m = re.search(r"(?<![\w.>&])" + re.escape(name) + r"\s*\(", line)
+    if not m:
+        return line
+    depth = 0
+    cuts = []
+    i = m.end()
+    while i < len(line):
+        c = line[i]
+        if c in "([{":
+            depth += 1
+        elif c in ")]}":
+            if depth == 0:
+                break
+            depth -= 1
+        elif c == "," and depth == 0:
+            cuts.append(i)
+        i += 1
+    if i >= len(line) or len(cuts) < keep:
+        return line
+    return line[: cuts[keep - 1]] + line[i:]
+
+
 def fix_line(lines, ln, msg, snippet, rets, cpp=False):
     line = lines[ln]
     names = []
     ret = None
     if ARGS_RE.search(msg):
         names = NOTE_RE.findall(snippet)
+        want = re.search(r"too many arguments to function call, expected (\d+)", msg)
+        callee = marked_callee(snippet)
+        if not names and want and callee and callee not in rets:
+            new = drop_args(line, callee, int(want.group(1)))
+            if new != line:
+                lines[ln] = new
+                return True
     elif VOID_RE.search(msg):
         names = [n for n in re.findall(r"\b([A-Za-z_]\w*)\s*\(", line) if rets.get(n) == "void"]
         ret = "uint64_t"

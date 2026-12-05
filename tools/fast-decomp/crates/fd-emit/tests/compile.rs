@@ -1154,12 +1154,40 @@ fn the_prelude_compiles_as_cpp_with_unprototyped_calls() {
         __regs_t g(uint64_t a) {\n    return __tailcall(quiet(a));\n}\n\
         int32_t narrow(uint64_t a);\n\
         __regs_t g3(uint64_t a) {\n    return __tailcall(narrow(a));\n}\n\
+        __regs_t pair(uint64_t a);\n\
+        __regs_t g5(uint64_t a) {\n    return __tailcall(pair(a));\n}\n\
+        __regs_t g6(int64_t a, uint128_t x) {\n    return __regs(a, x);\n}\n\
         void h(struct B *b) {\n    sink(FD_ANY(b));\n}\n\
         uint64_t f(void *p, uint64_t a) {\n    return VCALL(p, 3)(p, a) + ((uint64_t (*)(FD_ANYARGS))later)(a, 2) + later(p);\n}\n";
     std::fs::write(dir.join("p.cpp"), source).unwrap();
     let out = Command::new(&clang)
         .current_dir(&dir)
         .args(["--target=x86_64-pc-windows-msvc", "-march=znver2", "-Os", "-std=gnu++17", "-x", "c++", "-c", "-o", "p.obj", "p.cpp"])
+        .output()
+        .unwrap();
+    assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
+}
+
+#[test]
+fn tail_calls_of_any_result_compile_as_c() {
+    let clang = std::env::var("FD_CLANG").unwrap_or_else(|_| "clang".to_string());
+    let probe = Command::new(&clang).args(["--target=x86_64-pc-windows-msvc", "--version"]).output();
+    if !probe.is_ok_and(|o| o.status.success()) {
+        println!("no clang for x86-64: skipping");
+        return;
+    }
+    let dir = scratch_dir("tailcall_c");
+    let source = "#include \"fd_prelude.h\"\n\
+        __regs_t pair(uint64_t a);\n\
+        int32_t narrow(uint64_t a);\n\
+        void quiet(uint64_t a);\n\
+        __regs_t f(uint64_t a) {\n    return __tailcall(pair(a));\n}\n\
+        __regs_t g(uint64_t a) {\n    return __tailcall(narrow(a));\n}\n\
+        __regs_t h(uint64_t a) {\n    return __tailcall(quiet(a));\n}\n";
+    std::fs::write(dir.join("t.c"), source).unwrap();
+    let out = Command::new(&clang)
+        .current_dir(&dir)
+        .args(["--target=x86_64-pc-windows-msvc", "-march=znver2", "-Os", "-std=gnu17", "-c", "-o", "t.obj", "t.c"])
         .output()
         .unwrap();
     assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
