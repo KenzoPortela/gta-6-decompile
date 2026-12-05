@@ -2449,6 +2449,12 @@ fn value_bits(func: &Function, ctx: &InterfaceContext, value: Inst, full: u16) -
         // A small number fits an `int`; a larger one may be an address (a PIE image is mapped at
         // small addresses).
         // A string literal's address is an address, however small (a small image).
+        Op::Const if full > 64 => match func.const_u64(value) {
+            Some(0) => 0,
+            Some(c) if c >> 32 == 0 => 32,
+            Some(_) => 64,
+            None => full,
+        },
         Op::Const => match func.const_u64(value) {
             Some(c) if ctx.strings.is_some_and(|s| s.string_at(c).is_some()) => full,
             Some(c) if c < 0x1_0000 || c >= 0xffff_0000 && c >> 32 == 0 => 32,

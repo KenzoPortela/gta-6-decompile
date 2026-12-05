@@ -818,6 +818,10 @@ impl Printer<'_> {
                 self.condition(inner, Ctx::UNARY);
                 self.close(parens);
             }
+            Expr::And(..) | Expr::Or(..) if self.merged_fcmp(node.expr).is_some() => {
+                let (cc, x, y) = self.merged_fcmp(node.expr).unwrap();
+                self.fcmp(cc, x, y, ctx);
+            }
             Expr::And(a, b) | Expr::Or(a, b) => {
                 let (prec, symbol, chain) = match node.expr {
                     Expr::And(..) => (P_LAND, " && ", Op::And),
@@ -1520,6 +1524,31 @@ impl Printer<'_> {
             // An op the printer has no form for: named after the IR, so that nothing is hidden.
             _ => self.wide_op(id),
         }
+    }
+
+    fn fcmp_parts(&self, id: ExprId) -> Option<(u8, ExprId, ExprId)> {
+        match self.ast.expr(id) {
+            Expr::Op { op: Op::FCmp, sub, args, .. } => {
+                Some((fcmp_mask(FloatCC::from_raw(sub.kind())?), args[0], args[1]))
+            }
+            Expr::Not(inner) => self.fcmp_parts(inner).map(|(m, a, b)| (!m & 15, a, b)),
+            _ => None,
+        }
+    }
+
+    pub(crate) fn merged_fcmp(&self, expr: Expr) -> Option<(FloatCC, ExprId, ExprId)> {
+        let (x, y, or) = match expr {
+            Expr::Or(x, y) => (x, y, true),
+            Expr::And(x, y) => (x, y, false),
+            _ => return None,
+        };
+        let (m1, a1, b1) = self.fcmp_parts(x)?;
+        let (m2, a2, b2) = self.fcmp_parts(y)?;
+        let same = |p: ExprId, q: ExprId| p == q || self.ast.exprs[p] == self.ast.exprs[q];
+        if !(same(a1, a2) && same(b1, b2)) {
+            return None;
+        }
+        mask_fcmp(if or { m1 | m2 } else { m1 & m2 }).map(|cc| (cc, a1, b1))
     }
 
     fn fcmp(&mut self, cc: FloatCC, a: ExprId, b: ExprId, ctx: Ctx) {
@@ -2349,4 +2378,29 @@ fn memory_type(bits: u32, want: Want, aligned: bool) -> &'static str {
         (_, 256) => "v256_u",
         _ => "v512_u",
     }
+}
+
+const FCMP_MASKS: [(FloatCC, u8); 14] = [
+    (FloatCC::Olt, 1),
+    (FloatCC::Oeq, 2),
+    (FloatCC::Ole, 3),
+    (FloatCC::Ogt, 4),
+    (FloatCC::One, 5),
+    (FloatCC::Oge, 6),
+    (FloatCC::Ord, 7),
+    (FloatCC::Uno, 8),
+    (FloatCC::Ult, 9),
+    (FloatCC::Ueq, 10),
+    (FloatCC::Ule, 11),
+    (FloatCC::Ugt, 12),
+    (FloatCC::Une, 13),
+    (FloatCC::Uge, 14),
+];
+
+fn fcmp_mask(cc: FloatCC) -> u8 {
+    FCMP_MASKS.iter().find(|(c, _)| *c == cc).map_or(0, |(_, m)| *m)
+}
+
+fn mask_fcmp(mask: u8) -> Option<FloatCC> {
+    FCMP_MASKS.iter().find(|(_, m)| *m == mask).map(|(c, _)| *c)
 }
