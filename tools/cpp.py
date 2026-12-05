@@ -66,7 +66,7 @@ def scan(methods):
     calls = collections.Counter()
     bad = set()
     want = {n: param_count(v[3]) for n, v in methods.items()}
-    for path in walk(".c"):
+    for path in list(walk(".c")) + list(walk(".cpp")):
         with open(path) as f:
             text = f.read()
         for m in IDENT_RE.finditer(text):
@@ -401,7 +401,8 @@ def main():
                 f.write(f"struct {c} {{\n#ifdef __cplusplus\n" + " ".join(sorted(set(decls[c]))) + "\n#endif\n};\n")
             f.write(WRAP_CLOSE)
     renamed = {}
-    for path in walk(".c"):
+    for path in list(walk(".c")) + list(walk(".cpp")):
+        native = path.endswith(".cpp")
         with open(path) as f:
             text = f.read()
         used = set()
@@ -417,7 +418,7 @@ def main():
                     lines[k] = canon(m.group("ret"), aliases) + f"{cls}::{meth}(" + canon(m.group("args") or "", aliases) + ")"
                     cpp = True
         new = "\n".join(lines)
-        cpp = cpp or bool(used)
+        cpp = cpp or bool(used) or native
         if not cpp and re.search(r"\bthis\b", new):
             new = to_self(new)
         elif cpp:
@@ -431,6 +432,7 @@ def main():
                 new = new[:cut] + "\n".join(extra) + "\n" + new[cut:]
         if cpp:
             new = new.replace("(*)())", "(*)(FD_ANYARGS))")
+        if cpp and not native:
             os.unlink(path)
             path = path[:-2] + ".cpp"
             renamed[os.path.relpath(path, SRC)[:-4] + ".c"] = os.path.relpath(path, SRC)
