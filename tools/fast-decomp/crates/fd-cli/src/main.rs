@@ -166,7 +166,7 @@ const COMMANDS: &[Command] = &[
     },
     Command {
         name: "export",
-        usage: "export FILE --out PATH [--single-file] [--name SUBSTR [--exact | --local]] [--verify] [--seeds N] [--addresses] [--no-demand] [--no-unthread] [--jobs N]",
+        usage: "export FILE --out PATH [--single-file] [--name SUBSTR [--exact | --local]] [--verify] [--seeds N] [--addresses] [--no-demand] [--no-unthread] [--thunk-calls] [--jobs N]",
         about: "Decompiles every function. PATH is a directory receiving functions/<bucket>/<address>_<name>.c,\n\
                 index.tsv, diagnostics.tsv and fd_prelude.h; with --single-file PATH is one .c file\n\
                 holding every function in address order (fd_prelude.h is written next to it).\n\
@@ -174,7 +174,8 @@ const COMMANDS: &[Command] = &[
                 --exact (the whole program is analysed), or local ones (each function with its callees,\n\
                 said in its header) with --local; default exact up to 25000 functions. --no-demand skips\n\
                 return demand (the second pass over the functions whose result the callers' use decides;\n\
-                only when every function is exported).",
+                only when every function is exported). --thunk-calls keeps calls of a function that only\n\
+                jumps to another on that function instead of its target (for recompiling the text).",
         flags: &[
             ("--out", true),
             ("--single-file", false),
@@ -186,6 +187,7 @@ const COMMANDS: &[Command] = &[
             ("--addresses", false),
             ("--no-demand", false),
             NO_UNTHREAD,
+            ("--thunk-calls", false),
             JOBS,
             PDB,
             NO_DEBUG,
@@ -548,6 +550,7 @@ impl Args {
             jobs: self.number("--jobs", 0)? as usize,
             no_types: self.has("--no-types"),
             no_unthread: self.has("--no-unthread"),
+            thunk_calls: self.has("--thunk-calls"),
             pdb: self.value("--pdb").map(std::path::PathBuf::from),
             no_debug: self.has("--no-debug"),
             no_class_metadata: self.has("--no-class-metadata"),

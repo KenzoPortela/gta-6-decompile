@@ -50,6 +50,9 @@ pub struct Options {
     /// Structure the IR as the analysis leaves it, without the CFG rewrites that undo jump
     /// threading and tail duplication (`fd_opt::unthread_structured`, OPT.md section 5).
     pub no_unthread: bool,
+    /// Calls of a function that only jumps to another name that function, as the machine code
+    /// does, instead of its target: for text that is compiled again and compared with the image.
+    pub thunk_calls: bool,
     /// The project whose names, types and comments the output shows (`docs/reference/PROJECT.md`),
     /// already read; else `project_dir`, read at open.
     pub project: Option<std::sync::Arc<fd_project::Project>>,

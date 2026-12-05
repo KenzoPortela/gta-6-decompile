@@ -338,6 +338,8 @@ pub(crate) struct EmitNames<'a> {
     pub uses: &'a [fd_data::Use],
     /// The class layouts' vtable types (CLASSES.md part 2).
     pub class_types: &'a crate::classtypes::ClassTypes,
+    /// Calls of a thunk that only jumps print as calls of its target (`Options::thunk_calls` off).
+    pub forward: bool,
 }
 
 impl fd_emit::Names for EmitNames<'_> {
@@ -396,6 +398,9 @@ impl fd_emit::Names for EmitNames<'_> {
 
     /// The target of a thunk that is a plain `jmp` (DISCOVERY.md, *Roles*).
     fn forwards_to(&self, va: Va) -> Option<Va> {
+        if !self.forward {
+            return None;
+        }
         match self.program.function_at(va).map(|f| self.program.function(f).thunk()) {
             Some(Some(fd_discover::Thunk::Jump { target })) => Some(target),
             _ => None,
