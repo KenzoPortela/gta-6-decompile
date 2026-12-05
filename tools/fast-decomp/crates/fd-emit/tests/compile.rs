@@ -1110,3 +1110,24 @@ fn float_bits_widen_to_a_vector_register() {
         .unwrap();
     assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
 }
+
+#[test]
+fn wide_concatenations_of_quadwords_are_declared() {
+    let clang = std::env::var("FD_CLANG").unwrap_or_else(|_| "clang".to_string());
+    let probe = Command::new(&clang).args(["--target=x86_64-pc-windows-msvc", "--version"]).output();
+    if !probe.is_ok_and(|o| o.status.success()) {
+        println!("no clang for x86-64: skipping");
+        return;
+    }
+    let dir = scratch_dir("wide_concat");
+    let source = "#include \"fd_prelude.h\"\n\
+        v256_t f(uint64_t a, uint64_t b, uint64_t c, uint64_t d) {\n    return concat256_64(d, concat192_64(c, ((uint128_t)b << 64) | a));\n}\n\
+        v256_t g(uint64_t a, uint64_t b, uint64_t c, uint64_t d) {\n    return concat256_192(concat192_128(((uint128_t)d << 64) | c, b), a);\n}\n";
+    std::fs::write(dir.join("concat.c"), source).unwrap();
+    let out = Command::new(&clang)
+        .current_dir(&dir)
+        .args(["--target=x86_64-pc-windows-msvc", "-march=znver2", "-Os", "-std=gnu17", "-c", "-o", "concat.obj", "concat.c"])
+        .output()
+        .unwrap();
+    assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
+}

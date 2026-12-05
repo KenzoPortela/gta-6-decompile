@@ -1023,6 +1023,10 @@ FDN_INLINE v256_t zext256_8(uint8_t a) { return (v256_t){ a, 0, 0, 0 }; }
 FDN_INLINE v256_t concat256_128(uint128_t high, uint128_t low) {
     return __builtin_shufflevector(FDN_BC(FDN_U(64, 16), low), FDN_BC(FDN_U(64, 16), high), 0, 1, 2, 3);
 }
+FDN_INLINE v256_t concat192_64(uint64_t high, uint128_t low) { return (v256_t){ (uint64_t)low, (uint64_t)(low >> 64), high, 0 }; }
+FDN_INLINE v256_t concat192_128(uint128_t high, uint64_t low) { return (v256_t){ low, (uint64_t)high, (uint64_t)(high >> 64), 0 }; }
+FDN_INLINE v256_t concat256_64(uint64_t high, v256_t low) { return (v256_t){ low[0], low[1], low[2], high }; }
+FDN_INLINE v256_t concat256_192(v256_t high, uint64_t low) { return (v256_t){ low, high[0], high[1], high[2] }; }
 FDN_INLINE v256_t and256(v256_t a, v256_t b) { return a & b; }
 FDN_INLINE v256_t or256(v256_t a, v256_t b) { return a | b; }
 FDN_INLINE v256_t xor256(v256_t a, v256_t b) { return a ^ b; }
