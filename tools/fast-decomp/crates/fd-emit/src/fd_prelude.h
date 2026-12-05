@@ -668,7 +668,6 @@ FD_INLINE uint64_t v_fconvert64to32x2(uint128_t a_) {
     return (uint64_t)as_u32((float)as_f64((uint64_t)a_)) | (uint64_t)as_u32((float)as_f64((uint64_t)(a_ >> 64))) << 32;
 }
 
-/* ---- x86 intrinsics: the machine instructions the text names (fd-x86 intrinsics.rs) ---- */
 
 #if defined(__x86_64__)
 typedef float fdp_v4sf __attribute__((vector_size(16)));

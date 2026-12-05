@@ -327,11 +327,6 @@ fn attribute(layouts: &mut Layouts, types: &ClassTypes, order: &[ClassId], stats
     settle(layouts, types, order, stats);
 }
 
-/// Moves every field that starts before its class's own members (inside the primary base's
-/// macro, which a straddling field of the base may have extended past the ownership limit) up
-/// to the base, until none is left: a macro writes its fields in order from its start, so a
-/// field before the start would be declared at the wrong offset, and under the same name as
-/// the base's.
 fn settle(layouts: &mut Layouts, types: &impl Chain, order: &[ClassId], stats: &mut ClassLayoutStats) {
     loop {
         layouts.measure(types, order);
@@ -358,8 +353,6 @@ fn settle(layouts: &mut Layouts, types: &impl Chain, order: &[ClassId], stats: &
     }
 }
 
-/// What the layout passes need of the class model: the primary base chain and where the
-/// vtable pointers are.
 trait Chain {
     fn base(&self, c: ClassId) -> Option<ClassId>;
     fn has_vptr(&self, c: ClassId) -> bool;
@@ -516,9 +509,6 @@ fn write_layout(
     }
 }
 
-/// The class whose vtable type the vtable pointer at offset 0 of `c` has: `c` when it is
-/// polymorphic, else its nearest polymorphic primary base (a class without virtual methods of
-/// its own still starts with its base's vtable pointer).
 fn vptr_owner(types: &ClassTypes, c: ClassId) -> Option<ClassId> {
     let mut at = Some(c);
     for _ in 0..MAX_ROUNDS {

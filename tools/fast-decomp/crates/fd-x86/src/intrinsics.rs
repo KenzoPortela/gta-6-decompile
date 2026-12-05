@@ -55,7 +55,6 @@ intrinsics! {
     25 RSQRTSS "rsqrtss" (I32) -> (I32) true;
     26 RCPPS "rcpps" (I128) -> (I128) true;
     27 RSQRTPS "rsqrtps" (I128) -> (I128) true;
-    // (address): cache hints; the address is not accessed and cannot fault.
     28 PREFETCH_NTA "prefetch_nta" (I64) -> () false;
     29 PREFETCH_T0 "prefetch_t0" (I64) -> () false;
     30 PREFETCH_T1 "prefetch_t1" (I64) -> () false;

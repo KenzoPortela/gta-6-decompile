@@ -665,7 +665,6 @@ impl Lower<'_, '_> {
                 if matches!(op, Op::Add | Op::Sub) && self.frame_offset(inst).is_some() {
                     return Class::Leaf;
                 }
-                // Rebuilt at every use, so that a load through it is a segment load.
                 if self.segment_offset(inst).is_some() {
                     return Class::Leaf;
                 }

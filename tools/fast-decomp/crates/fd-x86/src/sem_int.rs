@@ -193,8 +193,6 @@ impl Lifter<'_, '_> {
                 Ok(())
             }
             M::Nop | M::Endbr64 | M::Endbr32 => Ok(()),
-            // Hints: the address is not accessed and cannot fault; kept as intrinsics so the
-            // text says them (`__builtin_prefetch`).
             M::Prefetch
             | M::Prefetchw
             | M::Prefetchwt1

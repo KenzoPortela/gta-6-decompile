@@ -620,7 +620,6 @@ impl Printer<'_> {
             self.var_name(var);
             let reg_name = isa.reg_name(reg);
             if matches!(reg_name, "gs_base" | "fs_base") {
-                // The thread block's own address: what the segment base is.
                 self.out.push_str(" = (__typeof__(");
                 self.var_name(var);
                 self.out.push_str("))fd_");

@@ -956,8 +956,6 @@ fn memory_programs_compute_what_the_ir_computes() {
     run_memory("memory_programs", &random_functions(150, &GenOptions::MEMORY, 97_000));
 }
 
-/// The prelude's 256- and 512-bit values are vectors of limbs: constants built with `v256`/`v512`
-/// can be stored, loaded and combined bitwise.
 #[test]
 fn wide_vector_values_compile() {
     if !gcc_available() {
@@ -978,8 +976,6 @@ fn wide_vector_values_compile() {
     }
 }
 
-/// The x86 intrinsics the text names are defined by the prelude for an x86-64 target: each
-/// compiles to its instruction. Needs a clang that targets x86-64 (`FD_CLANG`, else `clang`).
 #[test]
 fn x86_intrinsics_compile_to_their_instructions() {
     let clang = std::env::var("FD_CLANG").unwrap_or_else(|_| "clang".to_string());

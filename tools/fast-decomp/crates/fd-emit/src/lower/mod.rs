@@ -542,18 +542,15 @@ impl Lower<'_, '_> {
         frame_offset(self.func, self.abi, value, 3)
     }
 
-    /// `value` as `gs_base + c` or `fs_base + c` (a thread's own block: the TEB on Windows).
     pub(crate) fn segment_offset(&self, value: Inst) -> Option<u64> {
         segment_offset(self.func, value)
     }
 }
 
-/// Whether `reg` is a segment base register (`fs_base`, `gs_base`).
 pub(crate) fn is_segment_base(func: &Function, reg: fd_ir::RegId) -> bool {
     matches!(func.isa().reg_name(reg), "gs_base" | "fs_base")
 }
 
-/// `value` as a segment base plus a constant.
 pub(crate) fn segment_offset(func: &Function, value: Inst) -> Option<u64> {
     let data = func.inst(value);
     if data.op != Op::Add || !data.lane().is_scalar() {

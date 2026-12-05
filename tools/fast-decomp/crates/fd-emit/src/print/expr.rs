@@ -612,7 +612,6 @@ impl Printer<'_> {
     fn constant(&mut self, imm: u64, ty: Ty, want: Want, ctx: Ctx) {
         let bits = ty.bits();
         if bits > 128 {
-            // A vector of 64-bit limbs: the constant is the low limb.
             self.out.push_str(if bits <= 256 { "v256(0, 0, 0, " } else { "v512(0, 0, 0, 0, 0, 0, 0, " });
             text::unsigned(self.out, imm, true);
             self.out.push(')');
@@ -1712,8 +1711,6 @@ impl Printer<'_> {
         self.close(parens);
     }
 
-    /// `addr` as a segment base register at entry plus a constant: (the register's name, the
-    /// constant).
     fn segment_address(&self, addr: ExprId) -> Option<(&'static str, u64)> {
         let ast = self.ast;
         let base = |id: ExprId| -> Option<&'static str> {
@@ -1808,7 +1805,6 @@ impl Printer<'_> {
         let Some(record) = self.input.facts.structs.get(index as usize) else { return false };
         let found = record.fields.iter().find(|f| u64::from(f.offset) == offset && u32::from(f.bits) == bits);
         let Some(field) = found else { return false };
-        // The class layout has its vtable pointers there, not a field.
         let end = offset + u64::from(bits / 8);
         if record.vptrs.iter().any(|p| u64::from(p.offset) < end && offset < u64::from(p.offset) + 8) {
             return false;

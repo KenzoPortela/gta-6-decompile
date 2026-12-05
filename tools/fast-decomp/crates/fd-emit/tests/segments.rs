@@ -1,5 +1,3 @@
-//! Loads through a segment base plus a constant (the thread block: Windows' TEB through `gs`)
-//! print as segment loads, and a segment base the text reads is the block's own address.
 
 mod support;
 

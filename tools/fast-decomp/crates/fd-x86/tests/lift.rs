@@ -943,8 +943,6 @@ fn calls_of_a_jmp_rax_stub_are_calls_through_rax() {
     assert!(!text.contains("direct=0x402000"), "{text}");
 }
 
-/// Cache hints are kept as intrinsics on their address (the text prints `__builtin_prefetch`),
-/// one per locality and the write hint.
 #[test]
 fn prefetches_are_intrinsics_on_their_address() {
     let bytes = asm(&[

@@ -2145,7 +2145,6 @@ b3(v8:64):
     assert!(text.contains("struct Circle *v1;") || text.contains("struct Rect *v1;"), "{text}");
 }
 
-/// A 256-bit constant is a vector of limbs: `v256(..)`, which the prelude defines, not a bare integer.
 #[test]
 fn wide_vector_constant_stores_print_as_v256() {
     check(
@@ -2167,8 +2166,6 @@ uint64_t sub_1650(uint64_t r1)
     );
 }
 
-/// A 64-bit load at a class's vtable pointer reads `vt` even when the function's own view of
-/// the class has a field there: the class layout declares no such field.
 #[test]
 fn a_load_of_the_vtable_pointer_reads_vt_not_a_field() {
     let ir = r#"func @0x1900 isa=test form=ssa {
