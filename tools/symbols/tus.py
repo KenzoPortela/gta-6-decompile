@@ -91,6 +91,26 @@ def main():
             a = by_name.get(fn)
             if a in pos:
                 anchors[tu[pos[a]]] = path
+    evidence = {t: ("confirmed", "__FILE__ string") for t in anchors}
+    xpath = os.path.join(OUT, "xsapi_map.tsv")
+    if os.path.exists(xpath):
+        for r in read_tsv(xpath):
+            a = int(r["first"], 16)
+            if r["source"] == "-" or a not in pos or tu[pos[a]] in anchors:
+                continue
+            path = r["source"].replace("\\", "/")
+            path = re.sub(r"^[A-Za-z]:/", "", path)
+            anchors[tu[pos[a]]] = path
+            evidence[tu[pos[a]]] = (r["status"], r["evidence"])
+    merged = []
+    for i in range(n):
+        if i and tu[i] != tu[i - 1] and anchors.get(tu[i]) is not None and anchors.get(tu[i]) == anchors.get(merged[-1]):
+            merged.append(merged[-1])
+        elif i and tu[i] == tu[i - 1]:
+            merged.append(merged[-1])
+        else:
+            merged.append(tu[i])
+    tu = merged
     sizes = collections.Counter(tu)
     first = {}
     for i, a in enumerate(order):
@@ -103,7 +123,8 @@ def main():
                 continue
             t = tu[start]
             if t in anchors:
-                path, status, ev = anchors[t], "confirmed", "__FILE__ string"
+                path = anchors[t]
+                status, ev = evidence[t]
             else:
                 path, status, ev = f"unsorted/{order[start]:x}.c", "inferred", "text layout"
             f.write(f"{t}\t0x{order[start]:x}\t0x{order[i - 1]:x}\t{i - start}\t{path}\t{status}\t{ev}\n")

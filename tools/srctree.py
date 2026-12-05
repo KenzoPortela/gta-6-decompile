@@ -134,6 +134,17 @@ def main():
             ti += 1
         tu_of[a] = ti
         tus[ti]["funcs"].append(a)
+    pos = {a: i for i, a in enumerate(order)}
+    canon = {}
+    for ti, tu in enumerate(tus):
+        canon.setdefault(tu["path"], ti)
+    for ti, tu in enumerate(tus):
+        c = canon[tu["path"]]
+        if c != ti and tu["funcs"]:
+            for a in tu["funcs"]:
+                tu_of[a] = c
+            tus[c]["funcs"] = sorted(tus[c]["funcs"] + tu["funcs"])
+            tu["funcs"] = []
     name2addr = {f["c_name"]: a for a, f in funcs.items()}
 
     bodies = {}
@@ -324,9 +335,12 @@ def main():
         text = "\n".join(incs) + "\n\n" + "\n\n".join(bodies[a] for a in tu["funcs"]) + "\n"
         with open(os.path.join(SRC, tu["path"]), "w") as f:
             f.write(text)
-        manifest.append((tu["path"], tu["status"], len(tu["funcs"]), f"0x{tu['funcs'][0]:x}", f"0x{tu['funcs'][-1]:x}"))
+        lo, hi = tu["funcs"][0], tu["funcs"][-1]
+        contiguous = pos[hi] - pos[lo] + 1 == len(tu["funcs"])
+        manifest.append((tu["path"], tu["status"], len(tu["funcs"]), f"0x{lo:x}", f"0x{hi:x}",
+                         "" if contiguous else ",".join(f"{a:x}" for a in tu["funcs"])))
     with open(os.path.join(ROOT, "build", "srctree.tsv"), "w") as f:
-        f.write("path\tstatus\tfunctions\tfirst\tlast\n")
+        f.write("path\tstatus\tfunctions\tfirst\tlast\taddrs\n")
         for m in manifest:
             f.write("\t".join(str(x) for x in m) + "\n")
     print(f"files {len(manifest)} merged header groups {len(set(merge.values()))} types placed {len(owner)}/{len(types)}", file=sys.stderr)

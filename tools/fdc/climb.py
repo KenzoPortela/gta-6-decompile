@@ -133,7 +133,7 @@ def touched(mv):
 def tu_job(args):
     path, todo, flags = args
     meta = _w["meta"]
-    _w["cpp"] = path.endswith(".cpp")
+    _w["cpp"] = tree_run.is_cpp(path)
     with open(os.path.join(SRC, path)) as f:
         text = f.read()
     lines = text.split("\n")

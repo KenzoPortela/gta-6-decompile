@@ -8,6 +8,7 @@ import argparse
 import subprocess
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import pipeline
 import coff
 
@@ -53,6 +54,10 @@ def def_lines(lines, names):
     return spans
 
 
+def is_cpp(path):
+    return path.endswith((".cpp", ".cc", ".cxx"))
+
+
 def lang_flags(cpp):
     if not cpp:
         return pipeline.BASE_FLAGS + ["-x", "c"]
@@ -79,6 +84,9 @@ def tu_job(args):
     path, addrs, flags = args
     meta = _w["meta"]
     tmp = _w["tmp"]
+    if is_cpp(path):
+        import cppfix
+        cppfix.repair(os.path.join(SRC, path), SRC)
     with open(os.path.join(SRC, path)) as f:
         text = f.read()
     lines = text.split("\n")
@@ -97,7 +105,7 @@ def tu_job(args):
                 s, e = spans[name]
                 for i in range(s, e):
                     cur[i] = ""
-        data, err = compile_text("\n".join(cur), tmp, tag, flags, path.endswith(".cpp"))
+        data, err = compile_text("\n".join(cur), tmp, tag, flags, is_cpp(path))
         if data is not None:
             break
         new = False
@@ -110,7 +118,7 @@ def tu_job(args):
             owner = next((name for name, (s, e) in spans.items() if s <= ln < e), None)
             if owner is None or owner in failed:
                 continue
-            if fix_line(lines, ln, msg, err_snippet(err, m, None), _w["rets"], path.endswith(".cpp")):
+            if fix_line(lines, ln, msg, err_snippet(err, m, None), _w["rets"], is_cpp(path)):
                 changed = True
                 new = True
                 continue
@@ -201,8 +209,10 @@ def main():
     with open(os.path.join(pipeline.ROOT, "build", "srctree.tsv")) as f:
         f.readline()
         for line in f:
-            path, status, n, first, last = line.rstrip("\n").split("\t")
-            tus.append((path, int(first, 16), int(last, 16)))
+            v = line.rstrip("\n").split("\t")
+            path, first, last = v[0], int(v[3], 16), int(v[4], 16)
+            listed = [int(x, 16) for x in v[5].split(",")] if len(v) > 5 and v[5] else None
+            tus.append((path, first, last, listed))
     order = sorted(meta)
     import bisect
     jobs = []
@@ -210,8 +220,11 @@ def main():
     if args.only:
         with open(args.only) as f:
             only = {x.split()[0] for x in f if x.strip()}
-    for path, first, last in tus:
+    for path, first, last, listed in tus:
         if only is not None and path not in only:
+            continue
+        if listed:
+            jobs.append((path, listed, args.flags.split()))
             continue
         i = bisect.bisect_left(order, first)
         j = bisect.bisect_right(order, last)
