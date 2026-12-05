@@ -133,6 +133,38 @@ def functions(rtti_names):
     return rows
 
 
+def initializers(pe):
+    base = pe.OPTIONAL_HEADER.ImageBase
+    starts = {int(r["address"], 16) for r in read_tsv(os.path.join(EXPORT, "index.tsv"))}
+    best = None
+    for s in pe.sections:
+        if s.Name.rstrip(b"\0") != b".rdata":
+            continue
+        d = s.get_data()
+        vals = struct.unpack_from("<%dQ" % (len(d) // 8), d)
+        i = 0
+        while i < len(vals):
+            if vals[i] not in starts:
+                i += 1
+                continue
+            j = i
+            while j + 1 < len(vals) and (vals[j + 1] in starts or (vals[j + 1] == 0 and j + 2 < len(vals) and vals[j + 2] in starts)):
+                j += 1
+            run = [v for v in vals[i:j + 1] if v]
+            ups = sum(1 for a, b in zip(run, run[1:]) if b > a)
+            if len(run) >= 200 and ups >= 0.8 * (len(run) - 1) and (best is None or len(run) > len(best[1])):
+                best = (base + s.VirtualAddress + 8 * i, vals[i:j + 1])
+            i = j + 1
+    rows = []
+    if best:
+        va, vals = best
+        for k, v in enumerate(vals):
+            if v:
+                rows.append((hex(va + 8 * k), hex(v), "inferred",
+                             "entry of the longest ascending table of function pointers in .rdata (the .CRT$XCU dynamic initializer list)"))
+    return rows
+
+
 def main():
     with open(EXE, "rb") as f:
         data = f.read()
@@ -148,6 +180,7 @@ def main():
     classes = rtti_classes()
     write_tsv("rtti_classes.tsv", ["id", "name", "mangled", "c_name", "vtables", "bases", "size", "constructors",
                                    "destructors", "status", "evidence"], classes)
+    write_tsv("initializers.tsv", ["entry", "function", "status", "evidence"], initializers(pe))
     fn = functions({c[1] for c in classes})
     write_tsv("functions.tsv", ["address", "size", "name", "status", "evidence"], fn)
     print(f"imports {len(imports(pe))} exports {len(exports(pe))} paths {len(paths)} traces {len(traces)} "

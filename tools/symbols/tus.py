@@ -66,12 +66,19 @@ def main():
     for (i, lo1, hi1), (j, lo2, hi2) in zip(seq, seq[1:]):
         if j - i <= 8 and (0 <= lo2 - hi1 <= GAP or 0 <= lo1 - hi2 <= GAP):
             link(i, j, "adjacent")
+    ends = set()
+    ipath = os.path.join(OUT, "initializers.tsv")
+    if os.path.exists(ipath):
+        for r in read_tsv(ipath):
+            a = int(r["function"], 16)
+            if a in pos and pos[a] + 1 < n:
+                ends.add(pos[a] + 1)
     acc = 0
     tu = []
     cur = 0
     for i in range(n):
         acc += cover[i]
-        if i > 0 and acc == 0:
+        if i > 0 and (acc == 0 or i in ends):
             cur += 1
         tu.append(cur)
     anchors = {}
