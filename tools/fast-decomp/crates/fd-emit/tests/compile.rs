@@ -1042,3 +1042,26 @@ fn vector_helpers_compile_to_their_instructions() {
     }
     assert!(!asm.contains("call"), "{asm}");
 }
+
+#[test]
+fn every_clobbered_register_name_is_declared() {
+    let clang = std::env::var("FD_CLANG").unwrap_or_else(|_| "clang".to_string());
+    let probe = Command::new(&clang).args(["--target=x86_64-pc-windows-msvc", "--version"]).output();
+    if !probe.is_ok_and(|o| o.status.success()) {
+        println!("no clang for x86-64: skipping");
+        return;
+    }
+    let dir = scratch_dir("clobbered_names");
+    let mut source = String::from("#include \"fd_prelude.h\"\nuint128_t f(void) {\n    return 0");
+    for n in 0..16 {
+        source.push_str(&format!(" ^ __clobbered_xmm{n} ^ __clobbered_ymm{n}h"));
+    }
+    source.push_str(";\n}\n");
+    std::fs::write(dir.join("names.c"), source).unwrap();
+    let out = Command::new(&clang)
+        .current_dir(&dir)
+        .args(["--target=x86_64-pc-windows-msvc", "-march=znver2", "-Os", "-std=gnu17", "-c", "-o", "names.obj", "names.c"])
+        .output()
+        .unwrap();
+    assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
+}

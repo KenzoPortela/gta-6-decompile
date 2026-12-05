@@ -91,6 +91,11 @@ FD_CLOBBERED_GPRS(FD_CLOBBERED)
     X(uint128_t, xmm9) X(uint128_t, xmm10) X(uint128_t, xmm11) X(uint128_t, xmm12) X(uint128_t, xmm13) \
     X(uint128_t, xmm14) X(uint128_t, xmm15)
 FD_CLOBBERED_XMM(FD_CLOBBERED)
+#define FD_CLOBBERED_YMMH(X) X(uint128_t, ymm0h) X(uint128_t, ymm1h) X(uint128_t, ymm2h) X(uint128_t, ymm3h) \
+    X(uint128_t, ymm4h) X(uint128_t, ymm5h) X(uint128_t, ymm6h) X(uint128_t, ymm7h) X(uint128_t, ymm8h) \
+    X(uint128_t, ymm9h) X(uint128_t, ymm10h) X(uint128_t, ymm11h) X(uint128_t, ymm12h) X(uint128_t, ymm13h) \
+    X(uint128_t, ymm14h) X(uint128_t, ymm15h)
+FD_CLOBBERED_YMMH(FD_CLOBBERED)
 
 /* A stack argument of a call the analysis did not find written; `where` names its slot. */
 #define __unset(where) __undef64()
