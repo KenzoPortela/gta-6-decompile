@@ -210,7 +210,7 @@ def main():
     n = 0
     import multiprocessing as mp
     ctx = mp.get_context("fork")
-    with open(out, "w" if args.fresh else "a") as fo, ctx.Pool(args.jobs or os.cpu_count(), initializer=init, initargs=(meta, rets)) as p:
+    with open(out, "w" if args.fresh else "a") as fo, ctx.Pool(pipeline.jobs(args.jobs), initializer=init, initargs=(meta, rets)) as p:
         for res in p.imap_unordered(tu_job, jobs, chunksize=4):
             for r in res:
                 r["final"] = True

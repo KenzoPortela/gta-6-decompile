@@ -94,6 +94,7 @@ def main(since, decompiler, blocked, nxt):
     hist = table(sorted(rep["histogram"].items()), ["bucket", "functions"])
     errs = table(errors().most_common(20), ["compile error (normalized)", "functions"])
     log = "\n".join(f"- {line}" for line in changelog()) or "- none"
+    cov = o["coverage_pct"]
     text = f"""# Progress
 
 ```
@@ -103,6 +104,24 @@ def main(since, decompiler, blocked, nxt):
 Target: `executable/game_scarlett_master.exe`, built with clang 19.1.7 (RSG-LLVM 0.0.105, GDK April 2026 Update 5) and lld.
 Toolchain here: upstream LLVM 19.1.7, `clang --target=x86_64-pc-windows-msvc -std=gnu17 -Os -march=znver2 -ffunction-sections`.
 Scores: normalized instruction similarity with relocations masked (`tools/fdc/diff.py`); `tools/report` prints them per function.
+
+## Goal checklist
+
+| Requirement | Status |
+|---|---|
+| `executable/` and `*.exe` ignored, binary never committed | done |
+| fast-decomp vendored as a subtree, built, run on the whole exe | done |
+| Original compiler and flags identified, candidates compared | done: clang 19.1.7 (RSG-LLVM 0.0.105) from `.xbld`; GDK April 2026 Update 5 props confirm `-march=znver2` and `/fp:fast`; upstream LLVM 19.1.7 chosen; `-Os` beat `-O2`, `-ffast-math` scored lower, `-fno-inline-functions` scored higher for whole files |
+| Per-function diff tool and `tools/report` | done |
+| Source traces mined into `tools/symbols/` with confirmed/inferred marks | done; more to mine (Xbox services object names, PDB paths) |
+| Original folder structure and file names | partial: {orig} files at recovered paths, {unsorted} in `unsorted/` |
+| Translation units recovered from `.text` layout | partial: runs joined by calls, shared data and the `.CRT$XCU` initializer table; still over-split |
+| Original names and naming conventions | partial: RTTI, import and library names used; placeholder names do not follow the original conventions yet |
+| C vs C++, classes, templates, header layout | not done: every file is C so far; C++ output for class code is next after coverage |
+| Every function compiles | {cov:.2f}% |
+| Every function below 100% tuned, leftovers logged as toolchain-caused | not started |
+| Work order: leaves, then library code, then outward through the call graph | tuning loop will follow this order |
+| Recurring decompiler errors fixed with regression tests in separate commits | ongoing, see changelog |
 
 ## Sections
 

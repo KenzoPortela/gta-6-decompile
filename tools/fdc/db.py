@@ -86,7 +86,7 @@ def main():
     os.makedirs(DBDIR, exist_ok=True)
     rows = read_index()
     files = [r["file"] for r in rows]
-    with Pool(os.cpu_count()) as pool:
+    with Pool(min(8, os.cpu_count())) as pool:
         funcs = pool.map(load_one, files, chunksize=512)
     out = {}
     bad = 0

@@ -329,9 +329,13 @@ def job(args):
     return r
 
 
+def jobs(n=None):
+    return max(1, min(n or 8, (os.cpu_count() or 4) - 2))
+
+
 def pool(n=None):
     ctx = mp.get_context("fork")
-    return ctx.Pool(n or os.cpu_count(), initializer=_init_worker)
+    return ctx.Pool(jobs(n), initializer=_init_worker)
 
 
 if __name__ == "__main__":
