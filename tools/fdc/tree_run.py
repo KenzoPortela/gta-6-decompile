@@ -20,6 +20,8 @@ RESULT_RE = re.compile(r"returning '([^']+)'(?: \(aka '[^']+'\))? from a functio
 SCALAR_RE = re.compile(r"^(?:u?int(?:8|16|32|64)_t|uint128_t|float|double|v256_t|struct \w+ \*|void \*|u?int(?:8|16|32|64)_t \*)$")
 ARGS_RE = re.compile(r"too (?:many|few) arguments to function call")
 
+MEMBER_DEF_RE = re.compile(r"\b([A-Za-z_]\w*)::([A-Za-z_]\w*)\s*\(")
+
 _w = {}
 
 
@@ -37,8 +39,12 @@ def def_lines(lines, names):
         if not line or line[0] in " \t#}{":
             continue
         m = re.search(r"\b([A-Za-z_]\w*)\s*\(", line)
-        if m and m.group(1) in want and not line.rstrip().endswith(";") and m.group(1) not in starts:
-            starts[m.group(1)] = i
+        key = m.group(1) if m else None
+        mm = MEMBER_DEF_RE.search(line)
+        if mm:
+            key = mm.group(1) + "__" + mm.group(2) if mm.group(1) + "__" + mm.group(2) in want else mm.group(2)
+        if key and key in want and not line.rstrip().endswith(";") and key not in starts:
+            starts[key] = i
     spans = {}
     order = sorted(starts.items(), key=lambda kv: kv[1])
     for k, (name, s) in enumerate(order):
@@ -47,12 +53,18 @@ def def_lines(lines, names):
     return spans
 
 
-def compile_text(text, tmp, tag, flags):
-    cpath = os.path.join(tmp, tag + ".c")
+def lang_flags(cpp):
+    if not cpp:
+        return pipeline.BASE_FLAGS + ["-x", "c"]
+    return [f for f in pipeline.BASE_FLAGS if not f.startswith("-std=") and "implicit-int" not in f and "implicit-function" not in f] + ["-std=gnu++17", "-x", "c++"]
+
+
+def compile_text(text, tmp, tag, flags, cpp=False):
+    cpath = os.path.join(tmp, tag + (".cpp" if cpp else ".c"))
     opath = os.path.join(tmp, tag + ".obj")
     with open(cpath, "w") as f:
         f.write(text)
-    p = subprocess.run([pipeline.CLANG] + pipeline.BASE_FLAGS + flags + ["-x", "c", "-I", os.path.join(SRC, "include"), "-I", SRC,
+    p = subprocess.run([pipeline.CLANG] + lang_flags(cpp) + flags + ["-I", os.path.join(SRC, "include"), "-I", SRC,
                         cpath, "-o", opath], capture_output=True, text=True)
     os.unlink(cpath)
     if p.returncode != 0:
@@ -85,20 +97,20 @@ def tu_job(args):
                 s, e = spans[name]
                 for i in range(s, e):
                     cur[i] = ""
-        data, err = compile_text("\n".join(cur), tmp, tag, flags)
+        data, err = compile_text("\n".join(cur), tmp, tag, flags, path.endswith(".cpp"))
         if data is not None:
             break
         new = False
         header_err = None
         for m in ERR_RE.finditer(err):
             fpath, ln, msg = m.group(1), int(m.group(2)) - 1, m.group(3)
-            if not fpath.endswith(tag + ".c"):
+            if not fpath.endswith((tag + ".c", tag + ".cpp")):
                 header_err = header_err or f"{os.path.relpath(fpath, SRC) if fpath.startswith(SRC) else fpath}: {msg}"
                 continue
             owner = next((name for name, (s, e) in spans.items() if s <= ln < e), None)
             if owner is None or owner in failed:
                 continue
-            if fix_line(lines, ln, msg, err_snippet(err, m, None), _w["rets"]):
+            if fix_line(lines, ln, msg, err_snippet(err, m, None), _w["rets"], path.endswith(".cpp")):
                 changed = True
                 new = True
                 continue
@@ -133,7 +145,7 @@ def tu_job(args):
     return out
 
 
-def fix_line(lines, ln, msg, snippet, rets):
+def fix_line(lines, ln, msg, snippet, rets, cpp=False):
     line = lines[ln]
     names = []
     ret = None
@@ -152,7 +164,7 @@ def fix_line(lines, ln, msg, snippet, rets):
         r = ret or rets.get(name) or "uint64_t"
         if r == "void" and ret is None:
             r = "void"
-        new = re.sub(r"(?<![\w.>&])" + re.escape(name) + r"\s*\(", f"(({r} (*)()){name})(", line)
+        new = re.sub(r"(?<![\w.>&])" + re.escape(name) + r"\s*\(", f"(({r} (*)(FD_ANYARGS)){name})(", line)
         if new != line:
             line = new
             done = True

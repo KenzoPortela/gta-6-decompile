@@ -135,6 +135,10 @@ def compiled_resolver(res, obj):
         if name.startswith(("__real@", "__xmm@", "__ymm@")):
             return "C:" + name.split("@", 1)[1].lower()
         a = res.name2addr.get(name)
+        if a is None and name.startswith("?"):
+            mm = coff.MEMBER_RE.match(name)
+            if mm:
+                a = res.name2addr.get(mm.group(2) + "__" + mm.group(1), res.name2addr.get(mm.group(1)))
         if a is None:
             m = HEX_NAME_RE.match(name)
             if m:

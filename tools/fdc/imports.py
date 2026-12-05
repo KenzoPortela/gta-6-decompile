@@ -131,7 +131,7 @@ def main():
             missing.append(n)
     with open(os.path.join(os.path.dirname(OUT), "globals.pkl"), "rb") as f:
         known = pickle.load(f)
-    undeclared = [f"uint64_t {n}();" for n in missing if re.fullmatch(r"[A-Za-z_]\w*", n)]
+    undeclared = [f"uint64_t {n}(FD_ANYARGS);" for n in missing if re.fullmatch(r"[A-Za-z_]\w*", n)]
     slot_decls = [f"extern uint64_t g_{a:x};" for a in sorted(set(slots)) if f"g_{a:x}" not in known]
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:

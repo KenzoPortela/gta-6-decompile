@@ -1,8 +1,17 @@
+import re
 import struct
 
 REL_NAMES = {0x1: "ADDR64", 0x2: "ADDR32", 0x3: "ADDR32NB", 0x4: "REL32", 0x5: "REL32_1",
              0x6: "REL32_2", 0x7: "REL32_3", 0x8: "REL32_4", 0x9: "REL32_5", 0xA: "SECTION",
              0xB: "SECREL"}
+
+
+MEMBER_RE = re.compile(r"^\?([A-Za-z_]\w*)@([A-Za-z_]\w*)@@")
+
+
+def member_key(sym, name):
+    m = MEMBER_RE.match(sym)
+    return bool(m) and (name == m.group(2) + "__" + m.group(1) or name == m.group(1))
 
 
 class Coff:
@@ -51,6 +60,8 @@ class Coff:
         cands = [s for s in self.symbols if s and s["name"] == name and s["sec"] > 0 and (s["type"] >> 4) == 2]
         if not cands:
             cands = [s for s in self.symbols if s and s["name"] == name and s["sec"] > 0]
+        if not cands:
+            cands = [s for s in self.symbols if s and s["sec"] > 0 and s["name"].startswith("?") and member_key(s["name"], name)]
         if not cands:
             return None
         sym = cands[0]

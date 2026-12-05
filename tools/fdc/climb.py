@@ -78,7 +78,7 @@ def apply(body, mv):
 
 
 def score_text(prefix, body, addr, name, size, flags, tag):
-    data, err = tree_run.compile_text(prefix + "\n".join(body) + "\n", _w["tmp"], tag, flags)
+    data, err = tree_run.compile_text(prefix + "\n".join(body) + "\n", _w["tmp"], tag, flags, _w.get("cpp", False))
     if data is None:
         return None, None
     obj = coff.Coff(data)
@@ -95,7 +95,9 @@ def make_pch(prefix, flags, tag):
     pch = os.path.join(_w["tmp"], tag + ".pch")
     with open(h, "w") as f:
         f.write(prefix)
-    p = subprocess.run([pipeline.CLANG] + pipeline.BASE_FLAGS + flags + ["-x", "c-header", "-I", os.path.join(SRC, "include"), "-I", SRC,
+    cpp = _w.get("cpp", False)
+    lang = [f for f in tree_run.lang_flags(cpp) if f not in ("-x", "c", "c++")] + ["-x", "c++-header" if cpp else "c-header"]
+    p = subprocess.run([pipeline.CLANG] + lang + flags + ["-I", os.path.join(SRC, "include"), "-I", SRC,
                         h, "-o", pch], capture_output=True, text=True)
     if p.returncode != 0:
         os.unlink(h)
@@ -131,6 +133,7 @@ def touched(mv):
 def tu_job(args):
     path, todo, flags = args
     meta = _w["meta"]
+    _w["cpp"] = path.endswith(".cpp")
     with open(os.path.join(SRC, path)) as f:
         text = f.read()
     lines = text.split("\n")

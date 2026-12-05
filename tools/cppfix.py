@@ -1,0 +1,173 @@
+import os
+import re
+import sys
+import subprocess
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "fdc"))
+import pipeline
+
+ROOT = pipeline.ROOT
+LINE_RE = re.compile(r"^(?P<file>[^:\n]+):(?P<line>\d+):(?P<col>\d+):(?P<ranges>(?:\{\d+:\d+-\d+:\d+\})*):? (?P<kind>error|note): (?P<msg>.*)$", re.M)
+RANGE_RE = re.compile(r"\{(\d+):(\d+)-(\d+):(\d+)\}")
+WRAP = [
+    re.compile(r"cannot initialize (?:a variable|return object|a parameter) of type '([^']+)'"),
+    re.compile(r"^assigning to '([^']+)'(?: \(aka '[^']+'\))? from incompatible type"),
+    re.compile(r"incompatible pointer types (?:assigning to|initializing|returning '[^']+'(?: \(aka '[^']+'\))? from a function with result type|passing '[^']+'(?: \(aka '[^']+'\))? to parameter of type) '([^']+)'"),
+    re.compile(r"incompatible (?:integer to pointer|pointer to integer) conversion (?:assigning to|initializing|returning '[^']+'(?: \(aka '[^']+'\))? from a function with result type|passing '[^']+'(?: \(aka '[^']+'\))? to parameter of type) '([^']+)'"),
+]
+ARG_RE = re.compile(r"no known conversion from '[^']+'(?: \(aka '[^']+'\))? to '([^']+)'(?: \(aka '[^']+'\))? for (\d+)(?:st|nd|rd|th) argument|cannot convert argument of incomplete type '[^']+'(?: \(aka '[^']+'\))? to '([^']+)'(?: \(aka '[^']+'\))? for (\d+)(?:st|nd|rd|th) argument")
+
+
+def flags():
+    return [f for f in pipeline.BASE_FLAGS if not f.startswith("-std=") and "implicit" not in f and f != "-c"] + \
+        ["-std=gnu++17", "-x", "c++", "-fsyntax-only", "-ferror-limit=0", "-fno-caret-diagnostics",
+         "-fdiagnostics-print-source-range-info"] + pipeline.DEFAULT_OPT
+
+
+def split_args(text, start):
+    depth = 0
+    i = start
+    out = []
+    cur = start
+    while i < len(text):
+        c = text[i]
+        if c in "\"'":
+            q = c
+            i += 1
+            while i < len(text) and text[i] != q:
+                i += 2 if text[i] == "\\" else 1
+        elif c in "([{":
+            depth += 1
+        elif c in ")]}":
+            if depth == 0:
+                out.append((cur, i))
+                return out
+            depth -= 1
+        elif c == "," and depth == 0:
+            out.append((cur, i))
+            cur = i + 1
+        i += 1
+    return None
+
+
+def offsets(lines):
+    out = [0]
+    for line in lines:
+        out.append(out[-1] + len(line) + 1)
+    return out
+
+
+def repair(path, src_root, rounds=12):
+    with open(path) as f:
+        text = f.read()
+    inc = ["-I", os.path.join(src_root, "include"), "-I", src_root]
+    for rnd in range(rounds):
+        p = subprocess.run([pipeline.CLANG] + flags() + inc + [path], capture_output=True, text=True)
+        if p.returncode == 0:
+            return True, rnd
+        lines = text.split("\n")
+        offs = offsets(lines)
+        edits = []
+        undeclared = set()
+        diags = list(LINE_RE.finditer(p.stderr))
+        for k, d in enumerate(diags):
+            if d.group("kind") != "error":
+                continue
+            if not (os.path.exists(d.group("file")) and os.path.samefile(d.group("file"), path)):
+                continue
+            msg = d.group("msg")
+            ranges = [tuple(int(x) for x in r) for r in RANGE_RE.findall(d.group("ranges"))]
+            to = None
+            for w in WRAP:
+                m = w.search(msg)
+                if m:
+                    to = m.group(1)
+                    break
+            if to and ranges:
+                l1, c1, l2, c2 = ranges[-1]
+                edits.append((offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1, f"(({to})(", "))"))
+                continue
+            if msg.startswith("arithmetic on a pointer to void") and ranges:
+                l1, c1, l2, c2 = ranges[0]
+                edits.append((offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1, "((char *)(", "))"))
+                continue
+            if msg.startswith("comparison between pointer and integer") and len(ranges) == 2:
+                tm = re.findall(r"'([^']+)'", msg)
+                side = 0 if tm and "*" in tm[0] else 1
+                l1, c1, l2, c2 = ranges[side]
+                edits.append((offs[l1 - 1] + c1 - 1, offs[l2 - 1] + c2 - 1, "((uint64_t)(", "))"))
+                continue
+            if msg.startswith(("no matching function for call to", "no matching member function for call to")):
+                for note in diags[k + 1:]:
+                    if note.group("kind") != "note":
+                        break
+                    m = ARG_RE.search(note.group("msg"))
+                    if not m and re.search(r"requires \d+ arguments?, but \d+ (?:was|were) provided|requires (?:at least|at most|single argument)", note.group("msg")):
+                        at = offs[int(d.group("line")) - 1] + int(d.group("col")) - 1
+                        nm = re.match(r"[A-Za-z_]\w*", text[at:])
+                        if not nm or text[at - 1: at] in (">", "."):
+                            break
+                        name = nm.group()
+                        ret = "uint64_t"
+                        try:
+                            with open(note.group("file")) as hf:
+                                decl = hf.read().split("\n")[int(note.group("line")) - 1]
+                            head = decl.split(name + "(", 1)[0].strip()
+                            if head:
+                                ret = head
+                        except (OSError, IndexError):
+                            pass
+                        edits.append((at, at + len(name), f"(({ret} (*)(FD_ANYARGS))", ")"))
+                        break
+                    if not m:
+                        continue
+                    to = m.group(1) or m.group(3)
+                    idx = int(m.group(2) or m.group(4)) - 1
+                    at = offs[int(d.group("line")) - 1] + int(d.group("col")) - 1
+                    paren = text.find("(", at)
+                    args = split_args(text, paren + 1) if paren >= 0 else None
+                    if args and idx < len(args):
+                        a, b = args[idx]
+                        while a < b and text[a] == " ":
+                            a += 1
+                        edits.append((a, b, f"(({to})(", "))"))
+                    break
+                continue
+            m = re.match(r"use of undeclared identifier '([A-Za-z_]\w*)'", msg)
+            if m:
+                undeclared.add(m.group(1))
+        if not edits and not undeclared:
+            return False, rnd
+        seen = set()
+        inserts = []
+        for a, b, pre, post in edits:
+            if (a, b) in seen:
+                continue
+            seen.add((a, b))
+            inserts.append((b, 0, post))
+            inserts.append((a, 1, pre))
+        inserts.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        for pos, _, s in inserts:
+            text = text[:pos] + s + text[pos:]
+        if undeclared:
+            last = text.rfind("#include")
+            cut = text.find("\n", last) + 1 if last >= 0 else 0
+            text = text[:cut] + "".join(f"uint64_t {n}(FD_ANYARGS);\n" for n in sorted(undeclared)) + text[cut:]
+        with open(path, "w") as f:
+            f.write(text)
+    return False, rounds
+
+
+def main():
+    root = os.path.abspath(sys.argv[1])
+    paths = sys.argv[2:]
+    ok = 0
+    for rel in paths:
+        good, rnd = repair(os.path.join(root, rel), root)
+        ok += good
+        print(f"{rel} {'ok' if good else 'fail'} rounds {rnd}", flush=True)
+    print(f"{ok}/{len(paths)} compile", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
