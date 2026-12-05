@@ -37,3 +37,13 @@ plain:
         call    release
         add     rsp, 0x28
         ret
+
+        .globl  scratch
+        .p2align 4, 0xcc
+scratch:
+        sub     rsp, 0x28
+        mov     edx, 0x77
+        mov     dword ptr [rcx + 0x10], edx
+        call    release
+        add     rsp, 0x28
+        ret

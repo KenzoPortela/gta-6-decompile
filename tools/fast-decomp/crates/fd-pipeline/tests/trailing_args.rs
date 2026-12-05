@@ -28,3 +28,10 @@ fn trailing_args_pass_what_the_call_sets_after_the_callee_list() {
     let plain = text(&session, &sink, "plain");
     assert!(plain.contains("(a1)"), "{plain}");
 }
+
+#[test]
+fn trailing_args_leave_out_a_register_the_code_used_for_a_store() {
+    let (session, sink) = run(true);
+    let scratch = text(&session, &sink, "scratch");
+    assert!(scratch.contains("(a1);") && !scratch.contains("(a1, 119)"), "{scratch}");
+}

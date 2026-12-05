@@ -556,6 +556,22 @@ fn entry_copy(func: &Function, value: Inst) -> Option<RegId> {
 /// the IR places a constant at its first use, not where the register got it), or a value made
 /// for the call alone ([`set_for_call`]).
 #[allow(clippy::too_many_arguments)]
+fn used_before(func: &Function, call: Inst, value: Inst) -> bool {
+    let Some(block) = func.inst_block(call) else { return false };
+    let constant = func.const_u64(value);
+    for inst in func.block_insts(block) {
+        if inst == call {
+            return false;
+        }
+        if !matches!(func.op(inst), Op::Call | Op::Unknown)
+            && func.args(inst).iter().any(|&a| a == value || constant.is_some() && func.const_u64(a) == constant)
+        {
+            return true;
+        }
+    }
+    false
+}
+
 fn caller_sets(
     func: &Function,
     cfg: &Cfg,
@@ -837,6 +853,7 @@ fn call_args(
                     let Some(v) = snapshot_value(func, inst, reg) else { break };
                     if is_clobber_of(func, v, reg)
                         || !caller_sets(func, cfg, inst, v, reg, untouched, &s.use_count, &mut s.walk)
+                        || used_before(func, inst, v)
                     {
                         break;
                     }
