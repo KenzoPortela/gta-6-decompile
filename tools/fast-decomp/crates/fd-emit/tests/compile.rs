@@ -1131,3 +1131,24 @@ fn wide_concatenations_of_quadwords_are_declared() {
         .unwrap();
     assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
 }
+
+#[test]
+fn the_prelude_compiles_as_cpp_with_unprototyped_calls() {
+    let clang = std::env::var("FD_CLANG").unwrap_or_else(|_| "clang".to_string());
+    let probe = Command::new(&clang).args(["--target=x86_64-pc-windows-msvc", "--version"]).output();
+    if !probe.is_ok_and(|o| o.status.success()) {
+        println!("no clang for x86-64: skipping");
+        return;
+    }
+    let dir = scratch_dir("prelude_cpp");
+    let source = "#include \"fd_prelude.h\"\n\
+        uint64_t later(FD_ANYARGS);\n\
+        uint64_t f(void *p, uint64_t a) {\n    return VCALL(p, 3)(p, a) + ((uint64_t (*)(FD_ANYARGS))later)(a, 2) + later(p);\n}\n";
+    std::fs::write(dir.join("p.cpp"), source).unwrap();
+    let out = Command::new(&clang)
+        .current_dir(&dir)
+        .args(["--target=x86_64-pc-windows-msvc", "-march=znver2", "-Os", "-std=gnu++17", "-x", "c++", "-c", "-o", "p.obj", "p.cpp"])
+        .output()
+        .unwrap();
+    assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
+}

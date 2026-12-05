@@ -34,7 +34,12 @@ typedef uint64_t v512_u __attribute__((vector_size(64), aligned(1)));
 #define fd_fs_base() (*(uint64_t __seg_fs *)0x0)
 #define v256(l3, l2, l1, l0) ((v256_t){ (l0), (l1), (l2), (l3) })
 #define v512(l7, l6, l5, l4, l3, l2, l1, l0) ((v512_t){ (l0), (l1), (l2), (l3), (l4), (l5), (l6), (l7) })
-typedef uint64_t (*fn_t)();
+#ifdef __cplusplus
+#define FD_ANYARGS ...
+#else
+#define FD_ANYARGS
+#endif
+typedef uint64_t (*fn_t)(FD_ANYARGS);
 /* A virtual call through slot k of the vtable of the object at p (its vtable pointer is the
    8 bytes at p), when the object's class is not known; VTCALL takes the vtable pointer itself.
    With a known class the text calls through the class layout instead: p->vt->vf35(p, ..). */
