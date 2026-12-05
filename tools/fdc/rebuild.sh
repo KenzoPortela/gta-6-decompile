@@ -2,7 +2,7 @@
 set -e
 cd "$(dirname "$0")/../.."
 PY=.venv/bin/python
-tools/fast-decomp/target/release/fast-decomp export executable/game_scarlett_master.exe --out build/export
+tools/fast-decomp/target/release/fast-decomp export executable/game_scarlett_master.exe --out build/export --jobs 6
 mkdir -p build/db
 $PY tools/fdc/db.py
 $PY tools/fdc/types_index.py
