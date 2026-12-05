@@ -1,12 +1,12 @@
 # Progress
 
 ```
-Covered: 413932/441667 functions (93.72%), exact: 131508, avg similarity: 64.35%
-Source tree: 0 files in original paths, 0 in unsorted/, 782 names confirmed
-Since last: committed native SIMD helpers, aligned loads and stores, scalar shuffle fix, report, symbol and TU tools; baseline full run finished
-Decompiler: native vector helpers, aligned vector types, keep whole-vector shuffles of scalars
+Covered: 427640/441667 functions (96.82%), exact: 135116, avg similarity: 68.15%
+Source tree: 2 files in original paths, 209892 in unsorted/, 782 names confirmed
+Since last: re-exported with the native SIMD, alignment and shuffle fixes and reran every function; fixed paired win64 returns, missing ymm names and class fields at offset 0; wrote the source tree generator and tree scorer, README and logo; added the April 2026 Update 5 GDK findings
+Decompiler: win64 single result register, ymm clobber names, offset 0 class field union
 Blocked: nothing
-Next: re-export with the new decompiler and rerun everything, then fix the top compile errors
+Next: re-export with today's fixes, generate src/, score the tree, commit it
 ```
 
 Target: `executable/game_scarlett_master.exe`, built with clang 19.1.7 (RSG-LLVM 0.0.105, GDK April 2026 Update 5) and lld.
@@ -17,60 +17,60 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 
 |  | functions | compiling | coverage | exact | avg similarity | avg (compiling) |
 |---|---|---|---|---|---|---|
-| .text | 441667 | 413932 | 93.72% | 131508 | 64.35% | 68.66% |
+| .text | 441667 | 427640 | 96.82% | 135116 | 68.15% | 70.38% |
 
 ## Subsystems
 
 |  | functions | compiling | coverage | exact | avg similarity | avg (compiling) |
 |---|---|---|---|---|---|---|
-| game | 342727 | 322307 | 94.04% | 91747 | 62.27% | 66.21% |
-| game-virtual | 98346 | 91320 | 92.86% | 39711 | 71.87% | 77.40% |
-| crt | 265 | 24 | 9.06% | 0 | 2.94% | 32.51% |
-| std | 176 | 128 | 72.73% | 24 | 38.37% | 52.75% |
+| game | 342727 | 333000 | 97.16% | 93905 | 66.16% | 68.09% |
+| game-virtual | 98346 | 94334 | 95.92% | 41161 | 75.35% | 78.55% |
+| crt | 265 | 25 | 9.43% | 0 | 2.99% | 31.69% |
+| std | 176 | 128 | 72.73% | 24 | 38.44% | 52.86% |
 | xbox-services | 153 | 153 | 100.00% | 26 | 38.18% | 38.18% |
 
 ## Score distribution
 
 | bucket | functions |
 |---|---|
-|   0-9% | 24638 |
-|  10-19% | 14767 |
-|  20-29% | 25968 |
-|  30-39% | 23785 |
-|  40-49% | 28617 |
-|  50-59% | 29455 |
-|  60-69% | 39187 |
-|  70-79% | 32271 |
-|  80-89% | 36688 |
-|  90-99% | 26784 |
-| 100-109% | 264 |
-| exact | 131508 |
-| not compiling | 27735 |
+|   0-9% | 5580 |
+|  10-19% | 15689 |
+|  20-29% | 31152 |
+|  30-39% | 29278 |
+|  40-49% | 34117 |
+|  50-59% | 34296 |
+|  60-69% | 42374 |
+|  70-79% | 34533 |
+|  80-89% | 38199 |
+|  90-99% | 27033 |
+| 100-109% | 273 |
+| exact | 135116 |
+| not compiling | 14027 |
 
 ## Not compiling yet
 
 | compile error (normalized) | functions |
 |---|---|
-| assigning to 'X' from incompatible type 'X' | 14812 |
-| no member named 'X' in 'X' | 7416 |
-| operand of type 'X' where arithmetic or pointer type is required | 2895 |
-| assigning to 'X' (aka 'X') from incompatible type 'X' | 1180 |
-| returning 'X' from a function with incompatible result type 'X' (aka 'X') | 325 |
-| invalid operands to binary expression ('X' and 'X' (aka 'X')) | 205 |
-| use of undeclared identifier 'X' | 189 |
-| no member named 'X' in 'X'; did you mean 'X'? | 124 |
-| invalid operands to binary expression ('X' (aka 'X') and 'X') | 82 |
-| too many arguments to function call, expected 3, have 4 | 36 |
+| no member named 'X' in 'X' | 7663 |
+| operand of type 'X' where arithmetic or pointer type is required | 3061 |
+| assigning to 'X' (aka 'X') from incompatible type 'X' | 1240 |
+| use of undeclared identifier 'X'; did you mean 'X'? | 731 |
+| returning 'X' from a function with incompatible result type 'X' (aka 'X') | 326 |
+| invalid operands to binary expression ('X' and 'X' (aka 'X')) | 207 |
+| no member named 'X' in 'X'; did you mean 'X'? | 126 |
+| use of undeclared identifier 'X' | 96 |
+| invalid operands to binary expression ('X' (aka 'X') and 'X') | 84 |
+| too many arguments to function call, expected 3, have 4 | 48 |
 | too many arguments to function call, expected 2, have 3 | 30 |
-| use of undeclared identifier 'X'; did you mean 'X'? | 24 |
-| invalid operands to binary expression ('X' and 'X') | 21 |
-| called object type 'X' (aka 'X') is not a function or function pointer | 20 |
+| invalid operands to binary expression ('X' and 'X') | 23 |
 | too many arguments to function call, expected 1, have 2 | 19 |
 | initializing 'X' (aka 'X') with an expression of incompatible type 'X' | 15 |
 | returning 'X' from a function with incompatible result type 'X' | 13 |
-| too many arguments to function call, expected single argument 'X', have 2 arguments | 10 |
-| too many arguments to function call, expected 4, have 5 | 6 |
-| called object type 'X' is not a function or function pointer | 4 |
+| assigning to 'X' (vector of 4 'X' values) from incompatible type 'X' | 13 |
+| too many arguments to function call, expected single argument 'X', have 2 arguments | 9 |
+| too many arguments to function call, expected 4, have 5 | 5 |
+| passing 'X' (aka 'X') to parameter of incompatible type 'X' | 3 |
+| too many arguments to function call, expected 3, have 5 | 3 |
 
 ## Decompiler changelog
 
@@ -83,6 +83,9 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 - 7760c2d 2026-12-04 fast-decomp: define lane helpers with clang vector builtins on x86-64
 - 5c4b094 2026-12-04 fast-decomp: mark aligned vector loads and stores and print aligned types for them
 - 8784c72 2026-12-04 fast-decomp: keep shuffles of scalars that are used as whole vectors
+- d6b4f0a 2026-12-04 fast-decomp: return one register on win64 and prefer the integer one when both are computed
+- 70bc94e 2026-12-04 fast-decomp: declare the clobbered upper halves of ymm registers
+- ced6517 2026-12-04 fast-decomp: let class layouts read offset 0 as a field beside the vtable pointer
 
 ## Deferred functions
 

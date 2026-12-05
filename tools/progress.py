@@ -8,8 +8,15 @@ import collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
+RUN = os.environ.get("FD_RUN", "tree")
+
+
+def run_path():
+    return os.path.join(ROOT, "build", "results", RUN + ".jsonl")
+
+
 def report():
-    out = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "report"), "--json"], capture_output=True, text=True, check=True)
+    out = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "report"), "--json", run_path()], capture_output=True, text=True, check=True)
     return json.loads(out.stdout)
 
 
@@ -43,12 +50,9 @@ def changelog():
 def errors():
     counts = collections.Counter()
     worst = []
-    rdir = os.path.join(ROOT, "build", "results")
     best = {}
-    for p in sorted(os.listdir(rdir)):
-        if not p.endswith(".jsonl"):
-            continue
-        with open(os.path.join(rdir, p)) as f:
+    for p in [run_path()]:
+        with open(p) as f:
             for line in f:
                 try:
                     r = json.loads(line)
