@@ -73,14 +73,9 @@ _Noreturn void __fdp_trap(const char *kind);
 #define __trap(kind) __fdp_trap(kind)
 #define __unreachable() __builtin_unreachable()
 #ifdef __cplusplus
-FD_INLINE __regs_t fdp_regs1(__regs_t r) { return r; }
-template <class T> FD_INLINE __regs_t fdp_regs1(T v) { __regs_t r = {}; r.reg[0] = (uint128_t)v; return r; }
 template <class... T> FD_INLINE __regs_t fdp_regsn(T... v) { __regs_t r = {}; int i = 0; ((r.reg[i++] = (uint128_t)v), ...); return r; }
 #define __regs(...) fdp_regsn(__VA_ARGS__)
 #else
-FD_INLINE __regs_t fdp_regs_id(__regs_t r) { return r; }
-FD_INLINE __regs_t fdp_regs_of(uint128_t v) { return (__regs_t){ { v } }; }
-#define fdp_regs1(v) _Generic((v), __regs_t: fdp_regs_id, default: fdp_regs_of)(v)
 #define __regs(...) ((__regs_t){ { __VA_ARGS__ } })
 #endif
 /* A tail call returns whatever the callee returns. When the callee's prototype in scope is
@@ -89,13 +84,18 @@ FD_INLINE __regs_t fdp_regs_of(uint128_t v) { return (__regs_t){ { v } }; }
  * `__tailcall_value(T, ..)` in one returning an integer of type `T`. */
 #ifdef __cplusplus
 #define __fd_is_void(call) __is_same(__typeof__(call), void)
+#define __fd_is_regs(call) __is_same(__typeof__(call), __regs_t)
 struct fd_any { void *p; template <class T> operator T *() const { return (T *)p; } };
 #define FD_ANY(x) (fd_any{ (void *)(x) })
 #else
 #define __fd_is_void(call) __builtin_types_compatible_p(__typeof__(call), void)
+#define __fd_is_regs(call) __builtin_types_compatible_p(__typeof__(call), __regs_t)
 #endif
 #define __fd_value(call) __builtin_choose_expr(__fd_is_void(call), 0, (call))
-#define __tailcall(call) __builtin_choose_expr(__fd_is_void(call), ((call), (__regs_t){ { 0 } }), fdp_regs1(__fd_value(call)))
+#define __fd_scalar(call) __builtin_choose_expr(__fd_is_void(call) || __fd_is_regs(call), 0, (call))
+#define __tailcall(call)                                                                        \
+    __builtin_choose_expr(__fd_is_void(call), ((call), (__regs_t){ { 0 } }),                    \
+        __builtin_choose_expr(__fd_is_regs(call), (call), ((__regs_t){ { (uint128_t)__fd_scalar(call) } })))
 #define __tailcall_value(T, call) ((T)__builtin_choose_expr(__fd_is_void(call), ((call), 0), (call)))
 
 /* What a call or unknown effect left in a register it clobbers (premise P1): a value nothing
