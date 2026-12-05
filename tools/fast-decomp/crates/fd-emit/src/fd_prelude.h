@@ -1077,6 +1077,21 @@ FD_INLINE uint128_t rsqrtps(uint128_t x) { return fdp_bits128(__builtin_ia32_rsq
 FD_INLINE uint128_t rcpps(uint128_t x) { return fdp_bits128(__builtin_ia32_rcpps(fdp_ps(x))); }
 FD_INLINE uint32_t rsqrtss(uint32_t x) { return as_u32(__builtin_ia32_rsqrtss((fdp_v4sf){ as_f32(x), 0, 0, 0 })[0]); }
 FD_INLINE uint32_t rcpss(uint32_t x) { return as_u32(__builtin_ia32_rcpss((fdp_v4sf){ as_f32(x), 0, 0, 0 })[0]); }
+typedef double fdp_v2df __attribute__((vector_size(16)));
+typedef char fdp_v32qi __attribute__((vector_size(32)));
+typedef float fdp_v8sf __attribute__((vector_size(32)));
+typedef double fdp_v4df __attribute__((vector_size(32)));
+#define fdp_vec(T, x) __extension__({ __typeof__(x) x_ = (x); T v_; __builtin_memcpy(&v_, &x_, sizeof(v_)); v_; })
+#define movemask8x16(x) ((uint32_t)__builtin_ia32_pmovmskb128(fdp_vec(fdp_v16qi, (x))))
+#define movemask32x4(x) ((uint32_t)__builtin_ia32_movmskps(fdp_vec(fdp_v4sf, (x))))
+#define movemask64x2(x) ((uint32_t)__builtin_ia32_movmskpd(fdp_vec(fdp_v2df, (x))))
+#if defined(__AVX__)
+#define movemask32x8(x) ((uint32_t)__builtin_ia32_movmskps256(fdp_vec(fdp_v8sf, (x))))
+#define movemask64x4(x) ((uint32_t)__builtin_ia32_movmskpd256(fdp_vec(fdp_v4df, (x))))
+#endif
+#if defined(__AVX2__)
+#define movemask8x32(x) ((uint32_t)__builtin_ia32_pmovmskb256(fdp_vec(fdp_v32qi, (x))))
+#endif
 #if defined(__SSSE3__)
 FD_INLINE uint128_t pshufb(uint128_t a, uint128_t b) { return fdp_bits128(__builtin_ia32_pshufb128(fdp_qi(a), fdp_qi(b))); }
 #endif

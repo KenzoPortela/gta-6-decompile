@@ -992,6 +992,10 @@ fn x86_intrinsics_compile_to_their_instructions() {
             cpuid(0, 0, &x, (void *)0, &y, (void *)0);\n\
             return aesenc(pshufb(a, b), rsqrtps(a)) ^ pclmulqdq(a, b, 17) ^ rcpps(b) ^ pext(x, y)\n\
                 ^ crc32_64(y, p) ^ rsqrtss(x) ^ rcpss(y);\n\
+        }\n\
+        uint32_t masks(uint128_t a, v256_t b) {\n\
+            return movemask8x16(a) + movemask32x4(a) * 3 + movemask64x2(a) * 5 + movemask8x32(b) * 7\n\
+                + movemask32x8(b) * 9 + movemask64x4(b) * 11;\n\
         }\n";
     std::fs::write(dir.join("intr.c"), source).unwrap();
     let out = Command::new(&clang)
@@ -1002,7 +1006,8 @@ fn x86_intrinsics_compile_to_their_instructions() {
     assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
     let asm = String::from_utf8_lossy(&out.stdout);
     for insn in ["prefetchnta", "prefetcht0", "prefetchw", "pause", "mfence", "cpuid", "vaesenc", "vpshufb",
-        "vrsqrtps", "vpclmulqdq", "vrcpps", "pext", "crc32q", "vrsqrtss", "vrcpss"]
+        "vrsqrtps", "vpclmulqdq", "vrcpps", "pext", "crc32q", "vrsqrtss", "vrcpss", "vpmovmskb", "vmovmskps",
+        "vmovmskpd"]
     {
         assert!(asm.contains(insn), "{insn} missing:\n{asm}");
     }

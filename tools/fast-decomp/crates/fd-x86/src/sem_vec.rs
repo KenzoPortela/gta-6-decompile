@@ -945,7 +945,19 @@ impl Lifter<'_, '_> {
     fn move_mask(&mut self, lane_bits: u32) -> R {
         let v = self.vfull(1)?;
         self.vreg(1)?;
-        let mask = self.sign_mask(v, lane_bits);
+        let id = match (lane_bits, self.b.ty(v).bits()) {
+            (8, 128) => Some(intrinsics::MOVEMASK8X16),
+            (8, 256) => Some(intrinsics::MOVEMASK8X32),
+            (32, 128) => Some(intrinsics::MOVEMASK32X4),
+            (32, 256) => Some(intrinsics::MOVEMASK32X8),
+            (64, 128) => Some(intrinsics::MOVEMASK64X2),
+            (64, 256) => Some(intrinsics::MOVEMASK64X4),
+            _ => None,
+        };
+        let mask = match id {
+            Some(id) => self.intrinsic1(id, v),
+            None => self.sign_mask(v, lane_bits),
+        };
         let ty = Ty::bits_of(self.op_bits(0)?);
         let mask = self.zx(ty, mask);
         self.write(0, mask)

@@ -60,6 +60,13 @@ intrinsics! {
     30 PREFETCH_T1 "prefetch_t1" (I64) -> () false;
     31 PREFETCH_T2 "prefetch_t2" (I64) -> () false;
     32 PREFETCH_W "prefetch_w" (I64) -> () false;
+    // The sign bit of every lane, lane 0 in bit 0 (`pmovmskb`, `movmskps`, `movmskpd`).
+    33 MOVEMASK8X16 "movemask8x16" (I128) -> (I32) true;
+    34 MOVEMASK8X32 "movemask8x32" (I256) -> (I32) true;
+    35 MOVEMASK32X4 "movemask32x4" (I128) -> (I32) true;
+    36 MOVEMASK32X8 "movemask32x8" (I256) -> (I32) true;
+    37 MOVEMASK64X2 "movemask64x2" (I128) -> (I32) true;
+    38 MOVEMASK64X4 "movemask64x4" (I256) -> (I32) true;
 }
 
 #[cfg(test)]
@@ -74,7 +81,7 @@ mod tests {
         assert_eq!(isa.intrinsic_by_name("crc32_64"), Some(CRC32_64));
         assert_eq!(isa.intrinsic_by_name("rsqrtps"), Some(RSQRTPS));
         assert_eq!(isa.intrinsic_by_name("prefetch_nta"), Some(PREFETCH_NTA));
-        assert_eq!(INTRINSICS.len(), PREFETCH_W as usize + 1);
+        assert_eq!(INTRINSICS.len(), MOVEMASK64X4 as usize + 1);
         assert!(INTRINSICS[PDEP as usize].pure && !INTRINSICS[RDTSC as usize].pure);
     }
 }
