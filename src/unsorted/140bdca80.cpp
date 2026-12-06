@@ -13,12 +13,12 @@ void *class_1466a5920::vf12()
     uint8_t local_28[16];
 
     local_30 = 0;
-    local_38 = sub_140bdcb00(this, sub_140004870, 0, &local_30);
+    local_38 = ((uint64_t)(sub_140bdcb00(this, ((uint64_t)(sub_140004870)), 0, &local_30)));
     v1 = local_38;
     *(uint64_u *)&local_28[8] = local_30;
     *(uint64_u *)local_28 = v1;
-    sub_140bdcb10(this->f0x10_64, local_28);
+    sub_140bdcb10(((void *)(this->f0x10_64)), local_28);
     local_30 = 0;
-    local_38 = sub_140bdcb00(this, sub_140004870, 0, &local_30);
-    return (void *)sub_140bdcb40(this, &local_38);
+    local_38 = ((uint64_t)(sub_140bdcb00(this, ((uint64_t)(sub_140004870)), 0, &local_30)));
+    return (void *)sub_140bdcb40(((struct s_14016e410_0 *)(this)), &local_38);
 }

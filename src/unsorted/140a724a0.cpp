@@ -17,17 +17,17 @@ struct class_14666e750 *class_14666e750::ctor(struct s_140a724a0_1 *a2)
     uint64_t v1, v2;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)self))->ctor();
-    self->vt = (void *)&g_14666e750;
-    *(uint128_u *)((void *)self + 256) = 0;
+    self->vt = ((struct class_14666e750_vtbl *)((void *)&g_14666e750));
+    *(uint128_u *)(((char *)((void *)self)) + 256) = 0;
     self->f0x110_8 = 0;
-    sub_1407cc710((void *)self + 280);
-    sub_1452f06f0((void *)self + 288);
+    sub_1407cc710(((char *)((void *)self)) + 280);
+    sub_1452f06f0(((struct s_140003c80_0 *)(((char *)((void *)self)) + 288)));
     self->f0x130_64 = 0;
     self->f0x138_32 = 0x1ffff;
-    ((struct class_1463dbfc0 *)((struct class_1463dbfc0 *)&self->f0x140_64))->ctor(a2);
+    ((struct class_1463dbfc0 *)((struct class_1463dbfc0 *)&self->f0x140_64))->ctor(((struct class_1463ca1c0 *)(a2)));
     self->f0x140_64 = (uint64_t)&g_146672c50;
     self->f0x17c_16 = 0;
-    *(uint128_u *)((void *)self + 352) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 352) = 0;
     self->f0x170_8 = 0;
     self->f0x180_64 = 0xffffffff;
     self->f0xd0_32 = (self->f0xd0_32 & 0xfffff800) | 0x49;

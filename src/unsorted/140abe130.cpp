@@ -14,9 +14,9 @@ struct s_14002b5a0_0 *class_1465addd0::vf29(uint64_t a2, uint64_t a3, struct cla
     if (v1 != NULL) {
         a4->f0x10_32 = v1->f0x10_32;
         a4->f0x8_64 = v1->f0x8_64;
-        v2 = *(v256_u *)((void *)v1 + 44);
-        *(v256_u *)((void *)a4 + 32) = *(v256_u *)((void *)v1 + 32);
-        *(v256_u *)((void *)a4 + 44) = v2;
+        v2 = *(v256_u *)(((char *)((void *)v1)) + 44);
+        *(v256_u *)(((char *)((void *)a4)) + 32) = *(v256_u *)(((char *)((void *)v1)) + 32);
+        *(v256_u *)(((char *)((void *)a4)) + 44) = v2;
     }
     return v1;
 }

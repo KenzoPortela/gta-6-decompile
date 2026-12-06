@@ -22,7 +22,7 @@ void sub_140c3de90(struct s_140c3de90_0 *a1)
     uint32_t v6;
 
     sub_144fab4b0(0x100000);
-    v1 = sub_144dd79e0(0);
+    v1 = ((uint64_t (*)(FD_ANYARGS))sub_144dd79e0)(0);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         v2 = (void *)*(uint64_t __seg_gs *)0x58;

@@ -256,7 +256,7 @@ uint64_t sub_140b7ea40(struct s_140b7ea40_0 *a1, struct s_140b7f2a0_3 *a2)
     sub_1454817c0(a1, (void *)a2 + 2048);
     sub_1454817c0(a1, (void *)a2 + 2304);
     sub_1454817c0(a1, (void *)a2 + 2560);
-    return sub_1454817c0(a1, (void *)a2 + 2816);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1454817c0)(a1, (void *)a2 + 2816);
 }
 
 void sub_140b7eda0(struct s_140b7eda0_0 *a1)

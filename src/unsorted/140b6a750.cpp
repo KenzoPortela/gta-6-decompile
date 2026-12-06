@@ -34,7 +34,7 @@ uint64_t class_1465c83c0::vf4()
     uint64_t local_40;
     uint128_t local_38;
 
-    v1 = (struct s_140b6a750_32 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_140b6a750_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
@@ -52,11 +52,11 @@ uint64_t class_1465c83c0::vf4()
             } else {
                 this->f0x41_8 = (uint8_t)sub_140bd27a0(v1, v2, 0x68b4aca6);
                 this->f0x44_32 = *(uint32_u *)&g_14abbef40 + 0x3a98;
-                sub_140b60ab0(local_68);
+                sub_140b60ab0(((struct s_140070be0_0 *)(local_68)));
                 local_38 = *(uint128_t *)local_68;
                 sub_145335670(&local_38, &local_40);
                 this->f0x30_64 = local_40;
-                sub_140b6a890(this->f0x8_64, local_68, this->f0x38_32);
+                sub_140b6a890(((struct s_140b6a750_33 *)(this->f0x8_64)), ((struct s_140b6a890_1 *)(local_68)), this->f0x38_32);
                 v5 = *(uint64_u *)local_68;
                 this->f0x51_64 = *(uint64_u *)&local_68[5];
                 this->f0x4c_64 = v5;
@@ -64,8 +64,8 @@ uint64_t class_1465c83c0::vf4()
                 sub_140b6a8d0(this, local_68, v1, v2);
                 this->f0x60_32 = *(uint32_u *)local_68;
                 local_48 = 0;
-                local_50 = sub_140bdcb00(this, sub_140560450, 0, &local_48);
-                v1 = (struct s_140b6a750_32 *)sub_140bdcb40(this, &local_50);
+                local_50 = ((uint64_t)(sub_140bdcb00(this, ((uint64_t)(sub_140560450)), 0, &local_48)));
+                v1 = (struct s_140b6a750_32 *)sub_140bdcb40(((struct s_14016e410_0 *)(this)), &local_50);
             }
         }
     }
@@ -114,7 +114,7 @@ void sub_140b6a8d0(struct class_1465c83c0 *a1, void *a2, struct s_140b6a8d0_2 *a
     v6 = (struct s_140b6a8d0_34 *)sub_14092e560(a4, a3);
     v7 = (uint32_t)((uint8_t)v4 ^ 1) << 9;
     v8 = ((uint32_t)(uint8_t)v4 << 8) + (uint64_t)((uint32_t)(((uint32_t)((uint8_t)v2 ^ 1) << 4) + ((uint64_t)(uint8_t)v3 << 3) + ((uint64_t)((uint8_t)v3 ^ 1) << 2)) | v7) + 16;
-    v9 = sub_140b6ab40(a3, (uint8_t)v7)   == 0;
+    v9 = ((uint64_t (*)(FD_ANYARGS))sub_140b6ab40)(a3, (uint8_t)v7)   == 0;
     v10 = (uint32_t)(sub_140b6aa90(a3) == 0) << 1;
     if (v6 == NULL) {
         v11 = 0;

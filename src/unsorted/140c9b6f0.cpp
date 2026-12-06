@@ -17,7 +17,7 @@ int32_t class_14631d310::vf16(void *a2)
 
     *(uint32_u *)a2 = 0;
     if ((int32_t)this->f0x54_32 >= 5) {
-        v1 = (struct s_14036a3b0_0 *)sub_14546afb0(this->f0x260_64);
+        v1 = (struct s_14036a3b0_0 *)sub_14546afb0(((struct s_1403222f0_0 *)(this->f0x260_64)));
         if (v1 != NULL) {
             v2 = sub_14036a3b0(v1, &local_14, &local_18);
             if ((uint8_t)v2 == 0) {

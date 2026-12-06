@@ -13,7 +13,7 @@ struct class_1461fe0d0 *class_1461fe0d0::vf5(uint32_t a2)
     uint64_t v4, v8, v10;
     bool v11;
 
-    this->vt = (void *)&g_1461fe0d0;
+    this->vt = ((struct class_1461fe0d0_vtbl *)((void *)&g_1461fe0d0));
     v1 = (void *)this->f0x28_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
@@ -21,7 +21,7 @@ struct class_1461fe0d0 *class_1461fe0d0::vf5(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_14764b3e8;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14764b3e8));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = v2->f0x20_64;
     v5 = ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0x7f000000) | v3) + 0x1000000;

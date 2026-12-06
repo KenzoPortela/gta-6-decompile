@@ -255,7 +255,7 @@ void sub_140b8a1c0(struct s_140b8a1c0_0 *a1, uint8_t a2)
         }
         v24 = *(uint32_u *)&g_149f13f40;
         *(uint32_u *)local_88 = v23;
-        sub_1450de3c0((void *)a1 + 148, v23, v24,   &v25);
+        ((int8_t (*)(FD_ANYARGS))sub_1450de3c0)((void *)a1 + 148, v23, v24,   &v25);
         a1->f0xa8_32 = v25;
         if ((uint8_t)v21 != 0) {
             v26 = (uint32_t)a2 + 5;

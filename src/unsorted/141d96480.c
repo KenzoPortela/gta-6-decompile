@@ -31,7 +31,7 @@ void sub_141d96480(struct s_141d96480_0 *a1, struct s_1450caf90_0 *a2)
     v5 = a1->f0x96c_32;
     if (v5 == a1->f0x968_32) {
         v6 = v5 >> 1;
-        sub_145b83a90((void *)a1 + 2408, (v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
+        ((void (*)(FD_ANYARGS))sub_145b83a90)((void *)a1 + 2408, (v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
         v7 = a1->f0x96c_32;
     } else {
         v7 = v5;

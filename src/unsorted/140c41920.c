@@ -152,7 +152,7 @@ L_b3:
                 v27 = VCALL(v21, 125)(v21, (uint32_t)v26);
                 if ((uint8_t)v27 != 0) {
                     if (!v24) {
-                        sub_1437f4410(v23,   &v27);
+                        ((void (*)(FD_ANYARGS))sub_1437f4410)(v23,   &v27);
                     }
                     return 1;
                 }

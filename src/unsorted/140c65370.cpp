@@ -10,9 +10,9 @@
 struct class_14651fa80 *class_14651fa80::ctor(struct s_14000a690_32 *a2)
 {
     ((struct class_146546000 *)((struct class_146546000 *)this))->ctor(a2);
-    this->vt = (void *)&g_14651fa80;
+    this->vt = ((struct class_14651fa80_vtbl *)((void *)&g_14651fa80));
     this->f0xa0_64 = (uint64_t)&g_14651faa0;
-    *(uint128_u *)((void *)this + 168) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 168) = 0;
     this->f0xc0_64 = (uint64_t)&g_14abcdf78;
     ((struct class_14655e4b0 *)((struct class_14655e4b0 *)((uint64_t)this + 200)))->ctor();
     return this;

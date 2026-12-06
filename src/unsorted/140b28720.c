@@ -15,7 +15,7 @@ void sub_140b28720(struct s_140b28720_0 *a1)
         if (v2 != 0) {
             ((fn_t)v2)(((uint64_t)v1 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v1, 168);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 168);
     }
     a1->f0x2a0_64 = 0;
     return;

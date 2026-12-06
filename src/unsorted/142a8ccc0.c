@@ -424,7 +424,7 @@ int32_t sub_142a8ccc0(void)
     sub_144f86dc0(&g_147bd09d8);
     sub_144f86dc0(&g_147bd0a10);
     sub_144f86dc0(&g_147bd0a48);
-    sub_141e78860(72);
+    ((void (*)(FD_ANYARGS))sub_141e78860)(72);
     atexit(sub_142a8f340);
     v3 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_147bd0a80 = (void *)sub_145cdf970;

@@ -60,7 +60,7 @@ uint64_t sub_141f71080(struct s_141f71080_0 *a1)
     }
     v12 = *(ptr_u *)local_60;
     if (v12 != NULL) {
-        sub_1452e2b10(v12, *(uint16_u *)&local_278[528], 176);
+        ((uint64_t (*)(FD_ANYARGS))sub_1452e2b10)(v12, *(uint16_u *)&local_278[528], 176);
     }
     return (uint64_t)v7;
 }

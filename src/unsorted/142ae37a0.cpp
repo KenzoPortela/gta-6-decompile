@@ -21,7 +21,7 @@ uint64_t class_1463246b0::vf5(void *a2)
         v5 = v_fsub32x4(*(uint128_t *)a2, local_58);
         v6 = 0;
         do {
-            v7 = *(ptr_u *)(v3 + v6);
+            v7 = *(ptr_u *)(((char *)(v3)) + v6);
             VCALL(v7, 4)(v7, &local_78);
             local_68 = v_fadd32x4(v5, local_78);
             v1 = VCALL(v7, 5)(v7, &local_68);

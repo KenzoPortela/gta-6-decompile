@@ -73,7 +73,7 @@ int8_t sub_140a61a60(struct s_140a61a60_0 *a1, void *a2)
                     }
                 }
                 v17 = *(ptr_u *)a2;
-                sub_140a61be0(a1,   &v18);
+                ((void (*)(FD_ANYARGS))sub_140a61be0)(a1,   &v18);
                 sub_14042fa70(v17->f0x50_64, 0x74d5e091, v18);
                 return v2 != NULL;
             continue_b19:

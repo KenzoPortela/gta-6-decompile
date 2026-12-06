@@ -50,7 +50,7 @@ void sub_140c8b560(void *a1, uint32_t a2, struct s_140c8b560_2 *a3, uint32_t a4,
         do {
             v7 = v6 >> 1;
             v8 = (void *)v5 + ((v7 + (v6 & 0xfffffffffffffffe)) << 2);
-            v9 = (uint8_t)sub_1435ad6b0(v8, local_4c, 255);
+            v9 = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_1435ad6b0)(v8, local_4c, 255);
             v6 = v9 == 0 ? v7 : ~v7 + v6;
             v5 = (struct s_140c8b560_2 *)(v9 != 0 ? (uint64_t)v8 + 12 : (uint64_t)v5);
         } while ((int64_t)v6 > 0);

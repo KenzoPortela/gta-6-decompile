@@ -19,9 +19,9 @@ struct class_14630f6d0 *class_14630f6d0::vf8()
 struct class_14630f6d0 *class_14630f6d0::ctor(struct class_14630f6d0 *a2)
 {
     ((struct class_14630fe20 *)((struct class_14630fe20 *)this))->ctor(a2->f0x10_64);
-    this->vt = (void *)&g_14630f6d0;
+    this->vt = ((struct class_14630f6d0_vtbl *)((void *)&g_14630f6d0));
     this->f0x8_64 = (uint64_t)&g_14630f728;
-    *(uint128_u *)((void *)this + 24) = *(uint128_u *)((void *)a2 + 24);
+    *(uint128_u *)(((char *)((void *)this)) + 24) = *(uint128_u *)(((char *)((void *)a2)) + 24);
     this->f0x28_32 = a2->f0x28_32;
     return this;
 }

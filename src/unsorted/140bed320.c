@@ -151,7 +151,7 @@ uint64_t sub_140bed550(struct s_1450718c0_0 *a1, struct s_140bed550_1 *a2, struc
     v4 = sub_14501bc80(sub_14501bc50(*(uint64_u *)local_50), v3);
     v5 = (void *)v1 + ((uint64_t)(uint32_t)sub_140bed7f0(*(uint8_t *)(a3->f0x8_64 + 250)) << 2);
     sub_14501bda0(v1->f0x308_64, v1->f0x2a45_8, local_50, *(uint16_u *)(v5 + 0x2a50), *(uint8_t *)(v5 + 0x2a52));
-    v6 = sub_14501bc80(sub_14501bc50(*(uint64_u *)local_50), v3,   &v1);
+    v6 = ((uint128_t (*)(FD_ANYARGS))sub_14501bc80)(sub_14501bc50(*(uint64_u *)local_50), v3,   &v1);
     v7 = f32_unordered(as_f32((uint32_t)v4), 0.0f);
     if (!f32_lessgreater(as_f32((uint32_t)v4), 0.0f) && !v7) {
         v8 = f32_unordered(as_f32((uint32_t)v6), 0.0f);

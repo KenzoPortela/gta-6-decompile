@@ -19,7 +19,7 @@ uint64_t sub_140b55eb0(struct s_1400f0100_0 *a1, struct s_140b55eb0_1 *a2, uint3
     uint32_t v4;
 
     v1 = (void *)a5;
-    v2 = sub_144f7c510(a1, a2, a3,   &v3);
+    v2 = ((float (*)(FD_ANYARGS))sub_144f7c510)(a1, a2, a3,   &v3);
     if (as_f32((uint32_t)v2) >= 0.0f) {
         *(uint32_u *)a4 = v2;
         v4 = a2->f0x14_32;

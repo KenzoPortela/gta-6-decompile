@@ -995,7 +995,7 @@ void sub_140abef30(void)
                 *(uint32_u *)(v19 + ((uint64_t)((uint32_t)v4 & 0xffff) << 2)) = *(uint32_u *)(v19 + ((uint64_t)(v20 & 0xffff) << 2));
                 sub_144fefc30(v8);
                 sub_144fefc30(v8);
-                sub_144d9c130(v8, 12);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 12);
                 sub_142bcc420(v6);
                 break;
             continue_140abef9b:
@@ -1362,7 +1362,7 @@ int32_t sub_140abf3d0(void *a1)
         v5->f0x8_32 = 0;
         v5->f0x10_64 = 0;
         sub_144fefc30(v5);
-        sub_144d9c130(v5, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 104);
     }
     v24 = *(uint32_u *)&g_147bdf348;
     v25 = (__clobbered_r8 & 0xffffffffffffff00) | 1;

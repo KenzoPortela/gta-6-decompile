@@ -40,19 +40,19 @@ void class_14667eb80::vf39(uint64_t a2, uint64_t a3, uint128_t a4)
         for (;;) {
             v13 = v_sgt64x2(v10 ^ u128(0x8000000000000000, 0x8000000000000000), v8);
             if (((uint8_t)~(uint32_t)v13 & 1) != 0) {
-                *(uint64_u *)(v3 + v11) = 0;
+                *(uint64_u *)(((char *)(v3)) + v11) = 0;
             }
             if (((uint8_t)((v_shuffle32x4(v13, v13, 2, 2, 2, 2) ^ v4) >> 32) & 1) != 0) {
-                *(uint64_u *)(v3 + v11 + 16) = 0;
+                *(uint64_u *)(((char *)(v3)) + v11 + 16) = 0;
             }
             v14 = concat256_128(v12, v10);
             v15 = v_sgt64x4(xor256(v14, v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v9);
             v16 = extract64_256(v15, 128);
             if (((uint8_t)((v_shuffle64x2(v16, v16, 0, 0) ^ v4) >> 64) & 1) != 0) {
-                *(uint64_u *)(v3 + v11 + 32) = 0;
+                *(uint64_u *)(((char *)(v3)) + v11 + 32) = 0;
             }
             if (((uint8_t)((v_shuffle32x4(extract128_256(v15, 128), extract128_256(v15, 128), 2, 2, 2, 2) ^ v4) >> 96) & 1) != 0) {
-                *(uint64_u *)(v3 + v11 + 48) = 0;
+                *(uint64_u *)(((char *)(v3)) + v11 + 48) = 0;
             }
             v17 = v_add64x4(v14, v256(0x4, 0x4, 0x4, 0x4));
             v11 = v11 + 64;
@@ -67,16 +67,16 @@ void class_14667eb80::vf39(uint64_t a2, uint64_t a3, uint128_t a4)
     v19 = v2->f0x88_32;
     v20 = 0;
     do {
-        v21 = v18 + (v20 << 4);
-        v22 = *(uint64_u *)(v21 + 8);
+        v21 = ((char *)(v18)) + (v20 << 4);
+        v22 = *(uint64_u *)(((char *)(v21)) + 8);
         v23 = sub_14504c7d0(v22);
         if (v19 != 0) {
-            v24 = *(ptr_u *)(v2->f0x80_64 + ((uint64_t)((uint32_t)v23 % v19) << 3));
-            for (; v24 != NULL; v24 = v24->f0x8_64) {
+            v24 = ((struct s_140ad02f0_33 *)(*(ptr_u *)(v2->f0x80_64 + ((uint64_t)((uint32_t)v23 % v19) << 3))));
+            for (; v24 != NULL; v24 = ((struct s_140ad02f0_33 *)(v24->f0x8_64))) {
                 if (v24->f0x0_32 != (uint32_t)v23) continue;
                 v25 = v24->f0x4_32;
                 if (v25 < 0) break;
-                v26 = *(ptr_u *)(v2->f0x70_64 + ((int64_t)v25 << 4));
+                v26 = ((struct s_14024c4a0_34 *)(*(ptr_u *)(v2->f0x70_64 + ((int64_t)v25 << 4))));
                 if (v26 == NULL) break;
                 v27 = v26->f0x6c_8;
                 if (v22 >> 32 == 0) {
@@ -90,7 +90,7 @@ void class_14667eb80::vf39(uint64_t a2, uint64_t a3, uint128_t a4)
                 }
                 v28 = v26->f0x50_32;
                 if (v28 == 0) break;
-                v29 = *(ptr_u *)(v26->f0x48_64 + ((v22 % v28) << 3));
+                v29 = ((struct s_140ad02f0_35 *)(*(ptr_u *)(v26->f0x48_64 + ((v22 % v28) << 3))));
                 for (;;) {
                     if (v29 == NULL) {
                         v30 = 0;

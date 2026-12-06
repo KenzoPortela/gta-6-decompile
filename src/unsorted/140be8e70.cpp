@@ -18,7 +18,7 @@ struct class_146216120 *class_146216120::deleting_dtor(uint64_t a2)
     if ((uint32_t)a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14ab5d008;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab5d008));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = v1->f0x28_64 + (v2 >> 3);
     v4 = atomic_and8(v3, (uint8_t)~(uint8_t)((uint32_t)1 << ((uint8_t)v2 & 7)));

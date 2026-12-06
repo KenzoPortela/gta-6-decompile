@@ -182,7 +182,7 @@ uint64_t sub_140b9df80(struct s_140b9df80_0 *a1, struct s_140b9df80_1 *a2, void 
             }
             v37 = *(ptr_u *)&local_218[24];
             sub_1408fd100(v37, local_218);
-            sub_1408fd270(v37,   &v38);
+            ((float (*)(FD_ANYARGS))sub_1408fd270)(v37,   &v38);
             if ((v37->f0x86_8 & 4) != 0) {
                 v39 = *(float_u *)&local_218[8];
                 *(float_u *)&local_218[8] = v39 + as_f32((uint32_t)sub_1411736d0(*(uint64_u *)&local_218[32], v1));
@@ -287,7 +287,7 @@ uint64_t sub_140b9df80(struct s_140b9df80_0 *a1, struct s_140b9df80_1 *a2, void 
                     v82 = v_fsub32x4(v_fmuladd32x4(v_shuffle64x2(v81, v81, 1, 3), 0x4200000042000000, v80), local_1a8);
                     v83 = *(uint64_u *)atan2f;
                     v84 = ((fn_t)v83)(v_shuffle32x4(v72, v72, 1, 1, 3, 3), v_shuffle32x4(v73, v73, 1, 1, 3, 3));
-                    sub_14075e560(v63,   &v85);
+                    ((__regs_t (*)(FD_ANYARGS))sub_14075e560)(v63,   &v85);
                     v86 = as_f32((uint32_t)v84) - as_f32((uint32_t)v85);
                     v87 = (uint32_t)-(int32_t)(0.0f <= 3.1415927f + v86);
                     v88 = v_select32x4(v87, insert128(v84, as_u32(v86), 0, 32), insert128(v84, as_u32(v86 + 6.2831855f), 0, 32));

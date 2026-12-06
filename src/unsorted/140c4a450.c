@@ -241,12 +241,12 @@ void sub_140c4a7f0(struct s_140c4a7f0_0 *a1)
         v9 = v2->f0x60_64;
         v10 = v2->f0xad_8;
         v11 = v3 >= as_f32((uint32_t)v4);
-        sub_14282fed0(v9, v10, v11,   &v12);
+        ((void (*)(FD_ANYARGS))sub_14282fed0)(v9, v10, v11,   &v12);
         v13 = sub_14282fef0(v9, v10, v11);
         v14 = as_f32((uint32_t)v8) + *(float_u *)&g_14a943774 / as_f32((uint32_t)v12);
         v15 = ~insert128(v8, (uint32_t)-(int32_t)(v14 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v14)), 0, 32);
         a1->f0x58_32 = v15;
-        sub_14526a080((uint32_t)v13, v15,   &v16);
+        ((uint64_t (*)(FD_ANYARGS))sub_14526a080)((uint32_t)v13, v15,   &v16);
         v17 = a1->f0x54_f32;
         v18 = !(v3 >= as_f32((uint32_t)v4));
         v19 = f32_fma(as_f32((uint32_t)~(int32_t)-(int32_t)(as_f32((uint32_t)v16) < 0.0f) & as_u32(f32_min_x86(1.0f, as_f32((uint32_t)v16)))), as_f32((uint32_t)v4) - v17, v17);

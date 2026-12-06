@@ -10,7 +10,7 @@
 
 int8_t class_1464f7190::vf4(struct s_14004dc20_0 *a2)
 {
-    return sub_140c89200(sub_144e587b0(a2, this->f0x10_32));
+    return sub_140c89200(((struct s_1400016d0_33 *)(sub_144e587b0(a2, this->f0x10_32))));
 }
 
 int8_t sub_140c89200(struct s_140c89200_0 *a1)

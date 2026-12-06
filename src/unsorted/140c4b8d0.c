@@ -179,7 +179,7 @@ struct s_140c4b900_16 *sub_140c4b900(void *a1, uint64_t a2, int32_t a3)
             v13 = v5;
         } else {
             local_129 = v7;
-            sub_1432955c0(&local_120, 127);
+            ((void (*)(FD_ANYARGS))sub_1432955c0)(&local_120, 127);
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                 sub_1455db994();
             }

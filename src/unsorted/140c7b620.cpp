@@ -8,11 +8,11 @@ void sub_140c7b620(struct class_1463e2d30 *a1)
     struct s_140c7b660_1 *v1;
     uint64_t v2;
 
-    v1 = (void *)a1 + 48;
+    v1 = ((struct s_140c7b660_1 *)(((char *)((void *)a1)) + 48));
     v2 = 0;
     do {
         sub_140c7b660(a1, v1, *(uint16_u *)(*(uint64_u *)(a1->f0x10_64 + 56) + (v2 << 1)));
-        v1 = (void *)v1 + 80;
+        v1 = ((struct s_140c7b660_1 *)(((char *)((void *)v1)) + 80));
         v2 = v2 + 1;
     } while (v2 != 50);
     return;
@@ -101,17 +101,17 @@ void sub_140c7b660(struct class_1463e2d30 *a1, struct s_140c7b660_1 *a2, uint32_
     v30 = *(float_u *)&local_c8[8];
     v31 = (uint64_t)(uint32_t)v28 * 0x5cdcfaa7 + (v28 >> 32);
     a2->f0x28_f32 = f32_fma((float)(int32_t)((uint32_t)v31 & 0x7fffff) * 1.1920929e-7f, v29 - v30, v30);
-    sub_140c7bbd0(insert128((uint128_t)as_u32(v30), v19->f0x22_16, 0, 16),   &v32);
-    sub_140c7bbd0(insert128(v32, v19->f0x20_16, 0, 16),   &v33);
+    ((void (*)(FD_ANYARGS))sub_140c7bbd0)(insert128((uint128_t)as_u32(v30), v19->f0x22_16, 0, 16),   &v32);
+    ((void (*)(FD_ANYARGS))sub_140c7bbd0)(insert128(v32, v19->f0x20_16, 0, 16),   &v33);
     v34 = (uint64_t)(uint32_t)v31 * 0x5cdcfaa7 + (v31 >> 32);
     a2->f0x40_f32 = f32_fma((float)(int32_t)((uint32_t)v34 & 0x7fffff), (as_f32((uint32_t)v32) - as_f32((uint32_t)v33)) * 1.1920929e-7f, as_f32((uint32_t)v33));
     v35 = (struct class_1463e2ce0 *)a1->f0x10_64;
     v36 = v35->f0x24_32;
     local_78 = v36;
-    sub_140c7bbc0(&local_78, local_d8);
+    sub_140c7bbc0(((uint64_t)(&local_78)), local_d8);
     if (*(float_u *)local_d8 >= 0.0f) {
         local_88 = v36;
-        sub_140c7bbc0(&local_88, local_d8);
+        sub_140c7bbc0(((uint64_t)(&local_88)), local_d8);
         v37 = *(float_u *)local_d8;
         a2->f0x30_f32 = v37;
     } else if (0.0f > a2->f0x30_f32) {
@@ -120,10 +120,10 @@ void sub_140c7b660(struct class_1463e2d30 *a1, struct s_140c7b660_1 *a2, uint32_
         a2->f0x30_f32 = v38;
     }
     local_98 = v36;
-    sub_140c7bbc0(&local_98, local_d8);
+    sub_140c7bbc0(((uint64_t)(&local_98)), local_d8);
     if (*(float_u *)&local_d8[4] >= 0.0f) {
         local_a8 = v36;
-        sub_140c7bbc0(&local_a8, local_d8);
+        sub_140c7bbc0(((uint64_t)(&local_a8)), local_d8);
         v39 = *(float_u *)&local_d8[4];
         v40 = (uint64_t)&local_a8;
         a2->f0x34_f32 = v39;

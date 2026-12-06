@@ -31,7 +31,7 @@ void sub_140a83d40(void)
     *(uint128_t *)&g_148d42ad0 = *(uint128_t *)local_38;
     if ((uint8_t)sub_144dd4820() != 0) {
         v2 = sub_144dd4840();
-        sub_1435a5c50(  &v3);
+        ((void (*)(FD_ANYARGS))sub_1435a5c50)(  &v3);
         v4 = sub_144dd4830();
         sub_144dd4860(local_38, (uint32_t)v4, 5, 0, 0x40400000, (uint32_t)v3, 0, (uint32_t)v2, 0);
         *(uint64_u *)&g_148d42ac0 = *(uint64_u *)local_38;

@@ -80,7 +80,7 @@ uint64_t sub_140a74560(uint8_t a1, uint64_t a2, uint64_t a3, uint128_t a4)
     v10 = insert128(a4, as_u32(f32_round_floor(*(float_u *)&g_1497df2d8)), 0, 32);
     v11 = *(uint128_t *)&g_1497df290;
     v12 = *(uint128_t *)&g_1497df2d0;
-    v13 = sub_14022ef00(  &v14);
+    v13 = ((float (*)(FD_ANYARGS))sub_14022ef00)(  &v14);
     v15 = (uint32_t)v13;
     v16 = (uint128_t)as_u32(1.0f / as_f32((uint32_t)v13));
     v17 = v_fmul32x4(v_fround_rdn32x4(v_fmul32x4(v12, v_shuffle32x4(v16, v16, 0, 0, 0, 0))), v_shuffle32x4(v15, v15, 0, 0, 0, 0));

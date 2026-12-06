@@ -16,7 +16,7 @@ void sub_140b98f20(struct s_140b98f20_0 *a1)
         v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
         }
         a1->f0x8_64 = 0;
     }

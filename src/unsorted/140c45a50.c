@@ -70,7 +70,7 @@ void sub_140c45a50(struct s_140c45a50_0 *a1, uint128_t a2, uint8_t a3, uint8_t a
         v6 = (uint128_t)as_u32(f32_max_x86(as_f32(as_u32(v5) ^ 0x80000000), v5));
         v7 = v_fmuladd32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), local_88, *(uint128_u *)local_148);
         sub_144dc7960(local_e8);
-        v8 = sub_140c46980(v1->f0x10_32, v1->f0x14_32, local_e8, 0,   &v9);
+        v8 = ((int8_t (*)(FD_ANYARGS))sub_140c46980)(v1->f0x10_32, v1->f0x14_32, local_e8, 0,   &v9);
         if ((uint8_t)v8 == 0) {
             *(uint128_t *)&v1->f0x10_16 = v_eq32x4(v9, v9);
             return;
@@ -85,7 +85,7 @@ void sub_140c45a50(struct s_140c45a50_0 *a1, uint128_t a2, uint8_t a3, uint8_t a
             v10 = (v10 & 0xffffffffffffff00) | (uint8_t)v13;
             if (v13) {
                 if ((v_fcmp_uge32x4(v12, u128(0x3f7fffef3f7fffef, 0x3f7fffef3f7fffef)) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
-                    sub_140c46e70(local_168, v1->f0x10_32, v1->f0x14_32,   &v9);
+                    ((void (*)(FD_ANYARGS))sub_140c46e70)(local_168, v1->f0x10_32, v1->f0x14_32,   &v9);
                     if (*(uint16_u *)local_168 == 0xffff) {
                         *(uint128_t *)&v1->f0x10_16 = v_eq32x4(v9, v9);
                         return;
@@ -99,7 +99,7 @@ void sub_140c45a50(struct s_140c45a50_0 *a1, uint128_t a2, uint8_t a3, uint8_t a
                     goto continue_b16;
                 }
             } else if ((v11 & 1) == 0) {
-                sub_140c46d30(local_168, v1->f0x10_32, v1->f0x14_32,   &v9);
+                ((void (*)(FD_ANYARGS))sub_140c46d30)(local_168, v1->f0x10_32, v1->f0x14_32,   &v9);
                 if (*(uint16_u *)local_168 == 0xffff) {
                     *(uint128_t *)&v1->f0x10_16 = v_eq32x4(v9, v9);
                     return;
@@ -117,7 +117,7 @@ void sub_140c45a50(struct s_140c45a50_0 *a1, uint128_t a2, uint8_t a3, uint8_t a
             *(uint128_t *)((void *)v1 + 32) = *(uint128_t *)local_168;
             goto L_b8;
         continue_b16:
-            v20 = sub_140c46980(v16, v17, local_e8, 0,   &v9);
+            v20 = ((int8_t (*)(FD_ANYARGS))sub_140c46980)(v16, v17, local_e8, 0,   &v9);
             v11 = v10;
         } while ((uint8_t)v20 != 0);
         *(uint128_t *)&v1->f0x10_16 = v_eq32x4(v9, v9);

@@ -13,7 +13,7 @@ void class_14631ed10::ctor()
     void *v3;
     uint64_t v4;
 
-    this->vt = (void *)&g_14631ed10;
+    this->vt = ((struct class_14631ed10_vtbl *)((void *)&g_14631ed10));
     this->vf5();
     v1 = (struct s_140a87fe0_32 *)this->f0x1d8_64;
     if (v1 != NULL) {
@@ -25,7 +25,7 @@ void class_14631ed10::ctor()
     this->f0x84_32 = 0;
     v3 = (void *)this->f0x88_64;
     if (((v3 == NULL) | ((uint64_t)this + 144 == (uint64_t)v3)) == 0) {
-        sub_144d9c130(v3);
+        sub_144d9c130(((uint64_t)(v3)));
     }
     this->f0x80_32 = 32;
     this->f0x88_64 = 0;

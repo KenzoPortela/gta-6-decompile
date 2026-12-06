@@ -38,7 +38,7 @@ struct s_141a42920_0 *sub_141a42920(struct s_141a42920_0 *a1)
     *(uint128_u *)((void *)a1 + 5784) = 0;
     *(uint128_u *)((void *)a1 + 5896) = 0;
     a1->f0x16d8_32 = 0x800004;
-    v5 = sub_144f97130(16,   &v6);
+    v5 = ((uint64_t (*)(FD_ANYARGS))sub_144f97130)(16,   &v6);
     a1->f0x16d0_64 = v5;
     *(uint128_u *)v5 = v_eq32x4(v6, v6);
     a1->f0x1408_32 = 0;

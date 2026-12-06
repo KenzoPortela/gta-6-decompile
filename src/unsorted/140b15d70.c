@@ -118,7 +118,7 @@ void sub_140b15d70(struct class_14665a9a0 *a1, struct s_140b15d70_1 *a2, struct 
                                 if ((uint8_t)sub_144fd5390(v16->f0x50_32) == 0) goto L_b21;
                             L_b18:
                                 if ((uint8_t)sub_145451d40(a3->f0x9c_32, 178) == 0) {
-                                    sub_140b162b0(v4,   &v17);
+                                    ((void (*)(FD_ANYARGS))sub_140b162b0)(v4,   &v17);
                                     if (as_f32((uint32_t)v17) >= 0.0f) {
                                         local_78 = *(uint128_t *)((void *)a3 + 112);
                                         sub_144dc3790(&local_78, local_a8);
@@ -570,7 +570,7 @@ void sub_140b16630(struct class_14665a9a0 *a1, struct s_140b16630_1 *a2)
     v16 = *(uint32_u *)(v13->f0x28_64 + ((uint64_t)v14 << 2));
     v17 = v16 >> 17;
     v18 = (v16 & v15) ^ v15;
-    v19 = sub_1451d0260(v10, (((v12 >> 22) ^ (v17 & 0x3ff)) | v18) == 0 ? v14 * v13->f0x8_32 + v13->f0x0_64 : 0, (uint8_t)v18, (uint8_t)v17);
+    v19 = ((void * (*)(FD_ANYARGS))sub_1451d0260)(v10, (((v12 >> 22) ^ (v17 & 0x3ff)) | v18) == 0 ? v14 * v13->f0x8_32 + v13->f0x0_64 : 0, (uint8_t)v18, (uint8_t)v17);
     if (v19 == 0) {
         v6 = 1;
         a2->f0x4_32 = v6;

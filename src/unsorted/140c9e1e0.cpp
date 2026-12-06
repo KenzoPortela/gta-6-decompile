@@ -19,7 +19,7 @@ struct class_1463d75f0 *class_1463d75f0::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_148012738;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_148012738));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -55,14 +55,14 @@ void sub_140c9e2c0(struct class_1463d75f0 *a1)
         v3 = (uint64_t)v2 << 1;
         do {
             sub_144ea5500(v1);
-            v1 = v1 + 2;
+            v1 = ((char *)(v1)) + 2;
             v3 = v3 - 2;
         } while (v3 != 0);
         v1 = (void *)a1->f0x20_64;
     }
     a1->f0x1c_32 = 0;
     if (((v1 == NULL) | ((uint64_t)a1 + 40 == (uint64_t)v1)) == 0) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0x18_32 = 16;
     a1->f0x20_64 = 0;

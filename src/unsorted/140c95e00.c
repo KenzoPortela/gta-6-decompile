@@ -77,7 +77,7 @@ uint64_t sub_140c95e00(struct s_140c95e00_0 *a1, uint64_t a2)
         }
     }
     *(uint64_u *)local_38 = a2;
-    v11 = sub_1401e42b0(a1, local_38);
+    v11 = ((uint64_t (*)(FD_ANYARGS))sub_1401e42b0)(a1, local_38);
     return v11;
 L_b13:
     v12 = a1->f0x10_32;

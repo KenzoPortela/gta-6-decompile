@@ -159,7 +159,7 @@ L_b10:
                 v53 = v32 + (uint64_t)v51 * 24;
                 v54 = v32 + v52 * 24;
                 *(uint64_u *)(v54 + 16) = *(uint64_u *)(v53 + 16);
-                sub_140af4480(v54 + 24, v53 + 24, __noarg);
+                ((struct s_140af4480_0 * (*)(FD_ANYARGS))sub_140af4480)(v54 + 24, v53 + 24, __noarg);
                 v25 = v29;
                 v26 = v51;
             } else {

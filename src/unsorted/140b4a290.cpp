@@ -26,9 +26,9 @@ int32_t class_14650a270::vf3(int32_t a2, uint32_t a3)
 
 void sub_140b4a2c0(struct class_14650a270 *a1)
 {
-    if ((uint8_t)((struct class_146509f00 *)(a1))->sub_140f8ff80(a1->f0x38_64, *(uint32_u *)&g_148fe3b74, *(uint32_u *)&g_148fe3b7c) != 0) {
+    if ((uint8_t)((struct class_146509f00 *)(a1))->sub_140f8ff80(((struct s_1400016d0_33 *)(a1->f0x38_64)), *(uint32_u *)&g_148fe3b74, *(uint32_u *)&g_148fe3b7c) != 0) {
         sub_141b79800(a1, __noarg);
-        sub_140f90160(a1); return;
+        sub_140f90160(((struct class_146509f00 *)(a1))); return;
     }
     return;
 }

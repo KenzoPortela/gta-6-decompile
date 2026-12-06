@@ -29,7 +29,7 @@ uint64_t class_1465fccf0::vf4(struct s_14003d350_33 *a2)
         sub_144ed0150(local_8e8);
         *(ptr_u *)&local_9f0[120] = local_8e8;
     }
-    v2 = sub_144e6e530(this->f0x18_64, local_9f0);
+    v2 = sub_144e6e530(((struct class_146600350 *)(this->f0x18_64)), ((struct s_1400704c0_1 *)(local_9f0)));
     return v2;
 }
 

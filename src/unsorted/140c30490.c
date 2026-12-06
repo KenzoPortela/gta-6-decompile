@@ -66,7 +66,7 @@ void sub_140c30490(struct s_140c30490_0 *a1, struct s_144dd2e20_1 *a2, uint32_t 
                         *(uint64_u *)local_d8 = 0xffffffffffffffff;
                         *(uint32_u *)&local_d8[8] = 0xffffffff;
                         *(uint8_t *)&local_d8[12] = a1->f0x1418_8;
-                        sub_140a6c530(a2, *(uint32_u *)(v4 + 4), local_d8,   &v2);
+                        ((void (*)(FD_ANYARGS))sub_140a6c530)(a2, *(uint32_u *)(v4 + 4), local_d8,   &v2);
                         goto continue_b9;
                     }
                     if (v7 != 271) goto continue_b9;
@@ -128,7 +128,7 @@ void sub_140c30490(struct s_140c30490_0 *a1, struct s_144dd2e20_1 *a2, uint32_t 
                             } else {
                                 v4 = (v4 & 0xffffffffffffff00) | a1->f0x1418_8;
                                 sub_144dd3330(v22, &local_e0);
-                                sub_1453e2880(local_e0, v23, (uint32_t)v4,   &v2,   &a1,   &v20,   &v19);
+                                ((void (*)(FD_ANYARGS))sub_1453e2880)(local_e0, v23, (uint32_t)v4,   &v2,   &a1,   &v20,   &v19);
                             }
                             v19 = v19 + 4;
                         } while (v20 != v19);

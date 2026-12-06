@@ -137,7 +137,7 @@ int32_t sub_140c7b0a0(struct s_140c7b0a0_0 *a1, struct s_140c7b0a0_1 *a2, struct
         }
         v3 = a1->f0x9c_32;
         if ((uint8_t)sub_144da28f0(v3) != 0) {
-            sub_143209d70(v3,   &v4);
+            ((void (*)(FD_ANYARGS))sub_143209d70)(v3,   &v4);
             if (1.5f > as_f32((uint32_t)v4)) {
                 return 0;
             }
@@ -168,7 +168,7 @@ int32_t sub_140c7b0a0(struct s_140c7b0a0_0 *a1, struct s_140c7b0a0_1 *a2, struct
                 if (v9 != NULL) {
                     v11 = sub_144f14c70(v9->f0x14_32, 1);
                     if (v10 != NULL && (uint8_t)v11 != 0) {
-                        if ((uint8_t)sub_141520f60(v10, 1)   == 0) {
+                        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_141520f60)(v10, 1)   == 0) {
                             return 0;
                         }
                     }

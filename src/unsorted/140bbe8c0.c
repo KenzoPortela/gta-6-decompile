@@ -38,7 +38,7 @@ void sub_140bbe8c0(struct s_140bbe8c0_0 *a1, uint32_t a2, struct s_140bbe8c0_2 *
     if (v2 == NULL) {
         v3 = sub_1424e5ad0((void *)v1 + 16);
     } else {
-        sub_1453816e0(v1->f0x8c_f32 * v2->f0x9c_f32,   &v3);
+        ((__regs_t (*)(FD_ANYARGS))sub_1453816e0)(v1->f0x8c_f32 * v2->f0x9c_f32,   &v3);
     }
     v4 = *(uint32_u *)(sub_144db7a60(a1->f0x10_64) + 156);
     v5 = sub_144e6ea40(v4);

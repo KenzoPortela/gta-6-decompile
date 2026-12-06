@@ -30,7 +30,7 @@ void sub_1420fd790(struct s_1420fd790_0 *a1)
     if ((uint8_t)sub_1453b65a0(a1, 13) != 0) {
         return;
     }
-    v1 = (struct s_1420fd790_32 *)sub_1450572a0(a1->f0x9c_32, 13);
+    v1 = (struct s_1420fd790_32 *)((void * (*)(FD_ANYARGS))sub_1450572a0)(a1->f0x9c_32, 13);
     if (v1 == NULL || (v1->f0x10_8 & 4) == 0) {
         return;
     }

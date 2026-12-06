@@ -35,7 +35,7 @@ void class_1465b7d70::sub_140aa00f0()
         }
     } else if ((this->f0x98_32 == 2 || this->f0xd4_8 == 1) && (this->f0xd3_8 != 0 || this->f0xde_8 == 1)) {
         if (this->f0xe8_8 == 1) {
-            v6 = sub_1406de5d0(this, 1);
+            v6 = ((int32_t (*)(FD_ANYARGS))sub_1406de5d0)(this, 1);
             sub_145710fc0(this, (uint32_t)v6, 0);
         } else {
             v7 = this->f0xac_32;

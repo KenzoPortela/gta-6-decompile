@@ -14,7 +14,7 @@ void sub_140a9f920(void *a1)
     sub_1400fd6e0(v1);
     sub_140a9f960(a1, 0);
     sub_140a9f960(a1, 1);
-    sub_140522430(v1, 1); return;
+    ((void (*)(FD_ANYARGS))sub_140522430)(v1, 1); return;
 }
 
 void sub_140a9f960(void *a1, uint32_t a2)

@@ -58,7 +58,7 @@ void sub_140c07210(struct class_1461dcdf0 *a1)
 
     v1 = (void *)a1 + 0xbe7c;
     sub_144ef0d70(v1, 0.0001f * a1->f0xbe98_f32, 0.0001f * a1->f0xbe9c_f32);
-    sub_145350910(v1, *(uint32_u *)&g_1475962c0, *(uint32_u *)&g_14abbef40,   &v2);
+    ((int8_t (*)(FD_ANYARGS))sub_145350910)(v1, *(uint32_u *)&g_1475962c0, *(uint32_u *)&g_14abbef40,   &v2);
     *(uint32_u *)&g_1475962c4 = v2;
     return;
 }
@@ -284,7 +284,7 @@ void sub_140c07560(uint32_t a1, void *a2, void *a3, int32_t a4, uint8_t a5)
     }
     v8 = *(ptr_u *)&g_14aab7e28;
     if (((v8 == NULL) | (a4 < 0)) == 0) {
-        v9 = (struct s_140e0a130_0 *)sub_14243cab0(v8 + 112, (uint32_t)a4, 1);
+        v9 = (struct s_140e0a130_0 *)((uint64_t (*)(FD_ANYARGS))sub_14243cab0)(v8 + 112, (uint32_t)a4, 1);
         if (v9 != NULL) {
             sub_140e0a0a0(v9, local_1b8, 0, 0);
             return;

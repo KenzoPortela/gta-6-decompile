@@ -71,7 +71,7 @@ int8_t sub_140b9cc10(struct s_140b9cc10_0 *a1, uint32_t a2, struct s_140b9cc10_2
                 if ((int8_t)a3->f0x8_8 < 0) goto L_140b9cea4;
                 sub_1404f8150(a3, &local_f8);
                 v11 = local_f8;
-                sub_14075e430(a3,   &v12);
+                ((uint128_t (*)(FD_ANYARGS))sub_14075e430)(a3,   &v12);
                 v13 = 1;
                 v14 = NULL;
                 goto L_b13;
@@ -107,7 +107,7 @@ int8_t sub_140b9cc10(struct s_140b9cc10_0 *a1, uint32_t a2, struct s_140b9cc10_2
     if (v17 != NULL) {
         sub_144f92060(v17, &local_f8);
         v11 = local_f8;
-        sub_14075e560(v17,   &v12);
+        ((__regs_t (*)(FD_ANYARGS))sub_14075e560)(v17,   &v12);
         v13 = 1;
         v14 = NULL;
         goto L_b13;
@@ -115,7 +115,7 @@ int8_t sub_140b9cc10(struct s_140b9cc10_0 *a1, uint32_t a2, struct s_140b9cc10_2
 L_140b9cea4:
     sub_1404f8150(a3, &local_f8);
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, local_f8)) & 7) == 0) {
-        sub_14075e430(a3,   &v18);
+        ((uint128_t (*)(FD_ANYARGS))sub_14075e430)(a3,   &v18);
         v19 = f32_unordered(as_f32((uint32_t)v18), 0.0f);
         if (!f32_lessgreater(as_f32((uint32_t)v18), 0.0f) && !v19) {
             v10 = 0;
@@ -128,7 +128,7 @@ L_140b9cea4:
     }
     sub_1404f8150(a3, &local_f8);
     v11 = local_f8;
-    sub_14075e430(a3,   &v12);
+    ((uint128_t (*)(FD_ANYARGS))sub_14075e430)(a3,   &v12);
     v10 = 0;
     v13 = 0;
     v14 = NULL;

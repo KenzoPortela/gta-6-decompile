@@ -53,7 +53,7 @@ uint64_t class_1463d6040::vf2()
     if (v5 == 0) {
         return v5;
     }
-    v6 = (struct s_140066b50_0 *)sub_144e6e9f0(v5);
+    v6 = (struct s_140066b50_0 *)sub_144e6e9f0(((void *)(v5)));
     v7 = (uint8_t)sub_140066b50(v6, 0xaae03544);
     local_2a = v7;
     sub_1404dccd0(v6, &local_28, 0x1e9d0df4);

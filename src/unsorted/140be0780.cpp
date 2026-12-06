@@ -31,18 +31,18 @@ int8_t class_1463d97e0::vf11()
         }
         v2 = sub_143223f00(this);
         if (v2 != 0) {
-            if ((uint8_t)sub_1432237e0(this, local_38) != 0) {
+            if ((uint8_t)sub_1432237e0(this, ((struct s_1432237e0_1 *)(local_38))) != 0) {
                 *(v256_u *)(v2 + 0x6f28) = *(v256_u *)local_38;
             }
         }
-        v3 = sub_1402603c0(this->f0x2d0_64);
-        v4 = sub_140d3c130(this->f0x2d0_64);
-        v5 = sub_1415adb50(this->f0x2d0_64);
+        v3 = sub_1402603c0(((void *)(this->f0x2d0_64)));
+        v4 = sub_140d3c130(((void *)(this->f0x2d0_64)));
+        v5 = sub_1415adb50(((struct s_14031ef90_34 *)(this->f0x2d0_64)));
         if ((uint8_t)v3 == 0 || (uint8_t)v4 == 0 || (uint8_t)v5 == 0 || (this->f0x434_8 & 4) == 0) {
             return 0;
         }
         this->f0x258_32 = 1;
-        sub_14546b690((void *)this + 560, this->f0x2d0_64);
+        sub_14546b690(((char *)((void *)this)) + 560, ((struct s_1400016d0_33 *)(this->f0x2d0_64)));
         this->f0x436_8 = this->f0x436_8 & 0xf7;
         return 1;
     }

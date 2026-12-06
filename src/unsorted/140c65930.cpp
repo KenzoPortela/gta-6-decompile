@@ -6,7 +6,7 @@
 
 int32_t class_146319dd0::vf12(void *a2)
 {
-    sub_140c65950(this, *(uint64_u *)a2);
+    sub_140c65950(((struct class_1463163c0 *)(this)), *(uint64_u *)a2);
     return 2;
 }
 
@@ -43,8 +43,8 @@ uint64_t sub_140c659b0(uint64_t a1, uint8_t a2, uint32_t a3)
     uint8_t local_22;
     uint8_t local_21;
 
-    v1 = (struct s_140c659b0_32 *)sub_140420340(a1);
-    v2 = sub_140c65a70(a2, &local_21, &local_22, &local_23, &local_24);
+    v1 = (struct s_140c659b0_32 *)sub_140420340(((void *)(a1)));
+    v2 = ((uint64_t)(sub_140c65a70(a2, &local_21, &local_22, &local_23, ((uint64_t)(&local_24)))));
     if (local_21 == 1) {
         v3 = (uint32_t)v1->f0x33_8 << 24;
         v1->f0x30_32 = (a3 & 0xffffff) | v3;

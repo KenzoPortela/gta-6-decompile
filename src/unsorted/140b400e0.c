@@ -60,7 +60,7 @@ void sub_140b40100(struct s_140b40100_0 *a1, uint128_t a2)
     if (v6) {
         v7 = (uint128_t)as_u32(v5);
     } else {
-        sub_140d62d70(a1, a2, local_50, (uint8_t)v2,   &v7);
+        ((void (*)(FD_ANYARGS))sub_140d62d70)(a1, a2, local_50, (uint8_t)v2,   &v7);
     }
     v8 = a1->f0xe4_32;
     if (v8 >= 0) {
@@ -79,7 +79,7 @@ void sub_140b40100(struct s_140b40100_0 *a1, uint128_t a2)
     if (v11 == 0) {
         v12 = 0;
     } else {
-        sub_142822850(a1, a1->f0x136_8, v7,   &v12);
+        ((void (*)(FD_ANYARGS))sub_142822850)(a1, a1->f0x136_8, v7,   &v12);
     }
     a1->f0x130_8 = v6;
     if ((uint8_t)v2 != 0 && (uint8_t)v2 != a1->f0x136_8) {

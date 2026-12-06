@@ -23,5 +23,5 @@ void sub_140ca8360(struct s_140ca8360_0 *a1, struct s_140ca83c0_1 *a2, void *a3,
     *(uint128_u *)((void *)a1 + 40) = 0;
     a1->f0x55_8 = a1->f0x55_8 & 0xfe;
     *(uint128_u *)a1 = 0;
-    sub_140ca83c0(a1, a2, v1->f0x18_64, (a4 & 0xffffffffffff0000) | v2); return;
+    ((void (*)(FD_ANYARGS))sub_140ca83c0)(a1, a2, v1->f0x18_64, (a4 & 0xffffffffffff0000) | v2); return;
 }

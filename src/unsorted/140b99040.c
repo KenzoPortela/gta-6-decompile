@@ -71,7 +71,7 @@ void sub_140b99040(struct s_140b99040_0 *a1, uint8_t a2)
     v12 = ((v11 >> 13) ^ v11) * 0xc2b2ae35;
     v13 = (v12 >> 16) ^ v12;
     local_30 = v13;
-    v14 = (struct s_140b99040_34 *)sub_1454868d0(a1, 0, __noarg);
+    v14 = (struct s_140b99040_34 *)((void * (*)(FD_ANYARGS))sub_1454868d0)(a1, 0, __noarg);
     if (v14 == NULL) {
         v15 = (__clobbered_r8 & 0xffffffffffffff00) | 1;
     } else {

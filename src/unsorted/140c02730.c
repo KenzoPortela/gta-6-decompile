@@ -270,7 +270,7 @@ void sub_140c02af0(struct s_140c02af0_0 *a1, uint64_t a2, uint64_t a3, uint128_t
         v6 = (void *)v4 - 36;
         if (sub_144da31b0(v6) == 0) goto continue_b4;
         if (v1 > *(uint32_u *)((void *)v4 - 28) + *(uint32_u *)((void *)v4 - 4)) {
-            sub_1450c4da0(v4, -100.0f,   &v7);
+            ((int8_t (*)(FD_ANYARGS))sub_1450c4da0)(v4, -100.0f,   &v7);
             v8 = (struct s_140c02af0_32 *)sub_144da31b0(v6);
             sub_1451e3e10(v8->f0xd4_16 * v3 + *(uint64_u *)(v2 + (uint64_t)v8->f0x7e_8 * 0x8ad0 + 0x8ac0), 1);
             sub_1451e3e40(v8->f0xd4_16 * v3 + *(uint64_u *)(v2 + (uint64_t)v8->f0x7e_8 * 0x8ad0 + 0x8ac0), v7, 1);

@@ -81,7 +81,7 @@ void sub_140b28570(struct s_140b28570_0 *a1)
     v1 = (void *)a1->f0x2c8_64;
     if (v1 != NULL) {
         sub_140b286b0(v1);
-        sub_144d9c130(v1, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 24);
         a1->f0x2c8_64 = 0;
     }
     v2 = (struct s_140b9dd30_0 *)a1->f0x200_64;
@@ -124,7 +124,7 @@ void sub_140b286b0(void *a1)
 
     v1 = *(uint64_u *)a1;
     if (v1 != 0) {
-        sub_144d9c130(v1, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
         *(uint64_u *)a1 = 0;
     }
     return;

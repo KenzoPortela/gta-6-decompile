@@ -388,7 +388,7 @@ void sub_140b47170(struct s_140b47170_0 *a1, struct s_140b47170_1 *a2)
             a1->f0x4_32 = v2;
             return;
         case 4:
-            sub_140b47130(a1, a2, 136);
+            ((void (*)(FD_ANYARGS))sub_140b47130)(a1, a2, 136);
             v2 = a2->f0x4_32;
             a1->f0x4_32 = v2;
             return;

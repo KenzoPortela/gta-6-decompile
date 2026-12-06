@@ -18,7 +18,7 @@ void sub_140a95a40(struct s_140a95a40_0 *a1)
     v1 = *(int32_u *)&g_14a210d14;
     a1->f0x74_32 = *(uint32_u *)&g_148758734;
     a1->f0x70_32 = *(uint32_u *)&g_14875872c;
-    sub_140a95b00(  &v2);
+    ((void (*)(FD_ANYARGS))sub_140a95b00)(  &v2);
     v3 = as_f32((uint32_t)v2) / *(float_u *)&g_148758730;
     v4 = v1 * 112;
     a1->f0x78_32 = ~insert128(v2, (uint32_t)-(int32_t)(v3 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v3)), 0, 32);

@@ -143,7 +143,7 @@ void sub_140cd7760(struct s_140cd7760_0 *a1, struct s_140cd7760_1 *a2)
     }
     local_f8 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_f8, local_d8);
-    sub_144e75ec0(local_d8, 0,   &v4);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_d8, 0,   &v4);
     v5 = v3->f0x50_f32;
     if (!(as_f32((uint32_t)v4) > v5 * v5)) {
         v6 = *(uint16_u *)(*(uint64_u *)*(uint64_u *)(a1->f0x20_64 + 248) + 880);
@@ -364,7 +364,7 @@ void sub_140cd7b30(struct s_140cd7b30_0 *a1, void *a2)
             if (*(float_u *)local_284 > as_f32((uint32_t)v20) || as_f32((uint32_t)v20) >= as_f32(local_288)) goto continue_b20;
             local_1e8 = *(uint128_t *)(local_290 + 112);
             sub_144dc3790(&local_1e8, local_268);
-            sub_144e75ec0(local_268, 0,   &v21);
+            ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_268, 0,   &v21);
             v22 = *(float_u *)(v18 + 12);
             v23 = v22 * v22;
             if (as_f32((uint32_t)v21) > v23) goto continue_b20;
@@ -390,7 +390,7 @@ void sub_140cd7b30(struct s_140cd7b30_0 *a1, void *a2)
             local_198 = *(uint128_t *)&local_248[48];
             sub_145362640(&local_198, local_274);
             if (*(float_u *)local_274 > 0.0f) goto continue_b20;
-            sub_143d56fd0(v6->f0x2d4_32, v6->f0x2d8_64, (uint32_t)v8,   &v30);
+            ((void (*)(FD_ANYARGS))sub_143d56fd0)(v6->f0x2d4_32, v6->f0x2d8_64, (uint32_t)v8,   &v30);
             if (!(as_f32((uint32_t)v30) > 0.0f)) {
                 if ((uint8_t)sub_1450568b0(v6, (uint32_t)v8) != 0) goto continue_b20;
                 v31 = *(uint128_t *)(local_290 + 80);
@@ -437,7 +437,7 @@ void sub_140cd7b30(struct s_140cd7b30_0 *a1, void *a2)
             *(uint32_u *)&local_158[64] = v42;
             *(uint32_u *)&local_158[68] = v43;
             *(uint32_u *)&local_158[72] = *(uint32_u *)(v18 + 16);
-            if ((uint8_t)sub_143393d90(local_188, 0)   != 0) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_143393d90)(local_188, 0)   != 0) {
                 v49 = (struct s_144534d50_0 *)local_290;
                 v50 = *(uint64_u *)&local_274[4] + 592;
                 *(uint8_t *)v50 = *(uint8_t *)v50 | 0x10;

@@ -15,14 +15,14 @@ void class_14631ed10::vf1(uint64_t a2, struct s_140c256e0_2 *a3)
     uint8_t local_29;
 
     sub_144e52970(&local_29, 0);
-    sub_1453758b0((void *)this + 400, 0.05f, 1);
-    sub_1453758b0((void *)this + 416, 0.05f, 1);
-    sub_1453758b0((void *)this + 432, *(uint32_u *)(g_147bd0ce8 + ((uint64_t)*(uint8_t *)&g_147bd0cf4 << 2)), 1);
+    sub_1453758b0(((struct s_140d5b1e0_0 *)(((char *)((void *)this)) + 400)), 0.05f, 1);
+    sub_1453758b0(((struct s_140d5b1e0_0 *)(((char *)((void *)this)) + 416)), 0.05f, 1);
+    sub_1453758b0(((struct s_140d5b1e0_0 *)(((char *)((void *)this)) + 432)), *(uint32_u *)(g_147bd0ce8 + ((uint64_t)*(uint8_t *)&g_147bd0cf4 << 2)), 1);
     this->f0x1c0_64 = a2;
     this->f0x1d0_64 = a3->f0x1d0_64;
     this->f0x1e8_32 = a3->f0xa8_32;
     this->f0xa24_32 = a3->f0x90_32;
-    *(uint128_u *)((void *)this + 496) = *(uint128_u *)((void *)a3 + 104);
+    *(uint128_u *)(((char *)((void *)this)) + 496) = *(uint128_u *)(((char *)((void *)a3)) + 104);
     this->f0x200_64 = a3->f0x78_64;
     this->f0x208_64 = a3->f0x1e8_64;
     this->f0xa30_32 = a3->f0x118_32;

@@ -137,9 +137,9 @@ void sub_1424505d0(struct s_1424505d0_0 *a1, struct s_1424505d0_1 *a2, uint64_t 
         v43 = *(uint32_u *)(v12 + 40);
         v44 = v_fmuladd32x4(v41, v_shuffle32x4(v43, v43, 0, 0, 0, 0), v_fmuladd32x4(v40, v_shuffle32x4(v42, v42, 0, 0, 0, 0), v_fmuladd32x4(v39, v_shuffle32x4(v13, v13, 0, 0, 0, 0), v11)));
         local_f8 = v44;
-        sub_145044e70(&local_f8, -1.0f, -1.0f,   &v45);
+        ((uint64_t (*)(FD_ANYARGS))sub_145044e70)(&local_f8, -1.0f, -1.0f,   &v45);
         local_108 = *(uint128_t *)a4;
-        sub_145044e70(&local_108, -1.0f, -1.0f,   &v46);
+        ((uint64_t (*)(FD_ANYARGS))sub_145044e70)(&local_108, -1.0f, -1.0f,   &v46);
         if (as_f32((uint32_t)v45) > as_f32((uint32_t)v46)) {
             v47 = (uint32_t)v14;
             v48 = (void *)a5;

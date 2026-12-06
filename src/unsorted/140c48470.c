@@ -51,7 +51,7 @@ int32_t sub_140c48470(struct s_140c48470_0 *a1, struct s_140c48470_1 *a2)
             local_48 = (uint64_t)v7;
             v16 = (uint64_t)v14 << 2;
             local_50 = (uint64_t)v13;
-            v17 = sub_144d9c140(4, v16, 64);
+            v17 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, v16, 64);
             *(uint64_u *)(v11 + 72) = v17;
             if (v17 == 0) {
                 __trap("bp");

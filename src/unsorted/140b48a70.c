@@ -45,11 +45,11 @@ void sub_140b48a70(struct s_140b48ad0_0 *a1, struct s_140b48a70_1 *a2, struct s_
     }
     switch ((uint64_t)v1) {
     case 0:
-        sub_140b48ad0(a1, a2, a3, g_146754b9c); return;
+        ((void (*)(FD_ANYARGS))sub_140b48ad0)(a1, a2, a3, g_146754b9c); return;
     case 1:
-        sub_14302a970(a1, a2, a3, 156); return;
+        ((void (*)(FD_ANYARGS))sub_14302a970)(a1, a2, a3, 156); return;
     case 2:
-        sub_140b48bb0(a1, a2, a3, g_146754b9c); return;
+        ((void (*)(FD_ANYARGS))sub_140b48bb0)(a1, a2, a3, g_146754b9c); return;
     case 3:
         sub_14302aa50(a1, a2, a3, a2->f0x18_8, a2->f0x19_8);
         break;
@@ -516,7 +516,7 @@ int32_t sub_140b49340(struct s_140b49020_0 *a1, struct s_140b49340_1 *a2, uint32
     if (!(((uint32_t)28 >> (v5->f0x30_32 & 0x1f)) & 1)) {
         return v4;
     }
-    v6 = (struct s_140b49340_33 *)sub_144fa4e80(v5->f0x9c_32, 28);
+    v6 = (struct s_140b49340_33 *)((void * (*)(FD_ANYARGS))sub_144fa4e80)(v5->f0x9c_32, 28);
     if (v6 == NULL) {
         return v4;
     }

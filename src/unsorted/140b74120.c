@@ -167,7 +167,7 @@ void sub_140b74120(void *a1, struct s_140b74120_1 *a2, struct s_140b74590_2 *a3)
     v16 = *(uint128_t *)((void *)a2 + 112);
     v17 = *(uint128_t *)((void *)a2 + 96);
     v18 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v16, v16, 4, 12, 5, 13, 6, 14, 7, 15), 16));
-    sub_140b74860(a2, a3,   &v19);
+    ((void (*)(FD_ANYARGS))sub_140b74860)(a2, a3,   &v19);
     v20 = (uint32_t)v19;
     *(uint128_t *)a1 = v_fmuladd32x4(v17, v_shuffle32x4(v20, v20, 0, 0, 0, 0), v_fmuladd32x4(v_shuffle64x2(v18, v18, 1, 3), 0x4200000042000000, v16));
     return;

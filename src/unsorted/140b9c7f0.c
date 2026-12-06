@@ -26,7 +26,7 @@ void sub_140b9c7f0(struct s_140b9c7f0_0 *a1, struct s_140b9c8e0_2 *a2, struct s_
 {
     uint128_t v1;
 
-    sub_140b9c840(__noarg, a1->f0x9c_32,   &v1);
+    ((void (*)(FD_ANYARGS))sub_140b9c840)(__noarg, a1->f0x9c_32,   &v1);
     sub_140b9c8e0(*(uint32_u *)(a1->f0x20_64 + 92), v1, a2, a3, a4);
     return;
 }

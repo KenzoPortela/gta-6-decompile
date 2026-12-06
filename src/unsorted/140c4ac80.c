@@ -46,7 +46,7 @@ int32_t sub_140c4ac80(uint32_t a1, uint128_t a2, uint8_t a3)
         v5 = (int64_t)*(int32_u *)(g_14a210cb8 + v3) * 1840;
         local_378 = *(uint128_u *)&g_147b9a6f8;
         v6 = (void *)g_14a94bbb0 + v5;
-        sub_140046740(local_338, v6, 10.0f, sub_144f696c0(), &local_378, ((uint32_t)a2 | ((uint64_t)a3 << 32)) + 0x100000000,   &v7);
+        ((struct s_140046740_0 * (*)(FD_ANYARGS))sub_140046740)(local_338, v6, 10.0f, sub_144f696c0(), &local_378, ((uint32_t)a2 | ((uint64_t)a3 << 32)) + 0x100000000,   &v7);
         if (a3 != 0) {
             v8 = sub_1417c7b60(local_338, -3.4028235e38f, a2);
         } else {

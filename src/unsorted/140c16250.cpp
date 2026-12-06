@@ -21,7 +21,7 @@ void class_1465f1cc0::vf6(struct s_140004ce0_1 *a2)
     v3 = (uint64_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = ((struct s_140c16250_32 *)(*(ptr_u *)(((char *)(v2)) + v4)));
         if (v5 == NULL) goto continue_b19;
         v6 = ((uint32_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5);
         if (v6 == 0) {

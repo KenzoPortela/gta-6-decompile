@@ -29,21 +29,21 @@ uint64_t sub_140ac9f70(struct s_144ffe2e0_0 *a1, struct class_14633dcf0 *a2)
 {
     struct class_14633bb00 *v1;
 
-    v1 = (struct class_14633bb00 *)sub_144e96700(&g_147c17c10);
+    v1 = (struct class_14633bb00 *)sub_144e96700(((struct s_141035750_0 *)(&g_147c17c10)));
     if (v1 == NULL) {
-        v1 = (struct class_14633bb00 *)sub_144fac3c0(sub_144fc99c0(0, 0), 64, 16);
+        v1 = (struct class_14633bb00 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 64, 16);
     }
     ((struct class_14633bb00 *)(v1))->ctor(a1, a2);
-    return sub_144ffe2e0(a1, v1, __noarg, __noarg);
+    return sub_144ffe2e0(a1, ((struct class_14633b830 *)(v1)), __noarg, __noarg);
 }
 
 struct class_14633bb00 *class_14633bb00::ctor(void *a2, struct class_14633dcf0 *a3)
 {
-    ((struct class_14633b830 *)((struct class_14633b830 *)this))->ctor(a2, a3);
-    this->vt = (void *)&g_14633bb00;
-    *(uint128_u *)((void *)this + 24) = 0;
+    ((struct class_14633b830 *)((struct class_14633b830 *)this))->ctor(a2, ((struct class_14633bfc0 *)(a3)));
+    this->vt = ((struct class_14633bb00_vtbl *)((void *)&g_14633bb00));
+    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
     this->f0x28_32 = 0;
-    *(uint128_u *)((void *)this + 48) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 48) = 0;
     sub_140aca020(this);
     return this;
 }
@@ -69,8 +69,8 @@ void sub_140aca020(struct class_14633bb00 *a1)
     if (v2 != NULL) {
         v3 = atomic_add32((uint64_t)&v2->f0x20_32, 0xffffffff);
         if (v3 == 1) {
-            sub_14521d280(v2);
-            sub_144d9c130(v2, 72);
+            sub_14521d280(((struct s_140b0ad20_0 *)(v2)));
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 72);
         }
     }
     v4 = (struct s_144e3f570_0 *)sub_144f97130(64);
@@ -86,7 +86,7 @@ void sub_140aca020(struct class_14633bb00 *a1)
         v6 = atomic_add32((uint64_t)&v5->f0x30_32, 0xffffffff);
         if (v6 == 1) {
             sub_144e3f350(v5);
-            sub_144d9c130(v5, 64); return;
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 64); return;
         }
     }
     return;

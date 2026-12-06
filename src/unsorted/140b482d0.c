@@ -62,7 +62,7 @@ void sub_140b48370(struct s_140b48370_0 *a1, uint32_t a2, void *a3, uint128_t a4
     sub_144dc3790(&local_48, local_38);
     v1 = *(float_u *)&local_38[8];
     local_58 = *(uint128_t *)local_38;
-    sub_140b483d0(a2, &local_58, __noarg, a4,   &v2);
+    ((void (*)(FD_ANYARGS))sub_140b483d0)(a2, &local_58, __noarg, a4,   &v2);
     a1->f0x60_f32 = as_f32((uint32_t)v2) - v1;
     return;
 }
@@ -129,7 +129,7 @@ void sub_140b48450(struct s_140b48450_0 *a1, struct s_140b48450_1 *a2)
     v16 = v_fmuladd32x4(v13, v_shuffle32x4(v14, v14, 0, 0, 0, 0), *(uint128_u *)local_68);
     v17 = *(uint32_u *)(a2->f0x20_64 + 612);
     local_88 = v16;
-    sub_140483de0(v17, &local_88, __noarg, 0.0078125,   &v18);
+    ((void (*)(FD_ANYARGS))sub_140483de0)(v17, &local_88, __noarg, 0.0078125,   &v18);
     if (as_f32((uint32_t)v18) > v15) {
         *(uint128_t *)((void *)a1 + 64) = v13 ^ u128(0x8000000080000000, 0x8000000080000000);
         *(uint128_t *)((void *)a1 + 80) = v16;
@@ -293,7 +293,7 @@ void sub_140b485d0(struct s_140b485d0_0 *a1, void *a2)
         *(uint128_t *)local_dd8 = v11;
         local_de8 = v_shuffle32x4(v28, v28, 0, 0, 0, 0);
         *(uint128_t *)&local_dd8[16] = v13;
-        sub_1453159b0(v29, local_dd8, &local_de8, 0);
+        ((void (*)(FD_ANYARGS))sub_1453159b0)(v29, local_dd8, &local_de8, 0);
         v29->f0x60_8 = 1;
         sub_1400d0610(local_8c8, 1);
         *(uint64_u *)&local_298[48] = 128;

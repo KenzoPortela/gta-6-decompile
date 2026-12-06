@@ -29,7 +29,7 @@ struct class_14646e7e0 *class_14646e7e0::deleting_dtor(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_1499aad48;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499aad48));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -60,7 +60,7 @@ void class_14646e7e0::dtor()
     struct s_1456f3120_0 *v2;
     uint64_t v3, v4, v5, v6;
 
-    self->vt = (void *)&g_14646e7e0;
+    self->vt = ((struct class_14646e7e0_vtbl *)((void *)&g_14646e7e0));
     v1 = (struct s_140b7d030_0 *)atomic_xchg64((uint64_t)&self->f0x150_64, 0);
     if (v1 != NULL) {
         sub_140b7d030(v1);
@@ -72,7 +72,7 @@ void class_14646e7e0::dtor()
     }
     v3 = self->f0xaa0_64;
     if (v3 != 0) {
-        ((fn_t)v3)((void *)self + 2624);
+        ((fn_t)v3)(((char *)((void *)self)) + 2624);
     }
     v4 = self->f0xa38_64;
     if (v4 != 0) {
@@ -121,11 +121,11 @@ void sub_140b7d030(struct s_140b7d030_0 *a1)
                 v8 = (uint32_t)v6 << 2;
                 v9 = 0;
                 do {
-                    sub_1403e0020(*(uint32_u *)(v7 + v9));
+                    sub_1403e0020(*(uint32_u *)(((char *)(v7)) + v9));
                     v9 = v9 + 4;
                 } while (v8 != v9);
             continue_b7:
-                v4 = (void *)v4 + 16;
+                v4 = ((struct s_140040120_33 *)(((char *)((void *)v4)) + 16));
             } while ((uint64_t)v4 != v5);
         }
         v10 = atomic_add32((uint64_t)&g_147c178d4, 0xffffffff);
@@ -143,7 +143,7 @@ void class_14646e990::ctor()
     void *v5;
     uint32_t v6;
 
-    self->vt = (void *)&g_14646e990;
+    self->vt = ((struct class_14646e990_vtbl *)((void *)&g_14646e990));
     v1 = self->f0x8e8_64;
     if (v1 != 0) {
         sub_144d9c130(v1);
@@ -175,14 +175,14 @@ void class_14646e990::ctor()
         v7 = (uint64_t)v6 << 2;
         do {
             sub_144fefc30(v5);
-            v5 = v5 + 4;
+            v5 = ((char *)(v5)) + 4;
             v7 = v7 - 4;
         } while (v7 != 0);
         v5 = (void *)self->f0x148_64;
     }
     self->f0x144_32 = 0;
     if (v5 != NULL) {
-        sub_144d9c130(v5);
+        sub_144d9c130(((uint64_t)(v5)));
     }
     self->f0x140_32 = 0;
     self->f0x148_64 = 0;

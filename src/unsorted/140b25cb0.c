@@ -79,7 +79,7 @@ __regs_t sub_140b25d20(struct s_140b25d20_0 *a1)
     uint128_t xmm0;
 
     if (a1->f0x501_8 == 1) {
-        rax = sub_1422b40a0(a1,   &xmm0);
+        rax = ((int8_t (*)(FD_ANYARGS))sub_1422b40a0)(a1,   &xmm0);
         if ((uint8_t)rax == 0) {
             return __tailcall(sub_1422b4110(a1));
         }
@@ -235,7 +235,7 @@ void sub_140b25f70(struct s_140b25f70_0 *a1, struct s_140b25f70_1 *a2)
                 if (v13 == NULL) {
                     v4 = sub_1424e5ad0((void *)v12 + 16);
                 } else {
-                    sub_1453816e0(v12->f0x8c_f32 * v13->f0x9c_f32,   &v4);
+                    ((__regs_t (*)(FD_ANYARGS))sub_1453816e0)(v12->f0x8c_f32 * v13->f0x9c_f32,   &v4);
                 }
             }
             if (v11 != NULL) {

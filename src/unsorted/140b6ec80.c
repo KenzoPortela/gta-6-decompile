@@ -210,7 +210,7 @@ void sub_140b6ec80(struct s_140b6ec80_0 *a1)
         }
     }
     local_c8 = v16;
-    sub_144e75ec0(&local_c8, 0,   &v37);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_c8, 0,   &v37);
     local_23c = 0;
     local_d8 = v16;
     sub_145362640(&local_d8, &local_23c);

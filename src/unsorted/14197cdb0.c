@@ -649,7 +649,7 @@ void sub_14197d2a0(struct s_14197d2a0_0 *a1, struct s_14197d2a0_1 *a2, struct s_
         *(uint64_u *)&g_14ab4e7c0 = v104;
         *(float_u *)&local_1c8[136] = f32_fma((float)(int32_t)((uint32_t)v104 & 0x7fffff), (v107 - v106) * 1.1920929e-7f, v106);
         *(float_u *)&local_1c8[140] = v105;
-        if ((v92 | (sub_145afa990(local_1c8, (uint8_t)v104)   == 0)) == 0) {
+        if ((v92 | (((uint64_t (*)(FD_ANYARGS))sub_145afa990)(local_1c8, (uint8_t)v104)   == 0)) == 0) {
             *(uint8_t *)v93 = 1;
         }
     }

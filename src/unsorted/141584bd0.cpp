@@ -26,8 +26,8 @@ void sub_141584bd0(struct s_141584bd0_0 *a1, uint64_t a2, struct s_141584bd0_2 *
         v2 = (void *)a1->f0x10_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2, a3);
-            v2 = v2 + 16;
+            ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2, a3);
+            v2 = ((char *)(v2)) + 16;
         } while ((uint64_t)v2 != v3);
     }
     return;
@@ -41,11 +41,11 @@ void sub_141584c20(struct s_141584c20_0 *a1, uint64_t a2)
     uint32_t v4;
 
     if ((int32_t)a1->f0x4_32 >= 224) {
-        v1 = *(ptr_u *)(a1->f0x8_64 + 1784);
+        v1 = ((struct s_14004cba0_33 *)(*(ptr_u *)(a1->f0x8_64 + 1784)));
         if (v1 != NULL) {
             v2 = (struct s_144e98dd0_0 *)v1->f0x10_64;
             if (v2 != NULL) {
-                v3 = *(ptr_u *)&g_1499ab360;
+                v3 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab360));
                 v4 = (a2 - v3->f0x0_64) / v3->f0x8_32;
                 sub_144e98dd0(v2, v4, 1); return;
             }
@@ -66,12 +66,12 @@ void class_1465653f0::vf1()
     if (v1 == NULL) {
         return;
     }
-    v2 = (struct s_141584c70_32 *)sub_14525a3b0(v1);
+    v2 = (struct s_141584c70_32 *)sub_14525a3b0(((struct s_1400016d0_33 *)(v1)));
     this->f0x414_32 = 0x40000000;
     if (v2 == NULL) {
         return;
     }
-    v3 = *(uint8_t *)(v1 + 250);
+    v3 = *(uint8_t *)(((char *)(v1)) + 250);
     if ((uint8_t)(((__clobbered_rcx & 0xffffffffffffff00) | v3) - 9) > 2) {
         if (v3 != 1) {
             return;

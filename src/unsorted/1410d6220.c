@@ -190,7 +190,7 @@ uint64_t sub_1410d6520(void)
         v2 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 288;
         *(uint32_u *)v2 = *(uint32_u *)v2 + 1;
         sub_14143ab10();
-        sub_14220a040(2,   &v1);
+        ((__regs_t (*)(FD_ANYARGS))sub_14220a040)(2,   &v1);
         *(uint32_u *)v2 = *(uint32_u *)v2 - 1;
     }
     return (uint64_t)v1;

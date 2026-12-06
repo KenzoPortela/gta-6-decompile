@@ -16,7 +16,7 @@ uint64_t sub_140a58030(struct class_1462fd480 *a1, void *a2)
         a1->f0x78_32 = (uint32_t)strlen(a2);
         v1 = 1;
     }
-    sub_144f66800(v1, a2,   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(v1, a2,   &v2);
     a1->f0x70_64 = v2;
     return v2;
 }

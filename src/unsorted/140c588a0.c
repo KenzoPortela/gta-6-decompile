@@ -113,7 +113,7 @@ int32_t sub_140c58a00(uint32_t a1, struct s_14013fb30_0 *a2)
     uint8_t local_20[9];
 
     if ((a1 & 0x408) != 0) {
-        sub_14013fb30(a2, local_20, 0x780a7c02,   &v1);
+        ((void (*)(FD_ANYARGS))sub_14013fb30)(a2, local_20, 0x780a7c02,   &v1);
         v2 = *(uint32_u *)local_20;
         if (v2 == 0) {
             v3 = (v1 & 0xffffffffffffff00) | 1;

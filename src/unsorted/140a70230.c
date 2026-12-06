@@ -328,7 +328,7 @@ void sub_140a70470(struct s_140a70470_0 *a1)
                         *(uint8_t *)(v35 + 152) = v41;
                         v52 = (void *)(v35 + 40);
                         *(uint8_t *)v52 = *(uint8_t *)v52 | 0x10;
-                        sub_140871790(v1->f0x9c_32, v35,   &v35);
+                        ((void (*)(FD_ANYARGS))sub_140871790)(v1->f0x9c_32, v35,   &v35);
                     }
                 }
                 if (v29) goto continue_b22;

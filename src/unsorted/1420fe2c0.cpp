@@ -52,7 +52,7 @@ uint64_t class_1466315c0::vf53()
         v9 = 6;
         v10 = *(uint32_u *)(v7 - 44);
     }
-    ((fn_t)*(uint64_u *)(v8 + 704))(this, v9, v10);
+    ((fn_t)*(uint64_u *)(((char *)(v8)) + 704))(this, v9, v10);
     this->sub_14538c380(this->f0x204_32);
     return VCALL(v2, 2)(v2, 6);
 }

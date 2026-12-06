@@ -814,7 +814,7 @@ void sub_140b8c5b0(struct s_140b8c5b0_0 *a1, void *a2, struct s_140b8c5b0_2 *a3)
                 if (v10 == NULL) break;
                 v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
                 if (v2->f0x18_64 != 0) {
-                    sub_14004c030(v2, v11, 1);
+                    ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v2, v11, 1);
                 }
                 sub_1450cb0c0(v11, (void *)a1 + 8, a3->f0x8_16);
                 v12 = *(ptr_u *)&g_14abbf370;

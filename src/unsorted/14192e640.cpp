@@ -21,7 +21,7 @@ struct class_14647e5f0 *class_14647e5f0::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14a945390;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a945390));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -52,7 +52,7 @@ void class_14647e5f0::ctor()
     uint64_t v3, v4;
     struct s_14192e720_32 *v5;
 
-    this->vt = (void *)&g_14647e5f0;
+    this->vt = ((struct class_14647e5f0_vtbl *)((void *)&g_14647e5f0));
     this->f0x18_64 = (uint64_t)&g_146477e28;
     sub_140215e40(this);
     v1 = (void *)this->f0x38_64;
@@ -61,7 +61,7 @@ void class_14647e5f0::ctor()
         v3 = (uint64_t)v2 << 4;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v1 + v4 + 8);
+            v5 = ((struct s_140003fc0_36 *)(*(ptr_u *)(((char *)(v1)) + v4 + 8)));
             if (v5 == NULL) goto continue_b8;
             v6 = atomic_add32((uint64_t)&v5->f0x8_32, 0xffffffff);
             if (v6 != 1) goto continue_b8;
@@ -77,7 +77,7 @@ void class_14647e5f0::ctor()
     }
     this->f0x34_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x30_32 = 0;
     this->f0x38_64 = 0;

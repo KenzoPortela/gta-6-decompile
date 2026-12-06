@@ -573,7 +573,7 @@ int32_t sub_140c50860(struct s_140c50860_0 *a1, struct s_140c50860_1 *a2, uint32
                         if (v44->f0x18_64 == 0) {
                             return 0xffffffff;
                         }
-                        sub_140189080(v44, v10, 0);
+                        ((uint64_t (*)(FD_ANYARGS))sub_140189080)(v44, v10, 0);
                         return 0xffffffff;
                     }
                     *(uint8_t *)v43 = *(uint8_t *)v43 | 1;

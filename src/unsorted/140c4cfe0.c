@@ -598,7 +598,7 @@ int32_t sub_140c4db50(struct s_140c4db50_0 *a1)
                         v7 = v7 + 1;
                     }
                 }
-                sub_1453167c0(a1, local_188,   &v15);
+                ((struct s_144ff6c20_0 * (*)(FD_ANYARGS))sub_1453167c0)(a1, local_188,   &v15);
                 v16 = *(ptr_u *)local_188;
                 if (v16 != NULL) {
                     v17 = 0;
@@ -658,14 +658,14 @@ int32_t sub_140c4db50(struct s_140c4db50_0 *a1)
                     sub_1452444e0(local_188, &local_c8);
                     v44 = *(uint32_u *)&local_188[16];
                     local_d8 = *(uint128_t *)local_188;
-                    sub_144edcc50(&local_d8, v44, 1,   &v45);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_d8, v44, 1,   &v45);
                     *(uint32_u *)&local_188[16] = 0;
                     *(uint128_t *)local_188 = 0;
                     local_e8 = v35;
                     sub_1452444e0(local_188, &local_e8);
                     v46 = *(uint32_u *)&local_188[16];
                     local_f8 = *(uint128_t *)local_188;
-                    sub_144edcc50(&local_f8, v46, 1,   &v47);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_f8, v46, 1,   &v47);
                     v48 = as_f32((uint32_t)v47) - as_f32((uint32_t)v45);
                     v49 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v48), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
                     v50 = fmodf(v49 + v48, 6.2831855f);
@@ -787,7 +787,7 @@ void sub_140c4e090(struct s_1400854e0_1 *a1, uint16_t a2, struct s_140c4e090_2 *
             *(uint8_t *)v24 = *(uint8_t *)v24 | v23;
             v25 = (void *)(v17 + 6);
             *(uint8_t *)v25 = *(uint8_t *)v25 | v18->f0x99_8;
-            v26 = sub_140c4e5d0(v7, v23);
+            v26 = ((void * (*)(FD_ANYARGS))sub_140c4e5d0)(v7, v23);
             v27 = (struct s_140c4e090_34 *)a3->f0x0_64;
             *(uint8_t *)v26 = *(uint8_t *)v26 | v27->f0x81_8;
             v28 = (void *)(v26 + 1);

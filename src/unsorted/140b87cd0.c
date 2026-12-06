@@ -43,7 +43,7 @@ void sub_140b87ce0(void)
     *(uint128_u *)&local_88[44] = 0;
     *(uint8_t *)&local_88[60] = 1;
     v5 = v4 + (uint64_t)g_148d3b860;
-    if ((uint8_t)sub_144db7900(g_148d3b938, local_88, 88)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144db7900)(g_148d3b938, local_88, 88)   != 0) {
         v6 = *(ptr_u *)g_148d3b938;
         v7 = ((uint32_t)v6->f0xc_16 & 0xfff) * v6->f0x8_32;
         *(uint32_u *)&local_88[12] = v7;

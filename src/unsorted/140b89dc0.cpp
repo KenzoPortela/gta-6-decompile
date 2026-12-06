@@ -31,7 +31,7 @@ int32_t class_146509f00::vf11(struct s_140506590_37 *a2)
         return 0;
     }
     if (sub_1401a2310(v2) != 0) {
-        v4 = (struct s_140b89dc0_34 *)sub_1437cbc90(a2);
+        v4 = (struct s_140b89dc0_34 *)sub_1437cbc90(((struct s_14006e770_32 *)(a2)));
         if (v4 != NULL && (v4->f0x2f_8 & 4) != 0) {
             return 0;
         }

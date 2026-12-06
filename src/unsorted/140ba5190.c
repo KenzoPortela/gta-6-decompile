@@ -127,7 +127,7 @@ void sub_140ba5190(struct s_140ba5190_0 *a1)
             a1->f0x19d0_32 = 0;
         }
     }
-    sub_140ba60e0(local_4f4, v3, 0);
+    ((uint64_t (*)(FD_ANYARGS))sub_140ba60e0)(local_4f4, v3, 0);
     v9 = (struct s_140ba5190_33 *)sub_140ba57d0(local_4f4, v3);
     if (v9 == NULL) {
         return;

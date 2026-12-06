@@ -23,9 +23,9 @@ uint64_t sub_141bec0d0(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = *(ptr_u *)&g_146ace240;
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146ace240));
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146ace240, sub_140a982a0);
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146ace240)), ((uint64_t)(sub_140a982a0)));
         *(uint64_u *)&g_146acc60d = sub_145854cc0();
         *(uint64_u *)&g_146acc669 = sub_145934b80();
         *(uint64_u *)&g_146acc715 = sub_1458d4980();

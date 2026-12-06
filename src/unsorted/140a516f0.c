@@ -72,7 +72,7 @@ uint64_t sub_140a516f0(struct s_140a516f0_0 *a1, struct s_140a516f0_1 *a2, struc
     if (v18 == NULL) {
         a1->f0xa86_8 = a1->f0xa86_8 & 0xfd;
     } else {
-        v17 = sub_1413c4a40(a1, 0);
+        v17 = ((uint64_t (*)(FD_ANYARGS))sub_1413c4a40)(a1, 0);
         if (v17 == 0) {
             a1->f0xa86_8 = a1->f0xa86_8 & 0xfd;
         } else {

@@ -10,7 +10,7 @@
 
 void class_146480ed0::vf8()
 {
-    sub_140b0a100(this->f0x20_64);
+    sub_140b0a100(((struct s_140804ee0_0 *)(this->f0x20_64)));
     ((struct class_1464818d0 *)((struct class_1464818d0 *)this))->vf8(); return;
 }
 
@@ -24,7 +24,7 @@ void class_1464818d0::vf8()
     struct s_140b0a110_32 *v1;
 
     ((struct class_14647f7a0 *)((struct class_14647f7a0 *)this))->vf8();
-    sub_145301fc0(this, this->f0x118_64 + 88);
+    sub_145301fc0(((struct class_146481ad0 *)(this)), ((struct s_1400095e0_32 *)(this->f0x118_64 + 88)));
     v1 = (struct s_140b0a110_32 *)this->f0x118_64;
-    sub_140559e70(this, v1->f0x8c_32, v1->f0x90_64); return;
+    sub_140559e70(this, v1->f0x8c_32, ((void *)(v1->f0x90_64))); return;
 }

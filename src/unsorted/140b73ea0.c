@@ -20,7 +20,7 @@ void sub_140b73ea0(struct s_140b73ea0_0 *a1, uint64_t a2, uint8_t a3, float a4)
     a1->f0x3c1_8 = (a1->f0x3c1_8 & 0xfb) | v1;
     a1->f0x3bc_32 = as_u32(a4);
     v2 = (struct s_140b73ea0_32 *)a1->f0x360_64;
-    if ((uint8_t)sub_144f29f90(v2->f0x9c_32, v1)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144f29f90)(v2->f0x9c_32, v1)   != 0) {
         *(ptr_u *)local_48 = local_58;
         *(ptr_u *)&local_48[8] = (void *)sub_143c5a280;
         *(ptr_u *)local_58 = v2;

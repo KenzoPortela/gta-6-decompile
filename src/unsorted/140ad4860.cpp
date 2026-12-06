@@ -25,8 +25,8 @@ int16_t sub_140ad4860(struct s_140ad4860_0 *a1, struct s_140ad4860_1 *a2)
         v2 = (void *)a1->f0xa0_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2);
-            v2 = v2 + 16;
+            ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2);
+            v2 = ((char *)(v2)) + 16;
         } while ((uint64_t)v2 != v3);
     }
     v4 = *(uint32_u *)&g_14993d6dc;
@@ -34,8 +34,8 @@ int16_t sub_140ad4860(struct s_140ad4860_0 *a1, struct s_140ad4860_1 *a2)
         v5 = *(ptr_u *)&g_14993d6e0;
         v6 = ((uint64_t)v4 << 4) + (uint64_t)v5;
         do {
-            ((fn_t)*(uint64_u *)(v5 + 8))(*(uint64_u *)v5);
-            v5 = v5 + 16;
+            ((fn_t)*(uint64_u *)(((char *)(v5)) + 8))(*(uint64_u *)v5);
+            v5 = ((char *)(v5)) + 16;
         } while ((uint64_t)v5 != v6);
     }
     v7 = ((struct class_146564e30 *)((struct class_146564e30 *)a2))->vf2();
@@ -45,8 +45,8 @@ int16_t sub_140ad4860(struct s_140ad4860_0 *a1, struct s_140ad4860_1 *a2)
 
 int16_t class_146564e30::vf2()
 {
-    sub_1406ed080(this);
-    return sub_140ad4900(this);
+    sub_1406ed080(((struct s_14037d9c0_0 *)(this)));
+    return sub_140ad4900(((struct s_140129ad0_0 *)(this)));
 }
 
 int16_t sub_140ad4900(struct s_140ad4900_0 *a1)
@@ -54,7 +54,7 @@ int16_t sub_140ad4900(struct s_140ad4900_0 *a1)
     void *v1;
 
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
-    if (*(uint8_t *)(v1 + 48) == 2 && (a1->f0x4ea_8 & 0x10) != 0) {
+    if (*(uint8_t *)(((char *)(v1)) + 48) == 2 && (a1->f0x4ea_8 & 0x10) != 0) {
         sub_140590a60(v1);
     }
     return sub_140ad4980(a1);
@@ -67,9 +67,9 @@ void sub_140ad4940(struct s_140ad4940_0 *a1, uint64_t a2)
     uint32_t v3;
 
     if ((int32_t)a1->f0x4_32 >= 65) {
-        v1 = *(ptr_u *)(a1->f0x8_64 + 512);
+        v1 = ((struct s_140151770_33 *)(*(ptr_u *)(a1->f0x8_64 + 512)));
         if (v1 != NULL && v1->f0x10_64 != 0) {
-            v2 = *(ptr_u *)&g_149974920;
+            v2 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_149974920));
             v3 = (a2 - v2->f0x0_64) / v2->f0x8_32;
             sub_143cb2580(v1, v3); return;
         }

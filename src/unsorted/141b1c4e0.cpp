@@ -26,9 +26,9 @@ uint64_t class_1465e8220::vf4(struct s_1400525e0_35 *a2)
 
     ((struct class_1465e81f0 *)((struct class_1465e81f0 *)this))->vf4(a2);
     sub_140a8b380(a2, this->f0x18_32);
-    local_28 = *(uint128_t *)((void *)this + 32);
+    local_28 = *(uint128_t *)(((char *)((void *)this)) + 32);
     sub_141b1c5b0(a2, &local_28);
-    local_38 = *(uint128_t *)((void *)this + 48);
+    local_38 = *(uint128_t *)(((char *)((void *)this)) + 48);
     return sub_141b1c600(a2, &local_38);
 }
 

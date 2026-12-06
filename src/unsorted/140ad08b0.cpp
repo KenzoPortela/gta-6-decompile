@@ -12,7 +12,7 @@ int32_t class_14631cdd0::vf18(uint32_t a2)
     uint64_t v2, v3, v4;
     void *v5;
 
-    sub_140004b40(&g_147bc7fa0);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_147bc7fa0)));
     if (this->f0x18_32 <= a2) {
         v1 = 0xffffffff;
     } else {
@@ -27,6 +27,6 @@ int32_t class_14631cdd0::vf18(uint32_t a2)
             *(uint64_u *)(this->f0x20_64 + v2) = 0xffffffffffffffff;
         }
     }
-    sub_144d9dab0(&g_147bc7fa0);
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_147bc7fa0)));
     return v1;
 }

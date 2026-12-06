@@ -75,7 +75,7 @@ void sub_140b42600(uint8_t a1)
     v1 = (uint64_t)a1 * 4272;
     v2 = (void *)(v1 + 0x14ab73c40);
     v3 = *(uint64_u *)(g_14ab74ce0 + v1);
-    v4 = sub_140b430c0(a1,   &v5);
+    v4 = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_140b430c0)(a1,   &v5)).reg[0]);
     *(uint64_u *)&local_2e8[96] = v3;
     if (v3 != 0) {
         v6 = *(ptr_u *)&g_149e58428;

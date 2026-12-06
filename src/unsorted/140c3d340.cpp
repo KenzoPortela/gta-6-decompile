@@ -32,7 +32,7 @@ int32_t class_14653b170::vf21()
     uint128_t local_68;
     uint128_t local_58;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_140c3d340_32 *)this->f0x10_64;
     if (v1 == NULL) {
         v2 = 0;
@@ -72,11 +72,11 @@ int32_t class_14653b170::vf21()
             return v2;
         }
         v8 = sub_145255c10(v1->f0xf8_16, *(uint32_u *)&g_149e44548, *(uint32_u *)&g_149e4454c);
-        sub_1451b1120(v5, 0.0, 1.0f, 0.0,   &v9);
+        ((uint64_t (*)(FD_ANYARGS))sub_1451b1120)(v5, 0.0, 1.0f, 0.0,   &v9);
         v10 = as_f32((uint32_t)v9) + as_f32((uint32_t)v8);
         sub_140c3d4d0(this, &local_58);
         v11 = (uint128_t)as_u32(v10 * v10);
-        local_78 = *(uint128_t *)((void *)v5 + 112);
+        local_78 = *(uint128_t *)(((char *)((void *)v5)) + 112);
         sub_144dc3790(&local_78, &local_68);
         v12 = v_fsub32x4(local_58, local_68);
         v13 = v_shuffle32x4(v_fmul32x4(v12, v12), 0, 0, 1, 2, 7);
@@ -94,5 +94,5 @@ int32_t class_14653b170::vf21()
 
 void sub_140c3d4d0(struct class_14653b170 *a1, void *a2)
 {
-    sub_144ff9ef0((void *)a1 + 320, a2, 0); return;
+    sub_144ff9ef0(((struct class_1464029b0 *)(((char *)((void *)a1)) + 320)), a2, 0); return;
 }

@@ -100,7 +100,7 @@ void sub_140b28880(struct s_140b28880_0 *a1)
         *(uint32_u *)&g_148617d0c = *(uint32_u *)&local_d8[8];
         *(float_u *)&g_148617d20 = (float)v19;
         *(uint32_u *)&g_148617d24 = *(uint32_u *)&g_14ab4aaa4;
-        sub_140a95830(  &v20);
+        ((void (*)(FD_ANYARGS))sub_140a95830)(  &v20);
         v21 = *(float_u *)&g_148617d1c;
         *(uint64_u *)&g_148617d30 = v_fdiv32x4(0x3a83126f3f800000, v_shuffle32x4(*(uint128_t *)&g_148617d00, (uint128_t)as_u32(v21), 0, 4, 2, 3));
         *(float_u *)&g_148617d38 = as_f32((uint32_t)v20) / (v21 * -1000.0f) - *(float_u *)&g_148617d18 / v21;

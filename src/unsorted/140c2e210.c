@@ -5,5 +5,5 @@
 
 void sub_140c2e210(uint64_t a1)
 {
-    sub_144d9c130(a1, 24); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 24); return;
 }

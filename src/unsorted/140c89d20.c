@@ -67,7 +67,7 @@ void sub_140c89d20(void)
         *(uint64_u *)(g_149e72938 + v4) = 0;
         v4 = v4 + 64;
     } while (v4 != 8192);
-    sub_140c8a280(56);
+    ((void (*)(FD_ANYARGS))sub_140c8a280)(56);
     sub_1457f9bc0(&g_149e72860, 0xc06bf8ab, 0);
     *(uint8_t *)&g_149e728c0 = 1;
     return;

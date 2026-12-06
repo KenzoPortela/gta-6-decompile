@@ -22,7 +22,7 @@ int32_t sub_140b024a0(struct s_140b024a0_0 *a1)
     if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7))) > 1.1920929e-7f) {
         v4 = ((uint64_t)&local_58 & 0xffffffffffffff00) | 1;
     } else {
-        sub_140b026f0(a1->f0x9c_32,   &v5);
+        ((void (*)(FD_ANYARGS))sub_140b026f0)(a1->f0x9c_32,   &v5);
         v4 = ((uint64_t)&local_58 & 0xffffffffffffff00) | 1;
         if (as_f32((uint32_t)v5) > 1.1920929e-7f) {
             return v4;

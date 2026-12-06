@@ -27,13 +27,13 @@ int32_t sub_140b2a430(uint32_t a1, uint32_t a2, uint8_t a3)
         if ((uint8_t)v3 != 0) {
             return v1;
         }
-        if ((uint8_t)sub_14526a040(v2->f0x8_64, 1)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_14526a040)(v2->f0x8_64, 1)   != 0) {
             return v1;
         }
     } else if ((uint8_t)v3 != 0) {
         return (v1 & 0xffffffffffffff00) | 1;
     }
-    v4 = sub_140c5f6e0(v2, 1);
+    v4 = ((int32_t (*)(FD_ANYARGS))sub_140c5f6e0)(v2, 1);
     v1 = (v1 & 0xffffffffffffff00) | 1;
     if ((uint8_t)v4 != 0) {
         return v1;

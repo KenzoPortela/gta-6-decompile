@@ -44,7 +44,7 @@ void class_1465bd720::sub_140c17dd0()
         this->f0x58_8 = (this->f0x58_8 & 0xf7) | (((local_1c == 0) & (uint8_t)v3) << 3);
     } else {
         v4 = this->f0x25_8;
-        sub_144ed0ab0(1,   &v5);
+        ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(1,   &v5);
         if (v4 == 1) {
             v6 = this->f0x58_8;
             if ((((v6 >> 1) | v6) & 1) != 0) {

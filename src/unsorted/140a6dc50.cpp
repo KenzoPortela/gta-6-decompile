@@ -24,7 +24,7 @@ uint64_t class_146535930::vf181()
         }
         return VCALL(v1, 24)(v1, v4);
     }
-    sub_1451f36e0(this, 1,   &rax);
+    ((void (*)(FD_ANYARGS))sub_1451f36e0)(this, 1,   &rax);
     if ((this->f0x154_8 & 0x30) != 0) {
         v1 = (struct s_140a6dc50_32 *)this->f0x48_64;
         v2 = (this->f0x154_8 & 1) == 0;
@@ -46,7 +46,7 @@ uint64_t class_146535930::vf181()
         }
         return VCALL(v1, 24)(v1, v4);
     }
-    rax = sub_14268e3b0(this);
+    rax = sub_14268e3b0(((struct s_14002cd70_0 *)(this)));
     if ((uint8_t)rax == 0 && (this->f0x154_8 & 1) != 0) {
         v5 = (struct s_140a6dc50_32 *)this->f0x48_64;
         if (v5 != NULL) {

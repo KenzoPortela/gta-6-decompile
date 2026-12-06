@@ -42,7 +42,7 @@ uint64_t class_146635500::vf28(uint128_t a2)
     *(uint64_u *)(this->f0x50_64 + 8) = a2;
     v6 = this->f0x48_64;
     if (v6 != 0) {
-        if ((*(uint8_t *)(sub_145159620(v6) + 11) & 2) != 0) {
+        if ((*(uint8_t *)(((char *)(sub_145159620(((void *)(v6))))) + 11) & 2) != 0) {
             return this->vt->vf14(this);
         }
     }
@@ -74,8 +74,8 @@ uint64_t class_146635500::vf28(uint128_t a2)
         v22 = as_f64((uint64_t)v12) * 100.0;
     }
     v23 = as_f64((uint64_t)a2) / v22;
-    sub_140624060(local_b8, insert128(insert128(a2, as_u64(v23), 0, 64), as_u32((float)v23), 0, 32), v21, v19);
-    v3 = sub_140623b80(local_b8);
+    sub_140624060(((struct s_140014c50_0 *)(local_b8)), insert128(insert128(a2, as_u64(v23), 0, 64), as_u32((float)v23), 0, 32), v21, v19);
+    v3 = sub_140623b80(((struct s_1405951c0_1 *)(local_b8)));
     if ((uint8_t)v3 != 0) {
         v3 = this->vt->vf4(this, local_b8);
     }

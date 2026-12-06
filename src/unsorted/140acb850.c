@@ -56,7 +56,7 @@ int8_t sub_140acb8a0(struct s_140acb8a0_0 *a1)
         }
         return 1;
     }
-    v3 = (struct s_140acb8a0_32 *)sub_145112f90(a1->f0x9c_32, 28);
+    v3 = (struct s_140acb8a0_32 *)((void * (*)(FD_ANYARGS))sub_145112f90)(a1->f0x9c_32, 28);
     if (v3 != NULL) {
         if (v3->f0x10_64 != 0) {
             return 1;

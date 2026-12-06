@@ -128,7 +128,7 @@ L_b13:
                 }
                 if ((local_6c & v27) == 0 && ((local_69 | v27) & 1) != 0) goto continue_b17;
                 local_6a = v27;
-                sub_141425e60(local_5c, v25, 255);
+                ((void (*)(FD_ANYARGS))sub_141425e60)(local_5c, v25, 255);
                 v28 = local_68;
                 v29 = *(uint32_u *)local_5c;
                 v30 = local_6a ^ 1;
@@ -136,7 +136,7 @@ L_b13:
                 v31 = v28 + ((uint32_t)v30 << 4) + 8;
             } else {
                 if ((uint8_t)v14 == 0) goto continue_b17;
-                sub_145051bc0(local_5c, (uint32_t)v23, 255);
+                ((void (*)(FD_ANYARGS))sub_145051bc0)(local_5c, (uint32_t)v23, 255);
                 v29 = *(uint32_u *)local_5c;
                 local_78 = a2->f0x0_32;
                 v31 = *(uint64_u *)&local_5c[20];

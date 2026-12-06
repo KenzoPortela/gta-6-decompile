@@ -19,7 +19,7 @@ int32_t sub_140c57640(struct s_140c57640_0 *a1, uint32_t a2)
         v1 = (struct s_144e510e0_0 *)a1->f0x590_64;
         if (v1 != NULL) {
             sub_144e510e0(v1);
-            sub_144d9c130(v1, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
             a1->f0x590_64 = 0;
         }
         v2 = (void *)a1->f0x598_64;

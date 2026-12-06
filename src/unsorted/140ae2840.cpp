@@ -19,7 +19,7 @@ int8_t class_1465b7d70::sub_140ae2840()
             return 0;
         }
     }
-    v1 = sub_1441f9d70(this->f0x50_64, this->f0x58_64);
+    v1 = sub_1441f9d70(this->f0x50_64, ((void *)(this->f0x58_64)));
     if ((uint8_t)v1 == 0) {
         return 1;
     }

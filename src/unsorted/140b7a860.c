@@ -91,7 +91,7 @@ uint64_t sub_140b7a9a0(struct s_140b7a9a0_0 *a1, uint8_t a2)
     sub_144eb7530((void *)a1 + 80);
     v2 = (struct s_144f979d0_0 *)a1->f0x30_64;
     sub_140b7aae0(v2);
-    sub_144f7b570(a1, 2 - (uint32_t)a2,   &v3);
+    ((int8_t (*)(FD_ANYARGS))sub_144f7b570)(a1, 2 - (uint32_t)a2,   &v3);
     v4 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abbe8d0 << 1) * 3;
     v5 = (void *)v2 + v4;
     v6 = *(uint8_t *)(v5 + 24);

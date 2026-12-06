@@ -32,7 +32,7 @@ void class_14647e710::vf1(struct s_14004dc20_0 *a2)
     }
     v4 = this->f0x10_32;
     if (v4 == 0) {
-        sub_140a82580(v3, this->f0x14_32); return;
+        sub_140a82580(((struct s_140a2c2f0_0 *)(v3)), this->f0x14_32); return;
     }
     if (v4 != 1) {
         return;
@@ -46,7 +46,7 @@ void class_14647e710::vf1(struct s_14004dc20_0 *a2)
     v8 = (uint64_t)v5 << 3;
     v9 = 0;
     for (;;) {
-        v10 = *(ptr_u *)(v6 + v9);
+        v10 = ((struct s_140a2c2f0_0 *)(*(ptr_u *)(((char *)(v6)) + v9)));
         if (v10->f0x24_32 == v7 && v10->f0x1c_32 == 1) break;
         v9 = v9 + 8;
         if (v8 == v9) {

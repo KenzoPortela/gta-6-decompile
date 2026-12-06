@@ -30,7 +30,7 @@ uint64_t class_1466315c0::vf54()
     v6 = v5 - 1;
     *(uint32_u *)v4 = v6;
     v7 = *(uint64_u *)(v3 - 40) + (uint64_t)v6 * 40;
-    v8 = *(ptr_u *)v7;
+    v8 = ((struct s_14003d350_38 *)(*(ptr_u *)v7));
     if (v8->f0x30_8 == 1) {
         if (v5 == 1) {
             this->f0x214_8 = this->f0x214_8 & 0x7f;

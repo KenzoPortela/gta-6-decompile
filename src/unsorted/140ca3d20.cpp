@@ -7,6 +7,6 @@
 void class_1466865e0::vf49()
 {
     this->sub_140ca3dc0();
-    sub_140ca3d50((void *)this + 320);
+    sub_140ca3d50(((char *)((void *)this)) + 320);
     this->sub_140ca3d80(); return;
 }

@@ -20,9 +20,9 @@ int32_t class_146476060::vf4(struct s_14004dc20_0 *a2)
     v2 = (struct s_140ad0050_33 *)sub_1450bd950(v1->f0x9c_32);
     if (v2 != NULL) {
         if (this->f0x10_8 != 1) {
-            return sub_1439ab9a0(v2->f0x2148_64, this->f0x14_32);
+            return sub_1439ab9a0(((void *)(v2->f0x2148_64)), this->f0x14_32);
         }
-        return sub_140ad00b0(v2->f0x2148_64);
+        return sub_140ad00b0(((struct s_1400ca9a0_35 *)(v2->f0x2148_64)));
     }
     return 0;
 }

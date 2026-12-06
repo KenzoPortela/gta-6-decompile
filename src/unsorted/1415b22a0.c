@@ -26,7 +26,7 @@ int8_t sub_1415b22a0(struct s_1415b22a0_0 *a1, uint32_t a2, uint64_t a3)
     v5 = v4 ^ (uint8_t)v1;
     v6 = v5;
     a1->f0x0_8 = v5;
-    v7 = (void *)(sub_144d9f7c0(*(uint32_u *)(a1->f0x8_64 + 156), v3)   + 8144);
+    v7 = (void *)(((void * (*)(FD_ANYARGS))sub_144d9f7c0)(*(uint32_u *)(a1->f0x8_64 + 156), v3)   + 8144);
     if (v4 == (uint8_t)v1) {
         return sub_1409e9e00(v7, 80);
     }

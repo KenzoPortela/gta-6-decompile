@@ -42,7 +42,7 @@ int8_t sub_140ad61e0(struct s_140ad61e0_0 *a1)
     v1 = a1->f0x1c_32 + 1;
     v2 = v1 != a1->f0x4_32 ? v1 : 0;
     a1->f0x1c_32 = v2;
-    return sub_140ad63d0(a1, (uint8_t)v2);
+    return ((int8_t (*)(FD_ANYARGS))sub_140ad63d0)(a1, (uint8_t)v2);
 }
 
 uint64_t sub_140ad6200(struct s_140ad6200_0 *a1, struct s_140ad6200_1 *a2)

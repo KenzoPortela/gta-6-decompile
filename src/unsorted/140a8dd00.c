@@ -58,7 +58,7 @@ __regs_t sub_140a8dde0(uint32_t a1)
     }
     sub_142e79550(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776));
     sub_1429273e0((uint8_t)a1);
-    sub_142623bd0(a1,   &xmm0);
+    ((void (*)(FD_ANYARGS))sub_142623bd0)(a1,   &xmm0);
     rax = sub_140a74f40();
     if ((uint8_t)rax == 0) {
         sub_142623db0();

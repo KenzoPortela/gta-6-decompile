@@ -165,5 +165,5 @@ uint64_t sub_140adf110(void *a1, struct s_140adf110_1 *a2)
     if (v1 != NULL && v1->f0x30_8 == 4) {
         a2->f0x70_32 = 0;
     }
-    return sub_140adf130(a1, a2, 0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140adf130)(a1, a2, 0);
 }

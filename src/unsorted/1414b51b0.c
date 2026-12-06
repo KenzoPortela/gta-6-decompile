@@ -202,7 +202,7 @@ L_b5:
                             if (v27 != 0) {
                                 ((fn_t)v27)(((uint64_t)v26 + 15) & 0xfffffffffffffff0, v24, v10, v23);
                             }
-                            sub_144d9c130(v26, 104);
+                            ((void (*)(FD_ANYARGS))sub_144d9c130)(v26, 104);
                         }
                         *(ptr_u *)v25 = v5;
                         return;

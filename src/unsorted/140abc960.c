@@ -136,7 +136,7 @@ void sub_140abcaa0(void)
                     if (v12 == NULL) goto continue_b24;
                     v4 = sub_1455ac210(v12);
                     if ((uint8_t)v4 == 0) goto continue_b24;
-                    v13 = sub_1450c6c60(v12->f0x64_32, v12->f0x68_64,   &v4);
+                    v13 = ((float (*)(FD_ANYARGS))sub_1450c6c60)(v12->f0x64_32, v12->f0x68_64,   &v4);
                     if (v10 == NULL || v11 > as_f32((uint32_t)v13)) {
                         v10 = v12;
                         v11 = as_f32((uint32_t)v13);

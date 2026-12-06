@@ -12,7 +12,7 @@ int8_t sub_140a8b920(struct s_140a8b920_0 *a1, struct s_140a8b920_1 *a2, uint64_
     uint8_t v2;
     uint32_t v3;
 
-    v1 = sub_140a8b990(sub_144e258f0(a1->f0x320_64), (uint32_t)a3);
+    v1 = ((int32_t (*)(FD_ANYARGS))sub_140a8b990)(sub_144e258f0(a1->f0x320_64), (uint32_t)a3);
     v2 = 1;
     if (a1->f0x328_32 == (uint32_t)v1) {
         return v2;

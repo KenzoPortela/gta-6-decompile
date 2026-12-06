@@ -33,7 +33,7 @@ uint64_t class_1466cb1e0__vf0_off256(struct s_140a6ddf0_0 *a1, struct s_140a6ddf
     if ((uint8_t)v3 == 0) {
         v3 = sub_144f862f0();
         if ((uint8_t)v3 == 0) {
-            v3 = sub_140a6ded0((void *)a1 - 256);
+            v3 = sub_140a6ded0(((struct s_140214180_0 *)(((char *)((void *)a1)) - 256)));
             a2->f0x28_64 = v3;
             return v3;
         }
@@ -80,7 +80,7 @@ uint64_t sub_140a6ded0(struct s_140a6ded0_0 *a1)
             v1->f0xc_32 = v4;
         } else {
             v1->f0xc_32 = 0xbee46552;
-            sub_141114d80(a1->f0x588_64, &local_1c);
+            sub_141114d80(((struct class_1466cc990 *)(a1->f0x588_64)), &local_1c);
             v1->f0x10_32 = local_1c;
         }
         sub_144a371e0(a1, &local_20);

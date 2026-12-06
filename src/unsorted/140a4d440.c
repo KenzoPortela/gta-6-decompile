@@ -256,7 +256,7 @@ struct s_140a4d440_16 *sub_140a4d440(struct s_140a4d440_0 *a1, uint32_t a2, floa
                 *(uint64_u *)(v53 + 1016) = 0;
                 *(uint128_u *)(v53 + 1000) = 0;
                 if (v37 != NULL) {
-                    sub_144d9c130(v37, 0);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v37, 0);
                 }
                 v7 = (struct s_140a4d440_32 *)local_90;
                 v50 = *(uint32_u *)&local_88[8];

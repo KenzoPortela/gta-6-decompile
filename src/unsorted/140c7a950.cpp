@@ -15,7 +15,7 @@ void class_1461fcc50::dtor()
     int64_t v3;
     void *v6;
 
-    this->vt = (void *)&g_1461fcc50;
+    this->vt = ((struct class_1461fcc50_vtbl *)((void *)&g_1461fcc50));
     if (this->f0xef_8 != 0) {
         v1 = this->f0xd0_64;
         if (v1 == 0) {

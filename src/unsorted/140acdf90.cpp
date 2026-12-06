@@ -19,8 +19,8 @@ void sub_140acdf90(struct s_140acdf90_0 *a1, uint64_t a2, struct s_140acdf90_2 *
         v2 = (void *)a1->f0x10_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2, a3);
-            v2 = v2 + 16;
+            ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2, a3);
+            v2 = ((char *)(v2)) + 16;
         } while ((uint64_t)v2 != v3);
     }
     return;
@@ -40,8 +40,8 @@ void sub_140ace000(struct s_140ace000_0 *a1)
 
     if (a1->f0x10_8 == 0) {
         v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
-        if ((*(uint8_t *)(*(uint64_u *)(v1 + 32) + 84) & 4) == 0) {
-            sub_140ace090(*(uint64_u *)&g_14a922bd0, v1);
+        if ((*(uint8_t *)(*(uint64_u *)(((char *)(v1)) + 32) + 84) & 4) == 0) {
+            sub_140ace090(((struct s_140ace090_0 *)(*(uint64_u *)&g_14a922bd0)), ((struct s_1400016d0_33 *)(v1)));
         }
         a1->f0x10_8 = 1;
     }

@@ -91,7 +91,7 @@ int32_t sub_140b62870(struct s_140b62870_0 *a1)
                     return ((v4 >> 11) ^ v4) * 0x8001;
                 }
                 v5 = a1->f0x28_32;
-                if (sub_144dd0bd0(v5, 4)   != 0) {
+                if (((uint64_t (*)(FD_ANYARGS))sub_144dd0bd0)(v5, 4)   != 0) {
                     local_24 = v5;
                     v3 = (uint32_t)sub_144dd1920(&local_24, 4, (uint32_t)v2);
                 }

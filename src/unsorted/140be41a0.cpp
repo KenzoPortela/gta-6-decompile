@@ -9,7 +9,7 @@
 
 int32_t class_1461d0fe0::vf37(uint32_t a2)
 {
-    return sub_140be41b0((void *)this + 0x30e8, a2);
+    return sub_140be41b0(((struct s_1408477a0_0 *)(((char *)((void *)this)) + 0x30e8)), a2);
 }
 
 int32_t sub_140be41b0(struct s_140be41b0_0 *a1, uint32_t a2)
@@ -64,10 +64,10 @@ int32_t sub_140be41b0(struct s_140be41b0_0 *a1, uint32_t a2)
             v15 = v1;
             break;
         }
-        v17 = *(ptr_u *)(v16 + 8);
+        v17 = ((struct s_140be41b0_32 *)(*(ptr_u *)(((char *)(v16)) + 8)));
         v18 = (struct s_1403112f0_0 *)sub_145298ef0(a1, v17->f0x2c_8);
         if (v18 != NULL) {
-            sub_1403112f0(v18, v17);
+            sub_1403112f0(v18, ((struct s_1403112f0_1 *)(v17)));
         }
         VCALL(v17, 0)(v17, 1);
         v19 = a1->f0x0_32;

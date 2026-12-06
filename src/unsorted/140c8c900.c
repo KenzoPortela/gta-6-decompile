@@ -204,7 +204,7 @@ int8_t sub_140c8cd20(void *a1, uint32_t a2, struct s_144dd2e20_1 *a3, uint32_t a
     local_48 = *(uint128_u *)a1;
     v2 = (struct s_145414e80_1 *)sub_144dd2e20(&local_48, a3, v1);
     if (v2 != NULL) {
-        sub_145414e80(a2, v2, v1,   &v3,   &v4,   &v5,   &v2);
+        ((void (*)(FD_ANYARGS))sub_145414e80)(a2, v2, v1,   &v3,   &v4,   &v5,   &v2);
         if (v2 != v5) {
             v6 = (void *)a5;
             local_58 = *(uint128_u *)v4;

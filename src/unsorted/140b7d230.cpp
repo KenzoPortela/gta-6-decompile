@@ -8,16 +8,16 @@
 
 struct class_146471368 *class_146471368::vf0(uint32_t a2)
 {
-    sub_140b7d260((void *)this + 8);
+    sub_140b7d260(((struct s_1403aedc0_0 *)(((char *)((void *)this)) + 8)));
     if (a2 != 0) {
-        sub_144d9c130(this, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 40);
     }
     return this;
 }
 
 void sub_140b7d260(struct s_140b7d280_0 *a1)
 {
-    sub_140b7d280((void *)a1 + 16);
+    sub_140b7d280(((struct s_1403aedc0_0 *)(((char *)((void *)a1)) + 16)));
     sub_140b7d280(a1); return;
 }
 
@@ -41,7 +41,7 @@ void sub_140b7d280(struct s_140b7d280_0 *a1)
                 v6 = (uint64_t)v5 << 4;
                 v7 = 0;
                 do {
-                    v8 = *(ptr_u *)(v4 + v7 + 8);
+                    v8 = ((struct s_140003fc0_36 *)(*(ptr_u *)(((char *)(v4)) + v7 + 8)));
                     if (v8 == NULL) goto continue_b12;
                     v9 = atomic_add32((uint64_t)&v8->f0x8_32, 0xffffffff);
                     if (v9 != 1) goto continue_b12;
@@ -57,7 +57,7 @@ void sub_140b7d280(struct s_140b7d280_0 *a1)
             }
             v1->f0x14_32 = 0;
             if (v4 != NULL) {
-                sub_144d9c130(v4);
+                sub_144d9c130(((uint64_t)(v4)));
             }
             v1->f0x10_32 = 0;
             v1->f0x18_64 = 0;
@@ -71,13 +71,13 @@ void sub_140b7d280(struct s_140b7d280_0 *a1)
                 VCALL(v11, 2)(v11);
             }
         continue_b5:
-            v1 = (void *)v1 + 32;
+            v1 = ((struct s_1403aedc0_16 *)(((char *)((void *)v1)) + 32));
         } while ((uint64_t)v1 != v3);
         v1 = (struct s_140b7d280_32 *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0x0_32 = 0;
     a1->f0x8_64 = 0;

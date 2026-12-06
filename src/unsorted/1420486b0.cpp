@@ -30,7 +30,7 @@ int32_t class_1464f4c10::vf4(struct s_14004dc20_0 *a2)
             v6 = v3->f0x13c_32;
             v7 = (struct s_1420486b0_34 *)sub_144efb2c0(v6);
             if (v7 != NULL) {
-                v5 = (struct s_1420486b0_33 *)sub_1414087e0(v7->f0xf0_64, v7->f0xf8_16, v1, this->f0x14_32);
+                v5 = (struct s_1420486b0_33 *)sub_1414087e0(((void *)(v7->f0xf0_64)), v7->f0xf8_16, v1, this->f0x14_32);
                 v4 = __clobbered_rcx;
             } else {
                 v4 = v6;

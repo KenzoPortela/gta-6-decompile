@@ -831,7 +831,7 @@ L_b16:
     v36 = (uint8_t)v34 != 1 ? (uint32_t)0 : 0xcab6edf6;
     v37 = a6;
     v38 = v37 != 0 ? v37 : ((uint8_t)v34 != 2 ? v36 : 0x28798e7d);
-    v39 = sub_140d60ac0((uint8_t)v36);
+    v39 = ((int32_t (*)(FD_ANYARGS))sub_140d60ac0)((uint8_t)v36);
     local_1d0 = v38;
     local_1a0 = (uint64_t)a4;
     v40 = v38 != 0;

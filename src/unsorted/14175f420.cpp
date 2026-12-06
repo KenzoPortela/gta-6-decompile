@@ -30,7 +30,7 @@ void sub_14175f450(struct class_1463c6360 *a1)
     if (a1->f0x280_64 == 0) {
         return;
     }
-    v1 = sub_144e371c0(*(uint32_u *)(a1->f0x10_64 + 156));
+    v1 = ((uint64_t)(sub_144e371c0(*(uint32_u *)(a1->f0x10_64 + 156))));
     if ((*(uint8_t *)(v1 + 99) & 2) != 0) {
         return;
     }
@@ -38,9 +38,9 @@ void sub_14175f450(struct class_1463c6360 *a1)
     if (v2 - 1 > 1) {
         return;
     }
-    if ((uint8_t)sub_1413de200(a1->f0x290_64) != 0) {
+    if ((uint8_t)sub_1413de200(((struct s_1413de200_0 *)(a1->f0x290_64))) != 0) {
         local_19 = 0;
-        a1->f0x84c_8 = (uint8_t)sub_1413ddff0(a1, &local_19);
+        a1->f0x84c_8 = (uint8_t)sub_1413ddff0(((struct class_1463c6ea0 *)(a1)), &local_19);
         if (v2 == 2 && local_19 != 0) {
             sub_1419d1790(a1);
         }

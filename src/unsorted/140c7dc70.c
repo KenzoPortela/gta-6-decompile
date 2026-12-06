@@ -56,7 +56,7 @@ void sub_140c7dc70(struct class_146523ca0 *a1, struct s_140c7dc70_1 *a2)
         if ((uint8_t)sub_14527f5c0(a1->f0x10_64, 0, 0, 1) == 0) {
             v4 = v7;
         } else {
-            v4 = (uint32_t)sub_1415b8ee0(v2->f0x124_32, v2->f0x40_32 - 1 < 2, 0)   != 1 ? v7 : v6 | 0x10080020;
+            v4 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1415b8ee0)(v2->f0x124_32, v2->f0x40_32 - 1 < 2, 0)   != 1 ? v7 : v6 | 0x10080020;
         }
     }
 L_b13:

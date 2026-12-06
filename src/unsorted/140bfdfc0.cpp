@@ -10,7 +10,7 @@
 void class_146394710::vf9()
 {
     if (this->f0xec_32 - 7 <= 0xfffffffd) {
-        sub_142ec27c0(this, &g_1463948b0);
+        sub_142ec27c0(this, ((void *)(&g_1463948b0)));
         ((struct class_146393bb0 *)((struct class_146393bb0 *)this))->vf8();
     }
     ((struct class_146393bb0 *)(this))->sub_140bfde80();

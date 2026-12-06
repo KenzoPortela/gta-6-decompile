@@ -61,6 +61,6 @@ void class_14655cec0::sub_140b18e10()
     }
     this->f0x7cc_8 = 0;
     sub_145098920();
-    v12 = *(ptr_u *)&g_1498f6a00;
-    sub_1402b5780(v12, v12->f0x828_32, 0); return;
+    v12 = ((struct class_146546bd0 *)(*(ptr_u *)&g_1498f6a00));
+    sub_1402b5780(((struct class_146186550 *)(v12)), v12->f0x828_32, 0); return;
 }

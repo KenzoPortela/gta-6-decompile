@@ -96,7 +96,7 @@ void sub_140b790a0(struct s_140b790a0_0 *a1, struct s_140b790a0_1 *a2)
     } else {
         v23 = v22->f0xc_32;
     }
-    sub_1453e6220((void *)a1 + 72, v14, v23, v22->f0x10_32, 1,   &v13);
+    ((void (*)(FD_ANYARGS))sub_1453e6220)((void *)a1 + 72, v14, v23, v22->f0x10_32, 1,   &v13);
     a1->f0x68_32 = v13;
 L_b10:
     v24 = a1->f0x3c_32;

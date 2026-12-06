@@ -28,7 +28,7 @@ void sub_142009030(struct s_142009030_0 *a1, void *a2, uint16_t a3)
     do {
         v3 = (struct s_142009030_32 *)a1->f0x28_64;
         v4 = v3->f0x8_16;
-        v5 = *(ptr_u *)(a2 + v2);
+        v5 = ((struct s_14002b5a0_0 *)(*(ptr_u *)(((char *)(a2)) + v2)));
         if (v4 == v3->f0xa_16) {
             sub_1456cf170(v3, (uint64_t)v4 + 16, v4);
             v6 = v3->f0x8_16;
@@ -45,7 +45,7 @@ void sub_142009030(struct s_142009030_0 *a1, void *a2, uint16_t a3)
             ((struct class_1463da668 *)((struct class_1463da668 *)v8))->ctor();
         }
         v2 = v2 + 8;
-        *(ptr_u *)(v7 + ((uint64_t)(uint16_t)v6 << 3)) = v8;
+        *(ptr_u *)(((char *)(v7)) + ((uint64_t)(uint16_t)v6 << 3)) = v8;
         v8->f0x10_32 = v5->f0x10_32;
         v8->f0x8_64 = v5->f0x8_64;
     } while (v1 != v2);

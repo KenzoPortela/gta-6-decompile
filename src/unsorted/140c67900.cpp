@@ -7,7 +7,7 @@ uint64_t class_1461fd2b0::vf13(uint32_t a2)
 {
     uint64_t v1, v2;
 
-    v1 = sub_140c67930(this->f0x78_64, this->f0x80_16, a2);
+    v1 = ((uint64_t)(sub_140c67930(this->f0x78_64, this->f0x80_16, a2)));
     if (v1 == 0) {
         v2 = 0;
     } else {

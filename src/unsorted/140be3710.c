@@ -18,7 +18,7 @@ __regs_t sub_140be3710(struct s_140be3710_0 *a1)
     uint8_t local_78[48];
 
     sub_140be38b0(local_88);
-    sub_140be3870(&local_98,   &v1);
+    ((void (*)(FD_ANYARGS))sub_140be3870)(&local_98,   &v1);
     local_a8 = local_98;
     sub_1452445a0(local_78, &local_a8);
     v2 = *(uint128_t *)local_78;
@@ -42,7 +42,7 @@ __regs_t sub_140be3710(struct s_140be3710_0 *a1)
     if (!(v19 > 1.1920929e-7f)) {
         v20 = 0;
     } else {
-        atanf(as_f32((uint32_t)v18) / v19,   &v20);
+        atanf(as_f32((uint32_t)v18) / v19);
         v1 = __clobbered_rax;
     }
     v21 = as_f32((uint32_t)v17) + -0.5f;

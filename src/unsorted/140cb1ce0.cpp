@@ -25,12 +25,12 @@ uint64_t class_1465cf1b0::vf15()
     uint8_t local_11;
 
     sub_140cb1dc0(this);
-    sub_140d83a90((void *)this + 32);
-    sub_145436af0((void *)this + 56);
-    sub_145436af0((void *)this + 80);
-    sub_140d83a90((void *)this + 104);
+    sub_140d83a90(((struct class_146400d50 *)(((char *)((void *)this)) + 32)));
+    sub_145436af0(((struct class_146400d50 *)(((char *)((void *)this)) + 56)));
+    sub_145436af0(((struct class_146400d50 *)(((char *)((void *)this)) + 80)));
+    sub_140d83a90(((struct class_146400d50 *)(((char *)((void *)this)) + 104)));
     v1 = (struct s_144db7a60_0 *)this->f0x10_64;
-    v2 = *(uint32_u *)(sub_144db7a60(v1) + 156);
+    v2 = *(uint32_u *)(((char *)(sub_144db7a60(v1))) + 156);
     v3 = (struct s_140cb1ce0_33 *)sub_144d9f7c0(v2);
     if (this->f0x140_32 != 0) {
         if (v3 != NULL) {
@@ -40,15 +40,15 @@ uint64_t class_1465cf1b0::vf15()
             }
         }
     }
-    v5 = *(uint32_u *)(sub_144db7a60(v1) + 156);
+    v5 = *(uint32_u *)(((char *)(sub_144db7a60(v1))) + 156);
     v6 = sub_144e6ea40(v5);
     if (v6 != 0) {
-        v7 = (struct s_1455ba040_0 *)sub_144e6e9f0(v6);
+        v7 = (struct s_1455ba040_0 *)sub_144e6e9f0(((void *)(v6)));
         local_11 = 255;
-        v6 = sub_140ac7480(v7, 0xe2cfe47f, sub_1442ba840, this, &local_11);
+        v6 = sub_140ac7480(v7, 0xe2cfe47f, ((uint64_t)(sub_1442ba840)), this, ((uint64_t)(&local_11)));
     }
     if (this->f0xac_32 == 1) {
-        return sub_140d83a90((void *)this + 152);
+        return sub_140d83a90(((struct class_146400d50 *)(((char *)((void *)this)) + 152)));
     }
     return v6;
 }
@@ -59,10 +59,10 @@ void sub_140cb1dc0(struct class_1465cf1b0 *a1)
     uint8_t local_9;
 
     if (a1->f0x94_32 == 1) {
-        v1 = (void *)a1 + 128;
+        v1 = ((char *)((void *)a1)) + 128;
         local_9 = 0;
-        sub_1404b8f10(v1, &local_9);
-        sub_145436af0(v1); return;
+        sub_1404b8f10(((struct class_146400d50 *)(v1)), ((uint64_t)(&local_9)));
+        sub_145436af0(((struct class_146400d50 *)(v1))); return;
     }
     return;
 }

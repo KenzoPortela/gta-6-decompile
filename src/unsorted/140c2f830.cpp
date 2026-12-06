@@ -25,7 +25,7 @@ int8_t class_146568df0::vf89()
             *(uint8_t *)v6 = 0;
             v7 = (void *)(v4 - 13);
             *(uint8_t *)v7 = 0;
-            v8 = *(ptr_u *)(this->f0x9bb0_64 + 0x12680);
+            v8 = ((struct s_140c2f830_33 *)(*(ptr_u *)(this->f0x9bb0_64 + 0x12680)));
             if (v8 == NULL) {
                 v9 = 0;
                 v10 = 0;

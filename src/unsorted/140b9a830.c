@@ -292,7 +292,7 @@ void sub_140b9ab10(struct s_140b9ab10_0 *a1, struct s_140b9ab10_1 *a2)
         if (v37 == 0) {
             v12 = 0x3f800000;
         } else {
-            sub_140b9b060(  &v12);
+            ((void (*)(FD_ANYARGS))sub_140b9b060)(  &v12);
         }
         a1->f0x20_32 = v12;
         sub_144f8c5c0(a1);

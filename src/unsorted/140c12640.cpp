@@ -30,14 +30,14 @@ int32_t sub_140c12680(uint64_t a1, void *a2)
         return a1;
     }
     v3 = a1;
-    v4 = a2 + 1;
+    v4 = ((char *)(a2)) + 1;
     do {
         v5 = *(uint8_t *)v4;
         v6 = (v3 >> 8) ^ *(uint32_u *)(g_146306d00 + ((uint64_t)((uint8_t)a1 ^ (uint32_t)v2) << 2));
         v2 = v5;
         a1 = v6;
         v3 = v6;
-        v4 = v4 + 1;
+        v4 = ((char *)(v4)) + 1;
     } while (v2 != 0);
     return v6;
 }

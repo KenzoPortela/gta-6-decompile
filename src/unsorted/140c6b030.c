@@ -69,7 +69,7 @@ void sub_140c6b0f0(struct s_140c6b0f0_0 *a1)
     if (v3 != 0) {
         sub_144d9c130(v3);
     }
-    sub_144d9c130(v1, 96);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 96);
     a1->f0x10_64 = 0;
     return;
 }

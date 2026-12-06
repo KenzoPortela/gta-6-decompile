@@ -205,9 +205,9 @@ void sub_140a550e0(struct s_140a550e0_0 *a1)
                     v17 = *(uint128_t *)(v16 + 112);
                     v18 = (void *)v9 + 48;
                     local_a8 = v17;
-                    sub_144dc3790(&local_a8, local_c8, 28);
+                    ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_a8, local_c8, 28);
                     v5 = *(ptr_u *)&local_c8[16];
-                    sub_140e142f0(v18, &local_98, 28);
+                    ((void (*)(FD_ANYARGS))sub_140e142f0)(v18, &local_98, 28);
                     v19 = v_fsub32x4(*(uint128_t *)local_c8, local_98);
                     v20 = v_fmul32x4(v19, v19);
                     if (!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v20, v20, 0, 2, 4, 6), v_shuffle32x4(v20, v20, 1, 3, 5, 7))) >= 1.0f)) goto continue_b30;

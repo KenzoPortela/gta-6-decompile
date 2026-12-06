@@ -18,7 +18,7 @@ uint64_t class_14666e750::vf33(uint64_t a2, struct s_140003340_34 *a3)
     this->f0xc4_8 = this->f0xc4_8 | 0x80;
     sub_140c3ad20(this);
     v1 = (void *)this->f0x158_64;
-    v2 = (void *)this + 320;
+    v2 = ((char *)((void *)this)) + 320;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
     }
@@ -56,7 +56,7 @@ void sub_140c3ad20(struct class_14666e750 *a1)
     if (v3 == 0) {
         v4 = 0x1ffff;
     } else {
-        v5 = *(ptr_u *)&g_14ab7f648;
+        v5 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14ab7f648));
         v6 = (uint32_t)((v3 - v5->f0x0_64) / v5->f0x8_32) & 0x1ffff;
         v4 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
     }

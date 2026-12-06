@@ -134,7 +134,7 @@ void sub_140c6c630(uint8_t a1)
             } else {
                 sub_145491bf0(v8);
             }
-            sub_145406d30(v8,   &v9);
+            ((uint64_t (*)(FD_ANYARGS))sub_145406d30)(v8,   &v9);
             if (1e-6f > as_f32((uint32_t)v9)) goto continue_b33;
             v10 = *(uint32_u *)&local_2c8[4];
             v11 = 1.0f - as_f32((uint32_t)v9);

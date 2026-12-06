@@ -13,7 +13,7 @@ struct s_142427bc0_16 *class_1461d7a30::vf29()
     v1 = (struct s_142427bc0_16 *)this->f0x48_64;
     v2 = (struct s_142427bc0_32 *)v1->f0x10_64;
     if (v2 != NULL) {
-        sub_1453c08a0((void *)this + 104, v2->f0x10_64);
+        sub_1453c08a0(((struct s_14132ad80_0 *)(((char *)((void *)this)) + 104)), v2->f0x10_64);
         v1 = (struct s_142427bc0_16 *)this->f0x48_64;
     }
     v1->f0x1f_8 = v1->f0x1f_8 | 2;

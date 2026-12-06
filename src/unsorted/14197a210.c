@@ -62,7 +62,7 @@ int8_t sub_14197a210(struct s_14197a210_0 *a1, struct s_14197a210_1 *a2, void *a
     if ((uint32_t)v5 == 0) {
         v6 = 0;
     } else {
-        v6 = (uint32_t)sub_144dc06c0((uint32_t)v5, 7)   < 5000;
+        v6 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v5, 7)   < 5000;
     }
     v7 = *(uint128_t *)((void *)a1 + 848);
     local_68 = *(uint128_t *)((void *)a2 + 112);

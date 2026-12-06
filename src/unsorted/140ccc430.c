@@ -222,7 +222,7 @@ void sub_140ccc430(void)
     *(uint16_u *)&g_14876ea92 = v26;
     *(uint8_t *)&g_14876ea94 = v28;
     *(uint8_t *)&g_14876ea95 = 0;
-    sub_145d5d270(local_428, v28);
+    ((void (*)(FD_ANYARGS))sub_145d5d270)(local_428, v28);
     v29 = *(uint16_u *)&local_428[8];
     v30 = *(ptr_u *)local_428;
     v31 = v30 + (uint64_t)v29 * 6;
@@ -256,7 +256,7 @@ void sub_140ccc430(void)
     *(uint16_u *)&g_14876ea92 = v33;
     *(uint8_t *)&g_14876ea94 = v35;
     *(uint8_t *)&g_14876ea95 = 0;
-    sub_145d5d270(local_428, v35);
+    ((void (*)(FD_ANYARGS))sub_145d5d270)(local_428, v35);
     v36 = *(uint16_u *)&local_428[8];
     v37 = *(ptr_u *)local_428;
     v38 = v37 + (uint64_t)v36 * 6;
@@ -290,7 +290,7 @@ void sub_140ccc430(void)
     *(uint16_u *)&g_14876ea98 = v40;
     *(uint8_t *)&g_14876ea9a = v42;
     *(uint8_t *)&g_14876ea9b = 0;
-    sub_145d5d270(local_428, v42);
+    ((void (*)(FD_ANYARGS))sub_145d5d270)(local_428, v42);
     v43 = *(uint16_u *)&local_428[8];
     v44 = *(ptr_u *)local_428;
     v45 = v44 + (uint64_t)v43 * 6;

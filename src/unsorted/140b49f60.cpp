@@ -31,7 +31,7 @@ uint64_t class_1465158d0::vf13(struct s_14153c960_0 *a2)
             v5 = (struct s_140b49f60_33 *)v1->f0x40_64;
             v6 = (uint32_t)v4 << 4;
             v7 = 0;
-            while (*(uint32_u *)((void *)v5 + v7) != v3) {
+            while (*(uint32_u *)(((char *)((void *)v5)) + v7) != v3) {
                 v7 = v7 + 16;
                 if (v6 == v7) goto continue_b12;
             }
@@ -43,7 +43,7 @@ uint64_t class_1465158d0::vf13(struct s_14153c960_0 *a2)
             v10 = v5;
             do {
                 v11 = v9 >> 1;
-                v12 = (void *)v10 + (v11 << 4);
+                v12 = ((char *)((void *)v10)) + (v11 << 4);
                 v13 = *(uint32_u *)v12;
                 v9 = v13 >= (int32_t)v3 ? v11 : ~v11 + v9;
                 v10 = (struct s_140b49f60_33 *)(v13 < (int32_t)v3 ? (uint64_t)v12 + 16 : (uint64_t)v10);
@@ -53,7 +53,7 @@ uint64_t class_1465158d0::vf13(struct s_14153c960_0 *a2)
         }
         do {
             v14 = v8 >> 1;
-            v15 = (void *)v5 + (v14 << 4);
+            v15 = ((char *)((void *)v5)) + (v14 << 4);
             v16 = *(uint32_u *)v15;
             v8 = v16 >= (int32_t)v3 ? v14 : ~v14 + v8;
             v5 = (struct s_140b49f60_33 *)(v16 < (int32_t)v3 ? (uint64_t)v15 + 16 : (uint64_t)v5);

@@ -34,7 +34,7 @@ void sub_140a5cb40(float a1, uint128_t a2, struct s_140a5cb40_2 *a3)
     v10 = *(uint16_u *)(v9->f0x8_64 + 58);
     v11 = (uint32_t)v10 >> ((v9->f0x12_8 >> 1) & 0xf);
     v12 = insert128(__clobbered_xmm2, as_u32((float)(int32_t)(v11 + (v11 == 0))), 0, 32);
-    v13 = (struct s_140a5cb40_38 *)sub_144e6b070((uint8_t)v10);
+    v13 = (struct s_140a5cb40_38 *)((void * (*)(FD_ANYARGS))sub_144e6b070)((uint8_t)v10);
     v14 = (uint32_t)*(uint16_u *)(v13->f0x8_64 + 56) >> ((v13->f0x12_8 >> 1) & 0xf);
     v15 = v_lshr32x4(v_add32x4(v_lshr32x4(v_lshrv32x4(v7, v_zext8to32x4((uint32_t)v_lshr16x8(v8, 1) & 0xf0f)), 1), u128(0x700000007, 0x700000007)), 3);
     *(uint128_u *)((void *)a3 + 16) = v_fdiv32x4(v_shuffle32x4(v_shuffle32x4(insert128(xmm4, as_u32((float)(int32_t)(v14 + (v14 == 0))), 0, 32), v12, 0, 4, 2, 3), 0x3f800000, 0, 1, 4, 4), v_sitof32x4(v_shuffle64x2(v_shl32x4(v15, 4), v15, 0, 2)));

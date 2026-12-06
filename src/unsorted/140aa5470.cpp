@@ -34,19 +34,19 @@ void class_1461f8a30::vf3()
     v11 = v8 >> 7;
     for (;;) {
         v12 = v11 & v4;
-        v13 = v9 + (uint64_t)v12 * 144;
+        v13 = ((char *)(v9)) + (uint64_t)v12 * 144;
         v14 = *(uint128_t *)v13;
         v15 = movemask8x16(v_eq8x16(v14, v_shuffle8x16(v10, v10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v15 != 0) {
             v16 = (uint16_t)v15;
             do {
                 v17 = ctz32(v16);
-                if (*(uint32_u *)(v13 + ((uint64_t)v17 << 3) + 16) != v5) goto continue_140aa551f;
+                if (*(uint32_u *)(((char *)(v13)) + ((uint64_t)v17 << 3) + 16) != v5) goto continue_140aa551f;
                 v18 = (v12 << 4) | v17;
                 if (v18 == -1) {
                     return;
                 }
-                v19 = *(ptr_u *)(v2->f0x28_64 + ((uint64_t)*(uint32_u *)(v9 + (uint64_t)(v18 >> 4) * 144 + ((uint64_t)(v17 & 0xf) << 3) + 20) << 3));
+                v19 = ((struct s_140004550_0 *)(*(ptr_u *)(v2->f0x28_64 + ((uint64_t)*(uint32_u *)(((char *)(v9)) + (uint64_t)(v18 >> 4) * 144 + ((uint64_t)(v17 & 0xf) << 3) + 20) << 3))));
                 if (v19 == NULL) {
                     return;
                 }
@@ -56,10 +56,10 @@ void class_1461f8a30::vf3()
                 }
                 v21 = (uint128_t)as_u32(v20 * this->f0x18_f32);
                 v22 = (uint128_t)as_u32(v20 * this->f0x1c_f32);
-                sub_14528a820(v1, 320, 3, v21, 1, 0, 0);
-                sub_14528a820(this->f0x10_64, 321, 3, v21, 1, 0, 0);
-                sub_14528a820(this->f0x10_64, 322, 3, v22, 1, 0, 0);
-                sub_14528a820(this->f0x10_64, 323, 3, v22, 1, 0, 0);
+                sub_14528a820(((struct s_1400016d0_33 *)(v1)), 320, 3, v21, 1, 0, 0);
+                sub_14528a820(((struct s_1400016d0_33 *)(this->f0x10_64)), 321, 3, v21, 1, 0, 0);
+                sub_14528a820(((struct s_1400016d0_33 *)(this->f0x10_64)), 322, 3, v22, 1, 0, 0);
+                sub_14528a820(((struct s_1400016d0_33 *)(this->f0x10_64)), 323, 3, v22, 1, 0, 0);
                 return;
             continue_140aa551f:
                 v23 = (v16 - 1) & v16;

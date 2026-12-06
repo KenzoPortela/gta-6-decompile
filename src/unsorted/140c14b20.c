@@ -26,7 +26,7 @@ void sub_140c14b30(void)
     uint128_t local_28;
 
     sub_144fab4b0(1);
-    sub_14088c220(1);
+    ((void (*)(FD_ANYARGS))sub_14088c220)(1);
     if ((*(uint8_t *)&g_14ab44325 & 0x10) != 0) {
         v1 = 10;
     } else {

@@ -916,7 +916,7 @@ struct s_1406eb740_2 *sub_140cd0da0(struct s_1407b4e10_0 *a1)
             v230 = v212 + (uint64_t)g_148d420b0;
             v231 = *(ptr_u *)v230;
             if (v229 != NULL) {
-                sub_141b78860(v229, 176);
+                ((void (*)(FD_ANYARGS))sub_141b78860)(v229, 176);
             }
             if (v231 != NULL) {
                 sub_14529c130(v231);

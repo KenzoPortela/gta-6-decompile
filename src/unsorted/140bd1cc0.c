@@ -39,7 +39,7 @@ void sub_140bd1cc0(void)
     } else {
         v1 = 0.0f;
     }
-    sub_140b9b060(  &v2);
+    ((void (*)(FD_ANYARGS))sub_140b9b060)(  &v2);
     v3 = sub_140bd1f70();
     v4 = *(float_u *)&g_146ab4cc0;
     v5 = *(float_u *)&g_146ab4cd8;

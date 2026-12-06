@@ -145,7 +145,7 @@ void sub_140c1e1d0(struct s_140c1e1d0_0 *a1, uint32_t a2)
         v12 = v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7));
         v13 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)));
         if (!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7))) - v13 > 0.0f)) {
-            sub_144da3240(a1->f0x40_64, 119);
+            ((uint64_t (*)(FD_ANYARGS))sub_144da3240)(a1->f0x40_64, 119);
             sub_1403e2d30(v8, 0x8133de19, &local_78);
             v14 = v_shuffle32x4(v_fmul32x4(v6, local_78), 0, 0, 1, 2, 7);
             v15 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));

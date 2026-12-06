@@ -21,7 +21,7 @@ void sub_140ae9800(struct s_140ae9800_0 *a1)
         v3 = (struct s_140ae9890_2 *)v2->f0x1eb0_64;
         if (v3 != NULL) {
             sub_140ae9890(a1, v1, v3);
-            sub_140ae9bb0(a1, v3, 1,   &v4);
+            ((float (*)(FD_ANYARGS))sub_140ae9bb0)(a1, v3, 1,   &v4);
             if ((uint8_t)v4 != 0) {
                 sub_140ae9890(a1, v1, v3);
                 sub_140ae9bb0(a1, v3, 2); return;

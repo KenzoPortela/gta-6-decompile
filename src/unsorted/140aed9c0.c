@@ -39,7 +39,7 @@ void sub_140aed9c0(struct s_140aed9c0_0 *a1)
             return;
         }
         local_28 = *(uint128_t *)a1;
-        sub_144ea5f40(&local_28,   &v3);
+        ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(&local_28,   &v3);
         v4 = f32_sqrt(as_f32((uint32_t)v3));
         v5 = as_f32((uint32_t)sub_144d9ff70(&g_147bc8988, insert128(v3, as_u32(v4), 0, 32)));
         *(float_u *)&g_147bd179c = f32_max_x86(*(float_u *)&g_147bd179c, v5);
@@ -68,7 +68,7 @@ void sub_140aed9c0(struct s_140aed9c0_0 *a1)
                 if (v12 == NULL || v12->f0x40_64 != v6) goto L_b11;
             L_b16:
                 local_28 = *(uint128_t *)a1;
-                sub_144ea5f40(&local_28,   &v13);
+                ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(&local_28,   &v13);
                 v14 = as_f32((uint32_t)sub_144d9ff70(&g_147bc8988, insert128(v13, as_u32(f32_sqrt(as_f32((uint32_t)v13))), 0, 32)));
                 if (v14 > *(float_u *)&g_147bd17b0) {
                     *(float_u *)&g_147bd17b0 = v14;

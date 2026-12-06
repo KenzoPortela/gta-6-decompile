@@ -270,7 +270,7 @@ void sub_140b0b460(struct s_140b0b460_0 *a1, uint32_t a2, uint32_t a3)
                                     v111 = atomic_add32((uint64_t)&v110->f0x30_32, 0xffffffff);
                                     if (v111 == 1) {
                                         sub_144e3f350(v110);
-                                        sub_144d9c130(v110, 64);
+                                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v110, 64);
                                     }
                                 continue_b19:
                                     v109 = v109 + 8;
@@ -320,7 +320,7 @@ void sub_140b0b460(struct s_140b0b460_0 *a1, uint32_t a2, uint32_t a3)
                         v122 = atomic_add32((uint64_t)&v121->f0x30_32, 0xffffffff);
                         if (v122 == 1) {
                             sub_144e3f350(v121);
-                            sub_144d9c130(v121, 64);
+                            ((void (*)(FD_ANYARGS))sub_144d9c130)(v121, 64);
                         }
                     continue_b57:
                         v120 = v120 + 8;

@@ -110,7 +110,7 @@ uint64_t sub_140a75840(struct s_140a75840_0 *a1)
                         if (v23 == -1) goto continue_b13;
                         v24 = *(ptr_u *)(g_1474fc280 + (uint64_t)(v23 >> 4) * 272 + ((v21 & 0xf) << 4) + 88);
                         if (v24 == NULL) goto continue_b13;
-                        sub_142363100(v24, local_58, 128);
+                        ((void (*)(FD_ANYARGS))sub_142363100)(v24, local_58, 128);
                         v25 = *(uint32_u *)&local_58[4];
                         if (v25 == *(uint32_u *)local_58) {
                             v8 = v25;

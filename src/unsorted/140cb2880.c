@@ -1105,13 +1105,13 @@ int8_t sub_140cb3f20(struct s_140cb3f20_0 *a1, struct s_140cb3f20_1 *a2, uint32_
     if ((uint32_t)v3 != 0 && (uint32_t)v4 <= v2) {
         return 1;
     }
-    v5 = sub_140082c90(a1, 34, a2,   &v6);
+    v5 = ((int32_t (*)(FD_ANYARGS))sub_140082c90)(a1, 34, a2,   &v6);
     v4 = sub_144dc06c0((uint32_t)v5);
     if ((uint32_t)v5 != 0 && (uint32_t)v4 <= v2) {
         return 1;
     }
     if ((uint8_t)a3 != 0) {
-        v7 = sub_140082c90(a1, 7, a2,   &v6);
+        v7 = ((int32_t (*)(FD_ANYARGS))sub_140082c90)(a1, 7, a2,   &v6);
         v4 = sub_144dc06c0((uint32_t)v7);
         if ((uint32_t)v7 != 0 && (uint32_t)v4 <= v2) {
             return 1;

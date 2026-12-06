@@ -19,7 +19,7 @@ uint64_t sub_140b02d40(void *a1)
         v3 = *(ptr_u *)(v1 + ((uint64_t)v2 << 3) + 16);
         if (v3 != NULL) {
             if ((uint8_t)sub_144ffb390(v3, 1, 0x655615b7) != 0) {
-                return sub_140b02da0(v3->f0x30_32, v3->f0x38_64, 183);
+                return ((void * (*)(FD_ANYARGS))sub_140b02da0)(v3->f0x30_32, v3->f0x38_64, 183);
             }
         }
     }

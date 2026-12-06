@@ -249,7 +249,7 @@ L_b8:
     *(ptr_u *)&local_138[72] = v37;
     *(uint8_t *)&local_138[108] = (*(uint8_t *)&local_a58[24] & 0xfe) == 14;
     *(uint128_t *)&local_138[48] = v2;
-    sub_141bf9ed0(local_138, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_141bf9ed0)(local_138, __noarg);
     return;
 }
 

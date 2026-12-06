@@ -47,12 +47,12 @@ void sub_141defd60(struct s_141defd60_0 *a1)
         return;
     }
     if (*(uint8_t *)&g_149e40e38 == 1) {
-        if ((uint8_t)sub_14205fbd0(a1, 11)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_14205fbd0)(a1, 11)   != 0) {
             return;
         }
     }
     if (!(0.7f > a1->f0x68_f32) && (int8_t)a1->f0xec_8 >= 0) {
-        if ((uint8_t)sub_141aa0fd0(a1, 11)   == 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_141aa0fd0)(a1, 11)   == 0) {
             if ((uint8_t)sub_145551f60(a1) == 0) {
                 v6 = sub_1408a1820(a1->f0x9c_32) + 16;
                 *(uint8_t *)v6 = *(uint8_t *)v6 | 0x40;

@@ -66,7 +66,7 @@ void sub_140c3eef0(struct s_140c3eef0_0 *a1, uint64_t a2, void *a3)
         if (a3 == NULL) {
             *(uint8_t *)v3 = 0;
         } else {
-            sub_144dac8f0(v3, &local_38, v1->f0x24_32, 84);
+            ((void * (*)(FD_ANYARGS))sub_144dac8f0)(v3, &local_38, v1->f0x24_32, 84);
             *(uint8_t *)(v3 + (*(uint32_u *)(a1->f0x8_64 + 36) - 1)) = 0;
         }
         break;
@@ -162,7 +162,7 @@ void sub_140c3eef0(struct s_140c3eef0_0 *a1, uint64_t a2, void *a3)
         break;
     case 7: case 9:
         v33 = v1->f0x10_64;
-        sub_144fc2180(0, a3,   &v34);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a3,   &v34);
         *(uint32_u *)(a2 + v33) = v34;
         break;
     case 8:
@@ -176,12 +176,12 @@ void sub_140c3eef0(struct s_140c3eef0_0 *a1, uint64_t a2, void *a3)
         *(uint32_u *)(a2 + v36) = v35;
         break;
     case 11:
-        sub_144fc2180(v1->f0x22_8, a3,   &v37);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(v1->f0x22_8, a3,   &v37);
         sub_14554ae00(*(uint8_t *)(a1->f0x8_64 + 34), (uint32_t)v37, a3);
         *(uint32_u *)(a2 + *(uint64_u *)(a1->f0x8_64 + 16)) = v37;
         break;
     case 12:
-        sub_144fc2180(v1->f0x22_8, a3,   &v35);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(v1->f0x22_8, a3,   &v35);
         v36 = *(uint64_u *)(a1->f0x8_64 + 16);
         *(uint32_u *)(a2 + v36) = v35;
         break;
@@ -194,12 +194,12 @@ void sub_140c3eef0(struct s_140c3eef0_0 *a1, uint64_t a2, void *a3)
         *(uint16_u *)(a2 + v1->f0x10_64) = v38;
         break;
     case 14:
-        sub_144f66800(v1->f0x22_8, a3,   &v39);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(v1->f0x22_8, a3,   &v39);
         sub_144fd8e70(*(uint8_t *)(a1->f0x8_64 + 34), v39, a3);
         *(uint64_u *)(a2 + *(uint64_u *)(a1->f0x8_64 + 16)) = v39;
         break;
     case 15:
-        sub_144f66800(v1->f0x22_8, a3,   &v40);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(v1->f0x22_8, a3,   &v40);
         *(uint64_u *)(a2 + *(uint64_u *)(a1->f0x8_64 + 16)) = v40;
         break;
     default:

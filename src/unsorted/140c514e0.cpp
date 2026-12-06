@@ -17,13 +17,13 @@ void sub_140c514e0(struct class_1463d21c0 *a1, struct s_140c514e0_1 *a2)
     uint8_t local_30[32];
 
     ((struct class_1463d21c0 *)(a1))->sub_140c51540();
-    v1 = (struct s_140c514e0_32 *)sub_144e62f40(a2->f0x10_64);
+    v1 = (struct s_140c514e0_32 *)sub_144e62f40(((void *)(a2->f0x10_64)));
     *(ptr_u *)local_30 = &local_38;
     *(ptr_u *)&local_30[8] = (void *)sub_1431a2610;
     *(ptr_u *)&local_30[16] = (void *)sub_1401167b0;
     local_38 = (uint64_t)a1;
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;
-    sub_14521d610(v1->f0x68_64, local_30);
+    sub_14521d610(((struct s_14521d610_0 *)(v1->f0x68_64)), ((struct s_140045f20_0 *)(local_30)));
     return;
 }
 

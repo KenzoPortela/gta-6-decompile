@@ -28,7 +28,7 @@ struct class_146675430 *class_146675430::ctor_2(uint16_t a2, uint16_t a3, uint16
     this->f0xc_16 = a2;
     this->f0xe_16 = a4;
     this->f0x10_16 = v1;
-    this->vt = (void *)&g_146675430;
+    this->vt = ((struct class_146675430_vtbl *)((void *)&g_146675430));
     this->f0x20_64 = (uint64_t)&g_146300e48;
     ((struct class_14667a930 *)((struct class_14667a930 *)((uint64_t)this + 64)))->ctor_2();
     return this;

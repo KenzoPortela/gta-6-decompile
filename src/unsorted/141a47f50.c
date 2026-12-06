@@ -15,7 +15,7 @@
 
 int32_t sub_141a47f50(uint64_t a1, uint64_t a2, struct s_141a47f50_2 *a3, struct s_141a47f70_1 *a4, uint32_t a5, uint64_t a6)
 {
-    return sub_141a47f70(a3->f0x10_64, a4, a5, a6);
+    return ((int32_t (*)(FD_ANYARGS))sub_141a47f70)(a3->f0x10_64, a4, a5, a6);
 }
 
 int32_t sub_141a47f70(struct s_141a47f70_0 *a1, struct s_141a47f70_1 *a2, uint32_t a3)
@@ -108,7 +108,7 @@ uint64_t sub_141a480a0(struct s_141a480a0_0 *a1, struct s_141a480a0_1 *a2)
         sub_145490100(local_50);
     }
     if ((v1 >> 9) & 1) {
-        sub_141a1bbd0(local_50,   &v4);
+        ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(local_50,   &v4);
     } else {
         v4 = (void *)sub_145282af0(local_50);
     }

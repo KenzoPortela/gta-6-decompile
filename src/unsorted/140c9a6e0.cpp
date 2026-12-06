@@ -8,7 +8,7 @@ void *class_1466dfd90::vf6(void *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
 
-    sub_1453edf20((void *)this + 240, this);
+    sub_1453edf20(((struct s_140c34ef0_0 *)(((char *)((void *)this)) + 240)), this);
     v1 = this->f0x1f0_32;
     v2 = this->f0x1f4_32;
     v3 = this->f0x1f8_32;
@@ -22,8 +22,8 @@ void *class_1466dfd90::vf6(void *a2)
     v11 = this->f0x220_32;
     v12 = this->f0x224_32;
     *(uint128_t *)a2 = v_fmuladd32x4(u128(0x3f800000, 0x0), v_shuffle32x4(v3, v3, 0, 0, 0, 0), v_fmuladd32x4(0x3f80000000000000, v_shuffle32x4(v2, v2, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v1, v1, 0, 0, 0, 0), 0x3f800000)));
-    *(uint128_t *)(a2 + 16) = v_fmuladd32x4(u128(0x3f800000, 0x0), v_shuffle32x4(v5, v5, 0, 0, 0, 0), v_fmuladd32x4(0x3f80000000000000, v_shuffle32x4(v4, v4, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v8, v8, 0, 0, 0, 0), 0x3f800000)));
-    *(uint128_t *)(a2 + 32) = v_fmuladd32x4(u128(0x3f800000, 0x0), v_shuffle32x4(v6, v6, 0, 0, 0, 0), v_fmuladd32x4(0x3f80000000000000, v_shuffle32x4(v10, v10, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), 0x3f800000)));
-    *(uint128_t *)(a2 + 48) = v_fmuladd32x4(u128(0x3f800000, 0x0), v_shuffle32x4(v7, v7, 0, 0, 0, 0), v_fmuladd32x4(0x3f80000000000000, v_shuffle32x4(v12, v12, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v11, v11, 0, 0, 0, 0), 0x3f800000)));
+    *(uint128_t *)(((char *)(a2)) + 16) = v_fmuladd32x4(u128(0x3f800000, 0x0), v_shuffle32x4(v5, v5, 0, 0, 0, 0), v_fmuladd32x4(0x3f80000000000000, v_shuffle32x4(v4, v4, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v8, v8, 0, 0, 0, 0), 0x3f800000)));
+    *(uint128_t *)(((char *)(a2)) + 32) = v_fmuladd32x4(u128(0x3f800000, 0x0), v_shuffle32x4(v6, v6, 0, 0, 0, 0), v_fmuladd32x4(0x3f80000000000000, v_shuffle32x4(v10, v10, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), 0x3f800000)));
+    *(uint128_t *)(((char *)(a2)) + 48) = v_fmuladd32x4(u128(0x3f800000, 0x0), v_shuffle32x4(v7, v7, 0, 0, 0, 0), v_fmuladd32x4(0x3f80000000000000, v_shuffle32x4(v12, v12, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v11, v11, 0, 0, 0, 0), 0x3f800000)));
     return a2;
 }

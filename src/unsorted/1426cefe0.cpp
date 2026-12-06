@@ -25,7 +25,7 @@ struct class_14625c0a0 *class_1467149b0::class_14625c0a0__vf140_off1()
         local_68 = *(uint128_t *)sub_140420340(this);
         ((struct class_14625c0a0 *)((struct class_14625c0a0 *)v1))->ctor(&local_68, v6, v5, v4, v3, v2);
         v1->f0x154_32 = this->f0x154_32;
-        sub_141109620(v1, this->f0x10c_32);
+        sub_141109620(((struct class_14668baa0 *)(v1)), this->f0x10c_32);
     }
     return v1;
 }

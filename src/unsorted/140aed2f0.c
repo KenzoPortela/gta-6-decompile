@@ -99,7 +99,7 @@ void sub_140aed2f0(void)
             if ((uint8_t)sub_1450a0e90(*(uint32_u *)(v12->f0x1078_64 + 384)) != 0) {
                 *(uint32_u *)&g_149276c7c = *(uint32_u *)&g_14abbef40;
             }
-            sub_140aed690(  &v13);
+            ((void (*)(FD_ANYARGS))sub_140aed690)(  &v13);
             if ((uint8_t)v13 != 0) {
                 sub_140aed7d0(&local_28, &g_1492db338, &g_149276340);
                 v14 = local_28;

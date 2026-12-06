@@ -27,7 +27,7 @@ void sub_140b3e560(void)
 
 void sub_140b3e580(void)
 {
-    sub_140b3e5b0(__noarg); return;
+    ((void (*)(FD_ANYARGS))sub_140b3e5b0)(__noarg); return;
 }
 
 void sub_140b3e590(void)

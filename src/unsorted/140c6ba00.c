@@ -40,7 +40,7 @@ void sub_140c6ba00(struct s_140c6ba00_0 *a1, uint64_t a2)
     if (v4 == NULL) {
         sub_144d9dab0(v1); return;
     }
-    sub_144d9c130(v4, 16);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 16);
     sub_144d9dab0(v1); return;
 }
 

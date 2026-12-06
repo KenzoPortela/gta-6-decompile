@@ -18,14 +18,14 @@ uint64_t class_14670f520::vf44()
     if (((uint8_t (*)(FD_ANYARGS))this->vt->vf49)(this)   != 0) {
         this->f0x80_8 = this->f0x80_8 | 0x10;
     }
-    sub_140c92be0(this, 1);
-    v1 = (void *)this + 80;
+    sub_140c92be0(((struct class_146707380 *)(this)), 1);
+    v1 = ((char *)((void *)this)) + 80;
     sub_140a21bd0(v1);
-    if ((uint8_t)sub_14503fa60(v1, 15) != 0) {
-        v2 = sub_145100600(v1, &local_20);
+    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 15) != 0) {
+        v2 = ((uint64_t)(sub_145100600(((struct s_1403805c0_0 *)(v1)), &local_20)));
         if (local_20 != 0) {
             return v2;
         }
     }
-    return sub_140249fd0(this, 1);
+    return sub_140249fd0(((struct class_146707380 *)(this)), 1);
 }

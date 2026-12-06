@@ -28,16 +28,16 @@ void sub_140b37f20(struct s_140b37f20_0 *a1, struct s_140b37f20_1 *a2, struct s_
         return;
     }
     v1 = VCALL(a1, 49)(a1);
-    v2 = (void *)a1 + 80;
-    if ((uint8_t)sub_14503fa60(v2, 2) == 0) {
+    v2 = ((char *)((void *)a1)) + 80;
+    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v2)), 2) == 0) {
         return;
     }
-    sub_145100600(v2, &local_50);
+    sub_145100600(((struct s_1403805c0_0 *)(v2)), &local_50);
     if (local_50 != 0 && (a1->f0x194_8 & 0x20) != 0) {
         v3 = (struct s_140b37f20_32 *)sub_144f12500(a3->f0x9c_32);
         if (v3 != NULL) {
             v4 = insert128(v1, as_u32(f32_fma(-(a2->f0x470_f32 * a2->f0x474_f32 * *(float_u *)(a1->f0x8_64 + 92)), *(float_u *)&g_14abbef4c, as_f32((uint32_t)v1) - a1->f0x1cc_f32)), 0, 32);
-            sub_140b38050(sub_144f124c0(v3->f0x30_64, 0), v4);
+            sub_140b38050(((struct s_140003340_34 *)(sub_144f124c0(((void *)(v3->f0x30_64)), 0))), v4);
         }
         a1->f0x1cc_32 = v1;
     }
@@ -59,5 +59,5 @@ float sub_140b38040(float a1, float a2, float a3)
 
 void sub_140b38050(struct s_140b38050_0 *a1, uint128_t a2)
 {
-    sub_144e4df00((void *)a1 + (uint64_t)a1->f0x10_32 * 48 + 24, 0x30bc7962, a2); return;
+    sub_144e4df00(((struct s_14003bdc0_0 *)(((char *)((void *)a1)) + (uint64_t)a1->f0x10_32 * 48 + 24)), 0x30bc7962, a2); return;
 }

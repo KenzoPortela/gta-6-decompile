@@ -163,7 +163,7 @@ float sub_140b949d0(struct s_140b949d0_0 *a1)
     v3 = v_fsub32x4(*(uint128_t *)((void *)v2 + 0x2ad0), local_58);
     v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
     v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
-    sub_140c22eb0(v2,   &v6);
+    ((uint64_t (*)(FD_ANYARGS))sub_140c22eb0)(v2,   &v6);
     if (!(as_f32((uint32_t)v6) * as_f32((uint32_t)v6) > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7))))) {
         return 1.0f;
     }

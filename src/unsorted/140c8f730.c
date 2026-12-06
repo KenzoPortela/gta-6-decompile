@@ -222,7 +222,7 @@ L_140c8f7f2:
                                     v54 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v53 << 3));
                                     v55 = (uint32_t)(((uint64_t)v52 - v54->f0x0_64) / v54->f0x8_32) & 0x1ffff;
                                     v14->f0x4_32 = (((uint32_t)v53 & 0x1f) << 17) | v55 | ((*(uint32_u *)(v54->f0x28_64 + ((uint64_t)v55 << 2)) << 5) & 0xffc00000);
-                                    v56 = (struct s_140c8f740_41 *)sub_144ed2270(v14->f0x0_32, 0);
+                                    v56 = (struct s_140c8f740_41 *)((void * (*)(FD_ANYARGS))sub_144ed2270)(v14->f0x0_32, 0);
                                     if (v56 == NULL) goto L_b21;
                                     v57 = *(uint64_u *)local_a8 & 0x1ffff;
                                     if (v57 != 0x1ffff) {
@@ -510,7 +510,7 @@ void sub_140c900f0(uint64_t a1, uint64_t a2)
             v5 = v4->f0x4_32;
             if (v5 == v4->f0x0_32) {
                 v6 = v5 >> 1;
-                sub_1457b7230(v4, (v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
+                ((void (*)(FD_ANYARGS))sub_1457b7230)(v4, (v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
                 v7 = v4->f0x4_32;
             } else {
                 v7 = v5;

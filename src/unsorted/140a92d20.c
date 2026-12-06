@@ -93,7 +93,7 @@ void sub_140a92d20(struct s_140a92d20_0 *a1)
                     v18 = v_shuffle32x4(v_fmul32x4(v17, v17), 0, 0, 1, 2, 7);
                     v19 = v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7));
                     a1->f0x0_f32 = f32_max_x86(a1->f0x0_f32, as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v19, v19, 0, 2, 4, 6), v_shuffle32x4(v19, v19, 1, 3, 5, 7))));
-                    sub_140a92ee0(*(uint64_u *)v15,   &v20);
+                    ((void (*)(FD_ANYARGS))sub_140a92ee0)(*(uint64_u *)v15,   &v20);
                     v5 = a1->f0x24_32;
                     xmm3 = __clobbered_xmm3;
                     v14 = f32_max_x86(v14, as_f32((uint32_t)v20));
@@ -330,7 +330,7 @@ void sub_140a92fe0(struct s_140a92fe0_0 *a1)
         *(uint32_u *)&local_b8[16] = 0x41f00000;
         *(uint32_u *)&local_7c[40] = 0x40400000;
         sub_1403fc0d0(local_b8, 0);
-        if ((uint8_t)sub_14014cec0(local_b8, 0)   != 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_14014cec0)(local_b8, 0)   != 0) {
             v24 = local_80;
             v25 = *(ptr_u *)&g_14a9e88c0;
             v26 = (uint64_t)v24 & 0xffff;
@@ -430,7 +430,7 @@ void sub_140a93560(struct s_140a93560_0 *a1)
             if (v4 == NULL) goto continue_b3;
             do {
                 v5 = (struct s_140a93560_32 *)v4->f0x30_64;
-                sub_144d9c130(v4, 56);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 56);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a1->f0x18_32;

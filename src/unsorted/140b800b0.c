@@ -21,8 +21,8 @@ float sub_140b800b0(void *a1, uint64_t a2, struct s_140b800b0_2 *a3)
     v3 = VCALL(a1, 3)(a1, a2, a3);
     v4 = as_f32((uint32_t)v3) / as_f32((uint32_t)v2);
     v5 = as_u32(v4);
-    sub_144ed97a0(insert128(v3, a3->f0x7c_16, 0, 16),   &v6);
-    sub_144ed97a0(insert128(v6, a3->f0x7a_16, 0, 16),   &v7);
+    ((int16_t (*)(FD_ANYARGS))sub_144ed97a0)(insert128(v3, a3->f0x7c_16, 0, 16),   &v6);
+    ((int16_t (*)(FD_ANYARGS))sub_144ed97a0)(insert128(v6, a3->f0x7a_16, 0, 16),   &v7);
     if (v4 > 0.0f) {
         if (!(1e-6f > f32_max_x86(as_f32((uint32_t)v6 ^ 0x80000000), as_f32((uint32_t)v6)))) {
             return v4 / as_f32((uint32_t)v6);

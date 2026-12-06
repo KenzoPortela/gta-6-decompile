@@ -12,7 +12,7 @@ struct class_1462f7cc0 *class_1462f7cc0::ctor()
     uint8_t local_68[58];
     uint8_t local_2e[30];
 
-    sub_144fc2180(0, "Player Tunables");
+    sub_144fc2180(0, ((void *)("Player Tunables")));
     *(uint64_u *)&local_68[41] = 0x1b2922fcd22a1413;
     *(uint64_u *)&local_68[49] = 0xbe2b2b242e1c1929;
     *(uint64_u *)&local_68[32] = 0xefcc1d0f220913f6;
@@ -26,7 +26,7 @@ struct class_1462f7cc0 *class_1462f7cc0::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 25);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_1462f7cc0_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0x5daf0d2d;
     sub_141279100(this, local_2e, 1);
     if (*(uint8_t *)&local_68[57] == 1) {
@@ -36,7 +36,7 @@ struct class_1462f7cc0 *class_1462f7cc0::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = (void *)&g_1462f7cc0;
-    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_1462f7cc0_vtbl *)((void *)&g_1462f7cc0));
+    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
     return this;
 }

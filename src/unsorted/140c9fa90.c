@@ -59,7 +59,7 @@ void sub_140c9faf0(struct s_140c9faf0_0 *a1)
         } else if (*(uint64_u *)(v1->f0xfb8_64 + 56) == 0) {
             v2 = 0;
         } else {
-            if ((uint8_t)sub_140302de0(v1, 2)   == 0) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140302de0)(v1, 2)   == 0) {
                 if (a1->f0x58_64 != 0) {
                     sub_140af8330(a1->f0x110_64);
                 }

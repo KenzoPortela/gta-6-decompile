@@ -33,7 +33,7 @@ void sub_1415f4590(struct s_1415f4590_0 *a1, struct s_1415f4590_1 *a2)
     *(uint128_u *)&local_b8[24] = 0;
     *(uint64_u *)&local_b8[40] = 0;
     sub_140178040(local_b8, &g_14a020cb0, v3 & 0xfffffffffffffff0, v2);
-    v4 = (struct s_1415f4590_33 *)sub_14502fdc0(local_b8, 176);
+    v4 = (struct s_1415f4590_33 *)((void * (*)(FD_ANYARGS))sub_14502fdc0)(local_b8, 176);
     if (v4 == NULL) {
         return;
     }

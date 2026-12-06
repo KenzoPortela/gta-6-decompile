@@ -124,7 +124,7 @@ uint64_t sub_140b27da0(struct s_140b27da0_0 *a1)
             }
         }
     }
-    sub_144edb360(local_78, v1, v2, 0,   &v24);
+    ((void (*)(FD_ANYARGS))sub_144edb360)(local_78, v1, v2, 0,   &v24);
     v25 = (struct s_1453bdff0_0 *)a1->f0x38_64;
     if (v25 == NULL) {
         return (v24 & 0xffffffffffffff00) | 1;

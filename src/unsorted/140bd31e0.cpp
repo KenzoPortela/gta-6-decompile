@@ -26,13 +26,13 @@ int32_t class_14618c2a0::vf21(uint16_t a2, uint32_t a3, uint8_t a4)
     struct s_140bd3200_34 *v7, *v9;
     struct s_140bd3200_35 *v8;
 
-    v1 = (void *)this + 120;
-    sub_140004b40(v1);
+    v1 = ((char *)((void *)this)) + 120;
+    sub_140004b40(((struct s_140004b40_0 *)(v1)));
     v2 = (struct s_140bd3200_32 *)sub_14548f2d0(this, a2, a3);
     v3 = v2 != NULL;
     if (!v3) {
         v4 = ((uint64_t)this & 0xffffffffffffff00) | (uint8_t)v3;
-        sub_144d9dab0(v1);
+        sub_144d9dab0(((struct s_140004b40_0 *)(v1)));
         return v4;
     }
     v5 = (struct s_140bd3200_33 *)this->f0x30_64;
@@ -69,6 +69,6 @@ int32_t class_14618c2a0::vf21(uint16_t a2, uint32_t a3, uint8_t a4)
     }
     VCALL(v2, 0)(v2, 1);
     v4 = ((uint64_t)this & 0xffffffffffffff00) | (uint8_t)v3;
-    sub_144d9dab0(v1);
+    sub_144d9dab0(((struct s_140004b40_0 *)(v1)));
     return v4;
 }

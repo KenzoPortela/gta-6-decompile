@@ -10,7 +10,7 @@ void class_146216120::dtor(uint64_t a2)
 {
     struct s_140be8f20_32 *v1, *v2, *v3;
 
-    this->vt = (void *)&g_146216120;
+    this->vt = ((struct class_146216120_vtbl *)((void *)&g_146216120));
     v1 = (struct s_140be8f20_32 *)this->f0xb0_64;
     if (v1 != NULL) {
         VCALL(v1, 36)(v1, 1);
@@ -19,7 +19,7 @@ void class_146216120::dtor(uint64_t a2)
             VCALL(v2, 0)(v2, 1);
             v3 = (struct s_140be8f20_32 *)this->f0xb0_64;
             if (v3 != NULL) {
-                sub_1450cb0e0(v3, (void *)this + 176);
+                sub_1450cb0e0(((struct s_1400016d0_33 *)(v3)), ((char *)((void *)this)) + 176);
             }
         }
     }

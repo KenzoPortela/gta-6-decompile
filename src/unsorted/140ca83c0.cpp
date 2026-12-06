@@ -60,13 +60,13 @@ void sub_140ca83c0(struct s_140ca83c0_0 *a1, struct s_140ca83c0_1 *a2, uint64_t 
         if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 22))(a2)   != 0) {
             v1 = a2->f0x170_64;
             if (v1 != 0) {
-                v2 = *(ptr_u *)&g_149fe6500;
+                v2 = ((struct s_140ca83c0_37 *)(*(ptr_u *)&g_149fe6500));
                 *(uint64_u *)&local_10e8[4264] = v1;
                 *(uint8_t *)&local_10e8[4280] = 1;
-                v3 = (struct class_146208c80 *)((struct class_146209258 *)(v2->f0x198_64))->sub_14095e9b0(local_1158, local_10e8);
+                v3 = (struct class_146208c80 *)((struct class_146209258 *)(v2->f0x198_64))->sub_14095e9b0(((struct s_1401774e0_33 *)(local_1158)), ((struct s_14095e9b0_2 *)(local_10e8)));
                 if (v3 != NULL) {
-                    sub_140a0aa20(v3, 0);
-                    sub_14268c0f0(v3, 0);
+                    sub_140a0aa20(((struct s_14002cd70_0 *)(v3)), 0);
+                    sub_14268c0f0(((struct s_14002cd70_0 *)(v3)), 0);
                     a1->f0x0_64 = (uint64_t)v3;
                     goto L_b13;
                 }
@@ -80,14 +80,14 @@ void sub_140ca83c0(struct s_140ca83c0_0 *a1, struct s_140ca83c0_1 *a2, uint64_t 
     a1->f0x0_64 = (uint64_t)v4;
     v4->f0x155_8 = 4;
     v4->f0x160_64 = (uint64_t)a1;
-    v5 = (void *)v4 + 480;
-    sub_145034ac0(v5, (uint16_t)(a1->f0x22_16 - a1->f0x20_16), a1->f0x51_8 ^ 1, 0);
+    v5 = ((char *)((void *)v4)) + 480;
+    sub_145034ac0(((struct s_14002eb40_35 *)(v5)), (uint16_t)(a1->f0x22_16 - a1->f0x20_16), a1->f0x51_8 ^ 1, 0);
     if (a3 != 0) {
-        sub_1447cd2c0(v5, a3);
+        sub_1447cd2c0(((struct s_14002eb40_35 *)(v5)), a3);
     }
-    v6 = (void *)v4 + 368;
-    sub_14542c750(v6, v5);
-    sub_1451f3770(v4, v6, (__clobbered_r8 & 0xffffffffffffff00) | 1);
+    v6 = ((char *)((void *)v4)) + 368;
+    sub_14542c750(((struct s_140007c20_0 *)(v6)), ((struct s_14002eb40_35 *)(v5)));
+    sub_1451f3770(((struct s_14002cd70_0 *)(v4)), ((struct class_146622850 *)(v6)), (__clobbered_r8 & 0xffffffffffffff00) | 1);
     v3 = (struct class_146208c80 *)a1->f0x0_64;
 L_b13:
     a1->f0x8_64 = *(uint64_u *)(v3->f0x8_64 + 32);

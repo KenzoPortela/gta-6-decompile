@@ -29,7 +29,7 @@ int32_t sub_140b1fe60(struct s_140b1fe60_0 *a1, struct s_14052fd40_0 *a2, uint64
         v1 = v2;
         if ((uint8_t)v2 != 0) {
             ((struct class_14658ff50 *)((struct class_14658ff50 *)local_d8))->ctor(*(uint64_u *)&local_e8[8]);
-            sub_14052fcd0(a2, local_d8);
+            sub_14052fcd0(a2, ((struct s_14052fd10_1 *)(local_d8)));
             ((struct class_1461ac380 *)((struct class_1461ac380 *)local_d8))->dtor();
         }
     }
@@ -39,6 +39,6 @@ int32_t sub_140b1fe60(struct s_140b1fe60_0 *a1, struct s_14052fd40_0 *a2, uint64
 struct class_1461ad180 *class_1461ad180::ctor(uint32_t a2, uint64_t a3, uint32_t a4)
 {
     ((struct class_1461ad100 *)((struct class_1461ad100 *)this))->ctor(a2, a3, a4);
-    this->vt = (void *)&g_1461ad180;
+    this->vt = ((struct class_1461ad180_vtbl *)((void *)&g_1461ad180));
     return this;
 }

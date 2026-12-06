@@ -15,13 +15,13 @@ struct class_146283d50 *class_146283d50::ctor_2(struct s_1400016d0_33 *a2, void 
     v1 = a6;
     v2 = a5;
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = (void *)&g_146283d50;
+    this->vt = ((struct class_146283d50_vtbl *)((void *)&g_146283d50));
     this->f0x130_32 = 0x1ffff;
     this->f0x13c_32 = 0xfffcffff;
-    sub_145eb97b0(this, 1);
+    sub_145eb97b0(((struct class_14625c0a0 *)(this)), 1);
     this->f0x10_32 = 591;
     local_48 = *(uint128_t *)a3;
-    sub_140872830(this, &local_48, a2, a4);
+    sub_140872830(((struct class_14625c0a0 *)(this)), &local_48, a2, a4);
     this->f0x134_32 = v2;
     this->f0x138_32 = v1;
     return this;

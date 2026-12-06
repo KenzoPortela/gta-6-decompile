@@ -43,7 +43,7 @@ uint64_t sub_140c0dd50(struct s_140c0dd50_0 *a1, uint64_t a2)
     struct s_140c0dd50_33 *v1;
     uint64_t v2;
 
-    if ((uint8_t)sub_1400b1e80(*(uint64_u *)(a1->f0xfb8_64 + 56)) != 0) {
+    if ((uint8_t)sub_1400b1e80(((void *)(*(uint64_u *)(a1->f0xfb8_64 + 56)))) != 0) {
         v1 = (struct s_140c0dd50_33 *)sub_144f3ae20(a1->f0xfa4_32, a1->f0xfa8_64);
         if (v1 != NULL) {
             v2 = ~*(uint64_u *)(v1->f0x8_64 + 8) & a2;

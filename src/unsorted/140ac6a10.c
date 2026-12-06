@@ -31,7 +31,7 @@ void sub_140ac6a20(struct s_140ac6a20_0 *a1, uint128_t a2)
     v2 = (struct s_144449330_0 *)a1->f0x20c20_64;
     if (v2 != NULL) {
         sub_144449330(v2);
-        sub_144d9c130(v2, 80);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 80);
         a1->f0x20c20_64 = 0;
     }
     sub_144454830(a1->f0x0_64);

@@ -107,8 +107,8 @@ int32_t sub_140b4c1d0(struct s_140b4c1d0_0 *a1)
     }
     if (v1 == 3) {
         v3 = a1->f0x9c_32;
-        if ((uint8_t)sub_144e72530(v3, 28)   != 0) {
-            if ((uint8_t)sub_141924ff0(*(uint64_u *)(sub_144fab120(v3, 28)   + 8), 28)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144e72530)(v3, 28)   != 0) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_141924ff0)(*(uint64_u *)(((void * (*)(FD_ANYARGS))sub_144fab120)(v3, 28)   + 8), 28)   != 0) {
                 return v2;
             }
         }

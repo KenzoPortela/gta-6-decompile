@@ -313,10 +313,10 @@ void sub_140bbb140(struct s_140bbb140_0 *a1)
         v27 = v27 | v29;
         v35 = v13;
     }
-    sub_140b1c260(a1, v1, v35, local_1e0, v27,   &v36);
+    ((uint64_t (*)(FD_ANYARGS))sub_140b1c260)(a1, v1, v35, local_1e0, v27,   &v36);
 L_b38:
     v37 = *(uint32_u *)&local_1e0[4] != 0;
-    sub_141fab8c0(a1,   &v38);
+    ((int8_t (*)(FD_ANYARGS))sub_141fab8c0)(a1,   &v38);
     v39 = sub_141090a90(a1, v14);
     v40 = *(uint64_u *)&local_1e0[8];
     v41 = sub_140aab060(a1, v1, v40, v37);
@@ -349,7 +349,7 @@ L_b38:
             v49 = v45;
             v50 = 0;
         } else {
-            sub_1427f3700(*(uint64_u *)&local_1b8[8], __noarg, v1,   &v53);
+            ((__regs_t (*)(FD_ANYARGS))sub_1427f3700)(*(uint64_u *)&local_1b8[8], __noarg, v1,   &v53);
             v54 = v53 ^ u128(0x8000000080000000, 0x8000000080000000);
             v49 = v1->f0x9c_32;
             v36 = ~insert128(v54, (uint32_t)-(int32_t)(f32_max_x86(as_f32((uint32_t)v54), as_f32((uint32_t)v53)) < 0.0001f), 0, 32) & v53;

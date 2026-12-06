@@ -44,7 +44,7 @@ uint64_t sub_140c32040(struct s_140c32040_0 *a1, struct s_1401dfde0_1 *a2, uint8
     if ((uint8_t)sub_14509f4f0(a2) == 0) {
         a1->f0x10d_8 = a1->f0x10d_8 & 0xef;
     }
-    sub_140c321a0(a2, a1, a1->f0x100_64,   &v7);
+    ((__regs_t (*)(FD_ANYARGS))sub_140c321a0)(a2, a1, a1->f0x100_64,   &v7);
     if (a3 == 0) {
         v8 = (struct s_144fd0e40_0 *)sub_1435ca710((void *)a1 + 240);
         sub_14509e250(a1, a1->f0x100_64 + 64, a2, v8, 1, 1);

@@ -14,7 +14,7 @@ int8_t sub_140c7cc10(struct class_14651a0e0 *a1)
     uint8_t v2;
     uint64_t v3;
 
-    v1 = *(ptr_u *)&g_14a02ceb0;
+    v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14a02ceb0));
     if (*(uint8_t *)(v1->f0x0_64 + (a1->f0x14c_32 & 0x1ffff) * v1->f0x8_32 + 65) != 0) {
         v2 = 0;
     } else {

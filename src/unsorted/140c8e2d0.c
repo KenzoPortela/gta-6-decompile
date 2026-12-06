@@ -175,7 +175,7 @@ L_b13:
     *(ptr_u *)&local_250[8] = local_240;
     *(uint64_u *)local_250 = 32;
     if (v5 > 32) {
-        sub_1425dc550(local_250, v5, 0);
+        ((void (*)(FD_ANYARGS))sub_1425dc550)(local_250, v5, 0);
         v5 = a1->f0x8_32;
         v8 = *(uint64_u *)&local_250[8];
         v7 = *(uint32_u *)&local_250[4];

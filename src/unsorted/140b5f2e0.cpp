@@ -26,7 +26,7 @@ void class_146627bd0::vf9()
                 *(uint8_t *)&local_38[12] = 0;
                 *(double_u *)local_38 = v3;
                 *(uint32_u *)&local_38[8] = this->f0x628_32;
-                sub_144529830(v1, local_38, this);
+                sub_144529830(v1, ((uint8_t)(local_38)), this);
             }
             this->f0x630_8 = 1;
         }
@@ -37,7 +37,7 @@ void class_146627bd0::vf9()
     }
     v5 = v4;
     do {
-        sub_140b5f400(*(uint64_u *)(this->f0x548_64 + (v5 << 3) - 8));
+        sub_140b5f400(((struct class_146627d10 *)(*(uint64_u *)(this->f0x548_64 + (v5 << 3) - 8))));
         v5 = v5 - 1;
     } while (v5 != 0);
     if (this->f0x554_32 == 0) {
@@ -46,17 +46,17 @@ void class_146627bd0::vf9()
         v7 = 0;
         do {
             v8 = v7 << 3;
-            sub_140b5f470(this, *(uint64_u *)(this->f0x558_64 + v8));
-            sub_140b5f410(*(uint64_u *)(this->f0x558_64 + v8));
+            sub_140b5f470(this, ((struct s_140b5f470_1 *)(*(uint64_u *)(this->f0x558_64 + v8))));
+            sub_140b5f410(((struct s_140b5f410_0 *)(*(uint64_u *)(this->f0x558_64 + v8))));
             v6 = this->f0x554_32;
             v7 = v7 + 1;
         } while (v7 < v6);
     }
-    if ((uint8_t)sub_140b5f420(v6, this->f0x558_64) != 0) {
+    if ((uint8_t)sub_140b5f420(v6, ((void *)(this->f0x558_64))) != 0) {
         *(uint128_t *)local_38 = 0;
         *(uint64_u *)&local_38[16] = 0xffffffff00000000;
         *(uint8_t *)&local_38[24] = 0;
-        sub_1401272f0(this);
+        sub_1401272f0(((struct class_146627d10 *)(this)));
     }
     return;
 }
@@ -69,7 +69,7 @@ int32_t sub_140b5f400(struct s_144fd4020_0 *a1)
 int32_t sub_140b5f410(struct s_140b5f410_0 *a1)
 {
     a1->f0x27b_8 = 0;
-    return sub_144fd4020(a1);
+    return sub_144fd4020(((struct class_146627d10 *)(a1)));
 }
 
 int8_t sub_140b5f420(uint32_t a1, void *a2)
@@ -85,7 +85,7 @@ int8_t sub_140b5f420(uint32_t a1, void *a2)
         v3 = 1;
         v1 = 0;
         for (;;) {
-            v4 = *(uint32_u *)(*(uint64_u *)(a2 + (v3 << 3) - 8) + 84);
+            v4 = *(uint32_u *)(*(uint64_u *)(((char *)(a2)) + (v3 << 3) - 8) + 84);
             if (v4 != 6 && v4 != 0) {
                 return v1 & 1;
             }

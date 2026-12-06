@@ -53,7 +53,7 @@ int32_t sub_140bc68d0(struct s_140bc68d0_0 *a1)
             if (v7 != NULL && v7->f0x0_32 != 0) {
                 local_48 = *(uint128_t *)(v2 + 112);
                 sub_144dc3790(&local_48, local_38);
-                sub_144e75ec0(local_38, 0,   &v8);
+                ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_38, 0,   &v8);
                 v9 = v7->f0x8_f32;
                 if (v9 * v9 > as_f32((uint32_t)v8)) {
                     return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);

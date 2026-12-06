@@ -13,12 +13,12 @@ struct class_1463d6040 *class_1463d6040::vf0(uint32_t a2)
     uint64_t v3, v7, v9;
     bool v10;
 
-    this->vt = (void *)&g_1463d6040;
-    sub_144e510e0((void *)this + 144);
+    this->vt = ((struct class_1463d6040_vtbl *)((void *)&g_1463d6040));
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)this)) + 144)));
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_148011fd8;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_148011fd8));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = v1->f0x20_64;
     v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x7f000000) | v2) + 0x1000000;

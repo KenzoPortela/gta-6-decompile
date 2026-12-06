@@ -18,7 +18,7 @@ void class_146635100::vf106()
     v2 = this->f0xb8_32;
     v3 = 0;
     do {
-        v4 = *(ptr_u *)(this->f0xd8_64 + v3);
+        v4 = ((struct class_14663d2d0 *)(*(ptr_u *)(this->f0xd8_64 + v3)));
         if (v4 == NULL) goto continue_b8;
         if (((uint32_t)v4->f0x6a_16 & 0x80) == 0) goto continue_b8;
         v5 = v4->f0xb8_32;

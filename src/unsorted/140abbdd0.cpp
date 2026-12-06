@@ -27,5 +27,5 @@ uint64_t class_146568df0::vf107(uint32_t a2)
     while ((*(uint32_u *)v3 & 0xe000000) != 0x2000000) {
         sub_140037a50(v3, 0, 1);
     }
-    return sub_140056cb0(v1, __noarg, __noarg);
+    return ((uint64_t)(sub_140056cb0(v1, __noarg, __noarg)));
 }

@@ -177,7 +177,7 @@ int8_t sub_140bbaa40(struct s_140bbaa40_0 *a1)
                 } else if ((uint8_t)sub_1450e1330(v30->f0x28_64, 21) == 0) {
                     v31 = (void *)&g_1466a5884;
                 } else {
-                    if ((uint8_t)sub_1412e22d0(v30->f0x348_64, 21)   != 0) {
+                    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1412e22d0)(v30->f0x348_64, 21)   != 0) {
                         v31 = (void *)&g_1466a5880;
                     } else {
                         v31 = (void *)&g_1466a5884;

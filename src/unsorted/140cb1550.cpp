@@ -15,7 +15,7 @@ int32_t class_14667fcc0::vf5(void *a2, struct s_140cb1550_2 *a3)
     v1 = this->f0x100_32;
     v2 = (void *)(((uint64_t)(*(uint32_u *)a2 * v1) << 5) + this->f0xf0_64);
     if (this->f0x104_8 != 1) {
-        sub_140963260(v2, v2 + ((uint64_t)v1 << 5), a3->f0x20_64);
+        sub_140963260(v2, ((char *)(v2)) + ((uint64_t)v1 << 5), ((void *)(a3->f0x20_64)));
     } else {
         if (v1 == 0) {
             return *(uint32_u *)(this->f0x98_64 + ((uint64_t)*(uint32_u *)a2 << 2));
@@ -26,14 +26,14 @@ int32_t class_14667fcc0::vf5(void *a2, struct s_140cb1550_2 *a3)
         do {
             __unknown("unlifted vcvtph2ps mem=read",   v2,   &v6,   &v7);
             v8 = *(v256_t *)v2;
-            *(v256_t *)(v3 + ((uint64_t)(uint32_t)(v4 - 1) << 5)) = concat256_128(v6, v7);
+            *(v256_t *)(((char *)(v3)) + ((uint64_t)(uint32_t)(v4 - 1) << 5)) = concat256_128(v6, v7);
             if ((uint32_t)v4 < (uint32_t)sub_140cb1640(*(uint16_u *)(a3->f0x28_64 + 120))) {
                 v9 = (uint64_t)(uint32_t)v4 << 5;
                 __unknown("unlifted vcvtph2ps",   extract128_256(v8, 128),   &v10,   &v11);
-                *(v256_t *)(v3 + v9) = concat256_128(v10, v11);
+                *(v256_t *)(((char *)(v3)) + v9) = concat256_128(v10, v11);
             }
             v5 = v5 + 1;
-            v2 = v2 + 32;
+            v2 = ((char *)(v2)) + 32;
             v4 = (uint32_t)v4 + 2;
         } while (v5 < this->f0x100_32);
     }

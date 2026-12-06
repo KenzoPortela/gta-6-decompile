@@ -24,7 +24,7 @@ uint64_t class_1461bcc30::dtor()
     struct s_14234e840_35 *v9;
     uint64_t local_20;
 
-    self->vt = (void *)&g_1461bcc30;
+    self->vt = ((struct class_1461bcc30_vtbl *)((void *)&g_1461bcc30));
     self->f0x8_64 = (uint64_t)&g_14619e6c8;
     self->f0x10_64 = (uint64_t)&g_1461aa920;
     self->f0x18_64 = (uint64_t)&g_1461aa930;
@@ -32,14 +32,14 @@ uint64_t class_1461bcc30::dtor()
     self->f0x28_64 = (uint64_t)&g_1461aa950;
     v1 = (struct s_14234e840_32 *)self->f0x180_64;
     if (v1 != NULL) {
-        v2 = (void *)self + 352;
+        v2 = ((char *)((void *)self)) + 352;
         local_20 = (uint64_t)v2;
         v3 = (struct s_14234e840_32 *)atomic_cas64((uint64_t)&self->f0x180_64, (uint64_t)v1, 0);
         v4 = v1 == v3;
         if ((uint64_t)v1 == (v4 ? (uint64_t)v1 : (uint64_t)v3)) {
             v5 = (struct s_1456c99f0_0 *)v1->f0x18_64;
             if (v5 != NULL) {
-                sub_1456c99f0(v5, &local_20, 64);
+                ((void (*)(FD_ANYARGS))sub_1456c99f0)(v5, &local_20, 64);
             }
             v6 = (struct s_14234e840_33 *)v1->f0x0_64;
             if (v6 != v2) {
@@ -72,6 +72,6 @@ uint64_t class_1461bcc30::dtor()
     }
     self->f0x40_64 = (uint64_t)&g_146316cb0;
     self->f0x130_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(self->f0x140_64);
+    sub_144fb0750(((void *)(self->f0x140_64)));
     return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)self))->dtor();
 }

@@ -30,7 +30,7 @@ int32_t sub_140c24e30(void *a1, struct s_140528a10_0 *a2, void *a3)
     }
     if (a3 != NULL) {
         if ((uint8_t)sub_1450e1330(a3, 7) != 0) {
-            if ((uint8_t)sub_140e9f240(a2, 7)   != 0) {
+            if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_140e9f240)(a2, 7)   != 0) {
                 return 0;
             }
         }

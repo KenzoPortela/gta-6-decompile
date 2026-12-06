@@ -181,7 +181,7 @@ uint64_t sub_140b7ac40(struct s_140b7ac40_0 *a1, struct s_140b7ac40_1 *a2, struc
                 rsi = v33;
                 v19 = (v19 & 0xffffffffffffff00) | v38;
             } else {
-                sub_14354c1a0(&local_b8, v33,   &v19);
+                ((void (*)(FD_ANYARGS))sub_14354c1a0)(&local_b8, v33,   &v19);
                 v39 = *(uint32_u *)&local_e0[20];
                 if (v39 != 0) {
                     v40 = 0x3f000000;

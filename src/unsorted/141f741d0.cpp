@@ -22,7 +22,7 @@ void class_1461d8570::vf2(struct s_140983c90_3 *a2)
                 return;
             }
         }
-        sub_141329080((void *)this + 32, v1 + 184); return;
+        sub_141329080(((char *)((void *)this)) + 32, ((struct s_1400016d0_33 *)(((char *)(v1)) + 184))); return;
     }
     return;
 }

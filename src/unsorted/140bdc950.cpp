@@ -26,7 +26,7 @@ void sub_140bdc980(struct class_1465cf230 *a1)
     struct s_140bdc980_32 *v1;
     struct s_140bdc9d0_0 *v2;
 
-    v1 = (struct s_140bdc980_32 *)sub_144db7a60(a1->f0x10_64);
+    v1 = (struct s_140bdc980_32 *)sub_144db7a60(((struct s_140214df0_32 *)(a1->f0x10_64)));
     if (v1 != NULL) {
         v2 = (struct s_140bdc9d0_0 *)sub_1451cada0(v1->f0x9c_32);
         a1->f0x18_64 = (uint64_t)v2;
@@ -50,7 +50,7 @@ void sub_140bdc9d0(struct s_140bdc9d0_0 *a1, struct class_1465cf230 *a2)
         v4 = (void *)sub_144d9c140(8, v3 + 128);
         memcpy(v4, v2, v3);
         if (v2 != NULL) {
-            sub_144d9c130(v2);
+            sub_144d9c130(((uint64_t)(v2)));
         }
         a1->f0x17b2_16 = v1 + 16;
         a1->f0x17a8_64 = (uint64_t)v4;
@@ -60,6 +60,6 @@ void sub_140bdc9d0(struct s_140bdc9d0_0 *a1, struct class_1465cf230 *a2)
         v5 = v1;
     }
     a1->f0x17b0_16 = v5 + 1;
-    *(ptr_u *)(v2 + ((uint64_t)(uint16_t)v5 << 3)) = a2;
+    *(ptr_u *)(((char *)(v2)) + ((uint64_t)(uint16_t)v5 << 3)) = a2;
     return;
 }

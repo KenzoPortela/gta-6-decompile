@@ -12,7 +12,7 @@ struct s_140b1fde0_0 *sub_140b1fde0(struct s_140b1fde0_0 *a1, struct s_140b1fde0
     a1->f0x10_64 = (uint64_t)&g_14658ff50;
     a1->f0x20_64 = 0;
     a1->f0x28_32 = 0;
-    *(uint128_u *)((void *)a1 + 48) = 0;
+    *(uint128_u *)(((char *)((void *)a1)) + 48) = 0;
     a1->f0x40_32 = 0;
     a1->f0x44_16 = 5;
     a1->f0x46_32 = 0;

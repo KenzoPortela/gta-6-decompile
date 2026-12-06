@@ -21,8 +21,8 @@ int8_t class_1465b1cf0::vf11()
             this->vt->vf4(this, 0, 0);
         }
         sub_1441a3c80(this);
-        sub_1441667a0(this->f0x278_64, (void *)this + 32);
-        sub_14546b690((void *)this + 560, this->f0x278_64);
+        sub_1441667a0(((struct s_14031ef90_34 *)(this->f0x278_64)), ((struct class_1465ad8c0 *)(((char *)((void *)this)) + 32)));
+        sub_14546b690(((char *)((void *)this)) + 560, ((struct s_1400016d0_33 *)(this->f0x278_64)));
     } else if (v1 == 0) {
         this->vt->vf5(this, 0, 0);
     }
@@ -40,7 +40,7 @@ void sub_140be06f0(struct class_1465b1cf0 *a1)
     }
     v2 = (struct s_140be06f0_32 *)a1->f0x288_64;
     if (v2 == NULL) {
-        a1->f0x288_64 = sub_140f31970(*(uint64_u *)&g_14ab5d090, *(uint32_u *)(a1->f0x270_64 + 40));
+        a1->f0x288_64 = ((uint64_t)(sub_140f31970(((struct s_1401f45a0_32 *)(*(uint64_u *)&g_14ab5d090)), *(uint32_u *)(a1->f0x270_64 + 40))));
     } else {
         if (v2->f0x10_16 != 3) {
             return;

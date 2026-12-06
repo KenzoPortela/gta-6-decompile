@@ -106,7 +106,7 @@ int32_t sub_140b96340(void *a1, struct s_140b96340_1 *a2, struct s_140b96340_2 *
     }
     v17 = a10;
     v18 = a8;
-    sub_140b962f0(a4,   &v19);
+    ((struct s_140b962f0_16 * (*)(FD_ANYARGS))sub_140b962f0)(a4,   &v19);
     if (v18 == 0) {
         v20 = *(uint128_t *)v1;
     } else {

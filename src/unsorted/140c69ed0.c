@@ -510,7 +510,7 @@ L_b15:
                     v153 = self->f0x44_8;
                     v154 = (uint32_t)v153 + 2;
                     v155 = (uint32_t)(((uint64_t)v153 << 3) + 31) & 0xfffffff0;
-                    __chkstk((uint8_t)v154);
+                    ((void (*)(FD_ANYARGS))__chkstk)((uint8_t)v154);
                     v53 = v53 - v155;
                     *(uint32_u *)&local_2f8[4] = 0;
                     *(uint64_u *)&local_2f8[8] = v53;

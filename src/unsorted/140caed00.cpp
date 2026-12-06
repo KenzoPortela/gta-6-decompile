@@ -18,17 +18,17 @@ void sub_140caed00(struct s_140caed00_0 *a1)
         sub_1452e2b10(v1, a1->f0x9e0_16);
     }
     a1->f0x9e8_64 = 0;
-    sub_140caed50((void *)a1 + 576);
+    sub_140caed50(((struct class_1463708a0 *)(((char *)((void *)a1)) + 576)));
     ((struct class_146535450 *)((struct class_146535450 *)a1))->ctor(); return;
 }
 
 void sub_140caed50(struct s_144e510e0_0 *a1)
 {
-    sub_144e510e0((void *)a1 + 576);
-    sub_144e510e0((void *)a1 + 480);
-    sub_144e510e0((void *)a1 + 384);
-    sub_144e510e0((void *)a1 + 288);
-    sub_144e510e0((void *)a1 + 192);
-    sub_144e510e0((void *)a1 + 96);
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)a1)) + 576)));
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)a1)) + 480)));
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)a1)) + 384)));
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)a1)) + 288)));
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)a1)) + 192)));
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)a1)) + 96)));
     sub_144e510e0(a1); return;
 }

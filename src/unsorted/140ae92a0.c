@@ -63,7 +63,7 @@ __regs_t sub_140ae9350(struct s_140ae9350_0 *a1, uint128_t a2)
     uint128_t v2;
     struct s_140ae9350_32 *v3;
 
-    v1 = sub_140ae93b0(a1,   &v2);
+    v1 = ((int8_t (*)(FD_ANYARGS))sub_140ae93b0)(a1,   &v2);
     if ((uint8_t)v1 == 0) {
         return __regs(  v1,   v2);
     }
@@ -179,7 +179,7 @@ void sub_140ae9450(struct s_140ae9450_0 *a1, struct s_140ae9450_1 *a2, uint128_t
     v12 = a1->f0x368_32 + 1;
     a1->f0x368_32 = v12;
     if (((v12 != a4) | (uint8_t)v11) == 0) {
-        sub_1447fba30(a1, a2->f0x20_64, (void *)a1 + 1392,   &v13);
+        ((void (*)(FD_ANYARGS))sub_1447fba30)(a1, a2->f0x20_64, (void *)a1 + 1392,   &v13);
         if ((uint8_t)v13 == 0) {
             sub_14551d470(a1, a2);
             sub_1454f6c10(a1, a2->f0x20_64);

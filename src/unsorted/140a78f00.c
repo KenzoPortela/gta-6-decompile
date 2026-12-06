@@ -33,13 +33,13 @@ uint128_t sub_140a78f00(struct s_140a78f00_0 *a1)
         v3 = (struct s_140a78f00_32 *)sub_144db7b80(v2);
         if (v3 == NULL) {
             if ((*(uint8_t *)(sub_144e59150(v2) + 43) & 2) != 0) {
-                sub_14026a8b0(  &v4);
+                ((uint64_t (*)(FD_ANYARGS))sub_14026a8b0)(  &v4);
             } else {
                 v4 = 0x41100000;
             }
         } else {
             v5 = (struct s_140a78f00_33 *)v3->f0x20_64;
-            sub_14026a860(v5->f0x1c_32, v5->f0xd20_64,   &v4);
+            ((void (*)(FD_ANYARGS))sub_14026a860)(v5->f0x1c_32, v5->f0xd20_64,   &v4);
         }
         v6 = sub_1450dbe50(v2);
         if (v6 != 0) {

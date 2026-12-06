@@ -128,6 +128,6 @@ void sub_140c14830(struct s_140c14830_0 *a1, uint32_t a2, uint32_t a3)
     *(ptr_u *)&local_5078[8] = (void *)sub_143a016c0;
     *(ptr_u *)&local_5078[16] = (void *)sub_142d2f420;
     *(ptr_u *)&local_5078[24] = (void *)sub_140004380;
-    sub_1402e5b80(4, local_5078, v25);
+    ((void * (*)(FD_ANYARGS))sub_1402e5b80)(4, local_5078, v25);
     return;
 }

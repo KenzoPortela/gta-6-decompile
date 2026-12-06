@@ -96,7 +96,7 @@ uint64_t sub_140c99de0(struct s_140c99de0_0 *a1)
     *(float_u *)&local_d0[88] = v11;
     *(float_u *)&local_d0[92] = v13;
     v17 = (struct s_140c99de0_37 *)a1->f0x40_64;
-    v18 = sub_1401ec990(v17, 176);
+    v18 = ((void * (*)(FD_ANYARGS))sub_1401ec990)(v17, 176);
     v19 = *(v256_u *)v18;
     v20 = *(ptr_u *)&g_147b943c8;
     *(v256_u *)&local_d0[112] = *(v256_u *)(v18 + 16);

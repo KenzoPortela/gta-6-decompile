@@ -10,7 +10,7 @@ void class_1463c0918::dtor()
 {
     uint64_t v1;
 
-    this->vt = (void *)&g_1463c0918;
+    this->vt = ((struct class_1463c0918_vtbl *)((void *)&g_1463c0918));
     sub_140be90b0(this);
     if (this->f0x1a_16 != 0) {
         v1 = this->f0x10_64;

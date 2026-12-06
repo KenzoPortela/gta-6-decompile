@@ -11,7 +11,7 @@ uint64_t class_1465cf120::vf15()
 {
     struct s_140cb1b00_32 *v1;
 
-    v1 = (struct s_140cb1b00_32 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_140cb1b00_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 != NULL) {
         v1 = (struct s_140cb1b00_32 *)sub_14074f4f0(v1->f0x9c_32);
         if (v1 != NULL) {

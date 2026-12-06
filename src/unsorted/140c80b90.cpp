@@ -19,7 +19,7 @@ int8_t sub_140c80b90(struct s_140c80b90_0 *a1)
     uint8_t v2;
     uint8_t local_1c[4];
 
-    v1 = sub_140c80be0(a1);
+    v1 = sub_140c80be0(((struct s_140c80be0_0 *)(a1)));
     sub_140c80bd0(local_1c);
     v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1, local_1c)   | (uint8_t)v1;
     return v2;
@@ -38,7 +38,7 @@ int8_t sub_140c80be0(struct s_140c80be0_0 *a1)
     uint32_t local_14;
 
     sub_140c80c20(&local_14);
-    v1 = (struct s_140c80be0_32 *)sub_140c80c30(a1->f0x78_64, local_14);
+    v1 = (struct s_140c80be0_32 *)sub_140c80c30(((struct s_140669d40_32 *)(a1->f0x78_64)), local_14);
     if (v1 != NULL) {
         v2 = a1->f0x154_8 & v1->f0x3c_8;
     } else {
@@ -80,7 +80,7 @@ int8_t sub_140c80c60(struct s_140c80c60_0 *a1)
         ((struct class_146315380 *)((struct class_146315380 *)local_28))->ctor(a1);
         *(ptr_u *)local_28 = (void *)&g_1461af240;
         *(uint8_t *)&local_28[16] = 0;
-        sub_140c80cb0(a1->f0x78_64, local_28);
+        sub_140c80cb0(((struct s_140669d40_32 *)(a1->f0x78_64)), ((uint64_t)(local_28)));
         v2 = *(uint8_t *)&local_28[16];
     }
     return v2;
@@ -91,7 +91,7 @@ void sub_140c80cb0(struct s_140c80cb0_0 *a1, uint64_t a2)
     if (a1 == NULL) {
         return;
     }
-    sub_140c80d10(a1->f0x0_64, a1->f0x8_16, a2); return;
+    sub_140c80d10(((void *)(a1->f0x0_64)), a1->f0x8_16, a2); return;
 }
 
 void *sub_140c80cd0(void *a1)
@@ -113,7 +113,7 @@ void sub_140c80d10(void *a1, uint16_t a2, uint64_t a3)
     v1 = (uint32_t)a2 << 3;
     v2 = 0;
     do {
-        v3 = *(ptr_u *)(a1 + v2);
+        v3 = ((struct s_140591140_32 *)(*(ptr_u *)(((char *)(a1)) + v2)));
         if (v3 != NULL && v3->f0x30_64 != 0) {
             VCALL(v3, 9)(v3, a3);
         }
@@ -140,7 +140,7 @@ int32_t class_1461aa870::vf9(struct s_140108a20_32 *a2)
         if (v2 != local_28) {
             return (uint64_t)v2;
         }
-        v3 = sub_140c80be0(sub_14080b2c0(this->f0x30_64));
+        v3 = sub_140c80be0(((struct s_140c80be0_0 *)(sub_14080b2c0(((struct s_140669d40_32 *)(this->f0x30_64))))));
     } else {
         v3 = ((uint64_t)v1 & 0xffffffffffffff00) | this->f0x40_8;
     }

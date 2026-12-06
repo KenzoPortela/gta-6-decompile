@@ -173,7 +173,7 @@ float sub_140b1c620(struct s_140b1c620_0 *a1)
 
     v1 = *(float_u *)(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 40) + 16) + 608);
     if (v1 > 0.0f) {
-        sub_140c919f0(a1,   &v2);
+        ((int32_t (*)(FD_ANYARGS))sub_140c919f0)(a1,   &v2);
         v3 = as_u32(as_f32((uint32_t)v2) * v1);
     } else {
         v3 = 0;
@@ -256,7 +256,7 @@ L_b7:
         v7 = 0;
     }
     if ((uint8_t)sub_144f92d40(sub_145073c10(), 0, 0) == 0) {
-        if ((uint8_t)sub_140b1c810(a2->f0x754_32, a2->f0x758_64, 0)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140b1c810)(a2->f0x754_32, a2->f0x758_64, 0)   == 0) {
             return v7;
         }
     }

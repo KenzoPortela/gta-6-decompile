@@ -51,7 +51,7 @@ void sub_140beb530(struct s_140beb530_0 *a1)
         if (v2 == 1) {
             *(uint128_t *)local_c8 = 0;
             sub_1418ed0a0(local_58, a1->f0xb0_64, 0xffffffff);
-            sub_141783cb0(local_58, local_c8, 255);
+            ((void (*)(FD_ANYARGS))sub_141783cb0)(local_58, local_c8, 255);
             v3 = (struct s_140beb530_34 *)sub_140e69de0(a1->f0x20_64, a1->f0x3a_8);
             if (v3 == NULL) {
                 sub_14312a4f0(a1->f0xb0_64);

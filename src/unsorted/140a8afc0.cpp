@@ -32,14 +32,14 @@ int8_t sub_140a8afe0(struct s_140a8afe0_0 *a1, uint32_t a2)
         v8 = v6 >> 7;
         for (;;) {
             v9 = v8 & v3;
-            v10 = v2 + (uint64_t)v9 * 144;
+            v10 = ((char *)(v2)) + (uint64_t)v9 * 144;
             v11 = *(uint128_t *)v10;
             v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
             if (v12 != 0) {
                 v13 = (uint16_t)v12;
                 do {
                     v14 = ctz32(v13);
-                    if (*(uint32_u *)(v10 + ((uint64_t)v14 << 3) + 16) == a2) {
+                    if (*(uint32_u *)(((char *)(v10)) + ((uint64_t)v14 << 3) + 16) == a2) {
                         return !((v14 | (v9 << 4)) == -1);
                     }
                     v15 = (v13 - 1) & v13;

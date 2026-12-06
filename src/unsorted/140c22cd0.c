@@ -86,7 +86,7 @@ float sub_140c22da0(struct s_140c22da0_0 *a1)
             v5 = v_fsub32x4(*(uint128_t *)((void *)v2 + 0x2ad0), local_48);
             v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
             v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
-            sub_140c22eb0(v2,   &v8);
+            ((uint64_t (*)(FD_ANYARGS))sub_140c22eb0)(v2,   &v8);
             v9 = v3->f0x1b4_f32;
             v10 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7)));
             if (!(as_f32((uint32_t)v8) * as_f32((uint32_t)v8) > v10)) {

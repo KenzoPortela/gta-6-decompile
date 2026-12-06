@@ -23,7 +23,7 @@ void sub_140bbc910(struct class_1465bf450 *a1)
 
     v1 = (struct s_140bbc910_32 *)a1->f0x58_64;
     a1->f0x68_32 = *(uint32_u *)(a1->f0x48_64 + 24);
-    sub_140bbc950(v1->f0x1dc_32, v1->f0x1e0_64, 133, (void *)a1 + 96);
+    sub_140bbc950(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), 133, ((char *)((void *)a1)) + 96);
     a1->f0x30_32 = 0;
     return;
 }

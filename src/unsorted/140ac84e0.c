@@ -305,7 +305,7 @@ L_b7:
                             v22 = NULL;
                         } else {
                             v22 = v25 + (uint32_t)v20 * v21->f0x8_32;
-                            v26 = (struct s_140ac86d0_38 *)sub_14038fb50(*(uint32_u *)(v22 + 156), 0);
+                            v26 = (struct s_140ac86d0_38 *)((void * (*)(FD_ANYARGS))sub_14038fb50)(*(uint32_u *)(v22 + 156), 0);
                             v27 = sub_1408fe800(v26->f0x40_32, v26->f0x58_8);
                             if (v27 != 0) {
                                 v17 = (struct s_140ac86d0_36 *)sub_1417bb840(a3, v27, a2, a4);

@@ -200,7 +200,7 @@ void sub_140a7c190(struct s_140a7c190_0 *a1, struct s_140a7c190_1 *a2)
     if (v11 != 0) {
         sub_144d9c130(v11);
     }
-    sub_144d9c130(v8, 40);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 40);
     a1->f0x10_32 = a1->f0x10_32 - 1;
     return;
 }

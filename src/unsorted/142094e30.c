@@ -39,7 +39,7 @@ int8_t sub_142094e30(struct s_142094e30_0 *a1)
     }
     v5 = *(uint128_t *)v1;
     v6 = *(float_u *)&g_14abbef4c;
-    sub_144dd13d0(a1->f0x8_64,   &v7);
+    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(a1->f0x8_64,   &v7);
     v8 = a1->f0x8_64;
     v9 = (void *)a1 + 1072;
     v10 = *(uint128_t *)v9;

@@ -101,7 +101,7 @@ void sub_140a8a9a0(struct s_140a8a9a0_0 *a1)
                     return;
                 }
                 v10 = sub_144fca250(sub_145073c10());
-                sub_143523220(  &v11);
+                ((void (*)(FD_ANYARGS))sub_143523220)(  &v11);
                 if (v10 != 0 && !(as_f32((uint32_t)v11) > 0.9f)) {
                     return;
                 }

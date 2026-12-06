@@ -29,7 +29,7 @@ void class_14651dfc0::vf1(uint64_t a2, uint32_t a3)
         v2 = (void *)v1->f0x0_64;
         if (v2 != NULL) {
             if ((uint8_t)sub_140a32fb0(*(uint32_u *)(((char *)(v2)) + (uint16_t)a2 * v1->f0x8_32 + 156), &local_1c) != 0) {
-                sub_144e98dd0(((char *)((void *)this)) + 40, local_1c, a3);
+                sub_144e98dd0(((struct s_14179e3c0_0 *)(((char *)((void *)this)) + 40)), local_1c, a3);
             }
         }
     }

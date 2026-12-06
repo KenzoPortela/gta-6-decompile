@@ -30,7 +30,7 @@ void sub_140b62500(void)
     if (v1 == 0) {
         return;
     }
-    v2 = *(ptr_u *)&g_14abbe2e8;
+    v2 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abbe2e8));
     v3 = 0;
     v4 = v1;
     for (;;) {
@@ -78,12 +78,12 @@ void sub_140b62590(void)
     v4 = v2;
     do {
         v5 = (int32_t)v3;
-        v6 = (void *)&g_147647458 + (v5 << 5);
+        v6 = ((char *)((void *)&g_147647458)) + (v5 << 5);
         v7 = (uint64_t)v3 << 5;
         v8 = *(uint32_u *)(g_14764743c + v7);
         if (v1 <= *(uint32_u *)(g_147647440 + v7) + 3000) {
             if (v8 != 0x1ffff) {
-                v9 = *(ptr_u *)&g_14abbe2e8;
+                v9 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abbe2e8));
                 v10 = *(uint32_u *)(v9->f0x28_64 + ((uint64_t)(v8 & 0x1ffff) << 2));
                 if ((~v10 & v9->f0x30_32) == 0 && (v10 & 0x7fe0000) == (v8 & 0xfffe0000) && v9->f0x0_64 != 0) goto continue_b19;
             }
@@ -93,14 +93,14 @@ void sub_140b62590(void)
             } else {
                 do {
                     v5 = v5 + 1;
-                    *(v256_u *)(v6 - 32) = *(v256_u *)v6;
+                    *(v256_u *)(((char *)(v6)) - 32) = *(v256_u *)v6;
                     v4 = (int64_t)*(int32_u *)&g_147647c38 - 1;
-                    v6 = v6 + 32;
+                    v6 = ((char *)(v6)) + 32;
                 } while (v5 < v4);
             }
         } else {
             if (v8 != 0x1ffff) {
-                v12 = *(ptr_u *)&g_14abbe2e8;
+                v12 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe2e8));
                 v13 = v8 & 0x1ffff;
                 v14 = *(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2));
                 if ((~v14 & v12->f0x30_32) == 0) {
@@ -119,9 +119,9 @@ void sub_140b62590(void)
             } else {
                 do {
                     v5 = v5 + 1;
-                    *(v256_u *)(v6 - 32) = *(v256_u *)v6;
+                    *(v256_u *)(((char *)(v6)) - 32) = *(v256_u *)v6;
                     v4 = (int64_t)*(int32_u *)&g_147647c38 - 1;
-                    v6 = v6 + 32;
+                    v6 = ((char *)(v6)) + 32;
                 } while (v5 < v4);
             }
         }

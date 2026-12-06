@@ -13,5 +13,5 @@ void sub_140b89b60(struct s_140b89b60_0 *a1, uint64_t a2)
     if (v1 != (uint64_t)sub_1451cf040) {
         ((fn_t)v1)(v2, a2, sub_1451cf040); return;
     }
-    sub_1451cf040(v2, a2, sub_1451cf040); return;
+    ((void (*)(FD_ANYARGS))sub_1451cf040)(v2, a2, sub_1451cf040); return;
 }

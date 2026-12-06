@@ -69,7 +69,7 @@ void sub_140a9e350(struct s_140a9e350_0 *a1)
     v13 = (struct s_144e510e0_0 *)a1->f0x138_64;
     if (v13 != NULL) {
         sub_144e510e0(v13);
-        sub_144d9c130(v13, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v13, 40);
     }
     a1->f0x138_64 = 0;
     sub_140a9e540(a1);
@@ -109,7 +109,7 @@ void sub_140a9e540(struct s_140a9e540_0 *a1)
         do {
             v4 = *(uint64_u *)(a1->f0x68_64 + (v2 << 3));
             if (v4 != 0) {
-                sub_144d9c130(v4, 160);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 160);
                 v3 = a1->f0x64_32;
             }
             v2 = v2 + 1;

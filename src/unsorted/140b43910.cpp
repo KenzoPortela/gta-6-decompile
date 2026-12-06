@@ -16,7 +16,7 @@ int8_t class_1464f4550::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = sub_140b43950(v1, this->f0x19_8, this->f0x18_8, this->f0x14_32);
+        v3 = ((uint64_t)(sub_140b43950(v1, this->f0x19_8, this->f0x18_8, this->f0x14_32)));
         v2 = v3 != 0;
     }
     return v2;

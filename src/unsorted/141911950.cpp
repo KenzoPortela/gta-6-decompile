@@ -20,7 +20,7 @@ int32_t class_1464f0390::vf4(struct s_141911950_1 *a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = (struct s_141911950_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    v1 = (struct s_141911950_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
     if (v1 == NULL) {
         return 0;
     }

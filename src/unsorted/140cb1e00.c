@@ -87,7 +87,7 @@ void sub_140cb1f20(struct s_140cb1f20_0 *a1, struct s_140cb1fd0_0 *a2)
                     if ((v7 ^ v5) <= 0x1ffff) {
                         v8 = v6->f0x30_32;
                         if ((v7 & v8) == v8 && v6->f0x0_64 != 0) {
-                            sub_140cb1fd0(a2, v5,   &a2);
+                            ((void (*)(FD_ANYARGS))sub_140cb1fd0)(a2, v5,   &a2);
                         }
                     }
                 }

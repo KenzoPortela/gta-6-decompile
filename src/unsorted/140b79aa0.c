@@ -254,9 +254,9 @@ void sub_140b79f80(struct s_140b79f80_0 *a1, struct s_140b79f80_1 *a2, struct s_
         return;
     }
     sub_140b7a090(local_1f0, v3, a3);
-    sub_140b7a160(local_1f0,   &v4);
+    ((void (*)(FD_ANYARGS))sub_140b7a160)(local_1f0,   &v4);
     a1->f0x14c_f32 = as_f32((uint32_t)v4) * a1->f0x14c_f32;
-    sub_140b7a100(local_1f0,   &v5);
+    ((void (*)(FD_ANYARGS))sub_140b7a100)(local_1f0,   &v5);
     a1->f0x150_f32 = as_f32((uint32_t)v5) * a1->f0x150_f32;
     *(uint32_u *)&local_1f0[412] = 0;
     v6 = *(uint64_u *)&local_1f0[416];

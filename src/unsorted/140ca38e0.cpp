@@ -12,7 +12,7 @@ int8_t class_146618610::vf4(struct s_140096f50_44 *a2)
     uint128_t v4, v6;
 
     v1 = (void *)a2->f0x50_64;
-    v2 = sub_144e6ea20(a2, this->f0x10_32);
+    v2 = ((uint64_t)(sub_144e6ea20(((struct s_14004dc20_0 *)(a2)), this->f0x10_32)));
     if (v1 == NULL || v2 == 0) {
         v3 = 0;
     } else {

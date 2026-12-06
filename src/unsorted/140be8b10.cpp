@@ -22,7 +22,7 @@ struct class_14621da60 *class_14621da60::deleting_dtor(uint64_t a2)
     if ((uint32_t)a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14ab5d008;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab5d008));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = v1->f0x28_64 + (v2 >> 3);
     v4 = atomic_and8(v3, (uint8_t)~(uint8_t)((uint32_t)1 << ((uint8_t)v2 & 7)));
@@ -56,7 +56,7 @@ void sub_140be8bc0(struct class_14621da60 *a1, uint64_t a2)
             VCALL(v2, 0)(v2, 1);
             v3 = (struct s_140be8bc0_32 *)a1->f0xa8_64;
             if (v3 != NULL) {
-                sub_1450cb0e0(v3, (void *)a1 + 168);
+                sub_1450cb0e0(((struct s_1400016d0_33 *)(v3)), ((char *)((void *)a1)) + 168);
             }
         }
     }

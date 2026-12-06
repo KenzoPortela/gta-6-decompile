@@ -41,27 +41,27 @@ void class_146209258::sub_140aa5080(uint128_t a2)
     v2 = (void *)this->f0x50_64;
     v3 = 0;
     for (;;) {
-        v4 = *(uint32_u *)(v2 + (v3 << 2));
+        v4 = *(uint32_u *)(((char *)(v2)) + (v3 << 2));
         if (v4 != 0) break;
         v3 = v3 + 1;
         if (v1 == v3) {
             return;
         }
     }
-    v5 = (void *)this + 96;
-    v6 = (void *)this + 100;
-    v7 = (void *)this + 176;
-    v8 = (void *)this + 180;
-    v9 = (void *)this + 184;
-    v10 = (void *)this + 104;
+    v5 = ((struct s_140a7ac70_2 *)(((char *)((void *)this)) + 96));
+    v6 = ((char *)((void *)this)) + 100;
+    v7 = ((struct s_140a7ac70_2 *)(((char *)((void *)this)) + 176));
+    v8 = ((char *)((void *)this)) + 180;
+    v9 = ((char *)((void *)this)) + 184;
+    v10 = ((char *)((void *)this)) + 104;
     v11 = ((uint32_t)(uint16_t)v3 << 5) | ctz32(v4);
     do {
         if ((int32_t)v11 >= (int32_t)this->f0x44_32) {
             return;
         }
-        v12 = *(ptr_u *)(this->f0x48_64 + ((uint64_t)v11 << 3));
+        v12 = ((struct s_1406c26a0_32 *)(*(ptr_u *)(this->f0x48_64 + ((uint64_t)v11 << 3))));
         if ((v12->f0x518_8 & 1) == 0) {
-            if ((uint8_t)sub_1450225d0(v12, a2, 0, 0xffffffffffffffff)   != 0) goto L_b11;
+            if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1450225d0)(v12, a2, 0, 0xffffffffffffffff)   != 0) goto L_b11;
             v13 = v6;
             v14 = v5;
             v15 = v10;
@@ -80,11 +80,11 @@ void class_146209258::sub_140aa5080(uint128_t a2)
         }
         v19 = *(ptr_u *)v15;
         *(uint32_u *)v13 = v18 + 1;
-        *(ptr_u *)(v19 + ((uint64_t)(uint32_t)v18 << 3)) = v12;
+        *(ptr_u *)(((char *)(v19)) + ((uint64_t)(uint32_t)v18 << 3)) = v12;
     L_b11:
         v20 = (void *)this->f0x50_64;
         v21 = v11 >> 5;
-        v22 = (uint32_t)shl64(0xffffffffffffffff, (uint8_t)(((uint8_t)v11 & 0x1f) + 1)) & *(uint32_u *)(v20 + (v21 << 2));
+        v22 = (uint32_t)shl64(0xffffffffffffffff, (uint8_t)(((uint8_t)v11 & 0x1f) + 1)) & *(uint32_u *)(((char *)(v20)) + (v21 << 2));
         if (v22 != 0) {
             v23 = v22;
         } else {
@@ -94,7 +94,7 @@ void class_146209258::sub_140aa5080(uint128_t a2)
                     return;
                 }
                 v21 = (uint32_t)v21 + 1;
-                v25 = *(uint32_u *)(v20 + (v21 << 2));
+                v25 = *(uint32_u *)(((char *)(v20)) + (v21 << 2));
             } while (v25 == 0);
             v23 = v25;
         }

@@ -45,7 +45,7 @@ void sub_140b87530(struct class_1464765b0 *a1, struct s_140b87530_1 *a2, struct 
         v1 = local_288;
         v2 = local_298;
     }
-    sub_140b87700(a2->f0x9c_32,   &v4);
+    ((void (*)(FD_ANYARGS))sub_140b87700)(a2->f0x9c_32,   &v4);
     *(uint128_t *)local_278 = v1;
     *(uint128_t *)&local_278[16] = v2;
     *(uint32_u *)&local_278[32] = v4;

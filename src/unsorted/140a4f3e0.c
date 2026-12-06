@@ -83,7 +83,7 @@ void sub_140a4f3e0(struct class_14665a4f0 *a1, struct s_140a4f3e0_1 *a2)
                     if (v5) {
                         v6 = 0;
                     } else {
-                        v7 = (struct s_140a4f3e0_36 *)sub_145311f50(a2->f0x9c_32, 98);
+                        v7 = (struct s_140a4f3e0_36 *)((void * (*)(FD_ANYARGS))sub_145311f50)(a2->f0x9c_32, 98);
                         if (v7 == NULL) {
                             v6 = 0;
                         } else {

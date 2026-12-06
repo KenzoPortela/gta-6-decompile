@@ -17,7 +17,7 @@ uint64_t class_1465318e0::vf86(struct s_140001440_32 *a2)
     if (v1 == 0x1ffff) {
         return 163;
     }
-    v2 = *(ptr_u *)&g_14abbe8c8;
+    v2 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abbe8c8));
     v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
     if ((~v3 & v2->f0x30_32) != 0) {
         v4 = 163;

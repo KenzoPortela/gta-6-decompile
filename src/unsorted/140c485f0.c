@@ -171,7 +171,7 @@ L_b10:
             sub_145071840(local_368);
             sub_140fb8050(v14, local_368);
             if ((uint8_t)sub_145311e80(local_368) != 0) {
-                sub_140c4a230(local_368, v1,   &v20);
+                ((void (*)(FD_ANYARGS))sub_140c4a230)(local_368, v1,   &v20);
                 *(uint32_u *)&local_258[228] = v20;
             }
         }
@@ -603,11 +603,11 @@ L_b39:
         *(uint128_t *)((void *)a2 + 64) = local_248;
     }
     v37 = sub_1404582a0(v4->f0x134_32, v4->f0x138_32);
-    v38 = sub_140bc8240(*(uint32_u *)(a2->f0x8_64 + 300), v9, v3, v4->f0x150_64, 0, v4->f0x18_32, v4->f0x11a_8, v37,   &v39);
+    v38 = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_140bc8240)(*(uint32_u *)(a2->f0x8_64 + 300), v9, v3, v4->f0x150_64, 0, v4->f0x18_32, v4->f0x11a_8, v37,   &v39)).reg[0]);
     v4->f0x18_32 = v39;
     v40 = a2->f0x78_f32;
     if (!(v40 > 0.0f)) {
-        v38 = sub_140bc7f80(*(uint32_u *)(a2->f0x8_64 + 300), v9, v3, v4->f0x150_64, 0, (uint32_t)v39, 0,   &v41);
+        v38 = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_140bc7f80)(*(uint32_u *)(a2->f0x8_64 + 300), v9, v3, v4->f0x150_64, 0, (uint32_t)v39, 0,   &v41)).reg[0]);
         v40 = as_f32((uint32_t)v41);
     }
     v4->f0x1c_f32 = v40;
@@ -667,7 +667,7 @@ L_b39:
         local_e8 = *(uint128_t *)local_278;
         v55 = sub_145d5b160(&local_e8);
     } else {
-        v55 = sub_144ebbed0(v3, 0);
+        v55 = ((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(v3, 0);
     }
     sub_1420281d0(local_2a8, (uint8_t)v55);
     v56 = a2->f0x10_32;
@@ -872,7 +872,7 @@ L_b96:
             v105 = sub_144eb3550(v3->f0x9c_32);
             if (v105 != 0) {
                 if ((uint32_t)sub_140603590(v105 + 128, 24) != 0) {
-                    v106 = (uint32_t)sub_144dc06c0(24, 24);
+                    v106 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)(24, 24);
                     if (v106 == 0) {
                         v107 = 1.0f;
                     } else {
@@ -992,7 +992,7 @@ L_b96:
         *(uint64_u *)&local_278[32] = a2->f0xc8_64;
         v142 = v141 << 2;
         *(uint64_u *)&local_278[40] = v142;
-        v143 = (void *)sub_144d9c140(4, v142,   &v144);
+        v143 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, v142,   &v144);
         if (v143 == NULL) {
             __trap("bp");
         }

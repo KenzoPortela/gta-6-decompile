@@ -16,7 +16,7 @@ struct class_1463feff0 *class_1463feff0::vf6()
 
 struct class_1463feff0 *class_1463feff0::ctor(struct class_1463feff0 *a2)
 {
-    this->vt = (void *)&g_1463feff0;
+    this->vt = ((struct class_1463feff0_vtbl *)((void *)&g_1463feff0));
     this->f0x8_32 = 0;
     this->f0x8_32 = a2->f0x8_32;
     return this;

@@ -9,7 +9,7 @@ uint64_t class_146637080::vf59(uint8_t a2)
 {
     uint32_t v1, v2, v3, v4, v5, v6;
 
-    sub_140d07d00(this, a2);
+    sub_140d07d00(((struct class_146635500 *)(this)), a2);
     if (a2 != 0) {
         v1 = this->f0xb8_32;
         if (((uint8_t)v1 & 8) == 0) {

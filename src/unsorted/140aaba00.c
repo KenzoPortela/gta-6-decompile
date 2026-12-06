@@ -106,7 +106,7 @@ __regs_t sub_140aabb10(struct s_140aabb10_0 *a1, uint128_t a2)
     if (a1->f0x1314_8 == 0) {
         sub_140aabc60(a1, 3);
     }
-    sub_140aabe60(a1, a2,   &xmm0,   &rax);
+    ((void (*)(FD_ANYARGS))sub_140aabe60)(a1, a2,   &xmm0,   &rax);
     if (a1->f0x1315_8 == 3 || (a1->f0x131e_8 & 0x40) != 0) {
         rax = (struct s_140aabb10_32 *)sub_140ab9440(a1);
         if ((uint8_t)(uint64_t)rax != 0) {

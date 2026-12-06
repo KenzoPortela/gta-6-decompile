@@ -17,7 +17,7 @@ void sub_140c5e440(struct s_140c5e440_0 *a1)
     void *v2;
 
     sub_145309ff0(a1, 0);
-    sub_140c5e5b0(a1, 0);
+    ((void (*)(FD_ANYARGS))sub_140c5e5b0)(a1, 0);
     v1 = *(v256_t *)&g_146164500;
     v2 = (void *)a1 + 112;
     a1->f0x24_8 = 0;

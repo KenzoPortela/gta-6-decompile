@@ -65,7 +65,7 @@ void sub_140babea0(struct s_140babea0_0 *a1)
             }
         }
         a1->f0x60_16 = v7;
-        sub_140babfc0(a1, v6,   &v10);
+        ((__regs_t (*)(FD_ANYARGS))sub_140babfc0)(a1, v6,   &v10);
         a1->f0x68_64 = v10;
         if (v10 == 0) {
             VCALL(v6, 0)(v6, 1);

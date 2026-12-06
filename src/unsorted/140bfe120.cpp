@@ -22,10 +22,10 @@ void class_146393bb0::sub_140bfe120(uint8_t a2)
     if (v1 != 0) {
         v2 = (void *)this->f0x100_64;
         v3 = ((uint64_t)v1 << 8) + ((uint64_t)v1 << 3);
-        v4 = v2 + 15;
+        v4 = ((char *)(v2)) + 15;
         v5 = 0;
         do {
-            v6 = *(uint64_u *)(v2 + v5 + 240);
+            v6 = *(uint64_u *)(((char *)(v2)) + v5 + 240);
             if (v6 != 0) {
                 v7 = this->f0xc8_32;
                 v8 = this->f0xec_32;

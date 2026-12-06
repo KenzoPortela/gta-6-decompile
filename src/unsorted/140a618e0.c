@@ -65,7 +65,7 @@ void *sub_140a618e0(uint32_t a1)
             rbx = (void *)v10 + 16;
         } else {
             if ((uint64_t)v10 - *(uint64_u *)&g_1475e6f48 >= *(uint64_u *)&g_1475e6f50) {
-                sub_144d9c130(v10, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 16);
             } else {
                 v20 = *(uint64_u *)&g_1475e6f60;
                 v21 = *(uint64_u *)&g_1475e6f68;

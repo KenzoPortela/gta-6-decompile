@@ -24,13 +24,13 @@ void class_14639c870::sub_141094200()
     struct s_1452dfd90_0 *v1;
 
     if (this->f0x18_64 != 0) {
-        sub_140004b40(&g_14abbf350);
+        sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
         v1 = (struct s_1452dfd90_0 *)this->f0x18_64;
         if (v1 != NULL) {
-            sub_1452dfd90(v1, (void *)this + 24);
+            sub_1452dfd90(v1, ((char *)((void *)this)) + 24);
         }
         this->f0x18_64 = 0;
-        sub_144d9dab0(&g_14abbf350);
+        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abbf350)));
     }
     this->f0x21_8 = 0;
     return;

@@ -54,7 +54,7 @@ uint64_t sub_140c2a750(struct s_140c2a750_0 *a1, struct s_140c2a750_1 *a2)
     v4 = sub_140c2af90(v1);
     v5 = (struct s_1450bd890_1 *)a2->f0x0_64;
     *(uint32_u *)local_1c0 = v4;
-    sub_1450bd890(&local_178, v5, 0,   &v6);
+    ((void (*)(FD_ANYARGS))sub_1450bd890)(&local_178, v5, 0,   &v6);
     if (v3 == 0) {
         return v6;
     }

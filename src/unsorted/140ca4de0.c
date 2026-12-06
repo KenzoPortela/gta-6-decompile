@@ -40,7 +40,7 @@ void sub_140ca4de0(struct s_144eb41a0_0 *a1)
         v7 = *(uint32_u *)&g_14abbef40;
         *(uint32_u *)&local_1c[4] = v7;
         *(float_u *)&local_1c[8] = v5 * v5;
-        sub_1456fb030(local_1c, (uint8_t)v7);
+        ((void (*)(FD_ANYARGS))sub_1456fb030)(local_1c, (uint8_t)v7);
     }
     return;
 }

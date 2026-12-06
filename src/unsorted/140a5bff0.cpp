@@ -22,7 +22,7 @@ void class_14651c9a0::sub_140a5c010()
 
     self->f0x968_32 = 4;
     v1 = atomic_add32((uint64_t)&self->f0x9e0_32, 1);
-    sub_1402b5780(self, self->f0x980_32, 0); return;
+    sub_1402b5780(((struct class_146186550 *)(self)), self->f0x980_32, 0); return;
 }
 
 int32_t class_14651c9a0::sub_140a5c030()
@@ -34,12 +34,12 @@ int32_t class_14651c9a0::sub_140a5c030()
     uint16_t v7, v8, v12, v14, v16;
     bool v15;
 
-    v1 = (void *)self + ((int64_t)(int32_t)self->f0x968_32 << 4);
-    v2 = v1 + 2464;
+    v1 = ((char *)((void *)self)) + ((int64_t)(int32_t)self->f0x968_32 << 4);
+    v2 = ((char *)(v1)) + 2464;
     if (*(uint32_u *)v2 != 0) {
         v3 = atomic_add32((uint64_t)v2, 0x80000000);
         if (v3 != 0) {
-            sub_1401784d0(*(uint64_u *)(v1 + 2472));
+            sub_1401784d0(((void *)(*(uint64_u *)(((char *)(v1)) + 2472))));
         }
         *(uint32_u *)v2 = 0;
     }
@@ -48,7 +48,7 @@ int32_t class_14651c9a0::sub_140a5c030()
         v4 = (void *)*(uint64_t __seg_gs *)0x58;
         v5 = *(uint64_u *)v4 + 5120;
         v6 = *(uint64_u *)v5;
-        if (*(uint8_t *)(*(uint64_u *)(v4 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (*(uint8_t *)(*(uint64_u *)(((char *)(v4)) + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
     } else {

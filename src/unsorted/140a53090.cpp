@@ -35,7 +35,7 @@ void sub_140a530b0(struct s_140a530b0_0 *a1, uint64_t a2)
         v2 = (struct class_14633ab30 *)sub_1401379f0(128);
         ((struct class_14633ab30 *)(v2))->ctor();
         a1->f0x1f8_64 = (uint64_t)v2;
-        sub_1452bc090(a1, v2);
+        sub_1452bc090(((struct class_14633aab0 *)(a1)), ((struct class_14633ab10 *)(v2)));
         v3 = a1->f0x1f8_64 + 8;
         v4 = atomic_add32(v3, 1);
         v1 = (struct class_14633ab30 *)a1->f0x1f8_64;
@@ -57,7 +57,7 @@ void sub_140a53120(struct s_140a53120_0 *a1, uint32_t a2)
     v2 = (void *)sub_144d9c140(8, ((uint64_t)v1 << 4) + ((uint64_t)v1 << 5));
     v3 = a1->f0x54_32;
     if (v3 != 0) {
-        memcpy(v2, a1->f0x58_64, ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5));
+        memcpy(v2, ((void *)(a1->f0x58_64)), ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5));
     }
     v4 = a1->f0x58_64;
     if (v4 != 0) {
@@ -79,7 +79,7 @@ void sub_140a53190(struct s_140a53190_0 *a1, uint32_t a2)
         v2 = (struct class_14633ab30 *)sub_1401379f0(128);
         ((struct class_14633ab30 *)(v2))->ctor();
         a1->f0x1f8_64 = (uint64_t)v2;
-        sub_1452bc090(a1, v2);
+        sub_1452bc090(((struct class_14633aab0 *)(a1)), ((struct class_14633ab10 *)(v2)));
         v3 = a1->f0x1f8_64 + 8;
         v4 = atomic_add32(v3, 1);
         v1 = (struct class_14633ab30 *)a1->f0x1f8_64;
@@ -100,7 +100,7 @@ void sub_140a531f0(struct class_14633ab30 *a1, uint32_t a2)
     v2 = (void *)sub_144d9c140(8, ((uint64_t)v1 << 4) + ((uint64_t)v1 << 5));
     v3 = a1->f0x24_32;
     if (v3 != 0) {
-        memcpy(v2, a1->f0x28_64, ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5));
+        memcpy(v2, ((void *)(a1->f0x28_64)), ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5));
     }
     v4 = a1->f0x28_64;
     if (v4 != 0) {

@@ -47,7 +47,7 @@ int32_t sub_140af4c40(struct s_140af4c40_0 *a1, void *a2, void *a3)
             if ((uint8_t)sub_1450e1330(v4, 231) != 0) {
                 v5 = *(ptr_u *)&g_149dc5d20;
                 if (v5 != NULL) {
-                    if (sub_143909270(v5, 231)   != 0) {
+                    if (((uint64_t (*)(FD_ANYARGS))sub_143909270)(v5, 231)   != 0) {
                         return 0;
                     }
                 }

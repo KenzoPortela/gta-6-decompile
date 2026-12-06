@@ -45,7 +45,7 @@ uint64_t sub_1418d3b90(struct s_1418d3b90_0 *a1, uint32_t a2)
         v7 = (struct s_1418d3b90_33 *)sub_144eda390(*(uint32_u *)(v6 + (uint32_t)v2 * v3->f0x8_32 + 156));
         if (v7 != NULL) {
             v8 = v7->f0xfc_8;
-            sub_1418d3c60(a1, a2,   &v9);
+            ((uint64_t (*)(FD_ANYARGS))sub_1418d3c60)(a1, a2,   &v9);
             if (v8 > 0) {
                 return v9;
             }
@@ -99,7 +99,7 @@ uint64_t sub_1418d3c60(struct s_1418d3c60_0 *a1, uint32_t a2)
         if (v9 != NULL) {
             v3 = (struct s_1418d3d40_0 *)sub_1406663a0(*(uint32_u *)(v9 + (uint32_t)(uint64_t)v3 * v6->f0x8_32 + 156));
             if (v3 != NULL) {
-                return sub_1418d3d40(v3);
+                return ((uint64_t (*)(FD_ANYARGS))sub_1418d3d40)(v3);
             }
         }
     }

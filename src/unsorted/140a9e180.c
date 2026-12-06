@@ -29,7 +29,7 @@ void sub_140a9e180(struct s_140a9e180_0 *a1)
     }
     v2 = a1->f0x70_64;
     if (v2 != 0) {
-        sub_144d9c130(v2, 80);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 80);
     }
     a1->f0x70_64 = (uint64_t)v1;
     return;

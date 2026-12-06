@@ -26,7 +26,7 @@ void sub_140c7db70(struct s_140c7db70_0 *a1, struct s_14190bc80_0 *a2, struct s_
     } else {
         a1->f0x38c_32 = a1->f0x278_32;
     }
-    sub_140463870(a1,   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_140463870)(a1,   &v2);
     a1->f0x394_32 = v2;
     VCALL(a1, 12)(a1, a1->f0x38c_32);
     sub_140c35400(a1); return;

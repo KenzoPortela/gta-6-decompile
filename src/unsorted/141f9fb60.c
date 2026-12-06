@@ -16,7 +16,7 @@ int8_t sub_141f9fb60(uint32_t a1)
     } else {
         v3 = (struct s_1450af680_0 *)sub_1450af680(v1, 436);
         if ((uint32_t)(uint64_t)v3 != 0) {
-            if ((uint32_t)sub_144dc06c0((uint32_t)(uint64_t)v3, 180)   <= 2999) {
+            if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)(uint64_t)v3, 180)   <= 2999) {
                 return (v1 != NULL) & 0;
             }
         }

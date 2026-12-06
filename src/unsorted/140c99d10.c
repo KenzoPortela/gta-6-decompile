@@ -15,7 +15,7 @@ uint64_t sub_140c99d10(struct s_140c99d10_0 *a1)
     if (v1 != NULL) {
         for (;;) {
             v2 = (struct s_140c99d10_32 *)sub_1402764b0(v1->f0x8_64);
-            sub_144d9c130(v1, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 16);
             if (v2 == NULL) {
                 v1 = v2;
                 break;

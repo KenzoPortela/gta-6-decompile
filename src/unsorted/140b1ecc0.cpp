@@ -51,11 +51,11 @@ int8_t class_146618f70::vf4(struct s_14004dc20_0 *a2)
     if (v7 != 0) {
         v2 = sub_140b1ef00(v5, v6, v7);
     } else {
-        v8 = (void *)sub_140b1ed80(*(uint64_u *)&g_14abb75a0, v6);
+        v8 = (void *)sub_140b1ed80(((struct s_140b1ed80_0 *)(*(uint64_u *)&g_14abb75a0)), v6);
         if (v8 == NULL) {
             v2 = 0;
         } else if (this->f0x14_32 != 0) {
-            sub_1443f8310(v5->f0x10_64, this, &local_24, v5->f0xc_32);
+            sub_1443f8310(((struct s_1404dd080_0 *)(v5->f0x10_64)), this, &local_24, v5->f0xc_32);
             v2 = local_24;
         } else {
             v2 = sub_140b1ee10(v5, v6, v8);

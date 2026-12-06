@@ -15,7 +15,7 @@ float class_1465bc670::vf5(uint64_t a2, uint8_t a3)
     this->f0x50_8 = this->f0x50_8 & 0xef;
     this->sub_140b1f800(a3);
     this->vt->vf30(this);
-    v1 = sub_14066ed40(this->f0x14_32, this->f0x18_64, a2);
+    v1 = sub_14066ed40(this->f0x14_32, ((void *)(this->f0x18_64)), ((void *)(a2)));
     v2 = as_f32((uint32_t)v1) * this->f0x40_f32;
     this->f0x40_f32 = v2;
     v3 = this->f0x48_f32;
@@ -30,7 +30,7 @@ void class_1465bc670::sub_140b1f800(uint8_t a2)
 {
     float v1, v2, v3, v4, v5, v6, v7, v8, v9, v10;
 
-    sub_140b1f940(this->f0x8_64, this->f0x70_64, this->f0x78_64, this->f0x80_64, this->f0x88_64, this->f0x50_8 & 1, a2, this->f0x90_32, this->f0x94_32, (void *)this + 88);
+    sub_140b1f940(((struct class_146648c90 *)(this->f0x8_64)), this->f0x70_64, ((void *)(this->f0x78_64)), this->f0x80_64, this->f0x88_64, this->f0x50_8 & 1, a2, this->f0x90_32, this->f0x94_32, ((uint64_t)(((char *)((void *)this)) + 88)));
     if ((this->f0x50_8 & 1) != 0) {
         v1 = 1.0f;
     } else {

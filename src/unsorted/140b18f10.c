@@ -28,7 +28,7 @@ void sub_140b18f20(void)
     v1 = (int64_t)*(int32_u *)&g_14a210d10 * 1840;
     sub_141b2b380(*(uint32_u *)(g_14a94c288 + v1), f32_to_i32_trunc(f32_fma(2.0f, *(float_u *)(g_14a94bdb0 + v1), 0.5f)), f32_to_i32_trunc(f32_fma(-*(float_u *)(g_14a94bdc4 + v1), 2.0f, 0.5f)));
     if (*(uint8_t *)&g_1471287f0 == 0) {
-        v2 = exp2f(sub_142475fe0() ^ u128(0x8000000080000000, 0x8000000080000000));
+        v2 = exp2f(as_u128(sub_142475fe0()) ^ u128(0x8000000080000000, 0x8000000080000000));
     } else {
         v2 = 0x3f800000;
     }

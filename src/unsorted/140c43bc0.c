@@ -135,7 +135,7 @@ void sub_140c43bc0(void)
                 v37 = 0;
                 v34 = 0;
             } else {
-                v38 = (struct s_140c43bc0_35 *)sub_1406c11e0(v36, 0);
+                v38 = (struct s_140c43bc0_35 *)((uint64_t (*)(FD_ANYARGS))sub_1406c11e0)(v36, 0);
                 if (v38 != NULL) {
                     v39 = (struct s_140c43bc0_36 *)sub_145050850(v38->f0x754_32, v38->f0x758_64, 0xa370096);
                     if (v39 != NULL) {

@@ -61,7 +61,7 @@ uint64_t class_1465b7d70::sub_140ae2580()
                 if (v10 == 1) {
                     this->f0x84_32 = v9 + 1;
                     v4 = (uint32_t)v9;
-                    *(uint32_u *)((void *)this + (v4 << 2) + 136) = 0x6bead030;
+                    *(uint32_u *)(((char *)((void *)this)) + (v4 << 2) + 136) = 0x6bead030;
                     return v4;
                 }
                 if (v10 != 0) {
@@ -69,12 +69,12 @@ uint64_t class_1465b7d70::sub_140ae2580()
                 }
                 this->f0x84_32 = v9 + 1;
                 v4 = (uint32_t)v9;
-                *(uint32_u *)((void *)this + (v4 << 2) + 136) = 0xfd42c310;
+                *(uint32_u *)(((char *)((void *)this)) + (v4 << 2) + 136) = 0xfd42c310;
                 return v4;
             }
         } else {
             v11 = this->f0x50_64;
-            v12 = sub_140ae2820(v11, this->f0x58_64);
+            v12 = sub_140ae2820(v11, ((void *)(this->f0x58_64)));
             v13 = sub_14045f540((v11 & 0xffffffffffffff00) | this->f0xe0_8);
             v4 = sub_140ae2810();
             if ((uint8_t)v12 == 0) {
@@ -88,7 +88,7 @@ uint64_t class_1465b7d70::sub_140ae2580()
                 }
                 v14 = v9 + 1;
                 this->f0x84_32 = v14;
-                *(uint32_u *)((void *)this + ((uint64_t)(uint32_t)v9 << 2) + 136) = 0xfd42c310;
+                *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(uint32_t)v9 << 2) + 136) = 0xfd42c310;
                 v9 = v14;
             }
             if ((uint8_t)v13 != 0) {
@@ -97,7 +97,7 @@ uint64_t class_1465b7d70::sub_140ae2580()
                 }
                 v15 = v9 + 1;
                 this->f0x84_32 = v15;
-                *(uint32_u *)((void *)this + ((uint64_t)(uint32_t)v9 << 2) + 136) = 0x6bead030;
+                *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(uint32_t)v9 << 2) + 136) = 0x6bead030;
                 v9 = v15;
             }
             if ((uint8_t)v4 == 0) {
@@ -109,7 +109,7 @@ uint64_t class_1465b7d70::sub_140ae2580()
         }
         this->f0x84_32 = v9 + 1;
         v4 = (uint32_t)v9;
-        *(uint32_u *)((void *)this + (v4 << 2) + 136) = 0x2020ad2e;
+        *(uint32_u *)(((char *)((void *)this)) + (v4 << 2) + 136) = 0x2020ad2e;
     } else {
         this->f0xf0_32 = 0;
         this->f0x84_64 = 0x869da2d700000001;

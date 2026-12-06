@@ -11,8 +11,8 @@ struct class_1466712d0 *class_1466712d0::ctor()
     uint64_t v1, v2;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_1466712d0;
-    sub_1452f06f0((void *)this + 256);
+    this->vt = ((struct class_1466712d0_vtbl *)((void *)&g_1466712d0));
+    sub_1452f06f0(((struct s_140003c80_0 *)(((char *)((void *)this)) + 256)));
     this->f0x110_32 = 0;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x59;
     if ((*(uint8_t *)&g_14a95501b & 2) == 0) {

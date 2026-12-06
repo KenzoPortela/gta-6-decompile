@@ -18,7 +18,7 @@ float class_1463246b0::vf11()
         v4 = 0;
         v5 = 0;
         for (;;) {
-            v6 = *(ptr_u *)(v2 + v4);
+            v6 = *(ptr_u *)(((char *)(v2)) + v4);
             if (v6 != NULL) {
                 v7 = VCALL(v6, 11)(v6);
                 v5 = as_u32(as_f32((uint32_t)v7) + as_f32(v5));

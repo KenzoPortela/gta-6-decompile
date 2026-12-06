@@ -40,6 +40,6 @@ uint64_t sub_140c2f370(int32_t a1, float a2)
     uint128_t v1;
     uint64_t v2;
 
-    v1 = sub_144d9ff70(&g_147bd09d8, insert128(xmm0, as_u32((float)a1), 0, 32),   &v2);
+    v1 = ((uint128_t (*)(FD_ANYARGS))sub_144d9ff70)(&g_147bd09d8, insert128(xmm0, as_u32((float)a1), 0, 32),   &v2);
     return (v2 & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)v1) * as_f32((uint32_t)v1) >= a2);
 }

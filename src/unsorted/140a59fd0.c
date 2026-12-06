@@ -20,7 +20,7 @@ void sub_140a59fd0(uint128_t a1)
         if (v1 != NULL) {
             sub_145320c60(v1, 0x20e8d2b3, a1);
             if (*(uint32_u *)&g_14759a1b8 == 10) {
-                if (sub_140127200(*(uint64_u *)&g_14ab5cdf8, 179)   == 0) {
+                if (((void * (*)(FD_ANYARGS))sub_140127200)(*(uint64_u *)&g_14ab5cdf8, 179)   == 0) {
                     v2 = 0;
                     v3 = 0x3f800000;
                 } else {

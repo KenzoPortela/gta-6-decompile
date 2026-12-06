@@ -81,7 +81,7 @@ float sub_140aab1b0(struct s_142789d10_0 *a1, int32_t a2)
 
     if (((a2 > 2) & *(uint8_t *)&g_1492de8c4) == 1) {
         v1 = sub_1451586a0(3);
-        sub_142789d10(a1,   &v2);
+        ((__regs_t (*)(FD_ANYARGS))sub_142789d10)(a1,   &v2);
         v3 = 1.0f - as_f32((uint32_t)v1);
         if (v3 != 0.0f) {
             v4 = as_f32((uint32_t)v2) - as_f32((uint32_t)v1);

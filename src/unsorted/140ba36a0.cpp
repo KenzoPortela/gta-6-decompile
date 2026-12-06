@@ -22,7 +22,7 @@ int8_t class_14652c620::vf11()
     if (this->f0x40_32 == 0) {
         return v2 & 1;
     }
-    v3 = (void *)this + 16;
+    v3 = ((char *)((void *)this)) + 16;
     v4 = 0;
     do {
         v5 = sub_140ba36f0(v3);
@@ -56,10 +56,10 @@ int32_t sub_140ba36f0(void *a1)
 
 void sub_140ba3750(void)
 {
-    sub_140004b40(&g_14926aa38); return;
+    sub_140004b40(((struct s_140004b40_0 *)(&g_14926aa38))); return;
 }
 
 void sub_140ba3760(void)
 {
-    sub_144d9dab0(&g_14926aa38); return;
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14926aa38))); return;
 }

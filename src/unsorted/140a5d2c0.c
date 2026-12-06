@@ -47,7 +47,7 @@ void sub_140a5d2c0(struct s_140a5d2c0_0 *a1)
         }
     }
     sub_144ed0120(local_a10, 0, v2);
-    sub_144ed0150(local_908, 0);
+    ((void * (*)(FD_ANYARGS))sub_144ed0150)(local_908, 0);
     *(ptr_u *)&local_a10[120] = local_908;
     v6 = a1->f0x20_32;
     local_a2c = v6;

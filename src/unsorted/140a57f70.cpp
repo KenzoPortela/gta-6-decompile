@@ -30,5 +30,5 @@ uint64_t class_1462fd480::vf120()
     *(uint8_t *)(local_168 + v7 + 48) = 0;
     *(uint16_u *)&local_168[46] = v7;
     v8 = v6 == 0 ? (uint64_t)&g_14678d1bb : (uint64_t)&local_138;
-    return sub_140a58030(this, v8);
+    return sub_140a58030(this, ((void *)(v8)));
 }

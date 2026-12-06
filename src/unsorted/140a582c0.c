@@ -30,7 +30,7 @@ void sub_140a582c0(struct s_140a582c0_0 *a1, void *a2)
     a1->f0xc8_32 = v9;
     a1->f0xcc_32 = v10;
     local_98 = *(uint128_t *)(g_14a94bdb0 + (int64_t)*(int32_u *)&g_14a210d10 * 1840);
-    sub_140a58450(&local_98, __noarg, 1,   &v11);
+    ((__regs_t (*)(FD_ANYARGS))sub_140a58450)(&local_98, __noarg, 1,   &v11);
     a1->f0xd0_32 = v11;
     a1->f0xd4_32 = (uint8_t)sub_144dacd70();
     return;

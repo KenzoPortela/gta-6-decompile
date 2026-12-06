@@ -30,7 +30,7 @@ uint64_t sub_140b29310(void)
     }
     *(uint32_u *)&g_14a0244c4 = 0;
     *(uint32_u *)&g_14a0244b4 = 0;
-    return sub_140b29390();
+    return ((uint64_t (*)(FD_ANYARGS))sub_140b29390)();
 }
 
 void sub_140b29390(void)

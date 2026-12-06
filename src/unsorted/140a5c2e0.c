@@ -67,7 +67,7 @@ void sub_140a5c3b0(void *a1, struct s_140a5c3b0_1 *a2)
     }
     switch ((uint64_t)v4) {
     case 0:
-        sub_145f1b9d0(a1, a2, g_14676a244); return;
+        ((void (*)(FD_ANYARGS))sub_145f1b9d0)(a1, a2, g_14676a244); return;
     case 1: case 2:
         return;
     case 3:
@@ -99,9 +99,9 @@ void sub_140a5c3b0(void *a1, struct s_140a5c3b0_1 *a2)
         v3 = (struct s_140a5c3b0_33 *)v11->f0x8_64;
         sub_140a5c2e0(v3, v2); return;
     case 5:
-        sub_140a5c4e0(a1, a2, 68); return;
+        ((void (*)(FD_ANYARGS))sub_140a5c4e0)(a1, a2, 68); return;
     case 6:
-        sub_1445e33c0(a1, a2, 68); return;
+        ((void (*)(FD_ANYARGS))sub_1445e33c0)(a1, a2, 68); return;
     default:
         __unreachable();
     }

@@ -57,7 +57,7 @@ void sub_140c15e10(void)
         }
     }
     *(float_u *)&g_14ab77b2c = v4;
-    sub_144e4ba80(  &v7);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e4ba80)(  &v7);
     v8 = *(uint32_u *)&g_14ab77b20;
     if (v8 > 0) {
         v9 = (void *)&g_14ab77ae8;

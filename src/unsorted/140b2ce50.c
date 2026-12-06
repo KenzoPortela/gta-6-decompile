@@ -110,7 +110,7 @@ int32_t sub_140b2cf10(struct class_14665f830 *a1, struct s_140b2cf10_1 *a2, stru
     if ((uint32_t)sub_144e92640(sub_144da10f0(v5) + 288, 451) != -1) {
         return 0;
     }
-    if ((uint8_t)sub_140cd9b60(v5, 195)   != 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_140cd9b60)(v5, 195)   != 0) {
         return 0;
     }
     if ((uint8_t)sub_144f47580(a2->f0x9c_32, 0, 0) != 0) {
