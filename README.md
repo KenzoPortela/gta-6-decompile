@@ -27,15 +27,15 @@ The original was built with Rockstar's clang 19.1.7 fork and lld from the Xbox G
 
 ## Running it
 
-The exe is not in the repo. Put it at `executable/game_scarlett_master.exe`, unpack LLVM 19.1.7 into `toolchain/`, then:
+The exe, the toolchain and the GDK are not in the repo. Put the exe at `executable/game_scarlett_master.exe` (SHA-256 starts `e95020b2fa4a721d`) and unpack [LLVM 19.1.7](https://github.com/llvm/llvm-project/releases/tag/llvmorg-19.1.7) for macOS ARM64 into `toolchain/LLVM-19.1.7-macOS-ARM64`. The Microsoft GDK in `toolchain/2026.4.Update5-GDKX` is optional; it is only needed to rebuild `tools/symbols/xsapi_map.tsv`. Then:
 
 ```sh
-python3 -m venv .venv && .venv/bin/pip install pefile
+python3 -m venv .venv && .venv/bin/pip install pefile lief capstone rapidfuzz
 cargo build --release --manifest-path tools/fast-decomp/Cargo.toml
-tools/fdc/rebuild.sh
-.venv/bin/python tools/srctree.py
-.venv/bin/python tools/fdc/tree_run.py tree
+tools/fdc/full.sh
 tools/report
 ```
+
+`tools/fdc/full.sh` exports every function, builds the source tree and scores it (about 15 hours). `tools/fdc/exp.sh NAME FLAGS` tries decompiler flags on the 2,000-file sample in `tools/fdc/fx_sample.txt`. The task itself is in [GOAL.md](GOAL.md), and notes on how to work on it are in `notes/memory/`.
 
 Created in [T3 Code](https://t3.codes).
