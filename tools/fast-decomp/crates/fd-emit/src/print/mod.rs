@@ -95,6 +95,8 @@ pub(crate) struct Printer<'a> {
     bitwise: bool,
     next_number: u32,
     returns: Returns,
+    /// Where the code after the `if` being printed starts, or `SYNTHETIC`.
+    follow: Va,
 }
 
 /// Whether `name` is a C identifier.
@@ -132,6 +134,7 @@ pub(crate) fn print(input: &EmitInput<'_>, ast: &Ast, out: &mut String, scratch:
         bitwise: false,
         next_number: 1,
         returns: Returns::Nothing,
+        follow: SYNTHETIC,
     };
     printer.compute_reprs();
     printer.collect_labels();
@@ -822,24 +825,28 @@ impl Printer<'_> {
         let ast = self.ast;
         let mut after_noreturn = false;
         let mut at = first;
+        let outer = self.follow;
         while let Some(id) = at.expand() {
             let node = ast.stmts[id];
             at = node.next;
             // The point after a call that does not return prints as a remark on the call.
             let skip = after_noreturn && node.stmt == Stmt::Unreachable;
             after_noreturn = matches!(node.stmt, Stmt::Effect(effect) if ast.effects[effect].noreturn);
+            self.follow = match node.stmt {
+                Stmt::If { .. } => self.first_va(at).unwrap_or(outer),
+                _ => SYNTHETIC,
+            };
             if !skip {
                 self.stmt(id, at.is_none());
             }
         }
+        self.follow = outer;
     }
 
     fn if_chain(&mut self, id: StmtId) {
         let ast = self.ast;
         let node = ast.stmts[id];
         let Stmt::If { cond, then_body, else_body } = node.stmt else { return };
-        self.out.push_str("if (");
-        self.condition(cond, Ctx::NONE);
         // A jump alone, without `else`, takes the line of its test: `if (c) goto L;`.
         let jump = then_body.expand().filter(|&jump| {
             else_body.is_none()
@@ -847,6 +854,15 @@ impl Printer<'_> {
                 && matches!(ast.stmt(jump), Stmt::Goto(_) | Stmt::Break | Stmt::Continue)
                 && (self.facts.comments.is_empty() || ast.stmts[jump].va == node.va)
         });
+        let hint = if jump.is_none() { self.branch_hint(node, then_body, else_body) } else { None };
+        self.out.push_str("if (");
+        if hint.is_some() {
+            self.out.push_str("__builtin_expect(!!(");
+        }
+        self.condition(cond, Ctx::NONE);
+        if let Some(likely) = hint {
+            self.out.push_str(if likely { "), 1)" } else { "), 0)" });
+        }
         if let Some(jump) = jump {
             self.out.push_str(") ");
             match ast.stmt(jump) {
@@ -877,6 +893,49 @@ impl Printer<'_> {
         self.block(else_body);
         self.begin();
         self.out.push_str("}\n");
+    }
+
+    /// The address the code of a body starts at, when known.
+    fn first_va(&self, first: StmtId) -> Option<Va> {
+        let func = self.input.func;
+        for id in self.ast.body(first) {
+            let node = self.ast.stmts[id];
+            match node.stmt {
+                Stmt::Goto(block) => return func.first_inst(block).map(|inst| func.inst_va(inst)),
+                Stmt::Label(block) => {
+                    if let Some(inst) = func.first_inst(block) {
+                        return Some(func.inst_va(inst));
+                    }
+                }
+                Stmt::Break | Stmt::Continue => return None,
+                _ if node.va != SYNTHETIC => return Some(node.va),
+                _ => {}
+            }
+        }
+        None
+    }
+
+    /// Whether the machine code lays one arm of an `if` out of line: `Some(false)` when the
+    /// `then` arm sits after the code that follows the `if`, `Some(true)` when the `else` arm does.
+    fn branch_hint(&self, node: crate::ast::StmtNode, then_body: StmtId, else_body: StmtId) -> Option<bool> {
+        if !self.input.options.branch_hints || node.va == SYNTHETIC {
+            return None;
+        }
+        let then_va = self.first_va(then_body)?;
+        let next = self.first_va(node.next).or((self.follow != SYNTHETIC).then_some(self.follow))?;
+        match else_body.expand() {
+            None => (then_va > node.va && then_va > next).then_some(false),
+            Some(_) => {
+                let else_va = self.first_va(else_body)?;
+                if then_va > else_va && then_va > next {
+                    Some(false)
+                } else if else_va > next && then_va < next && then_va > node.va {
+                    Some(true)
+                } else {
+                    None
+                }
+            }
+        }
     }
 
     fn comma_list(&mut self, first: StmtId) {

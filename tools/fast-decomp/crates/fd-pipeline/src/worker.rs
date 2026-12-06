@@ -1241,6 +1241,7 @@ impl Worker {
                 addr_comments: options.addresses,
                 escaped_objects: session.options().escaped_objects,
                 keep_order: session.options().keep_order,
+                branch_hints: session.options().branch_hints,
                 ..EmitOptions::default()
             },
         };

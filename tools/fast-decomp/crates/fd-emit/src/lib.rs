@@ -101,6 +101,7 @@ pub struct EmitOptions {
     pub no_coalesce: bool,
     pub escaped_objects: bool,
     pub keep_order: bool,
+    pub branch_hints: bool,
 }
 
 /// Everything [`emit`] reads.

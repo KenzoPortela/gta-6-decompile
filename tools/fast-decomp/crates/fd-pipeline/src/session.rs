@@ -54,6 +54,7 @@ pub struct Options {
     pub escaped_objects: bool,
     pub trailing_args: bool,
     pub keep_order: bool,
+    pub branch_hints: bool,
     /// The project whose names, types and comments the output shows (`docs/reference/PROJECT.md`),
     /// already read; else `project_dir`, read at open.
     pub project: Option<std::sync::Arc<fd_project::Project>>,
